@@ -2,15 +2,15 @@
 
 **Total extraído:** 524
 
-**Última atualização:** 2026-11-30T13:26:40.708541+00:00
+**Última atualização:** 2026-12-01T05:44:47.378398+00:00
 
 Este arquivo é gerado automaticamente por `scripts/extract_bacen_texts.py`.
 
 ## 2026
 
+- [BC - Resolução CMN N° 5.351 de 26/11/2026](2026/normativos_53061/normativa.md) — `normativos_53061`
 - [BC - Resolução CMN N° 5.353 de 26/11/2026](2026/normativos_53063/normativa.md) — `normativos_53063`
 - [BC - Resolução CMN N° 5.352 de 26/11/2026](2026/normativos_53062/normativa.md) — `normativos_53062`
-- [BC - Resolução CMN N° 5.351 de 26/11/2026](2026/normativos_53061/normativa.md) — `normativos_53061`
 - [BC - Resolução BCB N° 611 de 26/11/2026](2026/normativos_53060/normativa.md) — `normativos_53060`
 - [BC - Instrução Normativa BCB N° 790 de 26/11/2026](2026/normativos_53059/normativa.md) — `normativos_53059`
 - [BC - Resolução BCB N° 610 de 25/11/2026](2026/normativos_53058/normativa.md) — `normativos_53058`

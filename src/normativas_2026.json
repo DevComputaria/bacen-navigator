@@ -1,5 +1,12 @@
 [
   {
+    "id": "normativos_53061",
+    "nome": "BC - Resolução CMN N° 5.351 de 26/11/2026",
+    "descricao": "Disciplina as operações de crédito com recursos do Fundo Nacional de Desenvolvimento Científico e Tecnológico destinadas à disseminação tecnológica na produção agrícola, nos termos do art. 15-A da Lei nº 11.540, de 12 de novembro de 2007, com a redação dada pela Lei nº 15.528, de 11 de novembro de 2026.",
+    "data": "2026-11-30T16:15:42-03:00",
+    "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5351"
+  },
+  {
     "id": "normativos_53063",
     "nome": "BC - Resolução CMN N° 5.353 de 26/11/2026",
     "descricao": "Altera a Resolução CMN nº 5.095, de 24 de agosto de 2023, que dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima – FNMC.",
@@ -12,13 +19,6 @@
     "descricao": "Altera o anexo à Resolução CMN nº 4.995, de 24 de março de 2022.",
     "data": "2026-11-26T18:03:05-03:00",
     "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5352"
-  },
-  {
-    "id": "normativos_53061",
-    "nome": "BC - Resolução CMN N° 5.351 de 26/11/2026",
-    "descricao": "Disciplina as operações de crédito com recursos do Fundo Nacional de Desenvolvimento Científico e Tecnológico destinadas à disseminação tecnológica na produção agrícola, nos termos do art. 15-A da Lei nº 11.540, de 12 de novembro de 2007, com a redação dada pela Lei nº 15.528, de 11 de novembro de 2026.",
-    "data": "2026-11-26T18:02:31-03:00",
-    "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5351"
   },
   {
     "id": "normativos_53060",
