@@ -4,10 +4,10 @@
   "nome": "BC - Resolução CMN N° 5.353 de 26/11/2026",
   "descricao": "Altera a Resolução CMN nº 5.095, de 24 de agosto de 2023, que dispõe sobre os financiamentos ao amparo de recursos do Fundo Nacional sobre Mudança do Clima – FNMC.",
   "data_feed": "2026-11-26T18:04:08-03:00",
-  "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5353",
+  "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5353",
   "api_url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o+CMN&p2=5353",
-  "extraido_em": "2026-11-26T23:47:51.126920+00:00",
-  "verificado_em": "2026-11-26T23:47:51.126920+00:00",
+  "extraido_em": "2026-12-02T06:50:32.958854+00:00",
+  "verificado_em": "2026-12-02T06:50:32.958854+00:00",
   "conteudo": {
     "titulo": "Resolução CMN N° 5.353",
     "tipo": "Resolução CMN",

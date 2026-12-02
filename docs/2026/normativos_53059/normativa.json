@@ -4,10 +4,10 @@
   "nome": "BC - Instrução Normativa BCB N° 790 de 26/11/2026",
   "descricao": "Altera as Instruções Normativas BCB ns. 426, 428, 429, 430, 431, 432 e 433, todas de 1º de dezembro de 2023, que definem as rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).",
   "data_feed": "2026-11-26T10:31:23-03:00",
-  "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=790",
+  "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=790",
   "api_url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Instru%C3%A7%C3%A3o+Normativa+BCB&p2=790",
-  "extraido_em": "2026-11-26T23:47:51.126920+00:00",
-  "verificado_em": "2026-11-26T23:47:51.126920+00:00",
+  "extraido_em": "2026-12-02T06:50:32.958854+00:00",
+  "verificado_em": "2026-12-02T06:50:32.958854+00:00",
   "conteudo": {
     "titulo": "Instrução Normativa BCB N° 790",
     "tipo": "Instrução Normativa BCB",

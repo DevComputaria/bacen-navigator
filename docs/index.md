@@ -1,22 +1,23 @@
 # Índice de textos das normativas
 
-**Total extraído:** 524
+**Total extraído:** 525
 
-**Última atualização:** 2026-12-01T05:44:47.378398+00:00
+**Última atualização:** 2026-12-02T06:50:32.958854+00:00
 
 Este arquivo é gerado automaticamente por `scripts/extract_bacen_texts.py`.
 
 ## 2026
 
+- [BC - Resolução CMN N° 5.350 de 25/11/2026](2026/normativos_53055/normativa.md) — `normativos_53055`
+- [BC - Resolução BCB N° 611 de 26/11/2026](2026/normativos_53060/normativa.md) — `normativos_53060`
+- [BC - Instrução Normativa BCB N° 791 de 01/12/2026](2026/normativos_53064/normativa.md) — `normativos_53064`
+- [BC - Resolução BCB N° 609 de 25/11/2026](2026/normativos_53057/normativa.md) — `normativos_53057`
 - [BC - Resolução CMN N° 5.351 de 26/11/2026](2026/normativos_53061/normativa.md) — `normativos_53061`
 - [BC - Resolução CMN N° 5.353 de 26/11/2026](2026/normativos_53063/normativa.md) — `normativos_53063`
 - [BC - Resolução CMN N° 5.352 de 26/11/2026](2026/normativos_53062/normativa.md) — `normativos_53062`
-- [BC - Resolução BCB N° 611 de 26/11/2026](2026/normativos_53060/normativa.md) — `normativos_53060`
 - [BC - Instrução Normativa BCB N° 790 de 26/11/2026](2026/normativos_53059/normativa.md) — `normativos_53059`
 - [BC - Resolução BCB N° 610 de 25/11/2026](2026/normativos_53058/normativa.md) — `normativos_53058`
-- [BC - Resolução BCB N° 609 de 25/11/2026](2026/normativos_53057/normativa.md) — `normativos_53057`
 - [BC - Resolução BCB N° 608 de 25/11/2026](2026/normativos_53056/normativa.md) — `normativos_53056`
-- [BC - Resolução CMN N° 5.350 de 25/11/2026](2026/normativos_53055/normativa.md) — `normativos_53055`
 - [BC - Resolução CMN N° 5.349 de 25/11/2026](2026/normativos_53054/normativa.md) — `normativos_53054`
 - [BC - Resolução Conjunta N° 22 de 25/11/2026](2026/normativos_53053/normativa.md) — `normativos_53053`
 - [BC - Resolução CMN N° 5.346 de 19/11/2026](2026/normativos_53048/normativa.md) — `normativos_53048`

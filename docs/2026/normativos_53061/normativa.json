@@ -4,10 +4,10 @@
   "nome": "BC - Resolução CMN N° 5.351 de 26/11/2026",
   "descricao": "Disciplina as operações de crédito com recursos do Fundo Nacional de Desenvolvimento Científico e Tecnológico destinadas à disseminação tecnológica na produção agrícola, nos termos do art. 15-A da Lei nº 11.540, de 12 de novembro de 2007, com a redação dada pela Lei nº 15.528, de 11 de novembro de 2026.",
   "data_feed": "2026-11-30T16:15:42-03:00",
-  "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5351",
+  "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5351",
   "api_url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o+CMN&p2=5351",
-  "extraido_em": "2026-12-01T05:44:47.378398+00:00",
-  "verificado_em": "2026-12-01T05:44:47.378398+00:00",
+  "extraido_em": "2026-12-02T06:50:32.958854+00:00",
+  "verificado_em": "2026-12-02T06:50:32.958854+00:00",
   "conteudo": {
     "titulo": "Resolução CMN N° 5.351",
     "tipo": "Resolução CMN",

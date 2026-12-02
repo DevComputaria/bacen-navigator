@@ -4,10 +4,10 @@
   "nome": "BC - Resolução BCB N° 610 de 25/11/2026",
   "descricao": "Altera a Resolução BCB nº 96, de 19 de maio de 2021, que dispõe sobre a abertura, a manutenção e o encerramento de contas de pagamento.",
   "data_feed": "2026-11-25T18:37:17-03:00",
-  "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=610",
+  "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=610",
   "api_url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o+BCB&p2=610",
-  "extraido_em": "2026-11-25T23:36:08.623010+00:00",
-  "verificado_em": "2026-11-25T23:36:08.623010+00:00",
+  "extraido_em": "2026-12-02T06:50:32.958854+00:00",
+  "verificado_em": "2026-12-02T06:50:32.958854+00:00",
   "conteudo": {
     "titulo": "Resolução BCB N° 610",
     "tipo": "Resolução BCB",

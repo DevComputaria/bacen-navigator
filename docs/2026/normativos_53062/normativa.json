@@ -4,10 +4,10 @@
   "nome": "BC - Resolução CMN N° 5.352 de 26/11/2026",
   "descricao": "Altera o anexo à Resolução CMN nº 4.995, de 24 de março de 2022.",
   "data_feed": "2026-11-26T18:03:05-03:00",
-  "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5352",
+  "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5352",
   "api_url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o+CMN&p2=5352",
-  "extraido_em": "2026-11-26T23:47:51.126920+00:00",
-  "verificado_em": "2026-11-26T23:47:51.126920+00:00",
+  "extraido_em": "2026-12-02T06:50:32.958854+00:00",
+  "verificado_em": "2026-12-02T06:50:32.958854+00:00",
   "conteudo": {
     "titulo": "Resolução CMN N° 5.352",
     "tipo": "Resolução CMN",
