@@ -2,7 +2,7 @@
 
 **Total extraído:** 527
 
-**Última atualização:** 2026-12-05T02:52:33.026109+00:00
+**Última atualização:** 2026-12-05T11:49:20.594924+00:00
 
 Este arquivo é gerado automaticamente por `scripts/extract_bacen_texts.py`.
 
