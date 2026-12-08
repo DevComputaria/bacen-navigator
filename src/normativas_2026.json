@@ -1,17 +1,17 @@
 [
   {
-    "id": "normativos_53066",
-    "nome": "BC - Resolução BCB N° 613 de 03/12/2026",
-    "descricao": "Altera o regulamento anexo à Resolução BCB nº 304, de 20 de março de 2023, que disciplina, no âmbito do Sistema de Pagamentos Brasileiro, o funcionamento dos sistemas de liquidação, o exercício das atividades de registro e de depósito centralizado de ativos financeiros e a constituição de ônus e gravames sobre ativos financeiros registrados ou depositados.",
-    "data": "2026-12-03T18:00:10-03:00",
-    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=613"
-  },
-  {
     "id": "normativos_53065",
     "nome": "BC - Resolução BCB N° 612 de 03/12/2026",
     "descricao": "Divulga alterações no Regimento Interno do Banco Central do Brasil.",
-    "data": "2026-12-03T17:53:03-03:00",
+    "data": "2026-12-07T17:59:49-03:00",
     "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=612"
+  },
+  {
+    "id": "normativos_53066",
+    "nome": "BC - Resolução BCB N° 613 de 03/12/2026",
+    "descricao": "Altera o regulamento anexo à Resolução BCB nº 304, de 20 de março de 2023, que disciplina, no âmbito do Sistema de Pagamentos Brasileiro, o funcionamento dos sistemas de liquidação, o exercício das atividades de registro e de depósito centralizado de ativos financeiros e a constituição de ônus e gravames sobre ativos financeiros registrados ou depositados.",
+    "data": "2026-12-07T16:01:15-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=613"
   },
   {
     "id": "normativos_53056",
