@@ -1,5 +1,12 @@
 [
   {
+    "id": "normativos_53059",
+    "nome": "BC - Instrução Normativa BCB N° 790 de 26/11/2026",
+    "descricao": "Altera as Instruções Normativas BCB ns. 426, 428, 429, 430, 431, 432 e 433, todas de 1º de dezembro de 2023, que definem as rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).",
+    "data": "2026-12-08T16:08:51-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=790"
+  },
+  {
     "id": "normativos_53065",
     "nome": "BC - Resolução BCB N° 612 de 03/12/2026",
     "descricao": "Divulga alterações no Regimento Interno do Banco Central do Brasil.",
@@ -68,13 +75,6 @@
     "descricao": "Disciplina as operações de crédito com recursos do Fundo Nacional de Desenvolvimento Científico e Tecnológico destinadas à disseminação tecnológica na produção agrícola, nos termos do art. 15-A da Lei nº 11.540, de 12 de novembro de 2007, com a redação dada pela Lei nº 15.528, de 11 de novembro de 2026.",
     "data": "2026-11-30T16:15:42-03:00",
     "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5351"
-  },
-  {
-    "id": "normativos_53059",
-    "nome": "BC - Instrução Normativa BCB N° 790 de 26/11/2026",
-    "descricao": "Altera as Instruções Normativas BCB ns. 426, 428, 429, 430, 431, 432 e 433, todas de 1º de dezembro de 2023, que definem as rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).",
-    "data": "2026-11-26T10:31:23-03:00",
-    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=790"
   },
   {
     "id": "normativos_53058",
