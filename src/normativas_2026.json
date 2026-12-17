@@ -1,9 +1,23 @@
 [
   {
+    "id": "normativos_53087",
+    "nome": "BC - Resolução BCB N° 630 de 15/12/2026",
+    "descricao": "Altera o Anexo I à Resolução BCB nº 150, de 6 de outubro de 2021, e a Resolução BCB nº 522, de 10 de novembro de 2025, para explicitar a continuidade dos deveres de conformidade após a autorização de que tratam os arts. 16 e 20 do referido anexo, tornar inequívoca a obrigatoriedade de constituição e manutenção do fundo de garantia do instituidor e estabelecer regime transitório aplicável ao monitoramento dos subcredenciadores.",
+    "data": "2026-12-17T16:41:14-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=630"
+  },
+  {
+    "id": "normativos_53090",
+    "nome": "BC - Instrução Normativa BCB N° 797 de 17/12/2026",
+    "descricao": "Dispõe sobre procedimentos operacionais relativos às transferências de recursos, às operações de câmbio de moedas e às comunicações com organismos internacionais e bancos centrais estrangeiros no âmbito do Sistema Sisco.",
+    "data": "2026-12-17T11:07:47-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=797"
+  },
+  {
     "id": "normativos_53089",
     "nome": "BC - Instrução Normativa BCB N° 796 de 16/12/2026",
     "descricao": "Altera as Instruções Normativas BCB ns. 426, 429 e 432, todas de 1º de dezembro de 2023, que definem rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).",
-    "data": "2026-12-16T17:22:56-03:00",
+    "data": "2026-12-17T10:27:05-03:00",
     "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=796"
   },
   {
@@ -54,13 +68,6 @@
     "descricao": "Altera a Resolução BCB nº 80, de 25 de março de 2021, que disciplina a constituição e o funcionamento das instituições de pagamento, estabelece os parâmetros para ingressar com pedidos de autorização de funcionamento por parte dessas instituições e dispõe sobre a prestação de serviços de pagamento por outras instituições autorizadas a funcionar pelo Banco Central do Brasil.",
     "data": "2026-12-16T15:37:01-03:00",
     "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=623"
-  },
-  {
-    "id": "normativos_53087",
-    "nome": "BC - Resolução BCB N° 630 de 15/12/2026",
-    "descricao": "Altera o Anexo I à Resolução BCB nº 150, de 6 de outubro de 2021, e a Resolução BCB nº 522, de 10 de novembro de 2025, para explicitar a continuidade dos deveres de conformidade após a autorização de que tratam os arts. 16 e 20 do referido anexo, tornar inequívoca a obrigatoriedade de constituição e manutenção do fundo de garantia do instituidor e estabelecer regime transitório aplicável ao monitoramento dos subcredenciadores.",
-    "data": "2026-12-15T18:10:00-03:00",
-    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=630"
   },
   {
     "id": "normativos_53086",

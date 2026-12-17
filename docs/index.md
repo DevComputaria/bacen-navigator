@@ -1,13 +1,15 @@
 # Índice de textos das normativas
 
-**Total extraído:** 550
+**Total extraído:** 551
 
-**Última atualização:** 2026-12-17T09:40:32.555556+00:00
+**Última atualização:** 2026-12-17T19:42:05.085688+00:00
 
 Este arquivo é gerado automaticamente por `scripts/extract_bacen_texts.py`.
 
 ## 2026
 
+- [BC - Resolução BCB N° 630 de 15/12/2026](2026/normativos_53087/normativa.md) — `normativos_53087`
+- [BC - Instrução Normativa BCB N° 797 de 17/12/2026](2026/normativos_53090/normativa.md) — `normativos_53090`
 - [BC - Instrução Normativa BCB N° 796 de 16/12/2026](2026/normativos_53089/normativa.md) — `normativos_53089`
 - [BC - Instrução Normativa BCB N° 795 de 16/12/2026](2026/normativos_53088/normativa.md) — `normativos_53088`
 - [BC - Resolução BCB N° 628 de 15/12/2026](2026/normativos_53085/normativa.md) — `normativos_53085`
@@ -16,7 +18,6 @@ Este arquivo é gerado automaticamente por `scripts/extract_bacen_texts.py`.
 - [BC - Resolução BCB N° 625 de 15/12/2026](2026/normativos_53082/normativa.md) — `normativos_53082`
 - [BC - Resolução BCB N° 624 de 15/12/2026](2026/normativos_53081/normativa.md) — `normativos_53081`
 - [BC - Resolução BCB N° 623 de 15/12/2026](2026/normativos_53080/normativa.md) — `normativos_53080`
-- [BC - Resolução BCB N° 630 de 15/12/2026](2026/normativos_53087/normativa.md) — `normativos_53087`
 - [BC - Resolução BCB N° 629 de 15/12/2026](2026/normativos_53086/normativa.md) — `normativos_53086`
 - [BC - Resolução BCB N° 622 de 15/12/2026](2026/normativos_53079/normativa.md) — `normativos_53079`
 - [BC - Instrução Normativa BCB N° 794 de 14/12/2026](2026/normativos_53078/normativa.md) — `normativos_53078`
