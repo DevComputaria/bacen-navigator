@@ -1,5 +1,75 @@
 [
   {
+    "id": "normativos_53104",
+    "nome": "BC - Resolução BCB N° 638 de 17/12/2026",
+    "descricao": "Altera a Resolução BCB nº 520, de 10 de novembro de 2025, que disciplina a constituição e o funcionamento das sociedades prestadoras de serviços de ativos virtuais e a prestação de serviços de ativos virtuais por outras instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+    "data": "2026-12-17T18:25:25-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=638"
+  },
+  {
+    "id": "normativos_53103",
+    "nome": "BC - Resolução BCB N° 637 de 17/12/2026",
+    "descricao": "Altera a Resolução BCB nº 519, de 10 de novembro de 2025, que disciplina os processos de autorização relacionados ao funcionamento das sociedades corretoras de câmbio, das sociedades corretoras de títulos e valores mobiliários, das sociedades distribuidoras de títulos e valores mobiliários e das sociedades prestadoras de serviços de ativos virtuais.",
+    "data": "2026-12-17T18:24:35-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=637"
+  },
+  {
+    "id": "normativos_53102",
+    "nome": "BC - Resolução BCB N° 636 de 17/12/2026",
+    "descricao": "Altera a Resolução BCB nº 234, de 27 de julho de 2022, que dispõe sobre a constituição e o funcionamento das administradoras de consórcio.",
+    "data": "2026-12-17T18:23:14-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=636"
+  },
+  {
+    "id": "normativos_53101",
+    "nome": "BC - Resolução BCB N° 635 de 17/12/2026",
+    "descricao": "Altera a Resolução BCB nº 233, de 27 de julho de 2022, que disciplina os processos de autorização relacionados ao funcionamento das administradoras de consórcio.",
+    "data": "2026-12-17T18:22:33-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=635"
+  },
+  {
+    "id": "normativos_53100",
+    "nome": "BC - Resolução BCB N° 634 de 17/12/2026",
+    "descricao": "Altera a Resolução BCB nº 81, de 25 de março de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições de pagamento e à prestação de serviços de pagamento por parte de outras instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+    "data": "2026-12-17T18:21:47-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=634"
+  },
+  {
+    "id": "normativos_53099",
+    "nome": "BC - Resolução BCB N° 633 de 17/12/2026",
+    "descricao": "Altera a Resolução BCB nº 80, de 25 de março de 2021, que disciplina a constituição e o funcionamento das instituições de pagamento, estabelece os parâmetros para ingressar com pedidos de autorização de funcionamento por parte dessas instituições e dispõe sobre a prestação de serviços de pagamento por outras instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+    "data": "2026-12-17T18:21:04-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=633"
+  },
+  {
+    "id": "normativos_53098",
+    "nome": "BC - Resolução BCB N° 632 de 17/12/2026",
+    "descricao": "Altera a Resolução BCB nº 2, de 12 de agosto de 2020, que dispõe sobre os critérios gerais para elaboração e divulgação de demonstrações financeiras individuais e consolidadas pelas instituições obrigadas a utilizar o Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil – Cosif por força da Resolução BCB nº 92, de 6 de maio de 2021, e sobre os procedimentos para elaboração, divulgação e remessa de demonstrações financeiras que devem ser observados pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+    "data": "2026-12-17T18:19:58-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=632"
+  },
+  {
+    "id": "normativos_53097",
+    "nome": "BC - Resolução BCB N° 631 de 17/12/2026",
+    "descricao": "Altera a Resolução BCB nº 51, de 16 de dezembro de 2020, que estabelece procedimentos para autorização e cancelamento de autorização de débitos em conta.",
+    "data": "2026-12-17T18:18:44-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=631"
+  },
+  {
+    "id": "normativos_53096",
+    "nome": "BC - Resolução CMN N° 5.360 de 17/12/2026",
+    "descricao": "Altera a Resolução CMN nº 5.330, de 23 de julho de 2026, que dispõe sobre a contratação, pelas instituições financeiras, de linha de crédito rural para composição de dívidas rurais para liquidação ou amortização de operações de crédito rural e sobre a prorrogação do vencimento de operações de crédito rural, e a Resolução CMN nº 5.340, de 4 de setembro de 2026, que autoriza a composição de dívidas não enquadradas na Resolução CMN nº 5.330, de 23 de julho de 2026, nos termos da Lei nº 15.577, de 7 de dezembro de 2026.",
+    "data": "2026-12-17T18:15:02-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5360"
+  },
+  {
+    "id": "normativos_53095",
+    "nome": "BC - Resolução CMN N° 5.359 de 17/12/2026",
+    "descricao": "Altera a Resolução CMN nº 4.970, de 25 de novembro de 2021, que disciplina os processos de autorização relacionados ao funcionamento das instituições que especifica.",
+    "data": "2026-12-17T18:13:51-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5359"
+  },
+  {
     "id": "normativos_53087",
     "nome": "BC - Resolução BCB N° 630 de 15/12/2026",
     "descricao": "Altera o Anexo I à Resolução BCB nº 150, de 6 de outubro de 2021, e a Resolução BCB nº 522, de 10 de novembro de 2025, para explicitar a continuidade dos deveres de conformidade após a autorização de que tratam os arts. 16 e 20 do referido anexo, tornar inequívoca a obrigatoriedade de constituição e manutenção do fundo de garantia do instituidor e estabelecer regime transitório aplicável ao monitoramento dos subcredenciadores.",
