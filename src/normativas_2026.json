@@ -1,5 +1,12 @@
 [
   {
+    "id": "normativos_53106",
+    "nome": "BC - Resolução BCB N° 639 de 18/12/2026",
+    "descricao": "Altera a Resolução BCB nº 142, de 23 de setembro de 2021, que dispõe sobre procedimentos e controles para prevenção de fraudes na prestação de serviços de pagamento a serem adotados pelas instituições financeiras, demais instituições autorizadas a funcionar pelo Banco Central do Brasil e instituições de pagamento integrantes do Sistema de Pagamentos Brasileiro – SPB.",
+    "data": "2026-12-18T18:01:28-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639"
+  },
+  {
     "id": "normativos_53105",
     "nome": "BC - Instrução Normativa BCB N° 798 de 18/12/2026",
     "descricao": "Divulga a versão 2.11.0 do Manual de Padrões para Iniciação do Pix, que compõe o Regulamento do Pix.",
