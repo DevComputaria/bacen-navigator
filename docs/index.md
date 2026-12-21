@@ -2,22 +2,22 @@
 
 **Total extraído:** 563
 
-**Última atualização:** 2026-12-21T10:25:28.326409+00:00
+**Última atualização:** 2026-12-21T22:34:16.784366+00:00
 
 Este arquivo é gerado automaticamente por `scripts/extract_bacen_texts.py`.
 
 ## 2026
 
-- [BC - Resolução BCB N° 639 de 18/12/2026](2026/normativos_53106/normativa.md) — `normativos_53106`
-- [BC - Instrução Normativa BCB N° 798 de 18/12/2026](2026/normativos_53105/normativa.md) — `normativos_53105`
 - [BC - Resolução BCB N° 638 de 17/12/2026](2026/normativos_53104/normativa.md) — `normativos_53104`
-- [BC - Resolução BCB N° 637 de 17/12/2026](2026/normativos_53103/normativa.md) — `normativos_53103`
-- [BC - Resolução BCB N° 636 de 17/12/2026](2026/normativos_53102/normativa.md) — `normativos_53102`
-- [BC - Resolução BCB N° 635 de 17/12/2026](2026/normativos_53101/normativa.md) — `normativos_53101`
-- [BC - Resolução BCB N° 634 de 17/12/2026](2026/normativos_53100/normativa.md) — `normativos_53100`
 - [BC - Resolução BCB N° 633 de 17/12/2026](2026/normativos_53099/normativa.md) — `normativos_53099`
 - [BC - Resolução BCB N° 632 de 17/12/2026](2026/normativos_53098/normativa.md) — `normativos_53098`
+- [BC - Resolução BCB N° 639 de 18/12/2026](2026/normativos_53106/normativa.md) — `normativos_53106`
 - [BC - Resolução BCB N° 631 de 17/12/2026](2026/normativos_53097/normativa.md) — `normativos_53097`
+- [BC - Resolução BCB N° 637 de 17/12/2026](2026/normativos_53103/normativa.md) — `normativos_53103`
+- [BC - Resolução BCB N° 635 de 17/12/2026](2026/normativos_53101/normativa.md) — `normativos_53101`
+- [BC - Instrução Normativa BCB N° 798 de 18/12/2026](2026/normativos_53105/normativa.md) — `normativos_53105`
+- [BC - Resolução BCB N° 636 de 17/12/2026](2026/normativos_53102/normativa.md) — `normativos_53102`
+- [BC - Resolução BCB N° 634 de 17/12/2026](2026/normativos_53100/normativa.md) — `normativos_53100`
 - [BC - Resolução CMN N° 5.360 de 17/12/2026](2026/normativos_53096/normativa.md) — `normativos_53096`
 - [BC - Resolução CMN N° 5.359 de 17/12/2026](2026/normativos_53095/normativa.md) — `normativos_53095`
 - [BC - Resolução BCB N° 630 de 15/12/2026](2026/normativos_53087/normativa.md) — `normativos_53087`
