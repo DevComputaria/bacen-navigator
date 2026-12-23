@@ -1,5 +1,19 @@
 [
   {
+    "id": "normativos_53108",
+    "nome": "BC - Instrução Normativa BCB N° 800 de 23/12/2026",
+    "descricao": "Altera as instruções de preenchimento, o leiaute e as instruções de programas públicos do documento de código 3040 – Dados de Risco de Crédito, do Sistema de Informações de Créditos – SCR, de que trata a Carta Circular nº 3.869, de 19 de março de 2018.",
+    "data": "2026-12-23T16:46:50-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=800"
+  },
+  {
+    "id": "normativos_53107",
+    "nome": "BC - Instrução Normativa BCB N° 799 de 23/12/2026",
+    "descricao": "Altera a Instrução Normativa BCB nº 734, de 5 de maio de 2026, que altera as Instruções Normativas BCB ns. 426, 428, 429, 430, 431, 432 e 433, todas de 1º de dezembro de 2023, que definem rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).",
+    "data": "2026-12-23T12:22:29-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=799"
+  },
+  {
     "id": "normativos_53105",
     "nome": "BC - Instrução Normativa BCB N° 798 de 18/12/2026",
     "descricao": "Divulga a versão 2.11.0 do Manual de Padrões para Iniciação do Pix, que compõe o Regulamento do Pix.",

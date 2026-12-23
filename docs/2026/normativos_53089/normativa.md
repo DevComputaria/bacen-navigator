@@ -13,6 +13,10 @@
 
 Altera as Instruções Normativas BCB ns. 426, 429 e 432, todas de 1º de dezembro de 2023, que definem rubricas contábeis do elenco de contas do Padrão Contábil das Instituições Reguladas pelo Banco Central do Brasil (Cosif).
 
+## Diário Oficial da União
+
+Publicada no DOU de 21/12/2023, Seção 1, p. 178.
+
 ## Texto
 
 Alterações do Cosif
