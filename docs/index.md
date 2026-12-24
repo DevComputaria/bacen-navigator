@@ -2,15 +2,16 @@
 
 **Total extraído:** 567
 
-**Última atualização:** 2026-12-24T10:11:40.460486+00:00
+**Última atualização:** 2026-12-24T20:37:33.115587+00:00
 
 Este arquivo é gerado automaticamente por `scripts/extract_bacen_texts.py`.
 
 ## 2026
 
-- [BC - Resolução BCB N° 640 de 23/12/2026](2026/normativos_53110/normativa.md) — `normativos_53110`
 - [BC - Resolução CMN N° 5.361 de 23/12/2026](2026/normativos_53109/normativa.md) — `normativos_53109`
 - [BC - Instrução Normativa BCB N° 800 de 23/12/2026](2026/normativos_53108/normativa.md) — `normativos_53108`
+- [BC - Resolução BCB N° 640 de 23/12/2026](2026/normativos_53110/normativa.md) — `normativos_53110`
+- [BC - Resolução BCB N° 636 de 17/12/2026](2026/normativos_53102/normativa.md) — `normativos_53102`
 - [BC - Instrução Normativa BCB N° 799 de 23/12/2026](2026/normativos_53107/normativa.md) — `normativos_53107`
 - [BC - Instrução Normativa BCB N° 798 de 18/12/2026](2026/normativos_53105/normativa.md) — `normativos_53105`
 - [BC - Resolução BCB N° 639 de 18/12/2026](2026/normativos_53106/normativa.md) — `normativos_53106`
@@ -20,7 +21,6 @@ Este arquivo é gerado automaticamente por `scripts/extract_bacen_texts.py`.
 - [BC - Resolução BCB N° 631 de 17/12/2026](2026/normativos_53097/normativa.md) — `normativos_53097`
 - [BC - Resolução BCB N° 637 de 17/12/2026](2026/normativos_53103/normativa.md) — `normativos_53103`
 - [BC - Resolução BCB N° 635 de 17/12/2026](2026/normativos_53101/normativa.md) — `normativos_53101`
-- [BC - Resolução BCB N° 636 de 17/12/2026](2026/normativos_53102/normativa.md) — `normativos_53102`
 - [BC - Resolução BCB N° 634 de 17/12/2026](2026/normativos_53100/normativa.md) — `normativos_53100`
 - [BC - Resolução CMN N° 5.360 de 17/12/2026](2026/normativos_53096/normativa.md) — `normativos_53096`
 - [BC - Resolução CMN N° 5.359 de 17/12/2026](2026/normativos_53095/normativa.md) — `normativos_53095`
