@@ -1,5 +1,19 @@
 [
   {
+    "id": "normativos_53113",
+    "nome": "BC - Instrução Normativa BCB N° 803 de 29/12/2026",
+    "descricao": "Prorrogar, de forma excepcional, o prazo para que as instituições financeiras editem, validem e enviem o MCR - Documento 6 referente à posição do mês de novembro de 2026 ao Banco Central do Brasil – BCB.",
+    "data": "2026-12-29T16:49:03-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=803"
+  },
+  {
+    "id": "normativos_53112",
+    "nome": "BC - Instrução Normativa BCB N° 802 de 29/12/2026",
+    "descricao": "Dispõe sobre os procedimentos para a remessa de informações referentes ao valor da parcela dos ativos ponderados pelo risco – RWA relativas ao cálculo do capital requerido para as exposições ao risco de crédito dos instrumentos financeiros classificados na carteira de negociação – RWADRC e às sensibilidades dos instrumentos sujeitos ao risco de mercado – RWASENS, de que trata a Resolução BCB nº 616, de 10 de dezembro de 2026.",
+    "data": "2026-12-29T14:19:42-03:00",
+    "link": "https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=802"
+  },
+  {
     "id": "normativos_53111",
     "nome": "BC - Instrução Normativa BCB N° 801 de 28/12/2026",
     "descricao": "Divulga a versão 8.0 do documento “Requisitos Mínimos para a Experiência do Usuário”, que compõe o Regulamento do Pix.",

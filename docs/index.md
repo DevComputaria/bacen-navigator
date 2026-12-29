@@ -1,13 +1,15 @@
 # Índice de textos das normativas
 
-**Total extraído:** 568
+**Total extraído:** 570
 
-**Última atualização:** 2026-12-29T10:49:19.234310+00:00
+**Última atualização:** 2026-12-29T21:48:53.653860+00:00
 
 Este arquivo é gerado automaticamente por `scripts/extract_bacen_texts.py`.
 
 ## 2026
 
+- [BC - Instrução Normativa BCB N° 803 de 29/12/2026](2026/normativos_53113/normativa.md) — `normativos_53113`
+- [BC - Instrução Normativa BCB N° 802 de 29/12/2026](2026/normativos_53112/normativa.md) — `normativos_53112`
 - [BC - Instrução Normativa BCB N° 801 de 28/12/2026](2026/normativos_53111/normativa.md) — `normativos_53111`
 - [BC - Resolução CMN N° 5.361 de 23/12/2026](2026/normativos_53109/normativa.md) — `normativos_53109`
 - [BC - Instrução Normativa BCB N° 800 de 23/12/2026](2026/normativos_53108/normativa.md) — `normativos_53108`
