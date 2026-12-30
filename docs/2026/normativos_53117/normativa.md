@@ -1,0 +1,45 @@
+# Resolução CMN N° 5.364
+
+- **ID:** `normativos_53117`
+- **Ano:** 2026
+- **Data:** 30/12/2026 18:00
+- **Tipo:** Resolução CMN
+- **Número:** 5364.0
+- **Revogado:** Não
+- **Cancelado:** Não
+- **Fonte:** [https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5364](https://www.bcb.gov.br//estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5364)
+
+## Assunto
+
+Altera normas da Seção 9 (Impedimentos Sociais, Ambientais e Climáticos) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural – MCR.
+
+## Texto
+
+O Banco Central do Brasil, na forma do art. 9º da Lei nº 4.595, de 31 de dezembro de 1964, torna público que o Conselho Monetário Nacional, em sessão extraordinária realizada em 30 de dezembro
+de 2026, tendo em vista as disposições do art. 4º, caput, inciso VI, da Lei nº 4.595, de 31 de dezembro de 1964, dos arts. 4º e 14 da Lei nº 4.829, de 5 de novembro de 1965, dos arts. 48 e 49 da Lei nº 8.171, de 17 de janeiro de 1991, e do art. 1º-A
+da Lei nº 12.651, de 25 de maio de 2012,
+
+R E S O L V E U :
+
+Art. 1º  A Seção 9 (Impedimentos Sociais, Ambientais e Climáticos) do Capítulo 2 (Condições Básicas) do Manual de Crédito Rural – MCR passa a vigorar com as seguintes alterações:
+
+“17 - ......................................................
+
+a) 6 de abril de 2027, quando se tratar de imóveis rurais com área superior a quinze módulos fiscais;
+
+......................................................” (NR)
+
+“17-B - Caso seja constatada supressão da vegetação nativa na forma do item 17, a instituição financeira deve comunicar o fato ao mutuário e orientá-lo a procurar, conforme o caso, o órgão ambiental
+competente, com vistas à regularização ambiental, ou o Inpe, para fins de revisão dos dados do Prodes, informando-lhe que, nas operações com os recursos de que trata o item 18, a concessão de crédito rural fica condicionada à apresentação de um dos documentos
+nele relacionados.” (NR)
+
+“18 - Caso tenha sido constatada supressão da vegetação nativa na forma do item 17, a concessão de crédito rural com recursos direcionados, conforme o MCR 6-1-1-“a”-I, e com recursos controlados,
+conforme o MCR 6-1-1-“b”-I, fica condicionada à apresentação pelo mutuário de um dos seguintes documentos referentes à supressão constatada no imóvel, que integrarão o dossiê da operação:
+
+.....................................................” (NR)
+
+Art. 2º  Esta Resolução entra em vigor na data de sua publicação.
+
+GABRIEL MURICCA GALÍPOLO
+
+Presidente do Banco Central do Brasil
