@@ -31,6 +31,7 @@ def build(src_dir: Path, docs_dir: Path, output_dir: Path) -> None:
     status = {
         "updated_at": index.get("updated_at"),
         "total": published,
+        "years": sorted(path.stem[-4:] for path in src_dir.glob("normativas_20[0-9][0-9].json")),
     }
     (output_dir / "data-status.json").write_text(
         json.dumps(status, ensure_ascii=False, indent=2) + "\n",

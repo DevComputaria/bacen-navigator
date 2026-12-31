@@ -8,13 +8,6 @@ class BACENNavigator {
         this.normativas = [];
         this.filteredNormativas = [];
         this.currentView = 'matrix';
-        const availableYears = [...document.querySelectorAll('#year-select option')]
-            .map(option => option.value)
-            .sort();
-        const calendarYear = String(new Date().getFullYear());
-        this.currentYear = availableYears.includes(calendarYear)
-            ? calendarYear
-            : availableYears.at(-1);
         this.months = [
             'Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho',
             'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'
@@ -31,8 +24,19 @@ class BACENNavigator {
     }
 
     async init() {
+        const select = document.getElementById('year-select');
+        select.disabled = true;
+        const years = await this.loadDataStatus();
+        if (years?.length) {
+            select.replaceChildren(...years.map(year => new Option(year, year)));
+        }
+        const availableYears = [...select.options].map(option => option.value).sort();
+        const calendarYear = new Intl.DateTimeFormat('pt-BR', {
+            timeZone: 'America/Sao_Paulo', year: 'numeric'
+        }).format(new Date());
+        this.currentYear = availableYears.filter(year => year <= calendarYear).at(-1) || availableYears[0];
         await this.loadData(this.currentYear);
-        await this.loadDataStatus();
+        select.disabled = false;
         this.updateYearUI();
         this.setupEventListeners();
         this.applyFilters();
@@ -47,6 +51,7 @@ class BACENNavigator {
             const status = await response.json();
             const date = new Date(status.updated_at);
             statusElement.textContent = `Dados verificados em ${date.toLocaleString('pt-BR')}`;
+            return status.years;
         } catch (error) {
             statusElement.textContent = 'Data de atualização indisponível';
             console.warn('Não foi possível carregar o status dos dados:', error);
@@ -207,8 +212,7 @@ class BACENNavigator {
 
     getMonth(normativa) {
         try {
-            const date = new Date(normativa.data);
-            return date.getMonth();
+            return Number(normativa.data.slice(5, 7)) - 1;
         } catch {
             return -1;
         }
@@ -218,6 +222,7 @@ class BACENNavigator {
         try {
             const date = new Date(normativa.data);
             return date.toLocaleDateString('pt-BR', {
+                timeZone: 'America/Sao_Paulo',
                 day: '2-digit',
                 month: '2-digit',
                 year: 'numeric',
@@ -740,5 +745,5 @@ class BACENNavigator {
 
 // Inicializar aplicação
 document.addEventListener('DOMContentLoaded', () => {
-    window.navigator = new BACENNavigator();
+    new BACENNavigator();
 });

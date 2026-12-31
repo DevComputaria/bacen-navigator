@@ -26,6 +26,8 @@ def clean_text(element: ET.Element | None) -> str:
 def parse_feed(feed_file: Path) -> list[dict[str, str]]:
     """Lê um feed Atom e devolve itens no formato usado pela aplicação."""
     root = ET.parse(feed_file).getroot()
+    if root.tag != f"{{{ATOM_NAMESPACE['atom']}}}feed":
+        raise ValueError(f"{feed_file}: feed Atom inválido")
     items = []
 
     for entry in root.findall("atom:entry", ATOM_NAMESPACE):

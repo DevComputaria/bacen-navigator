@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: Reextrair todas as normativas de 2026
+        description: Reextrair todas as normativas de todos os anos
         required: false
         type: boolean
         default: false
@@ -37,8 +37,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          URL="https://www.bcb.gov.br/api/feed/app/normativos/normativos?ano=2026"
-          OUTPUT_DIR="docs/feed/2026"
+          YEAR=$(TZ=America/Sao_Paulo date +%Y)
+          echo "YEAR=$YEAR" >> "$GITHUB_ENV"
+          URL="https://www.bcb.gov.br/api/feed/app/normativos/normativos?ano=$YEAR"
+          OUTPUT_DIR="docs/feed/$YEAR"
           mkdir -p "$OUTPUT_DIR"
           timestamp=$(date -u '+%Y%m%d-%H%M%S')
           output_file="$OUTPUT_DIR/feed-$timestamp.xml"
@@ -49,9 +51,9 @@ jobs:
       - name: Update consolidated JSON
         run: |
           python3 scripts/convert_bacen_feed.py \
-            --year 2026 \
-            --input-dir docs/feed/2026 \
-            --output src/normativas_2026.json
+            --year "$YEAR" \
+            --input-dir docs/feed/$YEAR \
+            --output "src/normativas_$YEAR.json"
 
       - name: Extract and revalidate normative texts
         shell: bash
@@ -59,8 +61,7 @@ jobs:
           FORCE_EXTRACTION: ${{ inputs.force || 'false' }}
         run: |
           args=(
-            src/normativas_2025.json
-            src/normativas_2026.json
+            src/normativas_????.json
             --output-dir docs
             --refresh-days 45
           )
@@ -77,9 +78,8 @@ jobs:
       - name: Validate generated data
         run: |
           python3 scripts/validate_bacen_data.py \
-            src/normativas_2025.json \
-            src/normativas_2026.json \
-            --feed-dir docs/feed/2026 \
+            src/normativas_????.json \
+            --feed-dir docs/feed/$YEAR \
             --docs-dir docs
 
       - name: Run tests
@@ -90,7 +90,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "$FEED_FILE" src/normativas_2026.json docs
+          git add "$FEED_FILE" "src/normativas_$YEAR.json" docs
           if git diff --cached --quiet; then
             echo "No changes to commit"
             exit 0
