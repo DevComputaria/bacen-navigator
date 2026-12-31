@@ -1,0 +1,24 @@
+--- Page 1 ---
+    Informe SPI - 005/2025, de 17/8/2025
+
+O Banco Central do Brasil comunica:
+
+Foi identificada movimentação atípica no mercado relacionada à busca por operadores de USDT (Tether),
+associada a possível ataque a participantes do SPB.
+
+Assim fazemos as seguintes recomendações imediatas:
+
+• Reforçar monitoramento de transações financeiras, principalmente nos horários noturnos;
+
+• Aumentar níveis de autenticação e vigilância em sistemas de pagamento;
+
+• Bloquear e comunicar imediatamente qualquer tentativa suspeita de transação, inclusive o recebimento
+de valores altos para o perfil dos clientes e o envio de valores relevantes para corretoras de cripto ativos;
+
+• Integrar equipes de segurança operacional para avaliação contínua do risco ao longo da semana.
+
+    Atenciosamente,
+
+DEBAN - Departamento de Operações Bancárias e de Sistema de Pagamentos
+Gemon - Divisão de Gestão e Monitoramento dos Sistemas de Transferências de Fundos do BCB
+Email: spi@bcb.gov.br

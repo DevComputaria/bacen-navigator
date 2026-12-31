@@ -103,11 +103,51 @@ class BACENNavigator {
     }
 
     updateYearUI() {
+        this.loadSpi(this.currentYear);
         document.title = `BACEN Navigator - Normativas ${this.currentYear}`;
         document.getElementById('page-title').textContent =
             `Normativas do Banco Central do Brasil - ${this.currentYear}`;
         document.getElementById('help-year').textContent = this.currentYear;
         document.getElementById('year-select').value = this.currentYear;
+    }
+
+    async loadSpi(year) {
+        const heading = document.getElementById('spi-heading');
+        const list = document.getElementById('spi-list');
+        const base = `./informes-spi/${year}/`;
+        heading.textContent = `Informes SPI · ${year}`;
+        list.textContent = 'Carregando informes…';
+        try {
+            const years = await fetch('./informes-spi/years.json', { cache: 'no-store' });
+            if (!years.ok) throw new Error('Índice indisponível');
+            let items = [];
+            if ((await years.json()).includes(Number(year))) {
+                const response = await fetch(base + 'index.json', { cache: 'no-store' });
+                if (!response.ok) throw new Error('Ano indisponível');
+                items = await response.json();
+            }
+            if (this.currentYear !== year) return;
+            heading.textContent += ` (${items.length})`;
+            list.textContent = items.length ? '' : 'Nenhum informe arquivado neste ano.';
+            for (const item of items) {
+                const row = this.createElement('article', 'spi-row');
+                const title = this.createElement('strong', '', item.title);
+                const date = this.createElement('span', '', item.date.split('-').reverse().join('/'));
+                row.append(title, date);
+                for (const [label, url] of [['PDF no BCB', item.url], ['PDF arquivado', base + item.pdf],
+                    ['Texto extraído', base + item.text]]) {
+                    const link = this.createElement('a', '', label);
+                    link.href = url;
+                    link.target = '_blank';
+                    link.rel = 'noopener noreferrer';
+                    link.setAttribute('aria-label', `${item.title} — ${label}`);
+                    row.appendChild(link);
+                }
+                list.appendChild(row);
+            }
+        } catch {
+            if (this.currentYear === year) list.textContent = 'Não foi possível carregar os informes.';
+        }
     }
 
     setupEventListeners() {

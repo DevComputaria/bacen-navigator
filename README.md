@@ -93,6 +93,40 @@ Os dados são extraídos dos feeds RSS do Banco Central do Brasil:
 - URL Base: <https://www.bcb.gov.br/>
 - Categoria: Normativos
 
+## Informes SPI
+
+Abra **Informes SPI** acima da matriz para consultar a série do ano selecionado.
+Cada registro oferece o PDF no Banco Central, a cópia arquivada e o texto extraído.
+Esses documentos ficam separados dos filtros, contagens e exportações de normativas.
+
+A Action `Atualizar Informes SPI` roda às 22h35 UTC (19h35 de Brasília)
+e aceita execução manual na main. Consulta o ano corrente e o anterior,
+testando os nomes públicos `InformeSPI-NNN-AAAA.pdf` de 001 até pelo menos
+030 e avançando oito números além do maior conhecido em cada execução.
+Lacunas não interrompem a busca. Essa estratégia pode deixar de fora arquivos
+com nomes diferentes ou numeração além da janela. Para informar uma exceção,
+adicione em `scripts/spi/links.json` a chave do ano, contendo um objeto com
+o número sem zeros à esquerda como chave e a URL pública do PDF do BCB como valor.
+
+Para coletar um ano específico com Python 3.12 e Node 24, execute
+
+```bash
+npm ci --prefix scripts/spi --ignore-scripts
+python3 scripts/update_spi.py --year 2026 --limit 40
+python3 -m unittest discover -s tests
+```
+
+O LiteParse lê a camada de texto sem OCR. O coletor confere o número, o ano
+e a data do cabeçalho. PDFs digitalizados ou com formato inesperado podem
+exigir revisão. Uma falha mantém a versão anterior e sinaliza erro no workflow.
+Os demais registros válidos podem ser publicados independentemente.
+
+A pasta `src/informes-spi/AAAA/` contém os PDFs, os textos e um índice com
+datas, URLs e hashes SHA-256. O Git preserva as versões anteriores quando
+o BCB substitui um PDF. Consulte o histórico com
+`git log -- src/informes-spi/2026/InformeSPI-006-2026.pdf`.
+A Action só cria commit e chama a publicação do Pages quando há mudanças.
+
 ## 🔧 Desenvolvimento
 
 ### Atualizar e validar dados

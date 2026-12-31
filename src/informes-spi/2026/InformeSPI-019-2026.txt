@@ -1,0 +1,41 @@
+--- Page 1 ---
+Público
+
+Informe SPI - 019/2026, de 09/11/2026
+
+O Banco Central do Brasil comunica:
+
+Foi disponibilizada hoje, 09/11/2026, no ambiente de homologação, a versão 4.0 do Módulo SPI do
+SPB-Web.
+
+As principais evoluções contempladas nessa versão são:
+
+    • inclusão da funcionalidade de consulta de alertas;
+    • inclusão da funcionalidade de consulta e desativação de certificados;
+    • ampliação das informações apresentadas nas Telas Início e Log de Auditoria.
+
+As novas funcionalidades estão detalhadas no Manual de Acesso ao Módulo SPI do SPB-Web (versão
+homologação), disponibilizado juntamente com a abertura do período de testes.
+
+A funcionalidade de desativação de certificados complementa o disposto no item 5.5 - Desativação de
+Certificados Digitais do Manual de Segurança do SFN - Volume II, cuja nova versão estabelece a
+utilização do Módulo SPI do SPB-Web para esse procedimento.
+
+Recomenda-se que os participantes:
+
+•   realizem testes das novas funcionalidades disponíveis;
+•   verifiquem os perfis de acesso dos operadores que utilizarão as novas telas;
+•   avaliem eventuais impactos em seus procedimentos internos; e
+•   consultem  a documentação disponibilizada     para                  pleno entendimento das novas
+    funcionalidades.
+
+A entrada em produção da versão 4.0 do Módulo SPI do SPB-Web está prevista para 16/11/2026.
+
+Após essa data, a desativação de certificados pelos participantes somente poderá ser feita pelo SPB-
+Web, sendo o atual procedimento de solicitação pelo BcCorreio descontinuado.
+
+O Banco Central do Brasil permanece à disposição para esclarecimentos adicionais.
+
+Atenciosamente,
+
+DEBAN - Departamento de Operações Bancárias e de Sistema de Pagamentos

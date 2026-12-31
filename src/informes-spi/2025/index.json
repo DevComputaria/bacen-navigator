@@ -1,0 +1,101 @@
+[
+  {
+    "number": 11,
+    "title": "Informe SPI 011/2025",
+    "date": "2025-12-17",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-011-2025.pdf",
+    "pdf": "InformeSPI-011-2025.pdf",
+    "text": "InformeSPI-011-2025.txt",
+    "sha256": "7f5c46ff0977dc1087bb01bd52025a6fb4f7be7007246e009fcf4fbe064ca00c"
+  },
+  {
+    "number": 10,
+    "title": "Informe SPI 010/2025",
+    "date": "2025-11-18",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-010-2025.pdf",
+    "pdf": "InformeSPI-010-2025.pdf",
+    "text": "InformeSPI-010-2025.txt",
+    "sha256": "2af032e3cb82ac49a5c4a761d1294cfc7341b56e77cd94937f6ae99b8a06a72b"
+  },
+  {
+    "number": 9,
+    "title": "Informe SPI 009/2025",
+    "date": "2025-10-16",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-009-2025.pdf",
+    "pdf": "InformeSPI-009-2025.pdf",
+    "text": "InformeSPI-009-2025.txt",
+    "sha256": "5f6e2d724788d6157b9db197dbc25d8a33ab63533736d8dc533336917e3e5ab4"
+  },
+  {
+    "number": 8,
+    "title": "Informe SPI 008/2025",
+    "date": "2025-09-22",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-008-2025.pdf",
+    "pdf": "InformeSPI-008-2025.pdf",
+    "text": "InformeSPI-008-2025.txt",
+    "sha256": "dff1993bbb15ce85c3a17450ec7b492d04aa244b1b66aa636f2e71e20379268a"
+  },
+  {
+    "number": 7,
+    "title": "Informe SPI 007/2025",
+    "date": "2025-08-23",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-007-2025.pdf",
+    "pdf": "InformeSPI-007-2025.pdf",
+    "text": "InformeSPI-007-2025.txt",
+    "sha256": "714624c424a98702505f01821e3e08531f656e2aaf6a731ac8a219d71b9cb7c9"
+  },
+  {
+    "number": 6,
+    "title": "Informe SPI 006/2025",
+    "date": "2025-08-21",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-006-2025.pdf",
+    "pdf": "InformeSPI-006-2025.pdf",
+    "text": "InformeSPI-006-2025.txt",
+    "sha256": "6b2a6fc6e7a63fd71e887c0305f14a8c0edd2de5d0d0d741d71096072d044f6f"
+  },
+  {
+    "number": 5,
+    "title": "Informe SPI 005/2025",
+    "date": "2025-08-17",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-005-2025.pdf",
+    "pdf": "InformeSPI-005-2025.pdf",
+    "text": "InformeSPI-005-2025.txt",
+    "sha256": "ab9dd45eb80d8a632bae260bd26ac86646563061e255e685d9fd7af37f56823f"
+  },
+  {
+    "number": 4,
+    "title": "Informe SPI 004/2025",
+    "date": "2025-04-30",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-004-2025.pdf",
+    "pdf": "InformeSPI-004-2025.pdf",
+    "text": "InformeSPI-004-2025.txt",
+    "sha256": "c1ffcd5e9072c24108e13b1aac1846dab1e5a01c669600dcadb01ff27bd33677"
+  },
+  {
+    "number": 3,
+    "title": "Informe SPI 003/2025",
+    "date": "2025-04-10",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-003-2025.pdf",
+    "pdf": "InformeSPI-003-2025.pdf",
+    "text": "InformeSPI-003-2025.txt",
+    "sha256": "6de008330e48152dde9018db6dd9150c8de01d2dae47e8639c5fa72a983c0e30"
+  },
+  {
+    "number": 2,
+    "title": "Informe SPI 002/2025",
+    "date": "2025-04-10",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-002-2025.pdf",
+    "pdf": "InformeSPI-002-2025.pdf",
+    "text": "InformeSPI-002-2025.txt",
+    "sha256": "3827c3c3553cc684b7c9f1061615794e2b417ee42c9dc34650755321daada7dd"
+  },
+  {
+    "number": 1,
+    "title": "Informe SPI 001/2025",
+    "date": "2025-02-07",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/InformeSPI-001-2025.pdf",
+    "pdf": "InformeSPI-001-2025.pdf",
+    "text": "InformeSPI-001-2025.txt",
+    "sha256": "7c5ebb363dafd0c6bc9957a4042b0dc3c2faa8e8778018c0d0220516fbbecd3f"
+  }
+]
