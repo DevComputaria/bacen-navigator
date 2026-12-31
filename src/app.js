@@ -136,14 +136,31 @@ class BACENNavigator {
                 const date = this.createElement('span', '', item.date.split('-').reverse().join('/'));
                 row.append(title, date);
                 for (const [label, url] of [['PDF no BCB', item.url], ['PDF arquivado', base + item.pdf],
-                    [item.ocr ? 'Texto por OCR' : 'Texto extraído', base + item.text]]) {
+                    [item.ocr ? 'Markdown (OCR)' : 'Markdown', base + item.text]]) {
                     const link = this.createElement('a', '', label);
-                    if (item.ocr && url.endsWith('.txt')) link.title = 'Reconhecimento automático. Confira os dados no PDF.';
+                    if (item.ocr && url.endsWith('.md')) link.title = 'Reconhecimento automático. Confira os dados no PDF.';
                     link.href = url;
                     link.target = '_blank';
                     link.rel = 'noopener noreferrer';
                     link.setAttribute('aria-label', `${item.title} — ${label}`);
                     row.appendChild(link);
+                }
+                if (item.assets?.length) {
+                    const gallery = this.createElement('details', 'report-images');
+                    gallery.appendChild(this.createElement('summary', '', `Imagens (${item.assets.length})`));
+                    for (const path of item.assets) {
+                        const link = this.createElement('a');
+                        link.href = base + path;
+                        link.target = '_blank';
+                        link.rel = 'noopener noreferrer';
+                        const image = this.createElement('img');
+                        image.loading = 'lazy';
+                        image.alt = `${item.title} — ${path.split('/').pop()}`;
+                        image.src = link.href;
+                        link.appendChild(image);
+                        gallery.appendChild(link);
+                    }
+                    row.appendChild(gallery);
                 }
                 list.appendChild(row);
             }

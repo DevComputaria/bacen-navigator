@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import re
+import shutil
 import subprocess
 import tempfile
 import time
@@ -62,23 +63,52 @@ def download(url, target):
     return True
 
 
+def extract_assets(pdf):
+    """Preserva imagens raster e suas transparências, agrupadas por página."""
+    from pypdf import PdfReader
+
+    assets = {}
+    for page_no, page in enumerate(PdfReader(pdf).pages, 1):
+        for index, image in enumerate(page.images, 1):
+            path = Path("assets") / pdf.stem / f"p{page_no:03d}-{index:03d}.png"
+            output = pdf.parent / path
+            output.parent.mkdir(parents=True, exist_ok=True)
+            image.image.convert("RGBA").save(output, "PNG")
+            assets[path.as_posix()] = f"Página {page_no}, imagem {index}"
+    return assets
+
+
+def markdown_document(name, date, url, body, assets, ocr):
+    lines = [f"# {name}", "", f"{date} · [PDF no BCB]({url})", ""]
+    if ocr:
+        lines.extend(["> Texto obtido por OCR. Confira os dados no PDF original.", ""])
+    lines.append(body.strip())
+    if assets:
+        lines.extend(["", "## Imagens do informe"])
+        for path, label in assets.items():
+            lines.extend(["", f"![{label}]({path})"])
+    return "\n".join(lines) + "\n"
+
+
 def extract(pdf, number, year, series="SPI", reference=None):
-    output = pdf.with_suffix(".txt")
+    output = pdf.with_suffix(".md")
     def parse(*flags):
         subprocess.run([TOOLS / "node_modules/.bin/lit", "parse", pdf, *flags,
-                        "--format", "text", "-o", output], check=True, timeout=90)
+                        "--format", "markdown", "--keep-headers-footers",
+                        "--image-mode", "off", "-o", output], check=True, timeout=90)
         return output.read_text(encoding="utf-8")
 
     text = parse("--no-ocr")
     ocr = len(re.sub(r"--- Page \d+ ---", "", text).strip()) < 40
     if ocr:
         text = parse("--ocr-backend", "tesseract", "--ocr-language", "por")
+    header = re.sub(r"[*_#]|<[^>]+>", "", text[:1600])
     match = re.search(r"Informe\s+" + series + r"\s*[-–—]?\s*(\d+)\s*/\s*(\d{4}),?\s+de\s+(\d{1,2}/\d{1,2}/(?:\d{4}|\d{2}))\b",
-                      text[:1200], re.I)
+                      header, re.I)
     text = "\n".join(line.rstrip() for line in text.splitlines())
     text = re.sub(r"\n{3,}", "\n\n", text.strip()) + "\n"
-    if not match and series == "STR" and reference and "Banco Central do Brasil" in text:
-        if not re.search(r"Informe\s*(?:SPI|STR)\s*[-–—]?\s*\d+", text[:1200], re.I):
+    if not match and series == "STR" and reference and "Banco Central do Brasil" in header:
+        if not re.search(r"Informe\s*(?:SPI|STR)\s*[-–—]?\s*\d+", header, re.I):
             return reference, text, ocr
     if not match or (int(match[1]), int(match[2])) != (number, year):
         raise ValueError("Identificação do informe ausente ou divergente")
@@ -112,16 +142,31 @@ def collect(year, limit=None, archive=None, pause=0.6, series="SPI"):
                     raise ValueError("PDF listado indisponível")
                 digest = hashlib.sha256(pdf.read_bytes()).hexdigest()
                 target = directory / pdf.name
-                txt = target.with_suffix(".txt")
-                if (old and old["sha256"] == digest and old["url"] == url and txt.is_file()
+                md = target.with_suffix(".md")
+                if (old and old["sha256"] == digest and old["url"] == url and md.is_file()
+                        and old.get("text") == md.name and "assets" in old
+                        and all((directory / path).is_file() for path in old["assets"])
                         and target.is_file() and hashlib.sha256(target.read_bytes()).hexdigest() == digest):
                     continue
                 date, text, ocr = extract(pdf, number, year, series, reference)
+                try:
+                    assets = extract_assets(pdf)
+                except Exception as exc:
+                    raise ValueError(f"Erro ao extrair imagens: {exc}") from exc
+                title = f"Informe {series} {number:03d}/{year}"
+                document = markdown_document(title, date, url, text, assets, ocr)
                 directory.mkdir(parents=True, exist_ok=True)
+                for path in assets:
+                    (directory / path).parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(pdf.parent / path, directory / path)
                 target.write_bytes(pdf.read_bytes())
-                txt.write_text(text, encoding="utf-8-sig")
-                items[number] = dict(number=number, title=f"Informe {series} {number:03d}/{year}",
-                                     date=date, url=url, pdf=target.name, text=txt.name, sha256=digest)
+                md.write_text(document, encoding="utf-8")
+                for stale in set((old or {}).get("assets", [])) - assets.keys():
+                    if re.fullmatch(rf"assets/{name}/p[0-9]+-[0-9]+\.png", stale):
+                        (directory / stale).unlink(missing_ok=True)
+                target.with_suffix(".txt").unlink(missing_ok=True)
+                items[number] = dict(number=number, title=title,
+                                     date=date, url=url, pdf=target.name, text=md.name, assets=list(assets), sha256=digest)
                 if ocr:
                     items[number]["ocr"] = True
         except (ValueError, OSError, subprocess.SubprocessError) as exc:

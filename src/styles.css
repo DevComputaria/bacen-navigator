@@ -1442,3 +1442,19 @@ body {
 .report-row span { margin-right: auto; }
 .report-row a { color: #90caf9; text-underline-offset: 3px; }
 .report-row a:hover { color: white; }
+
+.report-images summary {
+    color: #90caf9;
+    padding: 0;
+    font-weight: normal;
+}
+
+.report-images[open] { flex-basis: 100%; }
+.report-images a { display: inline-block; max-width: 100%; }
+.report-images img {
+    background: white;
+    max-width: min(100%, 16rem);
+    max-height: 9rem;
+    margin: 0.6rem 0.6rem 0 0;
+    object-fit: contain;
+}

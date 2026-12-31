@@ -5,7 +5,10 @@
     "date": "2026-12-29",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR%20034-2026.pdf",
     "pdf": "InformeSTR-034-2026.pdf",
-    "text": "InformeSTR-034-2026.txt",
+    "text": "InformeSTR-034-2026.md",
+    "assets": [
+      "assets/InformeSTR-034-2026/p001-001.png"
+    ],
     "sha256": "be45768858079ba1684b35dc618734b125110bfbdd0a9a898dfa69e62fbb58eb",
     "ocr": true
   },
@@ -15,7 +18,11 @@
     "date": "2026-12-28",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-033-2026.pdf",
     "pdf": "InformeSTR-033-2026.pdf",
-    "text": "InformeSTR-033-2026.txt",
+    "text": "InformeSTR-033-2026.md",
+    "assets": [
+      "assets/InformeSTR-033-2026/p001-001.png",
+      "assets/InformeSTR-033-2026/p001-002.png"
+    ],
     "sha256": "b929607280cb693eb0bd969ed83d86c2dba220bf823d2fe20000726c30ef6789"
   },
   {
@@ -24,7 +31,12 @@
     "date": "2026-12-23",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-032-2026.pdf",
     "pdf": "InformeSTR-032-2026.pdf",
-    "text": "InformeSTR-032-2026.txt",
+    "text": "InformeSTR-032-2026.md",
+    "assets": [
+      "assets/InformeSTR-032-2026/p001-001.png",
+      "assets/InformeSTR-032-2026/p001-002.png",
+      "assets/InformeSTR-032-2026/p001-003.png"
+    ],
     "sha256": "cc2c66351773f8e45d09398257226863714a377fc049f650fc06559d625b8b5f"
   },
   {
@@ -33,7 +45,12 @@
     "date": "2026-12-23",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-031-2026.pdf",
     "pdf": "InformeSTR-031-2026.pdf",
-    "text": "InformeSTR-031-2026.txt",
+    "text": "InformeSTR-031-2026.md",
+    "assets": [
+      "assets/InformeSTR-031-2026/p001-001.png",
+      "assets/InformeSTR-031-2026/p001-002.png",
+      "assets/InformeSTR-031-2026/p001-003.png"
+    ],
     "sha256": "d6d9d6fe8e31dc3e5d8f2b80a039d986d9840affd8035b27c73c52408a4b55e7"
   },
   {
@@ -42,7 +59,12 @@
     "date": "2026-12-23",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-030-2026.pdf",
     "pdf": "InformeSTR-030-2026.pdf",
-    "text": "InformeSTR-030-2026.txt",
+    "text": "InformeSTR-030-2026.md",
+    "assets": [
+      "assets/InformeSTR-030-2026/p001-001.png",
+      "assets/InformeSTR-030-2026/p001-002.png",
+      "assets/InformeSTR-030-2026/p001-003.png"
+    ],
     "sha256": "ee6d6b90d09d3a66f78edbe88ed6660f2256fbba274c73e9eb3625f4b1230b9a"
   },
   {
@@ -51,7 +73,12 @@
     "date": "2026-12-22",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-029-2026.pdf",
     "pdf": "InformeSTR-029-2026.pdf",
-    "text": "InformeSTR-029-2026.txt",
+    "text": "InformeSTR-029-2026.md",
+    "assets": [
+      "assets/InformeSTR-029-2026/p001-001.png",
+      "assets/InformeSTR-029-2026/p001-002.png",
+      "assets/InformeSTR-029-2026/p001-003.png"
+    ],
     "sha256": "ad2059e440666e2b2fb713e9170775055df0bac9930bf733668793a915776e29"
   },
   {
@@ -60,7 +87,12 @@
     "date": "2026-12-22",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-028-2026.pdf",
     "pdf": "InformeSTR-028-2026.pdf",
-    "text": "InformeSTR-028-2026.txt",
+    "text": "InformeSTR-028-2026.md",
+    "assets": [
+      "assets/InformeSTR-028-2026/p001-001.png",
+      "assets/InformeSTR-028-2026/p001-002.png",
+      "assets/InformeSTR-028-2026/p001-003.png"
+    ],
     "sha256": "85d942a8ae816a8b26cc0ac35e118bfcf494b54544e87c622fde871e407a7e0c"
   },
   {
@@ -69,7 +101,12 @@
     "date": "2026-12-21",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-027-2026.pdf",
     "pdf": "InformeSTR-027-2026.pdf",
-    "text": "InformeSTR-027-2026.txt",
+    "text": "InformeSTR-027-2026.md",
+    "assets": [
+      "assets/InformeSTR-027-2026/p001-001.png",
+      "assets/InformeSTR-027-2026/p001-002.png",
+      "assets/InformeSTR-027-2026/p001-003.png"
+    ],
     "sha256": "0259c57f23f311039881027efee5fbf2b6a9fff6a7ade778c13098bb6818714b"
   },
   {
@@ -78,7 +115,12 @@
     "date": "2026-12-18",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-026-2026.pdf",
     "pdf": "InformeSTR-026-2026.pdf",
-    "text": "InformeSTR-026-2026.txt",
+    "text": "InformeSTR-026-2026.md",
+    "assets": [
+      "assets/InformeSTR-026-2026/p001-001.png",
+      "assets/InformeSTR-026-2026/p001-002.png",
+      "assets/InformeSTR-026-2026/p001-003.png"
+    ],
     "sha256": "8e8b8c93d90242432ec9b9accb88ad7bc9553cbdc2dc53b0d71da4247fdabf03"
   },
   {
@@ -87,7 +129,12 @@
     "date": "2026-12-18",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-025-2026.pdf",
     "pdf": "InformeSTR-025-2026.pdf",
-    "text": "InformeSTR-025-2026.txt",
+    "text": "InformeSTR-025-2026.md",
+    "assets": [
+      "assets/InformeSTR-025-2026/p001-001.png",
+      "assets/InformeSTR-025-2026/p001-002.png",
+      "assets/InformeSTR-025-2026/p001-003.png"
+    ],
     "sha256": "4c5c5ee999b3eb830e9f3a53983afcafa8c81a3895d128ce60aa8bed6ccfd977"
   },
   {
@@ -96,7 +143,12 @@
     "date": "2026-12-11",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-024-2026.pdf",
     "pdf": "InformeSTR-024-2026.pdf",
-    "text": "InformeSTR-024-2026.txt",
+    "text": "InformeSTR-024-2026.md",
+    "assets": [
+      "assets/InformeSTR-024-2026/p001-001.png",
+      "assets/InformeSTR-024-2026/p003-001.png",
+      "assets/InformeSTR-024-2026/p003-002.png"
+    ],
     "sha256": "ba2082d882a11c57e1b18b676df46ca777862b2a7e1ab8886d7e7727bde2c676"
   },
   {
@@ -105,7 +157,12 @@
     "date": "2026-11-03",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-023-2026.pdf",
     "pdf": "InformeSTR-023-2026.pdf",
-    "text": "InformeSTR-023-2026.txt",
+    "text": "InformeSTR-023-2026.md",
+    "assets": [
+      "assets/InformeSTR-023-2026/p001-001.png",
+      "assets/InformeSTR-023-2026/p001-002.png",
+      "assets/InformeSTR-023-2026/p001-003.png"
+    ],
     "sha256": "13a96eca4317a188fddc4ec21e12a1c72ff1b9aed5e8e39f99289fc9b5519d2c"
   },
   {
@@ -114,7 +171,12 @@
     "date": "2026-11-03",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-022-2026.pdf",
     "pdf": "InformeSTR-022-2026.pdf",
-    "text": "InformeSTR-022-2026.txt",
+    "text": "InformeSTR-022-2026.md",
+    "assets": [
+      "assets/InformeSTR-022-2026/p001-001.png",
+      "assets/InformeSTR-022-2026/p001-002.png",
+      "assets/InformeSTR-022-2026/p001-003.png"
+    ],
     "sha256": "d1a66f5a1b8e7f8716e9b9e969b8bae8a6ec3896cbe1c9514fc90ae201bf40af"
   },
   {
@@ -123,7 +185,12 @@
     "date": "2026-10-20",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-021-2026.pdf",
     "pdf": "InformeSTR-021-2026.pdf",
-    "text": "InformeSTR-021-2026.txt",
+    "text": "InformeSTR-021-2026.md",
+    "assets": [
+      "assets/InformeSTR-021-2026/p001-001.png",
+      "assets/InformeSTR-021-2026/p001-002.png",
+      "assets/InformeSTR-021-2026/p001-003.png"
+    ],
     "sha256": "d0bf3812d5f84c56b1de1f4fe0a2de076014cfb5203048c6d297fd7b60d3a414"
   },
   {
@@ -132,7 +199,12 @@
     "date": "2026-10-20",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-020-2026.pdf",
     "pdf": "InformeSTR-020-2026.pdf",
-    "text": "InformeSTR-020-2026.txt",
+    "text": "InformeSTR-020-2026.md",
+    "assets": [
+      "assets/InformeSTR-020-2026/p001-001.png",
+      "assets/InformeSTR-020-2026/p001-002.png",
+      "assets/InformeSTR-020-2026/p001-003.png"
+    ],
     "sha256": "f566efd5bc0547f9de4dd9654e4177410283b53d8dbad08162a9da11818a47a0"
   },
   {
@@ -141,7 +213,12 @@
     "date": "2026-10-09",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-019-2026.pdf",
     "pdf": "InformeSTR-019-2026.pdf",
-    "text": "InformeSTR-019-2026.txt",
+    "text": "InformeSTR-019-2026.md",
+    "assets": [
+      "assets/InformeSTR-019-2026/p001-001.png",
+      "assets/InformeSTR-019-2026/p001-002.png",
+      "assets/InformeSTR-019-2026/p001-003.png"
+    ],
     "sha256": "068154867254ddfbef8b82b26c9ea631f7ede5f2da7e5c270ac74ca738f0e842"
   },
   {
@@ -150,7 +227,12 @@
     "date": "2026-10-02",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-018-2026.pdf",
     "pdf": "InformeSTR-018-2026.pdf",
-    "text": "InformeSTR-018-2026.txt",
+    "text": "InformeSTR-018-2026.md",
+    "assets": [
+      "assets/InformeSTR-018-2026/p001-001.png",
+      "assets/InformeSTR-018-2026/p001-002.png",
+      "assets/InformeSTR-018-2026/p001-003.png"
+    ],
     "sha256": "4f511ccd61c4feada4e62ce09469b2f2a1b8208c4eea777229b29900020aa328"
   },
   {
@@ -159,7 +241,12 @@
     "date": "2026-09-25",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-017-2026.pdf",
     "pdf": "InformeSTR-017-2026.pdf",
-    "text": "InformeSTR-017-2026.txt",
+    "text": "InformeSTR-017-2026.md",
+    "assets": [
+      "assets/InformeSTR-017-2026/p001-001.png",
+      "assets/InformeSTR-017-2026/p001-002.png",
+      "assets/InformeSTR-017-2026/p001-003.png"
+    ],
     "sha256": "485b37b4974e8b05e7364366e440a4d910145a8091fd4952c330dc79402b2870"
   },
   {
@@ -168,7 +255,12 @@
     "date": "2026-09-15",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-016-2026.pdf",
     "pdf": "InformeSTR-016-2026.pdf",
-    "text": "InformeSTR-016-2026.txt",
+    "text": "InformeSTR-016-2026.md",
+    "assets": [
+      "assets/InformeSTR-016-2026/p001-001.png",
+      "assets/InformeSTR-016-2026/p001-002.png",
+      "assets/InformeSTR-016-2026/p001-003.png"
+    ],
     "sha256": "fd30614d8dedcc1140a7d2a71cf959c2df7332b939937f4d3e208ee0791ec524"
   },
   {
@@ -177,7 +269,11 @@
     "date": "2026-09-11",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-015-2026.pdf",
     "pdf": "InformeSTR-015-2026.pdf",
-    "text": "InformeSTR-015-2026.txt",
+    "text": "InformeSTR-015-2026.md",
+    "assets": [
+      "assets/InformeSTR-015-2026/p001-001.png",
+      "assets/InformeSTR-015-2026/p001-002.png"
+    ],
     "sha256": "d7d8f57c6f0e67fc3c0b0af09eedd8ebd3048b2ddfcd79eca78686bbc1d77acf"
   },
   {
@@ -186,7 +282,11 @@
     "date": "2026-09-11",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-014-2026.pdf",
     "pdf": "InformeSTR-014-2026.pdf",
-    "text": "InformeSTR-014-2026.txt",
+    "text": "InformeSTR-014-2026.md",
+    "assets": [
+      "assets/InformeSTR-014-2026/p001-001.png",
+      "assets/InformeSTR-014-2026/p001-002.png"
+    ],
     "sha256": "64b933be37734923b7f2c4b8f9cd42d80451bdfa4f9668a3d1c31b8ae4232032"
   },
   {
@@ -195,7 +295,11 @@
     "date": "2026-08-14",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-013-2026.pdf",
     "pdf": "InformeSTR-013-2026.pdf",
-    "text": "InformeSTR-013-2026.txt",
+    "text": "InformeSTR-013-2026.md",
+    "assets": [
+      "assets/InformeSTR-013-2026/p001-001.png",
+      "assets/InformeSTR-013-2026/p001-002.png"
+    ],
     "sha256": "ebfcdeb75456fdcccbf36872107e524a2388f64a4648a8d9453ab31f564c27c6"
   },
   {
@@ -204,7 +308,11 @@
     "date": "2026-07-22",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-012-2026.pdf",
     "pdf": "InformeSTR-012-2026.pdf",
-    "text": "InformeSTR-012-2026.txt",
+    "text": "InformeSTR-012-2026.md",
+    "assets": [
+      "assets/InformeSTR-012-2026/p001-001.png",
+      "assets/InformeSTR-012-2026/p002-001.png"
+    ],
     "sha256": "eddbe34bb5cec8776e3f518d10639818251806694018c073434cdc2880f70aa2"
   },
   {
@@ -213,7 +321,12 @@
     "date": "2026-07-03",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-011-2026.pdf",
     "pdf": "InformeSTR-011-2026.pdf",
-    "text": "InformeSTR-011-2026.txt",
+    "text": "InformeSTR-011-2026.md",
+    "assets": [
+      "assets/InformeSTR-011-2026/p001-001.png",
+      "assets/InformeSTR-011-2026/p001-002.png",
+      "assets/InformeSTR-011-2026/p001-003.png"
+    ],
     "sha256": "2dbd321becef6d730c4bdddc2654ea951aefea0d28b7a6f549d98d07f912f295"
   },
   {
@@ -222,7 +335,12 @@
     "date": "2026-07-02",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-010-2026.pdf",
     "pdf": "InformeSTR-010-2026.pdf",
-    "text": "InformeSTR-010-2026.txt",
+    "text": "InformeSTR-010-2026.md",
+    "assets": [
+      "assets/InformeSTR-010-2026/p001-001.png",
+      "assets/InformeSTR-010-2026/p001-002.png",
+      "assets/InformeSTR-010-2026/p001-003.png"
+    ],
     "sha256": "05b7222a9fa5de098b33063eb33775b5567147afa1dc0e0a8d00ac18ff91b08a"
   },
   {
@@ -231,7 +349,13 @@
     "date": "2026-06-24",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/Informe%20STR-009-2026.pdf",
     "pdf": "InformeSTR-009-2026.pdf",
-    "text": "InformeSTR-009-2026.txt",
+    "text": "InformeSTR-009-2026.md",
+    "assets": [
+      "assets/InformeSTR-009-2026/p001-001.png",
+      "assets/InformeSTR-009-2026/p001-002.png",
+      "assets/InformeSTR-009-2026/p001-003.png",
+      "assets/InformeSTR-009-2026/p001-004.png"
+    ],
     "sha256": "70357a7bd9aae042790b4d7f89fefd75b0307f4af86e17a79d4021fbf28add2a"
   },
   {
@@ -240,7 +364,12 @@
     "date": "2026-04-30",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-008-2026.pdf",
     "pdf": "InformeSTR-008-2026.pdf",
-    "text": "InformeSTR-008-2026.txt",
+    "text": "InformeSTR-008-2026.md",
+    "assets": [
+      "assets/InformeSTR-008-2026/p001-001.png",
+      "assets/InformeSTR-008-2026/p001-002.png",
+      "assets/InformeSTR-008-2026/p001-003.png"
+    ],
     "sha256": "ef4db88868a22038ecc7e72e4e14a948bdbefd7bcf3936601eb3df61f4264710"
   },
   {
@@ -249,7 +378,11 @@
     "date": "2026-04-16",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-007-2026.pdf",
     "pdf": "InformeSTR-007-2026.pdf",
-    "text": "InformeSTR-007-2026.txt",
+    "text": "InformeSTR-007-2026.md",
+    "assets": [
+      "assets/InformeSTR-007-2026/p001-001.png",
+      "assets/InformeSTR-007-2026/p001-002.png"
+    ],
     "sha256": "22d3df7224fa14a07c105575dbf7689f321c2a7047338c50d02b8381151c7b22"
   },
   {
@@ -258,7 +391,11 @@
     "date": "2026-04-15",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-006-2026.pdf",
     "pdf": "InformeSTR-006-2026.pdf",
-    "text": "InformeSTR-006-2026.txt",
+    "text": "InformeSTR-006-2026.md",
+    "assets": [
+      "assets/InformeSTR-006-2026/p001-001.png",
+      "assets/InformeSTR-006-2026/p001-002.png"
+    ],
     "sha256": "999ea58b71cb53bf77c00cf78d82700cf044fc2b0fb611a358c00312fd255d19"
   },
   {
@@ -267,7 +404,12 @@
     "date": "2026-03-18",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-005-2026.pdf",
     "pdf": "InformeSTR-005-2026.pdf",
-    "text": "InformeSTR-005-2026.txt",
+    "text": "InformeSTR-005-2026.md",
+    "assets": [
+      "assets/InformeSTR-005-2026/p001-001.png",
+      "assets/InformeSTR-005-2026/p001-002.png",
+      "assets/InformeSTR-005-2026/p001-003.png"
+    ],
     "sha256": "0d3997f09a3d586d905ebf835aa96c3eef9a21e8a0160c596320194d0121ba65"
   },
   {
@@ -276,7 +418,11 @@
     "date": "2026-03-17",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-004-2026.pdf",
     "pdf": "InformeSTR-004-2026.pdf",
-    "text": "InformeSTR-004-2026.txt",
+    "text": "InformeSTR-004-2026.md",
+    "assets": [
+      "assets/InformeSTR-004-2026/p001-001.png",
+      "assets/InformeSTR-004-2026/p002-001.png"
+    ],
     "sha256": "575417f27583226b224ace85e24d01dedf780ac8c9c9882c5534500e5a557868"
   },
   {
@@ -285,7 +431,11 @@
     "date": "2026-01-30",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-003-2026.pdf",
     "pdf": "InformeSTR-003-2026.pdf",
-    "text": "InformeSTR-003-2026.txt",
+    "text": "InformeSTR-003-2026.md",
+    "assets": [
+      "assets/InformeSTR-003-2026/p001-001.png",
+      "assets/InformeSTR-003-2026/p001-002.png"
+    ],
     "sha256": "48c9b5b3ae67c57913f9253552fe5108f72d37e7321c58c286dac35963192066"
   },
   {
@@ -294,7 +444,11 @@
     "date": "2026-01-27",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-002-2026.pdf",
     "pdf": "InformeSTR-002-2026.pdf",
-    "text": "InformeSTR-002-2026.txt",
+    "text": "InformeSTR-002-2026.md",
+    "assets": [
+      "assets/InformeSTR-002-2026/p001-001.png",
+      "assets/InformeSTR-002-2026/p001-002.png"
+    ],
     "sha256": "b3fa17c2a37069b468b09769520d0ee73d343e918fe3e835331840fdf9d5dc62"
   },
   {
@@ -303,7 +457,11 @@
     "date": "2026-01-21",
     "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-001-2026.pdf",
     "pdf": "InformeSTR-001-2026.pdf",
-    "text": "InformeSTR-001-2026.txt",
+    "text": "InformeSTR-001-2026.md",
+    "assets": [
+      "assets/InformeSTR-001-2026/p001-001.png",
+      "assets/InformeSTR-001-2026/p001-002.png"
+    ],
     "sha256": "f4e438418d498723a028f2b1364d078c1548e6368896faf87f1fb94b5016b9c2"
   }
 ]

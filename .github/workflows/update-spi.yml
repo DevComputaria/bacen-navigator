@@ -32,6 +32,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: npm ci --prefix scripts/spi --ignore-scripts
+      - run: python3 -m pip install -r scripts/spi/requirements.txt
       - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr-por
       - id: download
         continue-on-error: true
@@ -45,7 +46,7 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git commit -m 'chore: atualiza PDFs e textos dos Informes SPI e STR'
+          git commit -m 'chore: atualiza PDFs, Markdown e imagens dos Informes SPI e STR'
           gh auth setup-git
           git push origin HEAD:main
           echo 'changed=true' >> "$GITHUB_OUTPUT"

@@ -96,7 +96,8 @@ Os dados são extraídos dos feeds RSS do Banco Central do Brasil:
 ## Informes SPI e STR
 
 Abra **Informes SPI** ou **Informes STR** acima da matriz para consultar o ano selecionado.
-Cada registro oferece o PDF no Banco Central, a cópia arquivada e o texto extraído.
+Cada registro oferece o PDF no Banco Central, a cópia arquivada,
+o Markdown e uma galeria das imagens extraídas, quando disponíveis.
 Os informes ficam separados dos filtros, contagens e exportações de normativas.
 
 A Action `Atualizar Informes SPI e STR` roda às 22h35 UTC (19h35 de Brasília)
@@ -111,6 +112,7 @@ Para coletar o STR com Python 3.12, Node 24 e Tesseract em português
 
 ```bash
 npm ci --prefix scripts/spi --ignore-scripts
+python3 -m pip install -r scripts/spi/requirements.txt
 python3 scripts/update_spi.py --series STR --year 2026
 python3 -m unittest discover -s tests
 ```
@@ -123,9 +125,16 @@ Uma falha preserva a versão anterior e sinaliza erro no workflow.
 Os demais registros válidos podem ser publicados independentemente.
 
 As pastas `src/informes-spi/AAAA/` e `src/informes-str/AAAA/` contêm os PDFs,
-textos e índices com datas, URLs e hashes SHA-256. O Git preserva versões
+arquivos Markdown e índices com datas, URLs e hashes SHA-256. O Git preserva versões
 anteriores quando o BCB substitui um PDF. Consulte o histórico com
 `git log -- src/informes-str/2026/InformeSTR-034-2026.pdf`.
+O pypdf e o Pillow salvam as imagens raster incorporadas em
+`assets/<informe>/p001-001.png`, com números de três dígitos.
+Os links relativos no final do Markdown preservam o vínculo por página.
+Em digitalizações, a imagem pode corresponder à página inteira. Elementos
+vetoriais permanecem no PDF. Para ler o Markdown offline com as imagens,
+mantenha a pasta `assets` ao lado do arquivo.
+
 A Action só cria commit e chama a publicação do Pages quando há mudanças.
 
 ## 🔧 Desenvolvimento

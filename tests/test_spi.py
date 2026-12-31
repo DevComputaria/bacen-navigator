@@ -25,10 +25,19 @@ class SpiTests(unittest.TestCase):
                 pdf = (directory / item["pdf"]).read_bytes()
                 self.assertTrue(pdf.startswith(b"%PDF-"))
                 self.assertEqual(hashlib.sha256(pdf).hexdigest(), item["sha256"])
-                self.assertTrue((directory / item["text"]).read_text().strip())
+                self.assertTrue(item["text"].endswith(".md"))
+                document = (directory / item["text"]).read_text()
+                self.assertIn(item["title"], document)
+                self.assertIn(item["url"], document)
+                for asset in item["assets"]:
+                    self.assertIn(f"]({asset})", document)
+                    self.assertTrue((directory / asset).read_bytes().startswith(b"\x89PNG"))
+            self.assertEqual({p.relative_to(directory).as_posix() for p in directory.glob("assets/**/*.png")},
+                             {path for item in entries for path in item["assets"]})
 
+    @patch.object(spi, "extract_assets", return_value={})
     @patch.object(spi, "catalog", return_value={2: ("https://www.bcb.gov.br/content/002.pdf", None)})
-    def test_gap_replacement_and_failure(self, catalog):
+    def test_gap_replacement_and_failure(self, catalog, assets):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             data = b"%PDF-1"
@@ -51,12 +60,12 @@ class SpiTests(unittest.TestCase):
                 extract.side_effect = ValueError("Inválido")
                 self.assertTrue(spi.collect(2027, 2, root, 0))
                 self.assertEqual((root / "2027/InformeSPI-002-2027.pdf").read_bytes(), b"%PDF-2")
-                self.assertEqual((root / "2027/InformeSPI-002-2027.txt").read_text(encoding="utf-8-sig"), "Revisada")
+                self.assertIn("Revisada", (root / "2027/InformeSPI-002-2027.md").read_text())
 
     def test_identity(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(spi.subprocess, "run"):
             pdf = Path(tmp) / "test.pdf"
-            pdf.with_suffix(".txt").write_text("Informe SPI - 006/2026, de 8/6/26\nTexto")
+            pdf.with_suffix(".md").write_text("Informe SPI - 006/2026, de 8/6/26\nTexto")
             self.assertEqual(spi.extract(pdf, 6, 2026)[0], "2026-06-08")
             with self.assertRaises(ValueError):
                 spi.extract(pdf, 7, 2026)
@@ -75,7 +84,7 @@ class SpiTests(unittest.TestCase):
             pdf = Path(tmp) / "test.pdf"
             def parse(args, **kwargs):
                 text = "--- Page 1 ---" if "--no-ocr" in args else "O Banco Central do Brasil comunica: aviso STR"
-                pdf.with_suffix(".txt").write_text(text)
+                pdf.with_suffix(".md").write_text(text)
             with patch.object(spi.subprocess, "run", side_effect=parse):
                 date, text, ocr = spi.extract(pdf, 34, 2026, "STR", "2026-12-29")
                 self.assertEqual(date, "2026-12-29")
