@@ -3,7 +3,7 @@
 Um navegador visual de normativas do Banco Central do Brasil, inspirado no [MITRE ATT&CK Navigator](https://github.com/mitre/attack-navigator). Os dados resumidos e os textos integrais são atualizados automaticamente a partir das APIs oficiais do BCB.
 
 ![BACEN Navigator](https://img.shields.io/badge/version-1.0-blue)
-![Anos](https://img.shields.io/badge/anos-2025--2026-orange)
+![Anos](https://img.shields.io/badge/anos-2025--2027-orange)
 
 ## 📋 Sobre
 
@@ -97,16 +97,21 @@ Os dados são extraídos dos feeds RSS do Banco Central do Brasil:
 
 ### Atualizar e validar dados
 
-O workflow `Update Bacen Data` executa quatro vezes ao dia. Para executar localmente após baixar um snapshot do feed:
+O workflow `Update Bacen Data` executa quatro vezes ao dia.
+O ano da consulta Atom segue o horário de Brasília. O conversor usa o campo
+`updated` de cada entrada e preserva o histórico. O site lista os anos dos
+JSONs consolidados e abre no ano corrente, mesmo com o feed ainda vazio.
+Para executar localmente após baixar um snapshot do feed:
 
 ```bash
+YEAR=$(TZ=America/Sao_Paulo date +%Y)
 python3 scripts/convert_bacen_feed.py \
-  --year 2026 \
-  --input-dir docs/feed/2026 \
-  --output src/normativas_2026.json
+  --year "$YEAR" \
+  --input-dir docs/feed/$YEAR \
+  --output "src/normativas_$YEAR.json"
 
 python3 scripts/extract_bacen_texts.py \
-  src/normativas_2025.json src/normativas_2026.json \
+  src/normativas_????.json \
   --output-dir docs --refresh-days 45
 ```
 
@@ -123,8 +128,8 @@ Valide o conjunto e monte o artefato publicado:
 
 ```bash
 python3 scripts/validate_bacen_data.py \
-  src/normativas_2025.json src/normativas_2026.json \
-  --feed-dir docs/feed/2026 --docs-dir docs
+  src/normativas_????.json \
+  --feed-dir docs/feed/$YEAR --docs-dir docs
 python3 scripts/build_site.py
 ```
 

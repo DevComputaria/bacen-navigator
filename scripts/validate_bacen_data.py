@@ -52,10 +52,11 @@ def validate(sources: list[Path], feed_dir: Path, docs_dir: Path) -> list[str]:
     if not feed_files:
         errors.append(f"nenhum feed encontrado em {feed_dir}")
     else:
+        feed_year = feed_dir.name if re.fullmatch(r"20\d{2}", feed_dir.name) else latest_year
         for item in parse_feed(feed_files[-1]):
-            # Feed IDs are scoped by archive year; a 2025 record must not mask
-            # a missing 2026 record with the same bare ID.
-            feed_year = feed_dir.name if re.fullmatch(r"20\d{2}", feed_dir.name) else latest_year
+            # A janela do feed pode incluir registros do ano anterior.
+            if feed_year in source_years and not item["data"].startswith(f"{feed_year}-"):
+                continue
             feed_key = f"{feed_year}/{item['id']}"
             if feed_key not in source_keys:
                 errors.append(f"item do feed mais recente ausente dos JSONs: {feed_key}")
@@ -66,7 +67,7 @@ def validate(sources: list[Path], feed_dir: Path, docs_dir: Path) -> list[str]:
             errors.append(f"documento ausente no índice: {key}")
             continue
         required_index_fields = ["json_path", "markdown_path"]
-        if key.startswith(f"{latest_year}/"):
+        if not key.startswith("2025/"):
             required_index_fields.extend(
                 ["content_hash", "verificado_em", "status", "schema_version"]
             )
@@ -87,7 +88,7 @@ def validate(sources: list[Path], feed_dir: Path, docs_dir: Path) -> list[str]:
             errors.append(f"{key}: identidade do documento detalhado diverge do índice")
         content = document.get("conteudo", {}) if isinstance(document, dict) else {}
         required_content_fields = ["texto"]
-        if key.startswith(f"{latest_year}/"):
+        if not key.startswith("2025/"):
             required_content_fields.extend(["texto_html", "links", "imagens"])
         for field in required_content_fields:
             if field not in content:

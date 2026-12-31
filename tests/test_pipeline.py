@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import extract_bacen_texts as extractor
 import convert_bacen_feed as converter
+from validate_bacen_data import validate
 
 
 def api_payload(version: float, text: str) -> dict[str, object]:
@@ -46,6 +47,31 @@ class PipelineTests(unittest.TestCase):
             extractor.markdown_body_text(value),
             "VIII\n\\- componente responsável: exemplo\ntexto",
         )
+
+    def test_new_year_empty_then_mixed_feed(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            feed = root / "2027"
+            feed.mkdir()
+            source = root / "normativas_2027.json"
+            snapshot = feed / "feed-20270101-030000.xml"
+            template = '<feed xmlns="http://www.w3.org/2005/Atom">{}</feed>'
+            snapshot.write_text(template.format(""))
+            self.assertEqual(converter.convert(feed, source, 2027), 0)
+            entry = """<entry><id>normativos_{}</id><title>Resolução BCB</title>
+                <content>Teste</content><updated>{}-01-01T00:00:00-03:00</updated>
+                <link href="https://www.bcb.gov.br/exibenormativo?tipo=BCB&amp;numero=1"/>
+                </entry>"""
+            snapshot.write_text(template.format(entry.format(1, 2027) + entry.format(2, 2026)))
+            self.assertEqual(converter.convert(feed, source, 2027), 1)
+            args = argparse.Namespace(
+                sources=[source], output_dir=root, timeout=1, retries=1,
+                delay=0, max_items=None, refresh_days=45, force=False,
+            )
+            with patch.object(extractor, "fetch_json", return_value=api_payload(1.0, "<p>Texto</p>")):
+                self.assertEqual(extractor.run(args), (1, 0, 0))
+            self.assertTrue((root / "2027/normativos_1/normativa.json").exists())
+            self.assertEqual(validate([source], feed, root), [])
 
     def test_preserves_html_links_and_images(self) -> None:
         content = extractor.normalize_content(
