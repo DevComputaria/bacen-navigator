@@ -1458,3 +1458,79 @@ body {
     margin: 0.6rem 0.6rem 0 0;
     object-fit: contain;
 }
+
+/* Comunicação eletrônica do BCB */
+.manual-button, .change-alert, #manuals button {
+    cursor: pointer;
+    font: inherit;
+    color: var(--text-primary);
+    background: var(--bg-light);
+    border: 1px solid #416792;
+    border-radius: 6px;
+    padding: .5rem .85rem;
+}
+.manual-button { font-size: .9rem; }
+.manual-button:hover, #manuals button:hover { background: var(--bcb-color); }
+.change-alert {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 1rem;
+    background: #392e20;
+    color: #ffdc91;
+    border-color: #997039;
+}
+.agenda, #manuals {
+    padding: 1rem;
+    color: var(--text-primary);
+    background: var(--bg-medium);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+.agenda { margin: 1.5rem 0; }
+.agenda-head, #manuals header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .75rem;
+    flex-wrap: wrap;
+}
+.agenda h2, #manuals h2 { font-size: 1.1rem; }
+.agenda a, #manuals a { color: #9dd4ff; text-underline-offset: 3px; }
+.agenda a:hover, #manuals a:hover { color: white; }
+#agenda-status, #manuals-date {
+    color: #becbe0;
+    margin: .5rem 0 1rem;
+    font-size: .85rem;
+}
+#agenda-items li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.4rem;
+    align-items: center;
+    padding: .85rem 0;
+    border-top: 1px solid var(--border-color);
+}
+#agenda-items time {
+    font-variant-numeric: tabular-nums;
+    color: #96e3d2;
+    font-weight: 600;
+}
+#agenda-items div { flex: 1 1 17rem; }
+#agenda-items small { display: block; color: #becbe0; margin-bottom: .2rem; }
+#agenda-items a { text-decoration: none; line-height: 1.5; }
+#agenda-items a:hover { text-decoration: underline; }
+#manuals {
+    margin: auto;
+    width: min(46rem, 94vw);
+    max-height: 88dvh;
+    padding: 0;
+}
+#manuals::backdrop { background: #030a1bd9; }
+#manuals header { padding: 1rem; border-bottom: 1px solid var(--border-color); }
+#manuals button { font-size: 1.4rem; padding: .1rem .65rem; }
+.manual-body { padding: .5rem 1rem 1rem; max-height: 70dvh; overflow-y: auto; }
+#manuals details { border-top: 1px solid var(--border-color); }
+#manuals summary { cursor: pointer; padding: .85rem 0; font-weight: 600; }
+#manuals-groups a { display: block; padding: .5rem 0 .6rem 1rem; line-height: 1.4; }
+#manuals-changes { color: #ffdc91; }
+#manuals-changes li { margin: .6rem 0 .6rem 1rem; line-height: 1.5; }

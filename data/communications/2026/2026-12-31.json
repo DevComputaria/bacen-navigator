@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-31",
+  "source": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados",
+  "documents": [
+    {
+      "group": "Pix e SPI",
+      "name": "Manual das Interfaces de Comunicação versão 1.12 (23/12/2025)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Manual%20das%20Interfaces%20de%20Comunica%C3%A7%C3%A3o-1.12.pdf"
+    },
+    {
+      "group": "Pix e SPI",
+      "name": "Manual de Segurança do SFN - Volume II: Segurança do Pix versão 6.01 (09/11/2026)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Manual%20de%20Seguran%C3%A7a%20do%20SFN%20-%20Vol.II%20-%20v6.01.pdf"
+    },
+    {
+      "group": "Pix e SPI",
+      "name": "Volume VI - Pagamentos Instantâneos versão 5.13",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_VI_Versao_513.pdf"
+    },
+    {
+      "group": "Pix e SPI",
+      "name": "Definições detalhadas das mensagens do Catálogo de Mensagens do SPI - versão 5.12.1 (27/03/2026)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/spi.5.12.1.zip"
+    },
+    {
+      "group": "Pix e SPI",
+      "name": "Definições detalhadas das mensagens do Catálogo de Mensagens do SPI - versão 5.13.2 (02/10/2026)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/spi.5.13.2.zip"
+    },
+    {
+      "group": "Catálogo SFN · 5.13",
+      "name": "Volume I",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_I_Versao_513.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.13",
+      "name": "Volume II",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_II_Versao_513.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.13",
+      "name": "Volume III",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_III_Versao_513.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.13",
+      "name": "Volume IV",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_IV_Versao_513.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.13",
+      "name": "Volume V",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_V_Versao_513.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.13",
+      "name": "Volume VI - Pagamentos Instantâneos",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_VI_Versao_513.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.13",
+      "name": "Conjunto de arquivos XSD (volumes I, II e III)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/XSDDOCV513.zip"
+    },
+    {
+      "group": "Catálogo SFN · 5.13",
+      "name": "Planilha de Alterações",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Alteracoes513v512.xls"
+    },
+    {
+      "group": "Catálogo SFN · 5.13",
+      "name": "Documentos de Requisitos do Negócio aprovados",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/DRN-aprovados-CatV513.zip"
+    },
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Volume I",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_I_Versao_512.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Volume II",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_II_Versao_512.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Volume III",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_III_Versao_512.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Volume IV",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_IV_Versao_512.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Volume V",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_V_Versao_512.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Volume VI - Pagamentos Instantâneos",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_VI_Versao_512.pdf"
+    },
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Conjunto de arquivos XSD (volumes I, II e III)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/XSDDOCV512.zip"
+    },
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Planilha de Alterações",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Alteracoes512v511.xls"
+    },
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Documentos de Requisitos do Negócio aprovados",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/DRN-aprovados-CatV512.zip"
+    },
+    {
+      "group": "Documentos Auxiliares",
+      "name": "Dicionário de Domínios (24/12/2026)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Documentos_auxiliares/Dicionario_dominios/Dom20261224.xls"
+    },
+    {
+      "group": "Documentos Auxiliares",
+      "name": "Documentos de Requisitos do Negócio aprovados",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/DRN-aprovados-Dom20261224.zip"
+    },
+    {
+      "group": "Documentos Auxiliares",
+      "name": "Relação de Códigos de Erros (04/09/2026)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Documentos_auxiliares/Relacao_erros/Erros20260904.xls"
+    },
+    {
+      "group": "Documentos Auxiliares",
+      "name": "Documentos de Requisitos do Negócio aprovados",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/DRN-aprovados-DomErros20260904.zip"
+    },
+    {
+      "group": "Documentos Auxiliares",
+      "name": "Documento de Requisitos do Negócio - DRN",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Documento%20de%20Requisitos%20do%20Neg%C3%B3cio.docx"
+    },
+    {
+      "group": "Documentos Auxiliares",
+      "name": "Documento de Requisitos do Negócio - Dicionário de Domínios e Relação de Erros",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Documento%20de%20Requisitos%20do%20Neg%C3%B3cio%20-%20Dom%C3%ADnios%20e%20Erros.docx"
+    },
+    {
+      "group": "Redes",
+      "name": "Manual de Redes do SFN versão 9.4",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Manual_de_Redes_do_SFN_Ver_9.4.pdf"
+    },
+    {
+      "group": "Redes",
+      "name": "Documento de Requisitos Técnicos aprovado (14/08/2026)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/DRT-Redes-Aprovados-9.4.pdf"
+    },
+    {
+      "group": "Redes",
+      "name": "Documento de Requisitos Técnicos - Template",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/DRT%20-%20Template.docx"
+    },
+    {
+      "group": "Redes",
+      "name": "Questionário de novos serviços - Template",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Questionario%20de%20novos%20servicos%20-%20Template.doc"
+    },
+    {
+      "group": "Redes",
+      "name": "Formulário para Inclusão ou Alteração de Participantes na RSFN",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Formul%C3%A1rio_Inclus%C3%A3o_Altera%C3%A7%C3%A3o_Participantes_RSFN.docx"
+    },
+    {
+      "group": "Segurança",
+      "name": "Manual de Segurança do SFN - Volume I: Aspectos gerais de segurança versão 6.01",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Manual%20de%20Seguran%C3%A7a%20do%20SFN%20-%20Vol.I%20-%20v6.01.pdf"
+    },
+    {
+      "group": "Segurança",
+      "name": "Manual de Segurança do SFN - Volume II: Segurança do Pix versão 6.01",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Manual%20de%20Seguran%C3%A7a%20do%20SFN%20-%20Vol.II%20-%20v6.01.pdf"
+    },
+    {
+      "group": "Segurança",
+      "name": "Documento de Requisitos Técnicos aprovado (09/11/2026)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/DRT_Alteracao_de_Manual_6.01.pdf"
+    },
+    {
+      "group": "Segurança",
+      "name": "Documento de Requisitos Técnicos - Template",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/DRT%20-%20Template.docx"
+    },
+    {
+      "group": "Procedimentos e prazos revogados pelo Comunicado nº 40.480, de 1º de agosto de 2023",
+      "name": "Documento de Requisitos Técnicos aprovado - Migração para SFTP v. 1.3 (1/8/2023)",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/DRT_Alteracao_de_Manual_SFTP-v1.3.pdf"
+    }
+  ],
+  "notices": [
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.14",
+      "date": "2027-02-05",
+      "name": "Data-limite para envio de DRNs de serviços autorregulados",
+      "reference": "Versão 5.14 - Procedimentos e prazos divulgados no Comunicado nº 46.472, de 10 de dezembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.14",
+      "date": "2027-03-25",
+      "name": "Publicação do Catálogo",
+      "reference": "Versão 5.14 - Procedimentos e prazos divulgados no Comunicado nº 46.472, de 10 de dezembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.14",
+      "date": "2027-05-10",
+      "name": "Início da Homologação dos Sistemas, para os Grupos de Serviços CAM e BMC",
+      "reference": "Versão 5.14 - Procedimentos e prazos divulgados no Comunicado nº 46.472, de 10 de dezembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.14",
+      "date": "2027-05-22",
+      "name": "Implantação em Produção dos Sistemas, para os Grupos de Serviços CAM e BMC",
+      "reference": "Versão 5.14 - Procedimentos e prazos divulgados no Comunicado nº 46.472, de 10 de dezembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.14",
+      "date": "2027-06-14",
+      "name": "Início da Homologação dos Sistemas, nos domínios MES/SPB, exceto CAM e BMC",
+      "reference": "Versão 5.14 - Procedimentos e prazos divulgados no Comunicado nº 46.472, de 10 de dezembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.14",
+      "date": "2027-06-14",
+      "name": "Início da Homologação dos Sistemas, para o SPI",
+      "reference": "Versão 5.14 - Procedimentos e prazos divulgados no Comunicado nº 46.472, de 10 de dezembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.14",
+      "date": "2027-06-26",
+      "name": "Implantação em Produção dos Sistemas, nos domínios MES/SPB, exceto CAM e BMC",
+      "reference": "Versão 5.14 - Procedimentos e prazos divulgados no Comunicado nº 46.472, de 10 de dezembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.14",
+      "date": "2027-06-27",
+      "name": "Implantação em Produção dos Sistemas, para o SPI",
+      "reference": "Versão 5.14 - Procedimentos e prazos divulgados no Comunicado nº 46.472, de 10 de dezembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": "2026-05-29",
+      "name": "Data-limite para envio de DRNs de serviços autorregulados",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": "2026-07-24",
+      "name": "Publicação do Catálogo",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": "2026-09-11",
+      "name": "Atualização do Catálogo - mensagens do Grupo de Serviços BMC",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": "2026-10-02",
+      "name": "Atualização do Catálogo - mensagens do SPI",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": "2026-10-13",
+      "name": "Início da Homologação dos Sistemas, para o Grupo de Serviços CAM",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": "2026-10-13",
+      "name": "Início da Homologação dos Sistemas, nos domínios MES/SPB, exceto DDA",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": "2026-10-13",
+      "name": "Início da Homologação dos Sistemas, para o SPI",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": "2026-10-24",
+      "name": "Implantação em Produção dos Sistemas, nos domínios MES/SPB, exceto DDA e CAM",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": "2026-10-25",
+      "name": "Implantação em Produção dos Sistemas, para o SPI",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": "2026-12-05",
+      "name": "Implantação em Produção dos Sistemas - Grupo de Serviços CAM alterado",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.13",
+      "date": null,
+      "name": "As datas de início da homologação e da implantação em produção do Grupo de Serviços DDA serão divulgadas oportunamente pela Núclea",
+      "reference": "Versão 5.13 - Procedimentos e prazos divulgados no Comunicado nº 45.630, de 24 de julho de 2026, e alterados pelo Comunicado nº 46.329, de 19 de novembro de 2026",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.12",
+      "date": "2026-03-06",
+      "name": "Data-limite para envio de DRNs de serviços autorregulados",
+      "reference": "Versão 5.12 - Procedimentos e prazos divulgados no Comunicado nº 44.424, de 19 de dezembro de 2025",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.12",
+      "date": "2026-03-27",
+      "name": "Publicação do Catálogo",
+      "reference": "Versão 5.12 - Procedimentos e prazos divulgados no Comunicado nº 44.424, de 19 de dezembro de 2025",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.12",
+      "date": "2026-06-15",
+      "name": "Início da Homologação dos Sistemas, nos domínios MES/SPB",
+      "reference": "Versão 5.12 - Procedimentos e prazos divulgados no Comunicado nº 44.424, de 19 de dezembro de 2025",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.12",
+      "date": "2026-06-15",
+      "name": "Início da Homologação dos Sistemas, para o SPI",
+      "reference": "Versão 5.12 - Procedimentos e prazos divulgados no Comunicado nº 44.424, de 19 de dezembro de 2025",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.12",
+      "date": "2026-06-27",
+      "name": "Implantação em Produção dos Sistemas, nos domínios MES/SPB",
+      "reference": "Versão 5.12 - Procedimentos e prazos divulgados no Comunicado nº 44.424, de 19 de dezembro de 2025",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "kind": "Catálogo SFN",
+      "version": "5.12",
+      "date": "2026-06-28",
+      "name": "Implantação em Produção dos Sistemas, para o SPI",
+      "reference": "Versão 5.12 - Procedimentos e prazos divulgados no Comunicado nº 44.424, de 19 de dezembro de 2025",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    }
+  ]
+}
