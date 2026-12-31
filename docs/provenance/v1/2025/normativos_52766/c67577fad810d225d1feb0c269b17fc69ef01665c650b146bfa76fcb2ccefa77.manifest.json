@@ -1,0 +1,2356 @@
+{
+  "schemaVersion": "bacen-provenance/v1",
+  "act": {
+    "id": "br/bcb-cmn/resolucao-conjunta/2025/16/2025-11-28",
+    "jurisdiction": "BR",
+    "issuers": [
+      "BCB",
+      "CMN"
+    ],
+    "type": "Resolução Conjunta",
+    "number": 16,
+    "actYear": 2025,
+    "actDate": "2025-11-28",
+    "bcbId": 52766
+  },
+  "source": {
+    "documentKey": "2025/normativos_52766",
+    "archiveYear": 2025,
+    "feedId": "normativos_52766",
+    "officialUrl": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=16",
+    "apiUrl": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o+Conjunta&p2=16",
+    "feedTimestamp": "2025-11-28T10:32:44-03:00",
+    "capturedAt": "2026-10-12T18:37:21.205519+00:00",
+    "legacyPath": "docs/2025/normativos_52766/normativa.json",
+    "representation": "navigator-archived-plain-text",
+    "textField": "conteudo.texto"
+  },
+  "revision": {
+    "id": "sha256:c67577fad810d225d1feb0c269b17fc69ef01665c650b146bfa76fcb2ccefa77",
+    "snapshotSha256": "c67577fad810d225d1feb0c269b17fc69ef01665c650b146bfa76fcb2ccefa77",
+    "gitBlobSha1": "79446b9ac5b211556adf146ca3c94c7377a8209d",
+    "snapshotBytes": 37139,
+    "contentSha256": "c84fc597057970a13763fc902ffe7b94d3feefab4358bf85bddcab86046c647c",
+    "textSha256": "e69b375a3abde339a34255101c22b56e1131cbbdb4414e4356fdfc6993a882f4",
+    "bcbReportedVersion": 1.0,
+    "snapshotFile": "c67577fad810d225d1feb0c269b17fc69ef01665c650b146bfa76fcb2ccefa77.snapshot.json"
+  },
+  "dates": {
+    "publishedInDou": "2025-12-01",
+    "douRaw": "Publicada no DOU de 1º/12/2025, Seção 1, p. 115-117.",
+    "effectiveFrom": "2025-12-01",
+    "effectiveFromEvidence": "art-25-caput",
+    "effectiveFromBasis": "publication-explicit-in-text"
+  },
+  "reportedStatus": {
+    "revoked": false,
+    "cancelled": false,
+    "updatesRaw": null
+  },
+  "linkedNorms": [
+    {
+      "relationship": "listed-by-bcb",
+      "type": "INSTRUÇÃO NORMATIVA BCB",
+      "number": 754,
+      "year": 2026,
+      "raw": "INSTRUÇÃO NORMATIVA BCB;@754;@2026"
+    },
+    {
+      "relationship": "listed-by-bcb",
+      "type": "INSTRUÇÃO NORMATIVA BCB",
+      "number": 776,
+      "year": 2026,
+      "raw": "INSTRUÇÃO NORMATIVA BCB;@776;@2026"
+    }
+  ],
+  "referencesRaw": "Lei Complementar nº 130/2009, art. 1º, § 1º.;#Lei nº 4.595/1964, arts. 3º, inciso V, 4º, incisos VI e VIII, e 9º.;#Lei nº 4.728/1965, art. 9º-A.;#Lei nº 4.864/1965, art. 20, § 1º.;#Lei nº 6.099/1974, arts. 7º e 23, \"a\".;#Lei nº 10.194/2001, art. 1º, inciso II.;#Lei nº 12.865/2013, art. 9º, incisos II e X.;#Decreto-Lei nº 70/1966, art. 1º.;#Cita Lei Complementar nº 105/2001.;#Cita Leis ns. 7.492/1986 e 13.506/2017.;#",
+  "fragmentTextNormalization": "collapse-whitespace-remove-format-characters-v1",
+  "spanConvention": "half-open-unicode-code-points-in-conteudo.texto",
+  "chapters": [
+    {
+      "id": "I",
+      "title": "DO OBJETO E DO ÂMBITO DE APLICAÇÃO"
+    },
+    {
+      "id": "II",
+      "title": "DAS DEFINIÇÕES"
+    },
+    {
+      "id": "III",
+      "title": "DO ESCOPO DOS SERVIÇOS A SEREM PRESTADOS"
+    },
+    {
+      "id": "IV",
+      "title": "DA CONTRATAÇÃO DE SERVIÇOS DE BAAS"
+    },
+    {
+      "id": "V",
+      "title": "DAS RESPONSABILIDADES"
+    },
+    {
+      "id": "VI",
+      "title": "DOS ASPECTOS DE RELACIONAMENTO COM O CLIENTE"
+    },
+    {
+      "id": "VII",
+      "title": "DOS MECANISMOS DE ACOMPANHAMENTO E CONTROLE"
+    },
+    {
+      "id": "VIII",
+      "title": "DISPOSIÇÕES GERAIS"
+    }
+  ],
+  "articleCount": 25,
+  "fragmentCount": 173,
+  "fragments": [
+    {
+      "id": "art-1-caput",
+      "kind": "caput",
+      "chapter": "I",
+      "parent": null,
+      "span": [
+        1155,
+        1397
+      ],
+      "text": "Esta Resolução Conjunta dispõe sobre a prestação de serviços de Banking as a Service – BaaS por parte das instituições financeiras, instituições de pagamento e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+      "sha256": "befec4445f621743ed0b945034015c1309359078c5358a7e0ca9e630af689d0d",
+      "raw_block_sha256": "5509b8fbdce64333a7f11188a57ae9f3e78053bf5759a1d166937e279a17b7c4"
+    },
+    {
+      "id": "art-2-caput",
+      "kind": "caput",
+      "chapter": "II",
+      "parent": null,
+      "span": [
+        1427,
+        1561
+      ],
+      "text": "As instituições referidas no art. 1º devem observar as disposições desta Resolução Conjunta na prestação de serviços de BaaS.",
+      "sha256": "6e07d779454da01d84c3245ec054f89e9b8b67c69967019db45461e20da93e85",
+      "raw_block_sha256": "8ef0935a44c8894db94b13e9d07ab4ebaa7943ce24fd3b7b984bf88ba8ae3a33"
+    },
+    {
+      "id": "art-3-caput",
+      "kind": "caput",
+      "chapter": "II",
+      "parent": null,
+      "span": [
+        1563,
+        1624
+      ],
+      "text": "Para efeito desta Resolução Conjunta, consideram-se:",
+      "sha256": "1a1829a2153566ce3092ba8f87c4b2ffd09a47069cdc7ab55e508470995483e1",
+      "raw_block_sha256": "1abc248817eced5e75d2f95bcf646edcf72099e558c5b13ef9ba3f0764103396"
+    },
+    {
+      "id": "art-3-inc-I",
+      "kind": "inc",
+      "chapter": "II",
+      "parent": "art-3-caput",
+      "span": [
+        1626,
+        1931
+      ],
+      "text": "prestação de serviços de BaaS: a contratação entre a instituição prestadora de serviços de BaaS e a entidade tomadora de serviços de BaaS para que os serviços financeiros e de pagamento especificados no art. 4º sejam disponibilizados ao cliente por intermédio da entidade tomadora de serviços de BaaS;",
+      "sha256": "c156f822fce8e0fe31105336db1b3234aeb38c5e19352a08d9fcf3783f8d9f93",
+      "raw_block_sha256": "d03657316ded9bfef84a2f046f82223239a89724ae4a1eddfe6077438dc560a7"
+    },
+    {
+      "id": "art-3-inc-II",
+      "kind": "inc",
+      "chapter": "II",
+      "parent": "art-3-caput",
+      "span": [
+        1933,
+        2171
+      ],
+      "text": "instituição prestadora de serviços de BaaS: a instituição referida no art. 1º que firma contrato com a entidade tomadora de serviços de BaaS para prestação dos serviços financeiros ou de pagamento especificados no art. 4º ao cliente;",
+      "sha256": "0ad71b369a4df57701c6d7a49c60bfaf460abb93743ba37792417747efcbf5ec",
+      "raw_block_sha256": "c939000e4dad64eb249dd0824e04a4306f326db957c8091af422bb51afd7e59b"
+    },
+    {
+      "id": "art-3-inc-III",
+      "kind": "inc",
+      "chapter": "II",
+      "parent": "art-3-caput",
+      "span": [
+        2173,
+        2468
+      ],
+      "text": "entidade tomadora de serviços de BaaS: a pessoa jurídica legalmente estabelecida no Brasil para cujos clientes são disponibilizados os serviços financeiros e de pagamento especificados no art. 4º, prestados nos termos de contrato firmado com a instituição prestadora de serviços de BaaS; e",
+      "sha256": "f822e385f35a945412a0ddd1acdaa358628963f9e5983a88e9c6ed77f938c068",
+      "raw_block_sha256": "0738c7318be4581658a35932bbd0a8c4525a0c22dbde13ff1b6129cebfbf9d9e"
+    },
+    {
+      "id": "art-3-inc-IV",
+      "kind": "inc",
+      "chapter": "II",
+      "parent": "art-3-caput",
+      "span": [
+        2470,
+        2543
+      ],
+      "text": "cliente: a pessoa natural ou jurídica que possua relação contratual:",
+      "sha256": "8f737735a63afef1b60c550b585af9a4d4e50e489f830cd7442058023a7c6e8d",
+      "raw_block_sha256": "bff1cd95f93c8917978550894181b155ad25d6899595c2bee365a1d2b8cedbfe"
+    },
+    {
+      "id": "art-3-inc-IV-al-a",
+      "kind": "al",
+      "chapter": "II",
+      "parent": "art-3-inc-IV",
+      "span": [
+        2545,
+        2679
+      ],
+      "text": "com a instituição prestadora de serviços de BaaS para prestação dos serviços financeiros e de pagamento especificados no art. 4º; e",
+      "sha256": "7e7e0b87dc94816d227244a9653d44cafcb37728c561c760db63b6da286f6148",
+      "raw_block_sha256": "f1c719c0d95cc1d6c3e3e056700765e99d83448052c70b4090b439f5378c89c3"
+    },
+    {
+      "id": "art-3-inc-IV-al-b",
+      "kind": "al",
+      "chapter": "II",
+      "parent": "art-3-inc-IV",
+      "span": [
+        2681,
+        2791
+      ],
+      "text": "com a entidade tomadora de serviços de BaaS para prestação de outros serviços não especificados no art. 4º.",
+      "sha256": "51d3ae46cc7cfc093203e1e62b38ccdac36776e82a68130cf288f5aff088c17c",
+      "raw_block_sha256": "db11a64acf858c5b5f9bcb7e94d6b0377a4eeb644454ac7f6c62a9c7632a8b39"
+    },
+    {
+      "id": "art-3-par-unico",
+      "kind": "par",
+      "chapter": "II",
+      "parent": "art-3-caput",
+      "span": [
+        2793,
+        2916
+      ],
+      "text": "Não se inserem na prestação de serviços de BaaS de que trata o inciso I do caput, de forma não exaustiva:",
+      "sha256": "0e17107f5ae2307de77576989c6899672a4ad5b0b9a0bc2f11e18e567ef63088",
+      "raw_block_sha256": "19a214f12652500be8a516f34ec78449a6b21e5ed7251efc66e88b2473b09268"
+    },
+    {
+      "id": "art-3-par-unico-inc-I",
+      "kind": "inc",
+      "chapter": "II",
+      "parent": "art-3-par-unico",
+      "span": [
+        2918,
+        3012
+      ],
+      "text": "a prestação de serviços de correspondentes no país, na forma da regulamentação específica;",
+      "sha256": "2dbbd3b38d9c4ef7c8474a846c9dd9227121a842f47a8964d118c3f5159cc7d1",
+      "raw_block_sha256": "53a2d5b14e34b99f813a71efe7337b9beb71e55a15c4162c65ccc7acbd839d2e"
+    },
+    {
+      "id": "art-3-par-unico-inc-II",
+      "kind": "inc",
+      "chapter": "II",
+      "parent": "art-3-par-unico",
+      "span": [
+        3014,
+        3149
+      ],
+      "text": "a prestação de serviços de processamento e armazenamento de dados e de computação em nuvem, na forma da regulamentação específica;",
+      "sha256": "f49af962188a3532e71d782e4ff441d740d9a39604f82aff98e872dcb516b95d",
+      "raw_block_sha256": "79e865998eb294a6fdb96037c04300db4cc3eb7717d6625140c3a50de7a92041"
+    },
+    {
+      "id": "art-3-par-unico-inc-III",
+      "kind": "inc",
+      "chapter": "II",
+      "parent": "art-3-par-unico",
+      "span": [
+        3151,
+        3237
+      ],
+      "text": "as parcerias no âmbito do Open Finance, na forma da regulamentação específica; e",
+      "sha256": "a5b6b824179a6a69bed7b0e401ae75b4459bb2474e7068b4df8edee2c0fc8620",
+      "raw_block_sha256": "fc19d813ab83bf0c7af86e210a09baa851a4d4806bac8fb909c688ae3e9d4286"
+    },
+    {
+      "id": "art-3-par-unico-inc-IV",
+      "kind": "inc",
+      "chapter": "II",
+      "parent": "art-3-par-unico",
+      "span": [
+        3239,
+        3447
+      ],
+      "text": "as atividades desempenhadas pelos subcredenciadores e pelos prestadores de serviço de rede, na forma da regulamentação que trata dos arranjos de pagamento integrantes do Sistema de Pagamentos Brasileiro.",
+      "sha256": "14d0ee6787a483a7e117680afca32180f0338c0ae11c74c9cad465b0c92c0c1a",
+      "raw_block_sha256": "35802f6c5320e78c70cf3512cc0569042960eeaf372a32a24fc6ea470757c1a0"
+    },
+    {
+      "id": "art-4-caput",
+      "kind": "caput",
+      "chapter": "III",
+      "parent": null,
+      "span": [
+        3504,
+        3627
+      ],
+      "text": "O contrato de prestação de serviços de BaaS deve ter como escopo exclusivamente um ou mais dos seguintes serviços:",
+      "sha256": "d73bc74d701e036b91454eb9631fb07c74d6c6b0a651fed14522c3b4cdaf55a5",
+      "raw_block_sha256": "27a152bb99135d1ef3bba78ca2b8087e98536b70bced457b9812024caf35960f"
+    },
+    {
+      "id": "art-4-inc-I",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        3629,
+        3682
+      ],
+      "text": "abertura, manutenção e encerramento de contas de:",
+      "sha256": "b4a8ca3973dd5d4335e928519dc23764f8c9b4c70d1b97d6dbc24a1ea1b63305",
+      "raw_block_sha256": "746dad7319214975843150ffda501d0376d94d96b833aadf820c30c247a688f8"
+    },
+    {
+      "id": "art-4-inc-I-al-a",
+      "kind": "al",
+      "chapter": "III",
+      "parent": "art-4-inc-I",
+      "span": [
+        3684,
+        3705
+      ],
+      "text": "depósitos à vista;",
+      "sha256": "1809c16f1646e4f8a0ec32a7a37994098e6cfc464306c4b06622d2b4301f873d",
+      "raw_block_sha256": "8430331272a26e500f8d54a77bf2d2956a17c88bfaca49f117dcd52079e99c3e"
+    },
+    {
+      "id": "art-4-inc-I-al-b",
+      "kind": "al",
+      "chapter": "III",
+      "parent": "art-4-inc-I",
+      "span": [
+        3707,
+        3732
+      ],
+      "text": "depósitos de poupança;",
+      "sha256": "9195fdd58e1247ca633382493661ee4c34f60aa4aa0a816927e0164049cb04aa",
+      "raw_block_sha256": "4c54816f5c99a61a9eea01b57b9cb1301987bf88106abc6ee770dee1cb28bb1d"
+    },
+    {
+      "id": "art-4-inc-I-al-c",
+      "kind": "al",
+      "chapter": "III",
+      "parent": "art-4-inc-I",
+      "span": [
+        3734,
+        3760
+      ],
+      "text": "pagamento pré-pagas; ou",
+      "sha256": "c68d5f6f7d734008472d197983fe0a4728739d6b62d18bcd67312a81c206c3db",
+      "raw_block_sha256": "4a318d0bd961adcf73ad0d5564c5a21a32c39112cdf1acfea465809d95627e5b"
+    },
+    {
+      "id": "art-4-inc-I-al-d",
+      "kind": "al",
+      "chapter": "III",
+      "parent": "art-4-inc-I",
+      "span": [
+        3762,
+        3785
+      ],
+      "text": "pagamento pós-pagas;",
+      "sha256": "28e7555e1e414e4e14cd60213ebc755fc5031182ac2244d3bda5ef36965cd352",
+      "raw_block_sha256": "853fbb7f5b5c1d248261dec4c58aa9a6ca3caaebe2dce884d8e22bc5614574b4"
+    },
+    {
+      "id": "art-4-inc-II",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        3787,
+        3882
+      ],
+      "text": "prestação de serviços de pagamento realizados por meio das contas de que trata o inciso I;",
+      "sha256": "14386f2a3ff3525c3cce91de730c934d38c35f14ff90bc78bc86711bd5be39de",
+      "raw_block_sha256": "6c8094126c4d7431bc4d990bcc6460e132c35a7ec1c2a458f7a90276a0b9a212"
+    },
+    {
+      "id": "art-4-inc-III",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        3884,
+        3996
+      ],
+      "text": "prestação de serviços de credenciamento à aceitação de instrumentos de pagamento em arranjos de pagamento;",
+      "sha256": "5e62cdaf0aba09f8b80eb577251b2135eb806649ad4ce1f61d917031cd1cd9e3",
+      "raw_block_sha256": "40688a0ca2345437d92fefe7236a74ce993adfddf049065528a208b8a59b2f26"
+    },
+    {
+      "id": "art-4-inc-IV",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        3998,
+        4108
+      ],
+      "text": "prestação de serviços de operações de crédito, incluindo oferta, contratação, administração e cobrança; e",
+      "sha256": "562f5208c9c79591326fde26856a791b8f05f1701502be32561cfd7719006a0b",
+      "raw_block_sha256": "fe511399074cc1fca126cf45a4d1d70010ac110fcd9e67ffc48dd45a292d27df"
+    },
+    {
+      "id": "art-4-inc-V",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        4110,
+        4205
+      ],
+      "text": "outros serviços que vierem a ser incluídos, conforme disposto no art. 23, caput, inciso II.",
+      "sha256": "fa18149eac51e276823b252683f1e760a78a9bc06a5e701f8fbd7657f45b7bdb",
+      "raw_block_sha256": "0afe1be9d6fa3b6fc5c4e6391b934e109df775371a713b5f1e2f3df43e69e8db"
+    },
+    {
+      "id": "art-4-par-1",
+      "kind": "par",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        4207,
+        4274
+      ],
+      "text": "Os serviços de que trata o caput somente podem ser prestados:",
+      "sha256": "afb5a5bd6b2ce666d6aefc16e3f06afad3d1243696d3d52a4c0975ff935fb51f",
+      "raw_block_sha256": "64672ae3a5bc8353fa9cad66838ca90e4451e858f0dd88617a0d9ff9c6f343d2"
+    },
+    {
+      "id": "art-4-par-1-inc-I",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-4-par-1",
+      "span": [
+        4276,
+        4331
+      ],
+      "text": "pelas instituições referidas no art. 1º, observada:",
+      "sha256": "cdbbaae8a96a44992d68dd87d39f44aea498db6245390839cf42037ec051fd24",
+      "raw_block_sha256": "db9752378d38ab19c08928586f71cfcf6719d54cdef1ec99e22005e1340ebb39"
+    },
+    {
+      "id": "art-4-par-1-inc-I-al-a",
+      "kind": "al",
+      "chapter": "III",
+      "parent": "art-4-par-1-inc-I",
+      "span": [
+        4333,
+        4406
+      ],
+      "text": "a autorização de funcionamento concedida pelo Banco Central do Brasil;",
+      "sha256": "527e7dd2acdf800cf036dc74838b19ce13bf2076a28c0a61a502cdbbbe1b2cba",
+      "raw_block_sha256": "47e6ff86ae27c8af742264c8a7016784121fcb8ce873cbf4314a28c501b80a51"
+    },
+    {
+      "id": "art-4-par-1-inc-I-al-b",
+      "kind": "al",
+      "chapter": "III",
+      "parent": "art-4-par-1-inc-I",
+      "span": [
+        4408,
+        4618
+      ],
+      "text": "a relação de operações, atividades e serviços previstos na regulamentação do segmento em que atua, em se tratando de instituição cuja disciplina contemple rol exaustivo de operações, atividades e serviços; e",
+      "sha256": "40a3784e4b68ebb83435cd2693ab8250c9a170fbb48892d63ea1457c720585a2",
+      "raw_block_sha256": "9f117bfb9b7ac65134bbda531c28b45f08d9451694aca915850a5e3ec24ae6df"
+    },
+    {
+      "id": "art-4-par-1-inc-I-al-c",
+      "kind": "al",
+      "chapter": "III",
+      "parent": "art-4-par-1-inc-I",
+      "span": [
+        4620,
+        4725
+      ],
+      "text": "a legislação e a regulamentação vigentes para o desempenho de tais operações, atividades e serviços; e",
+      "sha256": "cafa07dad8339d0f63b32dc1fe3a1d545b33389b44740889d0a62776d6abfd24",
+      "raw_block_sha256": "4ba4e54fc7b864c74fabf6d1eb9b84358c685c70c16f80d4f3629f131b5de13a"
+    },
+    {
+      "id": "art-4-par-1-inc-II",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-4-par-1",
+      "span": [
+        4727,
+        5077
+      ],
+      "text": "por meio de canal eletrônico, utilizando a integração de sistemas, plataformas, interfaces ou de processos entre a instituição prestadora de serviços de BaaS e a entidade tomadora de serviços de BaaS, observados os procedimentos definidos contratualmente, bem como o disposto nesta Resolução Conjunta, na legislação e na regulamentação em vigor.",
+      "sha256": "9119ec9460fc6a5b2949debbdbdf5652d65fdf477ff61f78e61772bd292cfefc",
+      "raw_block_sha256": "465f1ef3e2cfd640be13bcc435388e8809936801e3afa438fe42eb303d5ad373"
+    },
+    {
+      "id": "art-4-par-2",
+      "kind": "par",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        5079,
+        5291
+      ],
+      "text": "Para a prestação dos serviços de abertura, manutenção e encerramento de contas de que trata o inciso I do caput, as contas devem ser de titularidade do cliente na instituição prestadora de serviços de BaaS.",
+      "sha256": "8ed053c486942e5bcfab14344b6ed5377ca7c600ce880cbd89b8d56d7f7d681f",
+      "raw_block_sha256": "911ee2fc9465ab8efe3e377fe8df800b7c8a18cafa01862a48eebb1339fa7a06"
+    },
+    {
+      "id": "art-4-par-3",
+      "kind": "par",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        5293,
+        5575
+      ],
+      "text": "A prestação de serviços de pagamento de que trata o inciso II do caput depende da compatibilidade da prestação de serviços de BaaS com as normas que disciplinam o funcionamento do arranjo de pagamento e dos serviços de pagamento referentes à respectiva transação de pagamento.",
+      "sha256": "731a427320f4dff70a5d3c1bdf51c34f310e68f6dda662f5f7424e116861c6e8",
+      "raw_block_sha256": "871674e8794dc5c5ecbf0421c1d6c47d91207564637fbdd320f61edb449855b1"
+    },
+    {
+      "id": "art-4-par-4",
+      "kind": "par",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        5577,
+        5815
+      ],
+      "text": "Na prestação dos serviços de pagamento de que trata o inciso II do caput, as transações de pagamento devem ter como origem ou destino exclusivamente as contas de titularidade do cliente na instituição prestadora de serviços de BaaS.",
+      "sha256": "e5190c5eb0d05ef3e770e7a51d31b8b4a0e1fba53c3d7ab77285620840e008ec",
+      "raw_block_sha256": "833d628fada368645b74c9ca0a1caf33ebc2da50f0e0584da7248397e93df372"
+    },
+    {
+      "id": "art-4-par-5",
+      "kind": "par",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        5817,
+        6001
+      ],
+      "text": "A prestação dos serviços de que trata o inciso IV do caput requer que o cliente seja o devedor da operação de crédito contratada com a instituição prestadora de serviços de BaaS.",
+      "sha256": "9109d81a503f4eba0cd11f258d7504d438c8d1dfbc03835c9d375f0ef1bf75f1",
+      "raw_block_sha256": "b89c426b721cecea9cacd1988f32b20488cab94cdcbf7f6ce2afc77ecb29a04f"
+    },
+    {
+      "id": "art-4-par-6",
+      "kind": "par",
+      "chapter": "III",
+      "parent": "art-4-caput",
+      "span": [
+        6003,
+        6188
+      ],
+      "text": "A celebração de contrato entre instituição referida no art. 1º e pessoa jurídica para a prestação de serviços financeiros ou de pagamento não previstos nos incisos I a V do caput:",
+      "sha256": "2478b712e9cff18b3ab4b457326330362dd11c35f323fea1269b587dc4302a41",
+      "raw_block_sha256": "8ed90672bc0515bb0be48253f5b7011d180829e5001829ac79e73bfe9af19aeb"
+    },
+    {
+      "id": "art-4-par-6-inc-I",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-4-par-6",
+      "span": [
+        6190,
+        6256
+      ],
+      "text": "não se sujeita ao regramento contido nesta Resolução Conjunta;",
+      "sha256": "535e7dc7ad730fb9762a6ea73d23c3c97166a10b3129df3975a47331ce3d0441",
+      "raw_block_sha256": "b7a3ff600e531d3890c1a8483e37adeaaf8bf2d32a0dacb387b19e1ea324ca8d"
+    },
+    {
+      "id": "art-4-par-6-inc-II",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-4-par-6",
+      "span": [
+        6258,
+        6310
+      ],
+      "text": "não consiste na prestação de serviço de BaaS; e",
+      "sha256": "36397c70c45fc7229d83964e3084cbf3ec1184fae591b85412fee13341d8c4e1",
+      "raw_block_sha256": "cfb3981b8a5de3c7e52135cc129a30098c0aeff9949787368e0cc83c5d393c5c"
+    },
+    {
+      "id": "art-4-par-6-inc-III",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-4-par-6",
+      "span": [
+        6312,
+        6393
+      ],
+      "text": "não pode ser objeto de oferta a clientes como prestação de serviço de BaaS.",
+      "sha256": "fb0dbbade5f7b675b8eed229265cc139ee3a948da74ce4b1eea9fb02573f1f09",
+      "raw_block_sha256": "c10688e4ddd406ba47326f582a943d77070f282be798116f836163ce4b2baba1"
+    },
+    {
+      "id": "art-5-caput",
+      "kind": "caput",
+      "chapter": "IV",
+      "parent": null,
+      "span": [
+        6443,
+        6730
+      ],
+      "text": "As instituições referidas no art. 1º devem assegurar que suas políticas, estratégias e estruturas para gerenciamento de riscos requeridas na regulamentação em vigor contenham regras e critérios para a prestação de serviços de BaaS, nos termos previstos nesta Resolução Conjunta.",
+      "sha256": "b0df0544a0288a161e30213feeccf9e65b39141464da2c883abd804f65eabef3",
+      "raw_block_sha256": "e39bc3604b00501eec76336d9fb7178bc32778448a7f6bbf2e28211b1bcd8ba9"
+    },
+    {
+      "id": "art-5-par-1",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-5-caput",
+      "span": [
+        6732,
+        6941
+      ],
+      "text": "Caso a instituição prestadora de serviços de BaaS e a entidade tomadora de serviços de BaaS sejam instituições autorizadas a funcionar pelo Banco Central do Brasil, o disposto no caput se aplica a ambas.",
+      "sha256": "40d9347fdc68598b3cb32d9bbe6126e1e4826c8d259b4a44a79fdb1c7d0c08db",
+      "raw_block_sha256": "98d4d1ad40bb80839c5f7a439e31e20f80eb7a8f7b591badef6329321ea227ac"
+    },
+    {
+      "id": "art-5-par-2",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-5-caput",
+      "span": [
+        6943,
+        7094
+      ],
+      "text": "As políticas, estratégias e estruturas devem ser aprovadas pelo conselho de administração ou, na sua inexistência, pela diretoria da instituição.",
+      "sha256": "ac3c4454e2724632460593ad5e5292779a75dd84371d6dd06b8139c96e09297e",
+      "raw_block_sha256": "f67ea2b5666331b20686010c843277fd1c066acfa631d57b92730ce2b7660d4a"
+    },
+    {
+      "id": "art-6-caput",
+      "kind": "caput",
+      "chapter": "IV",
+      "parent": null,
+      "span": [
+        7096,
+        7206
+      ],
+      "text": "É vedado às instituições referidas no art. 1º formalizar contrato para prestação de serviços de BaaS:",
+      "sha256": "cd290ac578838b11ad37b40deae5615750eff886b9935061bce913e9a04da368",
+      "raw_block_sha256": "6291016689bc74e04008ae4960c726b8109d20a88bb302f223db8ce3e7d7fac1"
+    },
+    {
+      "id": "art-6-inc-I",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-6-caput",
+      "span": [
+        7208,
+        7448
+      ],
+      "text": "com o objetivo de a entidade tomadora de serviços de BaaS atuar em nome da instituição prestadora para disponibilizar a prestação dos serviços de que trata o art. 4º, na forma da regulamentação que disciplina os correspondentes no país;",
+      "sha256": "3b57ab75266062c598859d4534f01d7814c5cb7c94f77206215c707577811451",
+      "raw_block_sha256": "19c176009f9f8106acfa35e0289339376c41402d12d730814ee273d068a4e772"
+    },
+    {
+      "id": "art-6-inc-II",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-6-caput",
+      "span": [
+        7450,
+        7791
+      ],
+      "text": "com a entidade tomadora de serviços de BaaS que possua contrato de prestação de serviços de BaaS em vigor com outra instituição prestadora de serviços de BaaS para a disponibilização dos serviços de abertura, manutenção e encerramento de contas de depósitos à vista, incluindo os serviços de pagamento realizados por meio dessas contas;",
+      "sha256": "f282f33a2760a4448c749344d8ebf51a0d997effb3ea1d977097729a2cfb68f2",
+      "raw_block_sha256": "ef137ef5ca565192714c11ac706bd59b4494e106be6f78dff18f7c33d98794fe"
+    },
+    {
+      "id": "art-6-inc-III",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-6-caput",
+      "span": [
+        7793,
+        8139
+      ],
+      "text": "com a entidade tomadora de serviços de BaaS que possua contrato de prestação de serviços de BaaS em vigor com outra instituição prestadora de serviços de BaaS para a disponibilização dos serviços de abertura, manutenção e encerramento de contas de depósitos de poupança, incluindo os serviços de pagamento realizados por meio dessas contas;",
+      "sha256": "f4ea1a46c500534d6df12243a8483de1033120dafce0f9e6a27d97145c0a160a",
+      "raw_block_sha256": "a0d869c11ae67158cb16bc79f9f11b0c6bf37cd2d065056f1eeedbde1118075d"
+    },
+    {
+      "id": "art-6-inc-IV",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-6-caput",
+      "span": [
+        8141,
+        8466
+      ],
+      "text": "com a entidade tomadora dos serviços de BaaS que possua contrato de prestação de serviços de BaaS em vigor com outra prestadora de serviços de BaaS para a prestação dos serviços de abertura, manutenção e encerramento de contas de pagamento pré-pagas, incluindo os serviços de pagamento realizados por meio dessas contas;",
+      "sha256": "89c128cb8a559d6dd9f5ef3356cc199188589d914b5400998d85abfec46f99cc",
+      "raw_block_sha256": "0998dad7cb9afe895a9a4940670ebd2b835d1a0cf84ffa511c1874f330e3dcfc"
+    },
+    {
+      "id": "art-6-inc-V",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-6-caput",
+      "span": [
+        8468,
+        8794
+      ],
+      "text": "com a entidade tomadora dos serviços de BaaS que possua contrato de prestação de serviços de BaaS em vigor com outra prestadora de serviços de BaaS para a prestação dos serviços de abertura, manutenção e encerramento de contas de pagamento pós-pagas, incluindo os serviços de pagamento realizados por meio dessas contas; e",
+      "sha256": "acbcbb9e6ead8593222a3977384aae3c1d7b1ac00afb4fc3c48bc36d68cc8620",
+      "raw_block_sha256": "153d0ac973d4630595f1f02a7ddc3f4e1e5c11503d6ce75812b70d113750763d"
+    },
+    {
+      "id": "art-6-inc-VI",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-6-caput",
+      "span": [
+        8796,
+        9224
+      ],
+      "text": "com entidade tomadora de serviços de BaaS que, em sua nomenclatura, empregue termos característicos definidores da nomenclatura das instituições do Sistema Financeiro Nacional ou do Sistema de Pagamentos Brasileiro ou expressões similares em vernáculo ou em idioma estrangeiro, exceto em caso de a entidade tomadora ser instituição autorizada a funcionar pelo Banco Central do Brasil, observada a regulamentação específica.",
+      "sha256": "933cf203fdabda7221e9627a065a65a582bc335c1d05a338bf3bd9a6035c4a47",
+      "raw_block_sha256": "29ff2f8111a75c6a590849f2bae8eda0e5d484524d35b4fd91e64cd8e8a06d6d"
+    },
+    {
+      "id": "art-6-par-unico",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-6-caput",
+      "span": [
+        9226,
+        9493
+      ],
+      "text": "As vedações mencionadas nos incisos II, III, IV e V do caput não se aplicam quando a entidade tomadora de serviços de BaaS for instituição referida no art. 1º integrante do mesmo conglomerado prudencial da instituição prestadora de serviços de BaaS.",
+      "sha256": "15b3b1e8a036cea6f4433dac95a02e654d2244eaacc4d71214ecc0437662351e",
+      "raw_block_sha256": "7ba03bf663ce7acadb953cc5c492160e99b39a6282e3e2e1a982e830341b7a2c"
+    },
+    {
+      "id": "art-7-caput",
+      "kind": "caput",
+      "chapter": "IV",
+      "parent": null,
+      "span": [
+        9495,
+        9696
+      ],
+      "text": "As instituições prestadoras de serviços de BaaS, previamente à contratação e durante a prestação dos serviços de que trata o art. 4º, devem implementar procedimentos que contemplem, no mínimo:",
+      "sha256": "57d85aa875a0f622f42b55c527f1b475084ac34fd6cec9401894b48e2a388c2f",
+      "raw_block_sha256": "fadb027d3cb64181a4333eecc82c6dccfe52b6e6f6e3423f2a42974368fc7571"
+    },
+    {
+      "id": "art-7-inc-I",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-7-caput",
+      "span": [
+        9698,
+        9830
+      ],
+      "text": "a adoção de práticas de governança corporativa e de gestão de riscos compatíveis com as exposições decorrentes da contratação; e",
+      "sha256": "c1a523c9692c6984a3ba99a3d25f4227a9a54b00a244d98afd68a3a6acfce8eb",
+      "raw_block_sha256": "1a5e5fb625166789ad28af045ace22c343a7d58a3a5a4b5a3f24f13339ce07bb"
+    },
+    {
+      "id": "art-7-inc-II",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-7-caput",
+      "span": [
+        9832,
+        9919
+      ],
+      "text": "a verificação da capacidade da entidade tomadora de serviços de BaaS de assegurar:",
+      "sha256": "4068766c184714fd8ebead3228db49ecb79ca499e81189dbbc0c403eeeb2a707",
+      "raw_block_sha256": "5cf271800c43d82c080d83d2f50cb3e611164b1515cd43732d0d6ff546e8d5ac"
+    },
+    {
+      "id": "art-7-inc-II-al-a",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-7-inc-II",
+      "span": [
+        9921,
+        10012
+      ],
+      "text": "a conformidade contratual para o cumprimento da legislação e da regulamentação em vigor;",
+      "sha256": "4660453878c1d13f4da2df9d7ff5eb364cecd28ef116a5399f99ced15779f836",
+      "raw_block_sha256": "911d17d73eefd0a3be23339a35e19fa7740446c1209493a5b1027d13ba76e8e7"
+    },
+    {
+      "id": "art-7-inc-II-al-b",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-7-inc-II",
+      "span": [
+        10014,
+        10182
+      ],
+      "text": "o acesso da instituição prestadora de serviços de BaaS a informações sobre a efetividade da transferência de dados e de informações relativos aos serviços prestados;",
+      "sha256": "860432ace04a7ec33540bd56c2ab8663035762784339e5483b1030e48f8f78e5",
+      "raw_block_sha256": "062e16e063350d5563d7609a9ec8bf48b131d7c5cd09da826c304376e2763173"
+    },
+    {
+      "id": "art-7-inc-II-al-c",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-7-inc-II",
+      "span": [
+        10184,
+        10308
+      ],
+      "text": "a confidencialidade, a integridade, a disponibilidade e a recuperação de dados e de informações sobre serviços prestados;",
+      "sha256": "5fc6ace25a92f407edd284def0b85d9cfd123cc08129ac9661ec8f76b2c5eb29",
+      "raw_block_sha256": "8d37003f9ec6cd49c9dbd8efdb5f92b4a81c46d9fba4af2d7ef81f3284519a59"
+    },
+    {
+      "id": "art-7-inc-II-al-d",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-7-inc-II",
+      "span": [
+        10310,
+        10487
+      ],
+      "text": "a aderência a certificações, quando exigidas pela instituição prestadora de serviços de BaaS para a execução dos serviços, observado o disposto no art. 23, caput, inciso III;",
+      "sha256": "8668bb97be03d6386e0bdca0e306f564091fd59b5c26e4387f3a06496a00d6b6",
+      "raw_block_sha256": "6ec72d633b3a150bee4e4e7e71fdf6c9fd74eb555d0aaa5cab6c712b608451ac"
+    },
+    {
+      "id": "art-7-inc-II-al-e",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-7-inc-II",
+      "span": [
+        10489,
+        10777
+      ],
+      "text": "o acesso da instituição prestadora de serviços de BaaS a relatórios elaborados por empresa especializada independente, caso existentes, relativos aos procedimentos e aos controles utilizados pela entidade tomadora de serviços de BaaS, observado o disposto no art. 23, caput, inciso IV;",
+      "sha256": "16e8c63a82a1b49102975051bb63c150c8cca5e377c3258c6985d841912615db",
+      "raw_block_sha256": "35888f7ecb6350efe3dafec9bf7f59a7c20e10ea77c7a0ce88e60d25e2cde41f"
+    },
+    {
+      "id": "art-7-inc-II-al-f",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-7-inc-II",
+      "span": [
+        10779,
+        10897
+      ],
+      "text": "o provimento de informações e a existência de recursos de gestão adequados ao monitoramento dos serviços prestados;",
+      "sha256": "9350c84797ccca8d466ed9382a0c48c11d60a6871c330f9c169d9db8c1c5b062",
+      "raw_block_sha256": "84879af0a25b1116a3f79fcab38e7b948d2f1ac926104c85400bb930e3c8938c"
+    },
+    {
+      "id": "art-7-inc-II-al-g",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-7-inc-II",
+      "span": [
+        10899,
+        11059
+      ],
+      "text": "a qualidade dos controles de acesso voltados à proteção de dados pessoais, observada a legislação específica, e de informações sobre os serviços prestados; e",
+      "sha256": "3fb75b881d630d784a037cdff97b0ad30c52132581582d04d996b48723330a02",
+      "raw_block_sha256": "3785b8b8dd52cee971ef76e6bd00adf205465bcac366329b62ccb34bd67cd5bb"
+    },
+    {
+      "id": "art-7-inc-II-al-h",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-7-inc-II",
+      "span": [
+        11061,
+        11180
+      ],
+      "text": "a capacidade financeira e técnica para execução dos serviços previstos no contrato de prestação de serviços de BaaS.",
+      "sha256": "98175b045cfa07811c06ade57ef3285ef45ab6d3414a96fd4a8d02740e53c48f",
+      "raw_block_sha256": "3403967f78a489c3ae18f2909b36fed197560917c00ec9299245bda1d8f9d1ca"
+    },
+    {
+      "id": "art-7-par-1",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-7-caput",
+      "span": [
+        11182,
+        11431
+      ],
+      "text": "Os procedimentos de que trata o caput, inclusive no que diz respeito às informações relativas à verificação mencionada no inciso II do caput, devem ser documentados e permanentemente atualizados pela instituição prestadora de serviços de BaaS.",
+      "sha256": "b9c29930340481f66dae4d560d92c70f247eaa3c18b775ca56ae2dc37fe015ec",
+      "raw_block_sha256": "11b179ec57656d7a593931c21aea30dd29a9d8a7c6e20268240b35c84aa39665"
+    },
+    {
+      "id": "art-7-par-2",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-7-caput",
+      "span": [
+        11433,
+        11767
+      ],
+      "text": "Os recursos de gestão de que trata o inciso II, alínea \"f\", do caput devem conter meio de a instituição prestadora de serviços de BaaS ter acesso a dados e a informações sobre a disponibilidade dos serviços prestados por meio de plataformas ou de sistemas eletrônicos disponibilizados pela entidade tomadora de serviços de BaaS.",
+      "sha256": "2b34f93171cf0fb8251043ef1121401aa2fa35125c2d9aeecf40e3a1552c544a",
+      "raw_block_sha256": "7e937ce0c40a7f8bbc9888c4d118032c973d606207eefc5aa9eb690b9bd1eee3"
+    },
+    {
+      "id": "art-7-par-3",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-7-caput",
+      "span": [
+        11769,
+        12026
+      ],
+      "text": "A instituição prestadora de serviços de BaaS deve possuir recursos e competências necessários para a adequada gestão do contrato, inclusive para a análise de informações e para o uso dos recursos providos nos termos do inciso II, alínea \"f\", do caput.",
+      "sha256": "e26894e4930c822d1a8ae85eff1bb657a408ae4a0b15e1f515bbd44aaf3465dc",
+      "raw_block_sha256": "d3bf7cdca2a0f4ef673b91fddb82e2eae9aea71fbcabc535ed5c965baec700f4"
+    },
+    {
+      "id": "art-7-par-4",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-7-caput",
+      "span": [
+        12028,
+        12258
+      ],
+      "text": "Os procedimentos de que trata o caput devem ser compatíveis com a natureza, o porte, a complexidade, a criticidade, a relevância, a estrutura, o perfil de risco e o modelo de negócio da entidade tomadora de serviços de BaaS.",
+      "sha256": "50a4a8e44755b61e5dc86661b0ac2f4c77c9c545335bd21b48e24d3effe497c5",
+      "raw_block_sha256": "54d39e21a04e7d6f8b7473fc35f075a60ea44bf14ca4cdaa8928b29d72f725a2"
+    },
+    {
+      "id": "art-7-par-5",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-7-caput",
+      "span": [
+        12260,
+        12568
+      ],
+      "text": "A capacidade da entidade tomadora de serviços de BaaS de que trata o inciso II do caput pode, a critério da instituição prestadora de serviços de BaaS, ser verificada mediante a comprovada aderência às certificações de que trata o inciso II, alínea \"d\", do caput ou atestada por auditoria independente.",
+      "sha256": "e9d21cbe90cb5848dc09ecb38813206734566b9e4ae41f83fe5d6950d94f7d13",
+      "raw_block_sha256": "aea23f52140605a4f7ef13f9221461bd429b030bddff5993d18524813f40d762"
+    },
+    {
+      "id": "art-8-caput",
+      "kind": "caput",
+      "chapter": "IV",
+      "parent": null,
+      "span": [
+        12570,
+        12648
+      ],
+      "text": "O contrato para prestação de serviços de BaaS deve prever, no mínimo:",
+      "sha256": "f1e406948279d53af5cd06f6feea8a75afbaed7387445bee656fe24591ff61bf",
+      "raw_block_sha256": "5a033a9418ad4f39b888afc84e38b348c4a3abfd76f35b6ba2c3fc2a08efcd4f"
+    },
+    {
+      "id": "art-8-inc-I",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        12650,
+        12675
+      ],
+      "text": "o objeto do contrato;",
+      "sha256": "fc571d624b8cadba94013bf739ef572936a286992268cbacef697187681d7c0c",
+      "raw_block_sha256": "50754e8c1ce04510d45a0cadfd7754c09c61aa61aa0f97886bdebc04880589c3"
+    },
+    {
+      "id": "art-8-inc-II",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        12677,
+        12739
+      ],
+      "text": "os papéis e as responsabilidades das partes contratantes;",
+      "sha256": "de6ea8d5acfb8cee79b2fe2bc8331e890af59cced09a0fbab7c72f2153b0a923",
+      "raw_block_sha256": "ed57c31c27cf9dacda48443ffa3d6fdd48b0c0a39c73a7127bee7675c7bc959e"
+    },
+    {
+      "id": "art-8-inc-III",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        12741,
+        12863
+      ],
+      "text": "a forma de remuneração entre a entidade tomadora de serviços de BaaS e a instituição prestadora de serviços de BaaS;",
+      "sha256": "9e3304a9d8fe5c484dc49e405aa01ee0f15b67cb3614f4868562fa2268f2e6d2",
+      "raw_block_sha256": "923eab40bf6fe180d24aaf4dc3a950e929d6a771806c28238d241c5c3d252ddc"
+    },
+    {
+      "id": "art-8-inc-IV",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        12865,
+        13091
+      ],
+      "text": "a adoção de medidas de segurança para a recepção e o armazenamento, pela entidade tomadora de serviços de BaaS, dos dados ou informações sobre serviços ofertados aos clientes, bem como dos dados fornecidos pelos clientes;",
+      "sha256": "6e01ce1bc1d11144cf7765d55d63065effb85f70d90730d2b5c9145b9a3c3883",
+      "raw_block_sha256": "1c0668a2c514205de66656eb0052f12ba3cdd49fcaa4fe868a0cb23e5a7ccc57"
+    },
+    {
+      "id": "art-8-inc-V",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        13093,
+        13154
+      ],
+      "text": "o acesso da instituição prestadora de serviços de BaaS a:",
+      "sha256": "d8dffedcb041ac7e038838e1d996a04d2fd7a680ad6ed5e185c02d9d0a065c42",
+      "raw_block_sha256": "dd0dd7aa02e3a6188de77a8d1c2e01dfaf6783b1783c2036caaf2925fe126c72"
+    },
+    {
+      "id": "art-8-inc-V-al-a",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-inc-V",
+      "span": [
+        13156,
+        13298
+      ],
+      "text": "informações fornecidas pela entidade tomadora de serviços de BaaS, visando a verificar o cumprimento do disposto no inciso IV e no art. 6º;",
+      "sha256": "5a89908c970e4fa91f6f1ba9aee89e9480a795d19f97558cfbc8ca5c42f607d3",
+      "raw_block_sha256": "60acf7a749386ee5ad7231babe860a8231f4174d619c5fd9098b3c0d92999934"
+    },
+    {
+      "id": "art-8-inc-V-al-b",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-inc-V",
+      "span": [
+        13300,
+        13421
+      ],
+      "text": "informações relativas às certificações e aos relatórios de que trata o art. 7º, caput, inciso II, alíneas \"d\" e \"e\"; e",
+      "sha256": "32cc3c085efe23430879b792a7ef567f57cb45f7bd525475967494b958213828",
+      "raw_block_sha256": "599d3e7d30290eaa447988100d8891afcef20e8b404c5766bfc5905d884de546"
+    },
+    {
+      "id": "art-8-inc-V-al-c",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-inc-V",
+      "span": [
+        13423,
+        13562
+      ],
+      "text": "informações e recursos de gestão adequados ao monitoramento dos serviços prestados de que trata o art. 7º, caput, inciso II, alínea \"f\";",
+      "sha256": "19fb1bc465077f4e46eab8d0db0f4744a0eb7e97a8011f2f833ffa6982abf907",
+      "raw_block_sha256": "fa4912c83c000ce48ba611b7dc5ddfa91fb2f1045b5d02a855a5bc04b6340444"
+    },
+    {
+      "id": "art-8-inc-VI",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        13564,
+        13841
+      ],
+      "text": "a obrigação de a entidade tomadora de serviços de BaaS notificar previamente a instituição prestadora de serviços de BaaS sobre a contratação de empresa terceira para processar ou armazenar dados ou informações considerados relevantes pela referida instituição prestadora;",
+      "sha256": "ddb8dcf4d0dfb79f14d1d596f1e9473460931feb7d1c589f79325476cbf25b09",
+      "raw_block_sha256": "6ccb0a7de6f43a39b08da1fccc7990b6f989beac313ea8c39f727d523f962b63"
+    },
+    {
+      "id": "art-8-inc-VII",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        13843,
+        14167
+      ],
+      "text": "a permissão de acesso do Banco Central do Brasil ao contrato de que trata o caput, à documentação e às informações referentes aos dados e às informações sobre serviços prestados, aos procedimentos e códigos de acesso a tais informações, bem como a qualquer outra informação relacionada à prestação de serviços de BaaS;",
+      "sha256": "1b274b3cd94bf0b0b2eecbaf3a54cd4aec11dff4c313267472edadfd5b733ee8",
+      "raw_block_sha256": "b1e527569a172317ef545668622e38247c6606957a15b1aa822f23e87305c81f"
+    },
+    {
+      "id": "art-8-inc-VIII",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        14169,
+        14319
+      ],
+      "text": "a possibilidade de adoção de medidas pela instituição prestadora de serviços de BaaS em decorrência de determinação do Banco Central do Brasil;",
+      "sha256": "adcab70ea097853e7ffcf7cf5037a697305644ab14c6cb26f3f6b3915aac8766",
+      "raw_block_sha256": "140ff3e373e9c29cce30fc27486737276b7cd4e914e7410295a4642e581c0689"
+    },
+    {
+      "id": "art-8-inc-IX",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        14321,
+        14586
+      ],
+      "text": "a obrigação de a entidade tomadora de serviços de BaaS manter a instituição prestadora de serviços de BaaS permanentemente informada sobre eventuais limitações que possam afetar os serviços prestados ou o cumprimento da legislação e da regulamentação em vigor;",
+      "sha256": "7dea1c38e5f0186bc8ccea078e626cc6f3b9dc2ac9c6cd014ef856b9b6cb7a4a",
+      "raw_block_sha256": "7b8d3f3fb988b86b6e84a31593b0f144055a55a20166ad4b464532b99b7f53b0"
+    },
+    {
+      "id": "art-8-inc-X",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        14588,
+        14665
+      ],
+      "text": "os procedimentos para o tratamento de demandas encaminhadas pelo cliente;",
+      "sha256": "7afcfe171aa402b684fe485d4cdbba6753d804c57fa7d5a600cd0f69c87f65de",
+      "raw_block_sha256": "c22acac623e0cd0fae1c1ecd8aadba7edc38bf7f796b9a9e77ae0773a920e4f7"
+    },
+    {
+      "id": "art-8-inc-XI",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        14667,
+        14920
+      ],
+      "text": "a vedação à entidade tomadora de serviços de BaaS de cobrança, em seu nome, de tarifa, comissão ou qualquer outra forma de remuneração pelo fornecimento aos clientes de produtos ou serviços ofertados pela instituição prestadora de serviços de BaaS;",
+      "sha256": "fd6b79d8b32c40a2f2283901f73b4e64b6a9835142edbc200d64ccc1c23142ba",
+      "raw_block_sha256": "37629f81da5da767295d4e64764c89df02bcced2a5d85e4aa4e4a99da89dccef"
+    },
+    {
+      "id": "art-8-inc-XII",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        14922,
+        15375
+      ],
+      "text": "a declaração de que a entidade tomadora de serviços de BaaS tem pleno conhecimento de que a realização, por sua própria conta, das operações consideradas privativas de instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil ou de outras operações vedadas pela legislação vigente sujeita o infrator às penalidades previstas nas Leis ns. 7.492, de 16 de junho de 1986, e 13.506, de 13 de novembro de 2017;",
+      "sha256": "2a9451824d1b33bb76bbbccbc3457f5387aa9e1d2fbb7b53aee750c9a913cf8f",
+      "raw_block_sha256": "2fb17c7f750bf9439c9027c38b8086e9dfd089efa1f8257b64ebbb5949ce75ca"
+    },
+    {
+      "id": "art-8-inc-XIII",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        15377,
+        15468
+      ],
+      "text": "as causas que justificam o encerramento antecipado do contrato e suas consequências;",
+      "sha256": "0a1c285b87203136dafcf950880d3d82523fe333116415f15363fdd66b29dfca",
+      "raw_block_sha256": "3614ea5c4a8e931ceade2d1e46e685f0deaaf362f68683d2fbd29bebd83b18d1"
+    },
+    {
+      "id": "art-8-inc-XIV",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        15470,
+        15713
+      ],
+      "text": "a vedação à entidade tomadora de serviços de BaaS de realizar transações de pagamento, recebimentos e depósitos em conta própria de valores relacionados a serviços prestados pela instituição prestadora de serviços de BaaS aos clientes; e",
+      "sha256": "68153ed75b41b65e5beb79e8b6db95e508255bd5c84451151301f010a3d29aa6",
+      "raw_block_sha256": "5b8f9af53c05dc3f724257679fc77192d48a1405442871d957b52c3dff342be1"
+    },
+    {
+      "id": "art-8-inc-XV",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        15715,
+        15828
+      ],
+      "text": "a vedação à subcontratação, pela entidade tomadora de serviços de BaaS, dos serviços mencionados no art. 4º.",
+      "sha256": "5b14a105440b3489c056b484b3970f92c43957a472669e6345eb2966b1f036c4",
+      "raw_block_sha256": "c40eb5710559f9f18bb193638422aeca5e9949b8303baec2d3d685c2faf87634"
+    },
+    {
+      "id": "art-8-par-1",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        15830,
+        16126
+      ],
+      "text": "É vedado incluir no objeto do contrato de que trata o inciso I do caput a prestação de serviços, pela entidade tomadora de serviços de BaaS, de atendimento a clientes em nome da instituição prestadora de serviços de BaaS, na forma da regulamentação que dispõe sobre correspondentes no país.",
+      "sha256": "46733ca4210c3d0ffbb0ecff3fc9badaa97482837d5b0d063ce119575a9b81f4",
+      "raw_block_sha256": "a1f03d71d7325ad616fdc8daf2f756306583cd4cd571fb7b6ca0b8fee406ee70"
+    },
+    {
+      "id": "art-8-par-2",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        16128,
+        16216
+      ],
+      "text": "Os papéis e responsabilidades mencionados no inciso II do caput devem compreender:",
+      "sha256": "867ef474cbb9652865f5dbe665cfedeb3f3e44a23bb2386ad16cc5585795a079",
+      "raw_block_sha256": "46fe41d41cf0caa25507077c50e11b2ab8474427d7feaa4b0d2d1759e6f713ff"
+    },
+    {
+      "id": "art-8-par-2-inc-I",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-2",
+      "span": [
+        16218,
+        16512
+      ],
+      "text": "os deveres de a entidade tomadora de serviços de BaaS e a instituição prestadora de serviços de BaaS informarem ao cliente que a entidade tomadora de serviços de BaaS não atua em nome da instituição prestadora de serviços de BaaS, para fins da prestação dos serviços de que trata o art. 4º;",
+      "sha256": "7103a50e2ce1992d60a21ba7febbaa7358db535fa6ccbe723418e6f9b18f010b",
+      "raw_block_sha256": "03f408a33a0d001b210bd7676139b5fdcc458fccd253f57f117575e09d5d7b75"
+    },
+    {
+      "id": "art-8-par-2-inc-II",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-2",
+      "span": [
+        16514,
+        16798
+      ],
+      "text": "a obrigação de a entidade tomadora de serviços de BaaS apresentar aos clientes a informação de que não é uma instituição autorizada a funcionar pelo Banco Central do Brasil, conforme o caso, para a prestação dos serviços contemplados no contrato de prestação de serviços de BaaS;",
+      "sha256": "dd0125c9ed5bb6c1678bf4f5e784f83ee702bc42504f51e55f245dac782a8eba",
+      "raw_block_sha256": "3cc8e13669cb59af0edb177950982fd562557177f030b67253afe5ea752182ce"
+    },
+    {
+      "id": "art-8-par-2-inc-III",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-2",
+      "span": [
+        16800,
+        16864
+      ],
+      "text": "a responsabilidade pelos esclarecimentos ao cliente sobre:",
+      "sha256": "940290db3e23067cad5a3e5ee129b8904fc2886f92fadfdbdd6cd8cb9c3f93c0",
+      "raw_block_sha256": "0072ab45654af7de50b2df58feb065d1ca3e27ed7d980ee6174da63fa320da94"
+    },
+    {
+      "id": "art-8-par-2-inc-III-al-a",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-par-2-inc-III",
+      "span": [
+        16866,
+        17001
+      ],
+      "text": "os serviços prestados, inclusive no caso de o contrato de prestação de serviços de BaaS ser encerrado, observado o disposto no § 6º;",
+      "sha256": "fe0f0ec683ed606c85227ed6f554ffe947b093520e83ae203b40751934307e2e",
+      "raw_block_sha256": "ee4073e27b253c5b5c38c0be5c07d8b3b9a21b49676649a0f8cae78385b01538"
+    },
+    {
+      "id": "art-8-par-2-inc-III-al-b",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-par-2-inc-III",
+      "span": [
+        17003,
+        17180
+      ],
+      "text": "os procedimentos necessários para a portabilidade de operações de crédito contratadas perante a instituição prestadora de serviços de BaaS, conforme o interesse do cliente; e",
+      "sha256": "2f464f3fb52d4f2cfb92bdee7899f50c737d91f2a2c7c619587f82b2d7fb6a4e",
+      "raw_block_sha256": "d97747034a449df08aacb2b995c6798219a7ec37a5374e031953c9ff76324fcd"
+    },
+    {
+      "id": "art-8-par-2-inc-III-al-c",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-par-2-inc-III",
+      "span": [
+        17182,
+        17711
+      ],
+      "text": "as situações em que as operações de crédito contratadas com a instituição prestadora de serviços de BaaS sejam cedidas por essa instituição, com a devida clareza em relação às condições de exercício dos direitos do cliente após a cessão, e a identificação precisa do cessionário que adquiriu o crédito, incluindo informações de contato do novo credor e de eventual relação que se mantenha com a instituição prestadora de serviços de BaaS, a exemplo de manter-se responsável pela cobrança e renegociações de termos da operação;",
+      "sha256": "2723dd4f3c35248c8293c6ddd4c19804680f3100346692ee9763f22566876463",
+      "raw_block_sha256": "43bd5f4e401cca2a7a0b731a331a1c6056295d5b07b30892590844332e6cff6f"
+    },
+    {
+      "id": "art-8-par-2-inc-IV",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-2",
+      "span": [
+        17713,
+        17981
+      ],
+      "text": "o compartilhamento, entre a entidade tomadora de serviços de BaaS e a instituição prestadora de serviços de BaaS, de dados e de informações relativos aos clientes e aos serviços prestados necessários ao cumprimento das responsabilidades descritas no Capítulo V; e",
+      "sha256": "b6a13adc235f463a418063b47822f0bb9ce69bd75043298d0db22b2f2bc19a8c",
+      "raw_block_sha256": "81bb8867a0b0cd6260e800f031b0639e4a0e5663b82e800831fa7236cbf622dc"
+    },
+    {
+      "id": "art-8-par-2-inc-V",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-2",
+      "span": [
+        17983,
+        18042
+      ],
+      "text": "a obrigação de a entidade tomadora de serviços de BaaS:",
+      "sha256": "806ae81d203014cd1f05f368a6da9e45306a5ab3b872885a9ad7d40a3ed4176f",
+      "raw_block_sha256": "be139cb837f4e8fb7d9ade81e3cc4d63e87ebf802db5e42b4771538601cb2b80"
+    },
+    {
+      "id": "art-8-par-2-inc-V-al-a",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-par-2-inc-V",
+      "span": [
+        18044,
+        18372
+      ],
+      "text": "prover informações para a execução de procedimentos sob responsabilidade da instituição prestadora de serviços de BaaS relativos à identificação e à qualificação dos clientes, bem como à análise do seu perfil de risco, à prevenção de fraudes e à política de prevenção à lavagem de dinheiro e ao financiamento do terrorismo; e",
+      "sha256": "851dfc5b8b9d3f22fdd41501c1f2c321e3ae8de559496e404532257c5eaf24d2",
+      "raw_block_sha256": "ad4709cd74855897aaa76a5e0e3da8b65b5a66280dd36615331fde57410a5c06"
+    },
+    {
+      "id": "art-8-par-2-inc-V-al-b",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-par-2-inc-V",
+      "span": [
+        18374,
+        18538
+      ],
+      "text": "prestar informações aos clientes, de forma clara e precisa, sobre a cobrança de tarifas pelos serviços prestados pela instituição prestadora de serviços de BaaS.",
+      "sha256": "cb95f0ead1b5302ddb134668b320314fd43839b08881629f3b78ce351dd21004",
+      "raw_block_sha256": "00f2ab7f5d6b39057e5df8808c7cbb9725e324a7a12da00808dce39f1d02363b"
+    },
+    {
+      "id": "art-8-par-3",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        18540,
+        18738
+      ],
+      "text": "A relação decorrente da prestação de serviços de BaaS não deve servir como barreira para a portabilidade da operação de crédito originada nos termos do contrato, conforme interesse do cliente.",
+      "sha256": "7cdb0ad883f231482b2e6af158d8385e7e8546ff28b98147679be2e36e93ffd5",
+      "raw_block_sha256": "c93c17bedebbf53e6fc93d0faf4c51caa29f78a0d4a841ae3e1fe17e53ad8ebd"
+    },
+    {
+      "id": "art-8-par-4",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        18740,
+        18916
+      ],
+      "text": "Os parâmetros adotados pela instituição prestadora de serviços de BaaS para considerar a relevância do serviço a ser notificado, de que trata o inciso VI do caput, devem:",
+      "sha256": "241569ef3759790604ee7259ed94f6c03e8f8234183a63fa67b4de0daa266136",
+      "raw_block_sha256": "2507de85a6aabffe98aa5584a4cd67bf3022ca2d3820964fcce7fb4da15c84bd"
+    },
+    {
+      "id": "art-8-par-4-inc-I",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-4",
+      "span": [
+        18918,
+        19051
+      ],
+      "text": "estar contemplados nos critérios para contratação com as entidades tomadoras de serviços de BaaS de que trata o art. 5º, caput; e",
+      "sha256": "c2bee1a87560ada2205d2f71bcd6e022f40a60b9d9d753a892524d218ee34363",
+      "raw_block_sha256": "c1f8a9bfcd070dac4e8c2dbeffbf5b0d85ab6bc3ccfc79340c69864267f0a22e"
+    },
+    {
+      "id": "art-8-par-4-inc-II",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-4",
+      "span": [
+        19053,
+        19432
+      ],
+      "text": "considerar, quando existente, a classificação quanto à relevância de serviços a serem contratados, estabelecida pela instituição prestadora de serviços de BaaS para o cumprimento da regulamentação vigente sobre a contratação de serviços de processamento e armazenamento de dados e de computação em nuvem por instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+      "sha256": "4f16e49630f307ed76d1d2985ab146415127c63fea2eec4628345da750f825bc",
+      "raw_block_sha256": "c7875364e05f077e2221eda98e162d3461c71589f04c424cefa5063fe663177f"
+    },
+    {
+      "id": "art-8-par-5",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        19434,
+        19709
+      ],
+      "text": "A obrigação de que trata o inciso IX do caput deve abranger a comunicação de incidentes de violação da segurança dos dados e informações sobre serviços prestados e as medidas adotadas pela entidade tomadora de serviços de BaaS para a sua prevenção, mitigação e solução.",
+      "sha256": "cda45dc9ef7f554d2289a30e8b4c4b5ace4d3182ef5c1069d41354a6051bfc71",
+      "raw_block_sha256": "d6d2a866d11b737cf40d812061d0eced66e4b6a59b3e875beb00302cde1958e2"
+    },
+    {
+      "id": "art-8-par-6",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        19711,
+        19760
+      ],
+      "text": "O contrato mencionado no caput deve prever:",
+      "sha256": "1e66cb8fba203eb6b96ab15b3b20a55e902532b59e0bc337c95c99fb26f4f51e",
+      "raw_block_sha256": "27a09a351826ed33269d4eb9b2c5ff74353561222884e92f8596bd8b65e0ee10"
+    },
+    {
+      "id": "art-8-par-6-inc-I",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-6",
+      "span": [
+        19762,
+        19892
+      ],
+      "text": "para o caso da decretação, pelo Banco Central do Brasil, de regime de resolução da instituição prestadora de serviços de BaaS:",
+      "sha256": "b43ae49d38446bc357973885f778bdd4d8a1f8cfad5eefa30696b50c23483688",
+      "raw_block_sha256": "6ed77a1b795559ad3c3c4d6ee0ae30f62b7224d95bfb2101599643a1d53a18fd"
+    },
+    {
+      "id": "art-8-par-6-inc-I-al-a",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-par-6-inc-I",
+      "span": [
+        19894,
+        20262
+      ],
+      "text": "a obrigação de a entidade tomadora de serviços de BaaS conceder pleno e irrestrito acesso do responsável pelo regime de resolução aos contratos, aos acordos, à documentação e às informações referentes ao serviço, bem como aos procedimentos e aos códigos de acesso, mencionados no inciso VII do caput, que estejam em posse da entidade tomadora de serviços de BaaS; e",
+      "sha256": "5b7f91c5706ad3521caea35dd10370306e229dd50ab86151f013aab382bfbe52",
+      "raw_block_sha256": "6ed05e8680246b31230941280921d98d057e12307f3be8f0d6699ea6f711963a"
+    },
+    {
+      "id": "art-8-par-6-inc-I-al-b",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-par-6-inc-I",
+      "span": [
+        20264,
+        20545
+      ],
+      "text": "a obrigação de notificação prévia ao responsável pelo regime de resolução sobre a intenção de a entidade tomadora de serviços de BaaS interromper a prestação dos serviços contratados, com pelo menos trinta dias de antecedência da data prevista para a interrupção, observado que:",
+      "sha256": "02440286192f471cafd8d871e099dbe3d210715874309ccdb2e1e94c15428f83",
+      "raw_block_sha256": "107d7d673c30cc435893c138b0d383817e5a6025b4fea9a4acb2295648f45794"
+    },
+    {
+      "id": "art-8-par-6-inc-I-al-b-item-1",
+      "kind": "item",
+      "chapter": "IV",
+      "parent": "art-8-par-6-inc-I-al-b",
+      "span": [
+        20547,
+        20741
+      ],
+      "text": "a entidade tomadora de serviços de BaaS obriga-se a aceitar eventual pedido de prazo adicional de trinta dias para a interrupção do serviço, feito pelo responsável pelo regime de resolução; e",
+      "sha256": "7a9faa750ab5d32d2354ddf38bddfbf339d7ce62c18a64c507b9ddf8d61ca779",
+      "raw_block_sha256": "debfa22d3c603e21a1cb5f230f8613d8f9349d0dc6c09031149e35e4f348a74c"
+    },
+    {
+      "id": "art-8-par-6-inc-I-al-b-item-2",
+      "kind": "item",
+      "chapter": "IV",
+      "parent": "art-8-par-6-inc-I-al-b",
+      "span": [
+        20743,
+        20962
+      ],
+      "text": "a notificação prévia deverá ocorrer também na situação em que a interrupção for motivada por descumprimento da forma de remuneração estabelecida entre as partes contratantes, mencionada no art. 8º, caput, inciso III;",
+      "sha256": "6050dc740e79927d71f2861c1baf94834efae92b56356cad1dfaa45c0612655a",
+      "raw_block_sha256": "ffac7142b42b1278a370c0757e8275f97310c0703fc4f5fae7946f0369eca65b"
+    },
+    {
+      "id": "art-8-par-6-inc-II",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-6",
+      "span": [
+        20964,
+        21019
+      ],
+      "text": "para o caso de encerramento da relação contratual:",
+      "sha256": "b85f05bc4164c44fb092a2272e9f95557d27e796976858cb484793a5bade043d",
+      "raw_block_sha256": "66c80ef0ff712e5505101f0f047b1c9bb4f3b47703e40ea417b12907dbf449aa"
+    },
+    {
+      "id": "art-8-par-6-inc-II-al-a",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-par-6-inc-II",
+      "span": [
+        21021,
+        21131
+      ],
+      "text": "a previsão da continuidade ou não da prestação dos serviços ao cliente pela prestadora de serviços de BaaS;",
+      "sha256": "cf0ef9894f2b48e24f93b164727312fc8c33792939995f7d03dfedcff37148ca",
+      "raw_block_sha256": "3c38a02aa52bd48dc4d583e4cf34f5bb0d9b548cd96e6cfba4ef531a85c28d32"
+    },
+    {
+      "id": "art-8-par-6-inc-II-al-b",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-par-6-inc-II",
+      "span": [
+        21133,
+        21381
+      ],
+      "text": "a obrigação de a entidade tomadora de serviços de BaaS assegurar a devida transparência ao cliente, incluindo esclarecimentos sobre as consequências da continuidade ou não dos serviços prestados pela instituição prestadora de serviços de BaaS; e",
+      "sha256": "537afcbb0fadef89cbede4e10eea53e7e7fab39c5fc22f1e76a1fcf0f77b0a62",
+      "raw_block_sha256": "d8d44883a365c410d399ea914ffea918ce1f3a1adedf0d0a8f3b2ba7c40cc21c"
+    },
+    {
+      "id": "art-8-par-6-inc-II-al-c",
+      "kind": "al",
+      "chapter": "IV",
+      "parent": "art-8-par-6-inc-II",
+      "span": [
+        21383,
+        21568
+      ],
+      "text": "a previsão de o cliente poder optar por encerrar o seu relacionamento, no que couber, com a instituição prestadora de serviços de BaaS ou com a entidade tomadora de serviços de BaaS.",
+      "sha256": "4965938444cebed9229e289351ee8dc7ebbf815d4f9ba8950dd284118528f55f",
+      "raw_block_sha256": "f5cf2f60ffe2cef5efb4e24b874feefbee1fc9a39a0df68782e10f12f84e3694"
+    },
+    {
+      "id": "art-9-caput",
+      "kind": "caput",
+      "chapter": "V",
+      "parent": null,
+      "span": [
+        21604,
+        21905
+      ],
+      "text": "A instituição prestadora de serviços de BaaS é responsável por garantir a confiabilidade, a integridade, a disponibilidade, a segurança e o sigilo dos serviços prestados nos termos desta Resolução Conjunta, bem como o cumprimento da legislação e da regulamentação aplicáveis a esses serviços.",
+      "sha256": "32eddc58a71bfff2b5ae8d37543ed6880c0304027fd00f1303dbfc6ef61d4d03",
+      "raw_block_sha256": "e82177bcad0e1cb413e0d87360e8b3992bdb8019f0eaf4d1c1a90268b374eb8f"
+    },
+    {
+      "id": "art-9-par-unico",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-9-caput",
+      "span": [
+        21907,
+        22219
+      ],
+      "text": "O disposto no caput aplica-se também à entidade tomadora de serviços de BaaS que seja instituição autorizada a funcionar pelo Banco Central do Brasil, no que for de sua responsabilidade, incluindo os serviços prestados nos ambientes tecnológicos e sistemas eletrônicos por ela disponibilizados.",
+      "sha256": "ee4aa1a152adbe64850f443fb17d4227737727736a779aca3b0a7dca0f773f40",
+      "raw_block_sha256": "1860fb675b110c585262e03fb532428f09f9ccb8d565986091547fdcf0f84e51"
+    },
+    {
+      "id": "art-10-caput",
+      "kind": "caput",
+      "chapter": "V",
+      "parent": null,
+      "span": [
+        22221,
+        22353
+      ],
+      "text": "A instituição prestadora de serviços de BaaS é responsável pela política e pelos procedimentos e controles relacionados à:",
+      "sha256": "6e0fb625b7b6b67857ae35b76a47af1a98f9df3e4631673b1280316e40557bd8",
+      "raw_block_sha256": "cfa403bde267d64dea2716ae997045ea53ed7506e784a6f859670f98ca4c13e9"
+    },
+    {
+      "id": "art-10-inc-I",
+      "kind": "inc",
+      "chapter": "V",
+      "parent": "art-10-caput",
+      "span": [
+        22355,
+        22446
+      ],
+      "text": "identificação e à qualificação dos clientes, bem como à análise do seu perfil de risco;",
+      "sha256": "b41ac2b7023f15091148a8c2823cfdbb7718a23a516bdad02441ad1c1f929470",
+      "raw_block_sha256": "06d304b4059472f54e6c1c952f43ccbea6412843f322cf7c0011d84739e7844b"
+    },
+    {
+      "id": "art-10-inc-II",
+      "kind": "inc",
+      "chapter": "V",
+      "parent": "art-10-caput",
+      "span": [
+        22448,
+        22476
+      ],
+      "text": "prevenção de fraudes; e",
+      "sha256": "9f3791ee4e2636ffceca55752d867cf082d33943ac4e267bbc65ec662372400e",
+      "raw_block_sha256": "581f71be01d6a3831f5699ac85d5b9a1fa892c22dddc7beed6d6d5cec0579a66"
+    },
+    {
+      "id": "art-10-inc-III",
+      "kind": "inc",
+      "chapter": "V",
+      "parent": "art-10-caput",
+      "span": [
+        22478,
+        22549
+      ],
+      "text": "prevenção à lavagem de dinheiro e ao financiamento do terrorismo.",
+      "sha256": "90d843f29a995a6089fe07d3a9fd84b4c4b51dbe7a1562041b322418e113f624",
+      "raw_block_sha256": "6473ac7e9256eb69f22626883711d4bc6f2eb84e30e5f6a9205e60ea40dd9236"
+    },
+    {
+      "id": "art-10-par-1",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-10-caput",
+      "span": [
+        22551,
+        22919
+      ],
+      "text": "A instituição prestadora de serviços de BaaS pode valer-se da entidade tomadora de serviços de BaaS para a realização de tarefas acessórias aos procedimentos e controles de que trata o caput, sem prejuízo das responsabilidades impostas para a instituição prestadora de serviços de BaaS, nos termos desta Resolução Conjunta, da regulação e da legislação em vigor.",
+      "sha256": "a8fd29a9587c379001f8b5ef6cc2fa35927940cfca400c97f6bb0f6d85f9a399",
+      "raw_block_sha256": "2453ac620871ffc4516d179c3ee11c46540d204f1558d0c5b11bd42717ad7752"
+    },
+    {
+      "id": "art-10-par-2",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-10-caput",
+      "span": [
+        22921,
+        23139
+      ],
+      "text": "A instituição prestadora de serviços de BaaS deve prover os procedimentos, mecanismos e ferramentas a serem utilizados pela entidade tomadora de serviços de BaaS para a realização das tarefas de que trata o § 1º.",
+      "sha256": "e5f0852ed24030de7490f561caca4eb6c036c665400e6f8059c7966fc847c117",
+      "raw_block_sha256": "865b9043dac5553c86872400b0a72f099de7109ebf9013237b38946539735be6"
+    },
+    {
+      "id": "art-10-par-3",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-10-caput",
+      "span": [
+        23141,
+        23630
+      ],
+      "text": "Para tarefas acessórias relacionadas à oferta, contratação, administração e cobrança de operações de crédito, de que trata o art. 4º, caput, inciso IV, deve ser observado o sigilo bancário estabelecido pela Lei Complementar nº 105, de 10 de janeiro de 2001, ficando vedados a disponibilização de acesso ao Sistema de Informações de Créditos – SCR e o fornecimento de informações contidas no SCR pela instituição prestadora de serviços de BaaS à entidade tomadora de serviços de BaaS.",
+      "sha256": "1dd984df52361195e4fd99708ffb2a7f2c9e10ff41d292854671b16cf8903d13",
+      "raw_block_sha256": "7e719db7e4e86846f185343484499b5e7253d621519723877f8ea9fad4d61a2d"
+    },
+    {
+      "id": "art-11-caput",
+      "kind": "caput",
+      "chapter": "V",
+      "parent": null,
+      "span": [
+        23632,
+        23929
+      ],
+      "text": "A instituição prestadora de serviços de BaaS deve adotar mecanismos para garantir a cooperação de entidades tomadoras de serviços de BaaS na sua aderência à política e aos procedimentos e controles dispostos no art. 10, caput, observado o disposto no art. 8º, § 2º, inciso V, alínea \"a\".",
+      "sha256": "22caeba72a2cc7f7066cf0e5f104795c38952dd7c3fcab47023c6314063362a0",
+      "raw_block_sha256": "14cab8c8d23ca38e7cc4b236016283d2cd48c2087a345319fa1c7a415b2a4cd0"
+    },
+    {
+      "id": "art-12-caput",
+      "kind": "caput",
+      "chapter": "V",
+      "parent": null,
+      "span": [
+        23931,
+        24199
+      ],
+      "text": "Na prestação de serviços de que trata o art. 4º, caput, inciso IV, a instituição prestadora de serviços de BaaS é responsável pelo cumprimento da regulamentação vigente relativa às operações de crédito, incluindo controles internos e gerenciamento de riscos.",
+      "sha256": "46e5e642ee6089ae1105a6b1458fdc3158842b60daa479609c3af84cc83fd4d3",
+      "raw_block_sha256": "42b78fb441224050ea81443a7ea710ee0152a90a2934164e24bbc414caa86256"
+    },
+    {
+      "id": "art-13-caput",
+      "kind": "caput",
+      "chapter": "V",
+      "parent": null,
+      "span": [
+        24201,
+        24465
+      ],
+      "text": "A instituição autorizada a funcionar pelo Banco Central do Brasil que atuar na condição de prestadora de serviços de BaaS ou de entidade tomadora de serviços de BaaS deve designar diretor responsável pela observância do disposto nesta Resolução Conjunta.",
+      "sha256": "8767b39495e40bdedf7d05c49be132cc627b4e1963da4a7732dfa31a68e849cf",
+      "raw_block_sha256": "5224b89f93e744dbb510cfba0212eeb1322895736493129c66eb98ec76e3d26d"
+    },
+    {
+      "id": "art-13-par-unico",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-13-caput",
+      "span": [
+        24467,
+        24613
+      ],
+      "text": "O diretor mencionado no caput pode desempenhar outras funções na instituição, desde que não se configure conflito de interesses.",
+      "sha256": "529b59cf57c9de8ce97fdd0c682f7121507e56fd3e120c1c0dc87a32954d6fe5",
+      "raw_block_sha256": "622239c734a4a7589d76c36eed4c52c49ab65cdbc6ea02c3bbc966b5b67a852f"
+    },
+    {
+      "id": "art-14-caput",
+      "kind": "caput",
+      "chapter": "VI",
+      "parent": null,
+      "span": [
+        24673,
+        24743
+      ],
+      "text": "A instituição prestadora de serviços de BaaS deve assegurar:",
+      "sha256": "df7ce095d84ad990e9a64f85737002a0b2ecfeedc59b1e2644a782a5110d3553",
+      "raw_block_sha256": "d8960bf60383af357d908f48815668bf0d62b74d6cf5682213ce14853147b105"
+    },
+    {
+      "id": "art-14-inc-I",
+      "kind": "inc",
+      "chapter": "VI",
+      "parent": "art-14-caput",
+      "span": [
+        24745,
+        25068
+      ],
+      "text": "a apresentação das informações necessárias à sua identificação como prestadora dos serviços de que trata o art. 4º, de forma acessível e visível ao cliente, nos canais e interfaces a este disponibilizados, bem como em contratos, em outros documentos e em instrumentos de pagamento relacionados aos serviços contratados;",
+      "sha256": "270620fca7b3db54ee77951c40b7d0a0891253a3ce356dc5464343098dfbc8d5",
+      "raw_block_sha256": "04f64aec66243c1eb024be59510a5d0b66d17347401f34dea24673788d280690"
+    },
+    {
+      "id": "art-14-inc-II",
+      "kind": "inc",
+      "chapter": "VI",
+      "parent": "art-14-caput",
+      "span": [
+        25070,
+        25318
+      ],
+      "text": "a qualidade e a tempestividade dos dados e das informações repassados pela entidade tomadora de serviços de BaaS à instituição prestadora de serviços de BaaS e aos clientes, restrita ao âmbito da prestação de serviços de que trata o art. 4º; e",
+      "sha256": "bf595152fcc483ad616c0c15a0dbfaef9069eb8d48e248e5d6ccdf7f7d871beb",
+      "raw_block_sha256": "ab81fcac45d832f69bb504c04dfe626d080bf73d0f08013aaf1a937fe4eb78cb"
+    },
+    {
+      "id": "art-14-inc-III",
+      "kind": "inc",
+      "chapter": "VI",
+      "parent": "art-14-caput",
+      "span": [
+        25320,
+        25487
+      ],
+      "text": "a aderência da prestação de serviços de BaaS à sua política institucional de relacionamento com clientes e usuários, conforme disposto na regulamentação vigente.",
+      "sha256": "8295dba1b1804936abfac534d1f344a5ce59a684537b275f1d96285fa7d80f66",
+      "raw_block_sha256": "387826401c8e74bdae5c5ffef8bf4e3a3e81a03fcb638ddf92b6a1f0d94bfb70"
+    },
+    {
+      "id": "art-14-par-unico",
+      "kind": "par",
+      "chapter": "VI",
+      "parent": "art-14-caput",
+      "span": [
+        25489,
+        25553
+      ],
+      "text": "O disposto no inciso I do caput não restringe:",
+      "sha256": "68da0eab7b5ab1a18f9f7d5dd6fa2311c03eb7b03139710c86433233175dbce5",
+      "raw_block_sha256": "ee2f209158c23a8021fd87d6fdc619dc394038c6c225fdb3782c3eb981410d63"
+    },
+    {
+      "id": "art-14-par-unico-inc-I",
+      "kind": "inc",
+      "chapter": "VI",
+      "parent": "art-14-par-unico",
+      "span": [
+        25555,
+        25709
+      ],
+      "text": "a apresentação das informações pela entidade tomadora de serviços de BaaS caso esta atue com mais de uma instituição prestadora de serviços de BaaS; e",
+      "sha256": "22fb6d8266ca9f3a51adc63be2b3fd067264cd7024036306ed279ef091ee204b",
+      "raw_block_sha256": "172082f0f57ed55557b1ae0d5efd4fc064f95bd3d17f9fb080143a3a07f8471f"
+    },
+    {
+      "id": "art-14-par-unico-inc-II",
+      "kind": "inc",
+      "chapter": "VI",
+      "parent": "art-14-par-unico",
+      "span": [
+        25711,
+        25813
+      ],
+      "text": "a identificação da entidade tomadora de serviços de BaaS de forma acessível e visível ao cliente.",
+      "sha256": "a2e316f7c0713b1e55e72b2e3d18514d4ca8f26f07fd280e852bc0c49c56ef6c",
+      "raw_block_sha256": "22e77013cf8334030f1b55c8133c2782464ff4e42e37d3f79bae9489fe0a7835"
+    },
+    {
+      "id": "art-15-caput",
+      "kind": "caput",
+      "chapter": "VI",
+      "parent": null,
+      "span": [
+        25815,
+        26100
+      ],
+      "text": "Aos serviços financeiros e de pagamento previstos no art. 4º, quando prestados no âmbito de um contrato de prestação de serviços de BaaS, aplicam-se as mesmas tarifas permitidas pela regulamentação vigente às instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+      "sha256": "04f2126193696937cbfebf48585bbc8ec313d390d1d0952a8aebf29b3dab3262",
+      "raw_block_sha256": "ffca0e2631e349b18219412d2a82f038a6cb883f9a0c3a83e6c9d7884f69e5fd"
+    },
+    {
+      "id": "art-15-par-unico",
+      "kind": "par",
+      "chapter": "VI",
+      "parent": "art-15-caput",
+      "span": [
+        26102,
+        26374
+      ],
+      "text": "A instituição prestadora de serviços de BaaS deve assegurar à entidade tomadora de serviços de BaaS a prestação de informações de forma clara e precisa sobre a cobrança de tarifas dos clientes, observado o disposto no art. 8º, § 2º, inciso V, alínea \"b\".",
+      "sha256": "af24ddbf93639fa18c0e34008ebdfd0101bf74232157c28d5181eaa6db0483ef",
+      "raw_block_sha256": "8237c2af48df2af72e9fe6ffbdd2d9254f6d2d349962503c984e198a62d1b646"
+    },
+    {
+      "id": "art-16-caput",
+      "kind": "caput",
+      "chapter": "VI",
+      "parent": null,
+      "span": [
+        26376,
+        26550
+      ],
+      "text": "A instituição prestadora de serviços de BaaS é responsável pelo atendimento de demandas de seus clientes no âmbito da prestação dos serviços de que trata o art. 4º.",
+      "sha256": "0dc85897d52f725053c373bc5dd895b19b2d4fb915620779bcea5207573d7c4a",
+      "raw_block_sha256": "b123723a592486dcd03b9ab8e78dd6f557c510b485f387d6a8a413ee928042fe"
+    },
+    {
+      "id": "art-16-par-unico",
+      "kind": "par",
+      "chapter": "VI",
+      "parent": "art-16-caput",
+      "span": [
+        26552,
+        26769
+      ],
+      "text": "A instituição prestadora de serviços de BaaS pode valer-se da entidade tomadora dos serviços de BaaS para o atendimento de demandas do cliente, sem se eximir da responsabilidade de que trata o caput.",
+      "sha256": "02315e7b4d2f1845a8122718f1e32bf7a05dabfa953c341595d362abcc2fc67a",
+      "raw_block_sha256": "68d94b26476beda75f1ba19005ace07f5cd545e934777830ea6776655244e7f6"
+    },
+    {
+      "id": "art-17-caput",
+      "kind": "caput",
+      "chapter": "VII",
+      "parent": null,
+      "span": [
+        26829,
+        27228
+      ],
+      "text": "As instituições financeiras, as instituições de pagamento e as demais instituições autorizadas a funcionar pelo Banco Central do Brasil, na condição de prestadoras de serviços de BaaS e de entidades tomadoras de serviços de BaaS, devem instituir mecanismos de acompanhamento e de controle com vistas a assegurar a efetividade do cumprimento do disposto nesta Resolução Conjunta, incluindo:",
+      "sha256": "4d85ad3b87d46225a0ce5110d8cf9471b4d1b82dd136b72fe5a9d541aa3c16cd",
+      "raw_block_sha256": "02fec232902979ddf49d1c3f7300cadc4291493cd8e52daded6fc28dfa172729"
+    },
+    {
+      "id": "art-17-inc-I",
+      "kind": "inc",
+      "chapter": "VII",
+      "parent": "art-17-caput",
+      "span": [
+        27230,
+        27290
+      ],
+      "text": "a definição de processos, testes e trilhas de auditoria;",
+      "sha256": "3da216d3858e4b2ad779edf62a08b4b70f668276553a64c924856fccd9c0126d",
+      "raw_block_sha256": "8015655e491cab3f9a3f1b05b134a857afddf2c81f89aaf49edcafc8e8169edf"
+    },
+    {
+      "id": "art-17-inc-II",
+      "kind": "inc",
+      "chapter": "VII",
+      "parent": "art-17-caput",
+      "span": [
+        27292,
+        27347
+      ],
+      "text": "a definição de métricas e indicadores adequados; e",
+      "sha256": "4bcb8d138f8cd9bbc3a97bfb4c9ac9ff46bf4002814a52859214907dbc82277d",
+      "raw_block_sha256": "9218938767b22091ea0bf8f8ba9e68470d6d971961f7e3581a7689baeab50ea5"
+    },
+    {
+      "id": "art-17-inc-III",
+      "kind": "inc",
+      "chapter": "VII",
+      "parent": "art-17-caput",
+      "span": [
+        27349,
+        27410
+      ],
+      "text": "a identificação e a correção de eventuais deficiências.",
+      "sha256": "7a6d45374dcdcf8a0e8ed06aec2685b04df2efc283fc8312e6e6db5f05707793",
+      "raw_block_sha256": "dcb221d24de65757d4deaabcec241bb7794aea33cbd438d28a072e6aa9a3f98f"
+    },
+    {
+      "id": "art-17-par-unico",
+      "kind": "par",
+      "chapter": "VII",
+      "parent": "art-17-caput",
+      "span": [
+        27412,
+        27594
+      ],
+      "text": "Os mecanismos de que trata o caput devem ser submetidos a testes periódicos, de frequência mínima anual, pela auditoria interna da instituição de que trata o caput.",
+      "sha256": "0e7628bac509aba698b6a949151fbe27686efd81b096adceda094e3360cdd79a",
+      "raw_block_sha256": "aefcc15820ba13a1de35766fac0fd8b3bb5b798864db39e7174a2501eb91b25d"
+    },
+    {
+      "id": "art-18-caput",
+      "kind": "caput",
+      "chapter": "VII",
+      "parent": null,
+      "span": [
+        27596,
+        27791
+      ],
+      "text": "As instituições prestadoras de serviços de BaaS devem instituir mecanismos de controle de qualidade da atuação da entidade tomadora dos serviços de BaaS, levando em conta, entre outros:",
+      "sha256": "b5028c63c8ee60dca93ac7406e92133a2728c3b036f9f0ae59dfe398d59cf1d3",
+      "raw_block_sha256": "c800c8c22db335bddb3c11abbc3cd0e314fe23d1059f74d1ddd315d867fdd13a"
+    },
+    {
+      "id": "art-18-inc-I",
+      "kind": "inc",
+      "chapter": "VII",
+      "parent": "art-18-caput",
+      "span": [
+        27793,
+        27931
+      ],
+      "text": "indicadores de acompanhamento de qualidade de atendimento aos clientes, considerando, inclusive, demandas e reclamações registradas; e",
+      "sha256": "40d38a5e21567591101a8c16564615c2f78d7c42da62d6699d1aa0a443576193",
+      "raw_block_sha256": "e0d211569cd8a8f068bd0e9892d92fcba873cc7ba06b040a485c667d26c90316"
+    },
+    {
+      "id": "art-18-inc-II",
+      "kind": "inc",
+      "chapter": "VII",
+      "parent": "art-18-caput",
+      "span": [
+        27933,
+        28045
+      ],
+      "text": "parâmetros sobre acordos de níveis de serviço dos sistemas utilizados ou integrados pela entidade tomadora.",
+      "sha256": "21a072d927eaf12c580d4dee634f0d952321d77db65f9d664820551aa6fea296",
+      "raw_block_sha256": "2a158ac2b01a2c092289873b2e347d13cc2a3a776c67ce0d22d7ccf4e42dc942"
+    },
+    {
+      "id": "art-18-par-1",
+      "kind": "par",
+      "chapter": "VII",
+      "parent": "art-18-caput",
+      "span": [
+        28047,
+        28393
+      ],
+      "text": "Os mecanismos de que trata o caput devem estar formalizados contratualmente e prever a adoção de medidas, caso identificadas irregularidades ou inobservância dos padrões estabelecidos para os indicadores, incluindo a possibilidade de suspensão da prestação dos serviços e o encerramento antecipado do contrato nos casos considerados graves.",
+      "sha256": "a314aa89ebf91347f7464eeeac0e5f0e29fa0afa774485e63e8f3b832ba96056",
+      "raw_block_sha256": "bbc70b04ee3d06599ab63f6d1e3a2a3585e9d830dd147a24b5d48674b76b33ba"
+    },
+    {
+      "id": "art-18-par-2",
+      "kind": "par",
+      "chapter": "VII",
+      "parent": "art-18-caput",
+      "span": [
+        28395,
+        28662
+      ],
+      "text": "Os indicadores de que trata o caput e as medidas mencionadas no § 1º devem ser contemplados nos critérios estabelecidos pela instituição prestadora de serviços de BaaS para contratação com as entidades tomadoras de serviços de BaaS na forma disposta no art. 5º.",
+      "sha256": "107590ba73500f527ed6036b8714fcb158f494f8f8754735eb9596ec37a9e46b",
+      "raw_block_sha256": "218d29b65ce5fc61cdee6bcbe1449febb4fd8b1c3bb7a717b9416cf9075ae92c"
+    },
+    {
+      "id": "art-19-caput",
+      "kind": "caput",
+      "chapter": "VIII",
+      "parent": null,
+      "span": [
+        28698,
+        28720
+      ],
+      "text": "Fica vedado:",
+      "sha256": "e8666c83e2f83ba41e92f0f2be547341a51ae04f3c88ecef3f0f40954d236698",
+      "raw_block_sha256": "e3ebe0a03cd30028196c8e4d468a6a23566c25ad7b04cb4964f4e9ea69a84578"
+    },
+    {
+      "id": "art-19-inc-I",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-19-caput",
+      "span": [
+        28722,
+        28853
+      ],
+      "text": "às cooperativas de crédito e às sociedades de arrendamento mercantil atuar como instituições prestadoras de serviços de BaaS; e",
+      "sha256": "97944afa9dffdcf41a26e3e21fd31abc3ac530bef06fe8537974f58167cc242a",
+      "raw_block_sha256": "9f217922b80a0679bccea66f0535cb486608a03a882c8780b533404cca90d7ab"
+    },
+    {
+      "id": "art-19-inc-II",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-19-caput",
+      "span": [
+        28855,
+        29071
+      ],
+      "text": "às confederações de serviço constituídas por cooperativas centrais de crédito e às administradoras de consórcio atuar como instituições prestadoras de serviços de BaaS ou entidades tomadoras de serviços de BaaS.",
+      "sha256": "cb1b0f501b18d006143893c6a129be60e8f501ce51d6d52843f2b185fde50349",
+      "raw_block_sha256": "6d614d32343377da4dd5b4402aa9a7ade545aefb808143d993c8036740216dda"
+    },
+    {
+      "id": "art-20-caput",
+      "kind": "caput",
+      "chapter": "VIII",
+      "parent": null,
+      "span": [
+        29073,
+        29244
+      ],
+      "text": "A instituição prestadora de serviços de BaaS deve manter atualizadas as informações referentes às entidades tomadoras de serviços de BaaS com contratos vigentes:",
+      "sha256": "86b8536e1764121011b76d7f2be94253de1047be80b15c9f6fb4c6b20780c091",
+      "raw_block_sha256": "33a149c1cfa9378ce62433053283fe4807b2beae723210c8b57f399fd4f1283b"
+    },
+    {
+      "id": "art-20-inc-I",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-20-caput",
+      "span": [
+        29246,
+        29331
+      ],
+      "text": "perante o Banco Central do Brasil, na forma definida na regulamentação vigente; e",
+      "sha256": "47c9ea9eb694eb55bf1b16589a0f96de4042e72ba8e63d6e5e7b1d429fd2a563",
+      "raw_block_sha256": "fbc4e075b642891c3987c789a9e35925709397263f718df21526ec52dd7eb72c"
+    },
+    {
+      "id": "art-20-inc-II",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-20-caput",
+      "span": [
+        29333,
+        29483
+      ],
+      "text": "em seu sítio eletrônico na internet, em local visível e em formato legível, com a devida identificação e informações sobre os serviços prestados.",
+      "sha256": "f51b62e36027130cf0b5e9935fccdc34af2922ab472a854e97125ee1ab4fb6e0",
+      "raw_block_sha256": "b095bf7a6b2283634638b4593984d47b1abc51a1959dfc4a460ca95332484a56"
+    },
+    {
+      "id": "art-21-caput",
+      "kind": "caput",
+      "chapter": "VIII",
+      "parent": null,
+      "span": [
+        29485,
+        29673
+      ],
+      "text": "As instituições financeiras, as instituições de pagamento e as demais instituições autorizadas a funcionar pelo Banco Central do Brasil devem manter à disposição dessa Autarquia:",
+      "sha256": "500097e1430db5c888dba42e993569e85de1e0443f4cf3c23487e1514365f6ac",
+      "raw_block_sha256": "eae143e518d819278d077c790f1af699f7f98142fd03cadb7fc867538796f904"
+    },
+    {
+      "id": "art-21-inc-I",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-21-caput",
+      "span": [
+        29675,
+        29711
+      ],
+      "text": "pelo prazo mínimo de cinco anos:",
+      "sha256": "34b4eb480ad437de8620c22cc7115c65f0b65dcba8b3c699a620acf07e28304e",
+      "raw_block_sha256": "174b44767fdd201548805afcde14dd8d2d0b2b1387b6d7b408026745907b6e73"
+    },
+    {
+      "id": "art-21-inc-I-al-a",
+      "kind": "al",
+      "chapter": "VIII",
+      "parent": "art-21-inc-I",
+      "span": [
+        29713,
+        29835
+      ],
+      "text": "a documentação sobre os procedimentos de que trata o art. 7º, § 1º, contado o prazo a partir da extinção do contrato; e",
+      "sha256": "4dc6df1ac0ad3c8d9b24eda3d54ce84f544ec14e2e1a58bbd2909389c90c0e6d",
+      "raw_block_sha256": "55e3fdc62abfaa2c6f1242f22801b68e194f3f487e001f5f6c47b5ec50eea5f4"
+    },
+    {
+      "id": "art-21-inc-I-al-b",
+      "kind": "al",
+      "chapter": "VIII",
+      "parent": "art-21-inc-I",
+      "span": [
+        29837,
+        29928
+      ],
+      "text": "os contratos de que trata o art. 8º, contado o prazo a partir da extinção do contrato; e",
+      "sha256": "addcaa02452de81a35683c2571430498bb098b57aabee8b7b6f5e85f246af6ac",
+      "raw_block_sha256": "a563beb3bf5fad850e3d60a3463ea65f3a61326f2a3683bc69fc7475169fe001"
+    },
+    {
+      "id": "art-21-inc-II",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-21-caput",
+      "span": [
+        29930,
+        30170
+      ],
+      "text": "pelo prazo mínimo de dez anos, os dados, os registros e as informações relativas à aplicação dos mecanismos de acompanhamento e de controle de que trata o Capítulo VII, contado o prazo a partir de cada aplicação dos citados mecanismos.",
+      "sha256": "d71f095a36c422e86accdd3e20f87a2ada167efb10f79de21032047654659e09",
+      "raw_block_sha256": "27d323e3150ca13a035755e6193da77e92ef7c6458357570ecf6252ed4366890"
+    },
+    {
+      "id": "art-22-caput",
+      "kind": "caput",
+      "chapter": "VIII",
+      "parent": null,
+      "span": [
+        30172,
+        30426
+      ],
+      "text": "As instituições de que trata o art. 1º que tenham contrato vigente para a prestação de serviços abrangidos por esta Resolução Conjunta na data de sua entrada em vigor devem adequar-se ao disposto nesta regulamentação até 31 de dezembro de 2026.",
+      "sha256": "82529ed0d1bb367cb7fcb19c2fc4997fd602cea84a12622fcf64836737a37e22",
+      "raw_block_sha256": "8c7147c7c3045687d94002f27fcfe576af146fea78fc024e152a2c9d8ac234f0"
+    },
+    {
+      "id": "art-23-caput",
+      "kind": "caput",
+      "chapter": "VIII",
+      "parent": null,
+      "span": [
+        30428,
+        30637
+      ],
+      "text": "O Banco Central do Brasil poderá adotar, nos termos de suas atribuições legais, as medidas necessárias à execução do disposto nesta Resolução Conjunta, o que inclui disciplinar os seguintes aspectos:",
+      "sha256": "88538383831f9be62a796a5f12e982d736fc10c6c6e12aade104d42859f67bc1",
+      "raw_block_sha256": "0d8db4ffb858c41dec48db68e3d1417263f83774c66cba1117f6e86292343531"
+    },
+    {
+      "id": "art-23-inc-I",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-23-caput",
+      "span": [
+        30639,
+        30704
+      ],
+      "text": "o detalhamento do escopo dos serviços de que trata o art. 4º;",
+      "sha256": "eb14b1b378fa5f15ed324dc29c8fc38fcbe705ee592097991227814f61fef103",
+      "raw_block_sha256": "bd6c68118eb992eeb3391cfe0cb379d3f24094343b40685e72d6daedba33e7dd"
+    },
+    {
+      "id": "art-23-inc-II",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-23-caput",
+      "span": [
+        30706,
+        30826
+      ],
+      "text": "o acréscimo de outros serviços de sua competência regulatória ao escopo do BaaS, conforme art. 4º, caput, inciso V;",
+      "sha256": "5feebea1c641716328abe9aac8ea69695caa500aa3ee57480e68fab6ea5baca7",
+      "raw_block_sha256": "5e6d7515a66dc48bf09d86aec74ebe7d126d3aabc8a322ffeaa9a7040ce8ba5e"
+    },
+    {
+      "id": "art-23-inc-III",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-23-caput",
+      "span": [
+        30828,
+        31056
+      ],
+      "text": "a exigência de certificações e de outros requisitos técnicos a serem requeridos das empresas tomadoras de serviços de BaaS, pela instituição prestadora de serviços de BaaS, na prestação dos serviços de que trata o art. 4º;",
+      "sha256": "db2bb9b7ef8d7753409f98532691ff9219fdfb5501a679bcb5175458016d53ae",
+      "raw_block_sha256": "67c20e417f1f8f76b52d0ed90ddf83e5b2e837af0daa8cf4ed1931c89a5a8bce"
+    },
+    {
+      "id": "art-23-inc-IV",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-23-caput",
+      "span": [
+        31058,
+        31152
+      ],
+      "text": "o escopo do relatório especializado de que trata o art. 7º, caput, inciso II, alínea “e”;",
+      "sha256": "e1a0d651c94db89712234109787212cd9fd8eafc66841a863f741956858fb539",
+      "raw_block_sha256": "7617d1cfedd42200c6bffea67cd807a7e9d7cff8453ac95f7fb696e64725470d"
+    },
+    {
+      "id": "art-23-inc-V",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-23-caput",
+      "span": [
+        31154,
+        31213
+      ],
+      "text": "a adequação dos mecanismos de que trata o Capítulo VII;",
+      "sha256": "c923b594ae42f86238e6ab706f20c1b2934c850a026ca47d4afa3a53853e1662",
+      "raw_block_sha256": "a35c0968964551a43f17e156a8d2f3696596383262eb429d276ec77fd9b623af"
+    },
+    {
+      "id": "art-23-inc-VI",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-23-caput",
+      "span": [
+        31215,
+        31289
+      ],
+      "text": "a forma de disponibilização das informações de que trata o art. 20; e",
+      "sha256": "9e19bb1e86545f5365d0229a650e2b4e0f9325884489d03c2200155ee544eedb",
+      "raw_block_sha256": "635ee847160ce976b17232ff9c11ffa15e1c3ad2d4b86a1d8be4a2f17da528fb"
+    },
+    {
+      "id": "art-23-inc-VII",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-23-caput",
+      "span": [
+        31291,
+        31466
+      ],
+      "text": "os requisitos técnicos e os procedimentos operacionais a serem observados pelas instituições prestadoras de serviços de BaaS para o cumprimento desta Resolução Conjunta.",
+      "sha256": "e660d310ec1188caf334f396900f96e9fcaf856667624e2e63e23a04c77450e7",
+      "raw_block_sha256": "286b45acc61fd9a1d4478e40e61fc3b55d1a340d6e08febf59fa8d5fd9038c80"
+    },
+    {
+      "id": "art-23-par-unico",
+      "kind": "par",
+      "chapter": "VIII",
+      "parent": "art-23-caput",
+      "span": [
+        31468,
+        31611
+      ],
+      "text": "Na regulamentação de que trata o inciso I do caput, o Banco Central do Brasil deverá observar as seguintes diretrizes gerais:",
+      "sha256": "d671dabc2dc389f33c2b638590f52b8ee671a12c1adc4c812804892493630a15",
+      "raw_block_sha256": "961988782b61bdb6ef58143b9d183e5ad462009c6d31d93099a8bafff3893da8"
+    },
+    {
+      "id": "art-23-par-unico-inc-I",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-23-par-unico",
+      "span": [
+        31613,
+        31780
+      ],
+      "text": "os serviços a serem detalhados serão aqueles necessários e adequados para a compatibilidade da prestação de serviços de BaaS nos termos desta Resolução Conjunta; e",
+      "sha256": "1d6f360aa3e684f33bcba3d220fbdf934627d47c936dfdcb63a91fabe6d7446e",
+      "raw_block_sha256": "6bc36c122723e6f703d421c6ab1c4382d426c0733dba6257d88ccab04e919e04"
+    },
+    {
+      "id": "art-23-par-unico-inc-II",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-23-par-unico",
+      "span": [
+        31782,
+        31985
+      ],
+      "text": "o detalhamento dos serviços deverá considerar a eficiência no cumprimento dos requisitos para integração entre a instituição prestadora de serviços de BaaS e a entidade tomadora de serviços de BaaS.",
+      "sha256": "18b712b5263e328b8905f3e7788d4ab60b8226305c00f165aceeae5da34c8d3f",
+      "raw_block_sha256": "cecbef0208fd09d90f72f5afce159d4f2d4df9954c299d27fbbc9c1d72ea8664"
+    },
+    {
+      "id": "art-24-caput",
+      "kind": "caput",
+      "chapter": "VIII",
+      "parent": null,
+      "span": [
+        31987,
+        32055
+      ],
+      "text": "O Banco Central do Brasil poderá, em decisão fundamentada:",
+      "sha256": "def853485cb399c967504dc8a4c8a8d6a6ea4b9a94570e58c6b8b4c45e0c8f5e",
+      "raw_block_sha256": "a4275f7742d8ddf7bae806b629c25172c4f6a3576d3b7eab2b200720c2500845"
+    },
+    {
+      "id": "art-24-inc-I",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-24-caput",
+      "span": [
+        32057,
+        32346
+      ],
+      "text": "vetar ou impor restrições para a contratação de serviços de BaaS quando constatar, a qualquer tempo, a inobservância do disposto nesta Resolução Conjunta, bem como a limitação à sua atuação, estabelecendo prazo para a adequação dos referidos serviços e dos contratos correspondentes; e",
+      "sha256": "97e608548343f11b076dff19841e541a7d3ee81189f61d0005e0eed602884117",
+      "raw_block_sha256": "18e6d03d5507f055a3538c0189409da9fce2fb57da0135d5aa7b54bab9589d9a"
+    },
+    {
+      "id": "art-24-inc-II",
+      "kind": "inc",
+      "chapter": "VIII",
+      "parent": "art-24-caput",
+      "span": [
+        32348,
+        32552
+      ],
+      "text": "determinar a suspensão ou o encerramento do contrato de prestação de serviços de BaaS em casos que afetem a segurança e a higidez do Sistema Financeiro Nacional e do Sistema de Pagamentos Brasileiro.",
+      "sha256": "c1c51e1f82cd1dd8d0636eeaccb6ba3952056bff06f1174e46df4f8f28c24a35",
+      "raw_block_sha256": "a2e9bd07dae6cff890940da05858d9b2a3121743b905f04b5ad5ddd4b91b830e"
+    },
+    {
+      "id": "art-24-par-unico",
+      "kind": "par",
+      "chapter": "VIII",
+      "parent": "art-24-caput",
+      "span": [
+        32554,
+        32718
+      ],
+      "text": "A decisão do Banco Central do Brasil deverá ser precedida de manifestação da instituição prestadora de serviços de BaaS que for parte no contrato.",
+      "sha256": "e9b8779d52c09fec3f31256bf81637e6e63361eba13f0af5b693418d3bbb15fa",
+      "raw_block_sha256": "f06e7819ca9e4ba855b09e4161384ba25edefe05060ba726209c3d98bd6b911d"
+    },
+    {
+      "id": "art-25-caput",
+      "kind": "caput",
+      "chapter": "VIII",
+      "parent": null,
+      "span": [
+        32720,
+        32795
+      ],
+      "text": "Esta Resolução Conjunta entra em vigor na data de sua publicação.",
+      "sha256": "463b0a9f689e62256ebd9e2d5b46764f1f4469609716b25880c587e878f59cac",
+      "raw_block_sha256": "f2757cc698aaabf83dfe7de2da44e5b4466fd450297104a4b9328b4e319bbf5b"
+    }
+  ]
+}

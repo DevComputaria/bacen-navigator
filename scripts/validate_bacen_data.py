@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -22,7 +23,6 @@ def validate(sources: list[Path], feed_dir: Path, docs_dir: Path) -> list[str]:
     if not isinstance(index_items, dict):
         return [f"campo items inválido em {index_path}"]
 
-    source_by_id: dict[str, dict[str, object]] = {}
     source_keys: set[str] = set()
     source_years = {source.stem.rsplit("_", 1)[-1] for source in sources}
     latest_year = max(source_years)
@@ -45,7 +45,6 @@ def validate(sources: list[Path], feed_dir: Path, docs_dir: Path) -> list[str]:
             if key in source_keys:
                 errors.append(f"ID duplicado: {key}")
             source_keys.add(key)
-            source_by_id[item_id] = item
             if not str(item["data"]).startswith(f"{year}-"):
                 errors.append(f"{key}: data fora do ano {year}")
 
@@ -54,8 +53,12 @@ def validate(sources: list[Path], feed_dir: Path, docs_dir: Path) -> list[str]:
         errors.append(f"nenhum feed encontrado em {feed_dir}")
     else:
         for item in parse_feed(feed_files[-1]):
-            if item["id"] not in source_by_id:
-                errors.append(f"item do feed mais recente ausente dos JSONs: {item['id']}")
+            # Feed IDs are scoped by archive year; a 2025 record must not mask
+            # a missing 2026 record with the same bare ID.
+            feed_year = feed_dir.name if re.fullmatch(r"20\d{2}", feed_dir.name) else latest_year
+            feed_key = f"{feed_year}/{item['id']}"
+            if feed_key not in source_keys:
+                errors.append(f"item do feed mais recente ausente dos JSONs: {feed_key}")
 
     for key in sorted(source_keys):
         entry = index_items.get(key)
@@ -78,6 +81,10 @@ def validate(sources: list[Path], feed_dir: Path, docs_dir: Path) -> list[str]:
         if not markdown_path.is_file():
             errors.append(f"{key}: Markdown detalhado ausente")
         document = json.loads(json_path.read_text(encoding="utf-8"))
+        expected_year, expected_id = key.split("/", 1)
+        if (not isinstance(document, dict) or str(document.get("ano")) != expected_year
+                or str(document.get("id")) != expected_id):
+            errors.append(f"{key}: identidade do documento detalhado diverge do índice")
         content = document.get("conteudo", {}) if isinstance(document, dict) else {}
         required_content_fields = ["texto"]
         if key.startswith(f"{latest_year}/"):

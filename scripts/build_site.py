@@ -23,6 +23,11 @@ def build(src_dir: Path, docs_dir: Path, output_dir: Path) -> None:
         shutil.copy2(source, target)
         published += 1
 
+    # Publish the content-addressed contract alongside (not in place of) legacy JSON.
+    provenance = docs_dir / "provenance" / "v1"
+    if provenance.is_dir():
+        shutil.copytree(provenance, output_dir / "provenance" / "v1")
+
     status = {
         "updated_at": index.get("updated_at"),
         "total": published,
