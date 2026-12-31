@@ -112,10 +112,11 @@ class BACENNavigator {
     }
 
     async loadReports(year, series) {
+        if (!/^20[0-9]{2}$/.test(year) || !['SPI', 'STR'].includes(series)) return;
         const id = series.toLowerCase();
         const heading = document.getElementById(`${id}-heading`);
         const list = document.getElementById(`${id}-list`);
-        const base = `./informes-${id}/${year}/`;
+        const base = `./informes-${id}/${Number(year)}/`;
         heading.textContent = `Informes ${series} · ${year}`;
         list.textContent = 'Carregando informes…';
         try {
@@ -135,8 +136,13 @@ class BACENNavigator {
                 const title = this.createElement('strong', '', item.title);
                 const date = this.createElement('span', '', item.date.split('-').reverse().join('/'));
                 row.append(title, date);
-                for (const [label, url] of [['PDF no BCB', item.url], ['PDF arquivado', base + item.pdf],
-                    [item.ocr ? 'Markdown (OCR)' : 'Markdown', base + item.text]]) {
+                if (!Number.isSafeInteger(item.number) || item.number < 1) continue;
+                const stem = `Informe${series}-${String(item.number).padStart(3, '0')}-${Number(year)}`;
+                const links = [['PDF no BCB', this.getSafeNormativaLink(item.url)]];
+                if (item.pdf === stem + '.pdf') links.push(['PDF arquivado', base + item.pdf]);
+                if (item.text === stem + '.md') links.push([item.ocr ? 'Markdown (OCR)' : 'Markdown', base + item.text]);
+                for (const [label, url] of links) {
+                    if (!url) continue;
                     const link = this.createElement('a', '', label);
                     if (item.ocr && url.endsWith('.md')) link.title = 'Reconhecimento automático. Confira os dados no PDF.';
                     link.href = url;
@@ -149,6 +155,8 @@ class BACENNavigator {
                     const gallery = this.createElement('details', 'report-images');
                     gallery.appendChild(this.createElement('summary', '', `Imagens (${item.assets.length})`));
                     for (const path of item.assets) {
+                        const prefix = `assets/${stem}/`;
+                        if (!path.startsWith(prefix) || !/^p[0-9]+-[0-9]+\.png$/.test(path.slice(prefix.length))) continue;
                         const link = this.createElement('a');
                         link.href = base + path;
                         link.target = '_blank';
@@ -156,7 +164,7 @@ class BACENNavigator {
                         const image = this.createElement('img');
                         image.loading = 'lazy';
                         image.alt = `${item.title} — ${path.split('/').pop()}`;
-                        image.src = link.href;
+                        image.src = base + path;
                         link.appendChild(image);
                         gallery.appendChild(link);
                     }
