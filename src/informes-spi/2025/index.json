@@ -1,5 +1,14 @@
 [
   {
+    "number": 12,
+    "title": "Informe SPI 012/2025",
+    "date": "2025-12-19",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/Informe%20SPI%20012-2025.pdf",
+    "pdf": "InformeSPI-012-2025.pdf",
+    "text": "InformeSPI-012-2025.txt",
+    "sha256": "3b2f16989d487d5fb7f40dc335f9c711728e01ddf79abeabef72eb128ab76510"
+  },
+  {
     "number": 11,
     "title": "Informe SPI 011/2025",
     "date": "2025-12-17",

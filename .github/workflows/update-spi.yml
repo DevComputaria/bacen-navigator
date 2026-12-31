@@ -1,4 +1,4 @@
-name: Atualizar Informes SPI
+name: Atualizar Informes SPI e STR
 
 on:
   schedule:
@@ -32,6 +32,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: npm ci --prefix scripts/spi --ignore-scripts
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr-por
       - id: download
         continue-on-error: true
         run: python3 scripts/update_spi.py
@@ -40,11 +41,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add src/informes-spi
+          git add src/informes-spi src/informes-str
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git commit -m 'chore: atualiza PDFs e textos dos Informes SPI'
+          git commit -m 'chore: atualiza PDFs e textos dos Informes SPI e STR'
           gh auth setup-git
           git push origin HEAD:main
           echo 'changed=true' >> "$GITHUB_OUTPUT"

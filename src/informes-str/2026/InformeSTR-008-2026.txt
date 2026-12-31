@@ -1,0 +1,17 @@
+﻿--- Page 1 ---
+    Informe STR 008/2026, de 30/04/2026
+
+    O Banco Central do Brasil comunica:
+
+Em virtude de manutenção programada na infraestrutura de rede do Banco Central do
+Brasil, a ser realizada em 2 de maio de 2026 (sábado), no período das 18h às 23h59,
+poderão ocorrer indisponibilidades temporárias na comunicação entre o Banco Central
+do Brasil e a RSFN, no âmbito do STR.
+
+Ressalta-se, contudo, que o funcionamento do Pix não será afetado durante o referido
+período.
+
+    Atenciosamente,
+
+    Departamento de Operações Bancárias e de Sistema de Pagamentos
+    Email: str@bcb.gov.br

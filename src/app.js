@@ -103,7 +103,7 @@ class BACENNavigator {
     }
 
     updateYearUI() {
-        this.loadSpi(this.currentYear);
+        for (const series of ['SPI', 'STR']) this.loadReports(this.currentYear, series);
         document.title = `BACEN Navigator - Normativas ${this.currentYear}`;
         document.getElementById('page-title').textContent =
             `Normativas do Banco Central do Brasil - ${this.currentYear}`;
@@ -111,14 +111,15 @@ class BACENNavigator {
         document.getElementById('year-select').value = this.currentYear;
     }
 
-    async loadSpi(year) {
-        const heading = document.getElementById('spi-heading');
-        const list = document.getElementById('spi-list');
-        const base = `./informes-spi/${year}/`;
-        heading.textContent = `Informes SPI · ${year}`;
+    async loadReports(year, series) {
+        const id = series.toLowerCase();
+        const heading = document.getElementById(`${id}-heading`);
+        const list = document.getElementById(`${id}-list`);
+        const base = `./informes-${id}/${year}/`;
+        heading.textContent = `Informes ${series} · ${year}`;
         list.textContent = 'Carregando informes…';
         try {
-            const years = await fetch('./informes-spi/years.json', { cache: 'no-store' });
+            const years = await fetch(`./informes-${id}/years.json`, { cache: 'no-store' });
             if (!years.ok) throw new Error('Índice indisponível');
             let items = [];
             if ((await years.json()).includes(Number(year))) {
@@ -130,13 +131,14 @@ class BACENNavigator {
             heading.textContent += ` (${items.length})`;
             list.textContent = items.length ? '' : 'Nenhum informe arquivado neste ano.';
             for (const item of items) {
-                const row = this.createElement('article', 'spi-row');
+                const row = this.createElement('article', 'report-row');
                 const title = this.createElement('strong', '', item.title);
                 const date = this.createElement('span', '', item.date.split('-').reverse().join('/'));
                 row.append(title, date);
                 for (const [label, url] of [['PDF no BCB', item.url], ['PDF arquivado', base + item.pdf],
-                    ['Texto extraído', base + item.text]]) {
+                    [item.ocr ? 'Texto por OCR' : 'Texto extraído', base + item.text]]) {
                     const link = this.createElement('a', '', label);
+                    if (item.ocr && url.endsWith('.txt')) link.title = 'Reconhecimento automático. Confira os dados no PDF.';
                     link.href = url;
                     link.target = '_blank';
                     link.rel = 'noopener noreferrer';

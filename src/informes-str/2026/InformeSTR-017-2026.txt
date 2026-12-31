@@ -1,0 +1,16 @@
+﻿--- Page 1 ---
+    Público
+
+    Informe STR 017/2026, de 25/09/2026
+
+O Banco Central do Brasil comunica:
+
+A fim de atender ao disposto no art. 7°, § 1º, da Medida Provisória n° 1.394, de 25 de setembro de
+2026, que veda, com ressalvas, o ingresso de novos recursos nas contas transacionais vinculadas aos
+agentes operadores de apostas, as instituições recebedoras de TED, para devolver as ordens alcançadas
+pelo dispositivo legal, devem fazer uso da mensagem STR0010 ou da mensagem PAG0111, conforme
+o sistema de liquidação de transferências de fundos no qual a TED foi submetida à liquidação,
+preenchendo o campo "CodDevTransf" com o domínio 72 (Não conformidade no pagamento), e o
+campo "Hist" com a informação "MP 1.394/2026".
+
+    DEBAN - Departamento de Operações Bancárias e de Sistema de Pagamentos

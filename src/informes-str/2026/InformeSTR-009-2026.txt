@@ -1,0 +1,27 @@
+﻿--- Page 1 ---
+**Ambiente de Homologação**
+
+O Banco Central do Brasil comunica:
+
+Conforme divulgado no Comunicado nº 44.424 de 19 de dezembro de 2025, na
+versão 5.12 do catálogo, foi instituída a mensagem GEN0022 destinado ao BCB
+avisar sobre a desativação do certificado digital de um dos participantes da
+mensageria.
+
+Informamos que realizaremos o envio da referida mensagem, em ambiente de
+homologação, em 25.6.2026, após às 19h.
+
+As solicitações de esclarecimentos de eventuais dúvidas deverão ser feitas por
+envio de mensagem para o endereço de e-mail str@bcb.gov.br ou por contato
+telefônico com o componente da Divisão de Gestão e Monitoramento dos
+Sistemas de Transferências de Fundos do BCB (Gemon) ao qual a instituição
+participante do STR esteja vinculada:
+
+   telefones (11) 3491-6748 ou 2363-6748 para as instituições jurisdicionadas
+    na Gemon em São Paulo; e
+   telefones (61) 3414-3396 ou 3553-3396 para as instituições jurisdicionadas
+    na Gemon em
+Brasília.
+
+Departamento de Operações Bancárias e de Sistema de Pagamentos
+Email: str@bcb.gov.br

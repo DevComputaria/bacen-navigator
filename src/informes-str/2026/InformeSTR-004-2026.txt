@@ -1,0 +1,78 @@
+﻿--- Page 1 ---
+Informe STR 004/2026, de 17/03/2026
+
+**Ambiente de Homologação**
+
+O Banco Central do Brasil comunica:
+
+Os testes para avaliação contínua da aderência dos participantes do STR à capacidade de
+processamento de ordens, na eventualidade de prorrogação do sistema para após as 23h59, nos
+termos do art. 18, §5º do Regulamento do STR, anexo à Resolução BCB nº 105, de 9.6.2021,
+ocorrerão nas seguintes datas em 2026:
+
+Data                          Tipo de Teste
+
+16 e 17 de abril de 2026      Sem Represamento
+
+14 e 15 de maio de 2026       Represamento com envio de mensagem de erro "E" em D+1
+
+16 e 17 de julho de 2026      Sem Represamento
+
+13 e 14 de agosto de 2026     Represamento com envio de mensagem R1 sem erro em D+1
+
+17 e 18 de setembro de 2026   Sem Represamento
+
+15 e 16 de outubro de 2026    Represamento com envio de mensagem de erro "E" em D+1
+
+12 e 13 de novembro de 2026   Sem Represamento
+
+Desta forma, o ambiente de homologação funcionará conforme os horários indicados a seguir:
+
+•   nos testes a serem realizados nos dias 16 e17 de abril, 16 e 17 de julho, 17 e 18 de
+    setembro e 12 e 13 de novembro de 2026:
+
+    Dia do movimento Horário de abertura   Horário de encerramento
+
+   D+0     9h30 (normal) de D+0            9h30 de D+1
+
+   D+1     11h de D+1                      16h30 de D+1
+
+•   nos testes a serem realizados em 14 e 15 de maio e 15 e 16 de outubro de 2026:
+
+--- Page 2 ---
+                                                  Horário de término do
+                                   Horário de     represamento das
+                                   início do      mensagens e de
+Dia do       Horário de abertura   represamento   envio de mensagem     Horário de
+movimento                          das            de erro "E" (para     encerramento
+                                   mensagens      conciliação e reenvio
+                                                  pelos participantes do
+                                                  STR)
+D+0          9h30 (normal) de D+0 16h de D+0      9h de D+1             11h de D+1
+D+1          14h de D+1            -              -                     16h30 de D+1
+
+•     nos testes a serem realizados em 13 e 14 de 2026:
+
+                                                    Horário de
+                                Horário de início   término do
+Dia do     Horário de           do                  represamento das  Horário de
+movimento  abertura             represamento das    mensagens e de    encerramento
+                                mensagens           envio de
+                                                    mensagem R1
+                                                    sem erro
+D+0        9h30 (normal) de     16h de D+0          9h de D+1         11h de D+1
+           D+0
+D+1        14h de D+1           -                   -                 16h30 de D+1
+
+As solicitações de esclarecimentos de eventuais dúvidas deverão ser feitas por envio de
+mensagem para o endereço de e-mail str@bcb.gov.br ou por contato telefônico com o componente
+da Divisão de Gestão e Monitoramento dos Sistemas de Transferências de Fundos do BCB
+(Gemon) ao qual a instituição participante do STR esteja vinculada:
+
+•   telefones (11) 3491-6748 ou 2363-6748 para as instituições jurisdicionadas na Gemon em
+    São Paulo; e
+•   telefones (61) 3414-3396 ou 3553-3396 para as instituições jurisdicionadas na Gemon em
+Brasília.
+
+DEBAN - Departamento de Operações Bancárias e de Sistema de Pagamentos
+Email: str@bcb.gov.br

@@ -1408,27 +1408,27 @@ body {
     animation: fadeIn 0.3s ease forwards;
 }
 
-.spi-panel {
+.report-panel {
     margin-bottom: 1rem;
     background: var(--bg-medium);
     border: 1px solid var(--border-color);
     border-radius: 8px;
 }
 
-.spi-panel summary {
+.report-panel summary {
     padding: 0.9rem 1rem;
     cursor: pointer;
     font-weight: 600;
 }
 
-#spi-list {
+.report-list {
     padding: 0 1rem 1rem;
     color: var(--text-secondary);
     max-height: 45vh;
     overflow: auto;
 }
 
-.spi-row {
+.report-row {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
@@ -1438,7 +1438,7 @@ body {
     font-size: 0.9rem;
 }
 
-.spi-row strong { color: var(--text-primary); }
-.spi-row span { margin-right: auto; }
-.spi-row a { color: #90caf9; text-underline-offset: 3px; }
-.spi-row a:hover { color: white; }
+.report-row strong { color: var(--text-primary); }
+.report-row span { margin-right: auto; }
+.report-row a { color: #90caf9; text-underline-offset: 3px; }
+.report-row a:hover { color: white; }

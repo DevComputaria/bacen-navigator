@@ -153,6 +153,15 @@
     "sha256": "f106e59ed5da0546046dfa981e7ae8031504889d969e1e537956c3411ac47a7a"
   },
   {
+    "number": 3,
+    "title": "Informe SPI 003/2026",
+    "date": "2026-02-10",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/Informe%20SPI%20003-2026.pdf",
+    "pdf": "InformeSPI-003-2026.pdf",
+    "text": "InformeSPI-003-2026.txt",
+    "sha256": "e53c4fcd764da5b85551c5ef431f824eec26bc993b9ab7ea5802d1ee36d0267b"
+  },
+  {
     "number": 2,
     "title": "Informe SPI 002/2026",
     "date": "2026-02-09",

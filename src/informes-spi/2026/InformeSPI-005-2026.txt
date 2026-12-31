@@ -1,4 +1,4 @@
---- Page 1 ---
+﻿--- Page 1 ---
 Informe SPI - 005/2026, de 30/03/2026
 
 Encontra-se disponível, em ambiente de Produção, a versão 2.0 do Módulo SPI do SPB-Web,

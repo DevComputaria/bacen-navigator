@@ -1,0 +1,13 @@
+﻿--- Page 1 ---
+    Informe STR 023/2025, de 29/10/2025
+
+    O Banco Central do Brasil comunica:
+
+    A abertura do STR, no ambiente de Produção, ainda não ocorreu. O horário padrão é 6h30.
+    Estamos tratando o problema, não há previsão até o momento para abertura do sistema.
+
+    Atenciosamente,
+
+DEBAN - Departamento de Operações Bancárias e de Sistema de Pagamentos
+GEMON - Divisão de Gestão e Monitoramento Dos Sistemas de Transferências de Fundos do BCB
+E-mail: str@bcb.gov.br

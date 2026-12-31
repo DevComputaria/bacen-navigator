@@ -93,38 +93,39 @@ Os dados são extraídos dos feeds RSS do Banco Central do Brasil:
 - URL Base: <https://www.bcb.gov.br/>
 - Categoria: Normativos
 
-## Informes SPI
+## Informes SPI e STR
 
-Abra **Informes SPI** acima da matriz para consultar a série do ano selecionado.
+Abra **Informes SPI** ou **Informes STR** acima da matriz para consultar o ano selecionado.
 Cada registro oferece o PDF no Banco Central, a cópia arquivada e o texto extraído.
-Esses documentos ficam separados dos filtros, contagens e exportações de normativas.
+Os informes ficam separados dos filtros, contagens e exportações de normativas.
 
-A Action `Atualizar Informes SPI` roda às 22h35 UTC (19h35 de Brasília)
-e aceita execução manual na main. Consulta o ano corrente e o anterior,
-testando os nomes públicos `InformeSPI-NNN-AAAA.pdf` de 001 até pelo menos
-030 e avançando oito números além do maior conhecido em cada execução.
-Lacunas não interrompem a busca. Essa estratégia pode deixar de fora arquivos
-com nomes diferentes ou numeração além da janela. Para informar uma exceção,
+A Action `Atualizar Informes SPI e STR` roda às 22h35 UTC (19h35 de Brasília)
+e aceita execução manual na main. Consulta os catálogos públicos do BCB para
+o ano corrente e o anterior, inclusive os [Informes STR](https://www.bcb.gov.br/estabilidadefinanceira/str).
+Somente PDFs entram na coleta. Para cadastrar uma URL adicional do SPI,
 adicione em `scripts/spi/links.json` a chave do ano, contendo um objeto com
 o número sem zeros à esquerda como chave e a URL pública do PDF do BCB como valor.
 
-Para coletar um ano específico com Python 3.12 e Node 24, execute
+Para coletar o STR com Python 3.12, Node 24 e Tesseract em português
+(pacote `tesseract-ocr-por` no Ubuntu), execute
 
 ```bash
 npm ci --prefix scripts/spi --ignore-scripts
-python3 scripts/update_spi.py --year 2026 --limit 40
+python3 scripts/update_spi.py --series STR --year 2026
 python3 -m unittest discover -s tests
 ```
 
-O LiteParse lê a camada de texto sem OCR. O coletor confere o número, o ano
-e a data do cabeçalho. PDFs digitalizados ou com formato inesperado podem
-exigir revisão. Uma falha mantém a versão anterior e sinaliza erro no workflow.
+Sem argumentos, o script coleta as duas séries. O LiteParse lê a camada de
+texto e recorre ao OCR quando ela está vazia ou é muito curta. Confira códigos
+e horários no PDF original, pois o OCR pode confundir letras e algarismos.
+Quando o STR não tem cabeçalho numerado, a data de referência vem do catálogo.
+Uma falha preserva a versão anterior e sinaliza erro no workflow.
 Os demais registros válidos podem ser publicados independentemente.
 
-A pasta `src/informes-spi/AAAA/` contém os PDFs, os textos e um índice com
-datas, URLs e hashes SHA-256. O Git preserva as versões anteriores quando
-o BCB substitui um PDF. Consulte o histórico com
-`git log -- src/informes-spi/2026/InformeSPI-006-2026.pdf`.
+As pastas `src/informes-spi/AAAA/` e `src/informes-str/AAAA/` contêm os PDFs,
+textos e índices com datas, URLs e hashes SHA-256. O Git preserva versões
+anteriores quando o BCB substitui um PDF. Consulte o histórico com
+`git log -- src/informes-str/2026/InformeSTR-034-2026.pdf`.
 A Action só cria commit e chama a publicação do Pages quando há mudanças.
 
 ## 🔧 Desenvolvimento

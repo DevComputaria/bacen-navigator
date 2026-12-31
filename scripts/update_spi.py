@@ -1,4 +1,4 @@
-"""Coleta a série pública Informe SPI e preserva as revisões no Git."""
+"""Coleta os Informes SPI e STR e preserva as revisões no Git."""
 
 import argparse
 import hashlib
@@ -9,12 +9,43 @@ import tempfile
 import time
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS = ROOT / "scripts/spi"
 ARCHIVE = ROOT / "src/informes-spi"
-BASE = "https://www.bcb.gov.br/content/estabilidadefinanceira/informesspi/"
+LISTS = {
+    "SPI": "2ce7ab01-23d2-46bd-8f8e-e14888661cd5",
+    "STR": "acc99ae3-5bc8-417a-a505-c9818d4486a5",
+}
+
+
+def catalog(series, year):
+    url = ("https://www.bcb.gov.br/api/servico/sitebcb/cronologicodados"
+           f"?tronco=estabilidadefinanceira&guidLista={LISTS[series]}&ano={year}"
+           "&ordem=DataReferencia%20desc,%20Title%20asc")
+    result = subprocess.run(["curl", "-fsS", "--retry", "2", "--max-time", "45", url],
+                            capture_output=True, check=True)
+    return parse_catalog(json.loads(result.stdout)["conteudo"], series, year)
+
+
+def parse_catalog(records, series, year):
+    links = {}
+    for record in records:
+        path = record["Url"]
+        if not path.lower().endswith(".pdf"):
+            continue
+        # O título do STR 021/2025 traz 2005. Confira o arquivo e o cabeçalho.
+        match = re.search(rf"Informe[ _-]*{series}[ _-]*(\d+)[ _-]+{year}\b", path, re.I)
+        if not match:
+            raise ValueError(f"Nome inesperado no catálogo: {path}")
+        number = int(match[1])
+        reference = datetime.fromisoformat(record["dataReferencia"]).date()
+        if reference.year != year:
+            raise ValueError(f"Data divergente para {path}")
+        links.setdefault(number, ("https://www.bcb.gov.br" + quote(path), reference.isoformat()))
+    return links
 
 
 def download(url, target):
@@ -31,55 +62,68 @@ def download(url, target):
     return True
 
 
-def extract(pdf, number, year):
+def extract(pdf, number, year, series="SPI", reference=None):
     output = pdf.with_suffix(".txt")
-    subprocess.run([TOOLS / "node_modules/.bin/lit", "parse", pdf, "--no-ocr",
-                    "--format", "text", "-o", output], check=True, timeout=90)
-    text = output.read_text(encoding="utf-8")
-    match = re.search(r"Informe\s+SPI\s*[-–—]?\s*(\d+)\s*/\s*(\d{4}),?\s+de\s+(\d{1,2}/\d{1,2}/(?:\d{4}|\d{2}))\b",
+    def parse(*flags):
+        subprocess.run([TOOLS / "node_modules/.bin/lit", "parse", pdf, *flags,
+                        "--format", "text", "-o", output], check=True, timeout=90)
+        return output.read_text(encoding="utf-8")
+
+    text = parse("--no-ocr")
+    ocr = len(re.sub(r"--- Page \d+ ---", "", text).strip()) < 40
+    if ocr:
+        text = parse("--ocr-backend", "tesseract", "--ocr-language", "por")
+    match = re.search(r"Informe\s+" + series + r"\s*[-–—]?\s*(\d+)\s*/\s*(\d{4}),?\s+de\s+(\d{1,2}/\d{1,2}/(?:\d{4}|\d{2}))\b",
                       text[:1200], re.I)
+    text = "\n".join(line.rstrip() for line in text.splitlines())
+    text = re.sub(r"\n{3,}", "\n\n", text.strip()) + "\n"
+    if not match and series == "STR" and reference and "Banco Central do Brasil" in text:
+        if not re.search(r"Informe\s*(?:SPI|STR)\s*[-–—]?\s*\d+", text[:1200], re.I):
+            return reference, text, ocr
     if not match or (int(match[1]), int(match[2])) != (number, year):
         raise ValueError("Identificação do informe ausente ou divergente")
     fmt = "%d/%m/%Y" if len(match[3].split("/")[-1]) == 4 else "%d/%m/%y"
     date = datetime.strptime(match[3], fmt).date()
     if date.year != year:
         raise ValueError("Ano da data divergente")
-    text = "\n".join(line.rstrip() for line in text.splitlines())
-    return date.isoformat(), re.sub(r"\n{3,}", "\n\n", text.strip()) + "\n"
+    return date.isoformat(), text, ocr
 
 
-def collect(year, limit=None, archive=ARCHIVE, pause=0.6):
+def collect(year, limit=None, archive=None, pause=0.6, series="SPI"):
+    archive = archive or ROOT / "src" / f"informes-{series.lower()}"
     directory = archive / str(year)
     index = directory / "index.json"
     items = {item["number"]: item for item in json.loads(index.read_text())} if index.exists() else {}
-    links = json.loads((TOOLS / "links.json").read_text()).get(str(year), {})
-    last = max([0, *items, *map(int, links)])
-    end = limit or max(30, last + 8)
+    links = catalog(series, year)
+    if series == "SPI":
+        extra = json.loads((TOOLS / "links.json").read_text()).get(str(year), {})
+        links.update({int(k): (v, None) for k, v in extra.items()})
     errors = []
-    for number in range(1, end + 1):
-        name = f"InformeSPI-{number:03d}-{year}"
-        url = links.get(str(number), BASE + name + ".pdf")
+    for number, (url, reference) in sorted(links.items()):
+        if limit and number > limit:
+            continue
+        name = f"Informe{series}-{number:03d}-{year}"
         old = items.get(number)
         time.sleep(pause)
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 pdf = Path(tmp) / (name + ".pdf")
                 if not download(url, pdf):
-                    if old or str(number) in links:
-                        raise ValueError("PDF anteriormente conhecido indisponível")
-                    continue
+                    raise ValueError("PDF listado indisponível")
                 digest = hashlib.sha256(pdf.read_bytes()).hexdigest()
                 target = directory / pdf.name
                 txt = target.with_suffix(".txt")
                 if (old and old["sha256"] == digest and old["url"] == url and txt.is_file()
                         and target.is_file() and hashlib.sha256(target.read_bytes()).hexdigest() == digest):
                     continue
-                date, text = extract(pdf, number, year)
+                date, text, ocr = extract(pdf, number, year, series, reference)
                 directory.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(pdf.read_bytes())
-                txt.write_text(text, encoding="utf-8")
-                items[number] = dict(number=number, title=f"Informe SPI {number:03d}/{year}",
+                txt.write_text(text, encoding="utf-8-sig")
+                items[number] = dict(number=number, title=f"Informe {series} {number:03d}/{year}",
                                      date=date, url=url, pdf=target.name, text=txt.name, sha256=digest)
+                if ocr:
+                    items[number]["ocr"] = True
         except (ValueError, OSError, subprocess.SubprocessError) as exc:
             errors.append(f"{name}: {exc}")
     archive.mkdir(parents=True, exist_ok=True)
@@ -88,7 +132,7 @@ def collect(year, limit=None, archive=ARCHIVE, pause=0.6):
         index.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n")
     years = sorted(int(p.parent.name) for p in archive.glob("20??/index.json"))
     (archive / "years.json").write_text(json.dumps(years) + "\n")
-    print(f"{year}: {len(items)} informes arquivados, {len(errors)} erros")
+    print(f"{series} {year}: {len(items)} informes arquivados, {len(errors)} erros")
     return errors
 
 
@@ -96,11 +140,16 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--year", type=int)
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--series", choices=LISTS)
     args = parser.parse_args()
     current = datetime.now(ZoneInfo("America/Sao_Paulo")).year
     years = [args.year] if args.year else [current, current - 1]
     failures = []
     for year in years:
-        failures.extend(collect(year, args.limit))
+        for series in [args.series] if args.series else LISTS:
+            try:
+                failures.extend(collect(year, args.limit, series=series))
+            except (KeyError, TypeError, ValueError, OSError, subprocess.SubprocessError) as exc:
+                failures.append(f"{series} {year}: {exc}")
     if failures:
         raise SystemExit("\n".join(failures))
