@@ -295,5 +295,4 @@ com base no disposto nos parágrafos 4 e 5, entendo que a edição da presente I
 BCB está dispensada da realização de AIR.
 
 ANDRÉ MAURÍCIO TRINDADE DA ROCHA
-
 Chefe do Departamento de Monitoramento do Sistema Financeiro
