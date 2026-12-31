@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BACEN provenance v1 catalog",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "scope",
+    "currentMeans",
+    "records"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "bacen-provenance/v1"
+    },
+    "scope": {
+      "const": "RC 16 and RC 17 of 2025"
+    },
+    "currentMeans": {
+      "const": "byte identity of current legacy snapshot, not legal validity"
+    },
+    "records": {
+      "type": "object",
+      "required": [
+        "2025/normativos_52766",
+        "2025/normativos_52767"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "2025/normativos_52766": {
+          "type": "object",
+          "required": [
+            "actId",
+            "currentSnapshotSha256",
+            "revisions"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "actId": {
+              "type": "string",
+              "pattern": "^br/bcb-cmn/resolucao-conjunta/2025/(16|17)/2025-11-28$"
+            },
+            "currentSnapshotSha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "revisions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "snapshotSha256",
+                  "capturedAt",
+                  "bcbReportedVersion",
+                  "manifestPath",
+                  "snapshotPath"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "snapshotSha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  "capturedAt": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "bcbReportedVersion": {
+                    "type": [
+                      "number",
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "manifestPath": {
+                    "type": "string",
+                    "pattern": "^2025/normativos_(52766|52767)/[0-9a-f]{64}\\.manifest\\.json$"
+                  },
+                  "snapshotPath": {
+                    "type": "string",
+                    "pattern": "^2025/normativos_(52766|52767)/[0-9a-f]{64}\\.snapshot\\.json$"
+                  }
+                }
+              },
+              "minItems": 1
+            }
+          }
+        },
+        "2025/normativos_52767": {
+          "type": "object",
+          "required": [
+            "actId",
+            "currentSnapshotSha256",
+            "revisions"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "actId": {
+              "type": "string",
+              "pattern": "^br/bcb-cmn/resolucao-conjunta/2025/(16|17)/2025-11-28$"
+            },
+            "currentSnapshotSha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "revisions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "snapshotSha256",
+                  "capturedAt",
+                  "bcbReportedVersion",
+                  "manifestPath",
+                  "snapshotPath"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "snapshotSha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  "capturedAt": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "bcbReportedVersion": {
+                    "type": [
+                      "number",
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "manifestPath": {
+                    "type": "string",
+                    "pattern": "^2025/normativos_(52766|52767)/[0-9a-f]{64}\\.manifest\\.json$"
+                  },
+                  "snapshotPath": {
+                    "type": "string",
+                    "pattern": "^2025/normativos_(52766|52767)/[0-9a-f]{64}\\.snapshot\\.json$"
+                  }
+                }
+              },
+              "minItems": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

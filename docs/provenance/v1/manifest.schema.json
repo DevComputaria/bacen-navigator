@@ -1,0 +1,431 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BACEN provenance v1 manifest",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "act",
+    "source",
+    "revision",
+    "dates",
+    "reportedStatus",
+    "linkedNorms",
+    "referencesRaw",
+    "fragmentTextNormalization",
+    "spanConvention",
+    "chapters",
+    "articleCount",
+    "fragmentCount",
+    "fragments"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "bacen-provenance/v1"
+    },
+    "act": {
+      "type": "object",
+      "required": [
+        "id",
+        "jurisdiction",
+        "issuers",
+        "type",
+        "number",
+        "actYear",
+        "actDate",
+        "bcbId"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^br/bcb-cmn/resolucao-conjunta/2025/(16|17)/2025-11-28$"
+        },
+        "jurisdiction": {
+          "const": "BR"
+        },
+        "issuers": {
+          "const": [
+            "BCB",
+            "CMN"
+          ]
+        },
+        "type": {
+          "const": "Resolução Conjunta"
+        },
+        "number": {
+          "enum": [
+            16,
+            17
+          ]
+        },
+        "actYear": {
+          "const": 2025
+        },
+        "actDate": {
+          "type": "string",
+          "format": "date"
+        },
+        "bcbId": {
+          "enum": [
+            52766,
+            52767
+          ]
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "documentKey",
+        "archiveYear",
+        "feedId",
+        "officialUrl",
+        "apiUrl",
+        "feedTimestamp",
+        "capturedAt",
+        "legacyPath",
+        "representation",
+        "textField"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "documentKey": {
+          "type": "string",
+          "pattern": "^2025/normativos_(52766|52767)$"
+        },
+        "archiveYear": {
+          "const": 2025
+        },
+        "feedId": {
+          "type": "string",
+          "pattern": "^normativos_(52766|52767)$"
+        },
+        "officialUrl": {
+          "type": "string",
+          "pattern": "^https://(www\\.)?bcb\\.gov\\.br/estabilidadefinanceira/exibenormativo\\?"
+        },
+        "apiUrl": {
+          "type": "string",
+          "pattern": "^https://(www\\.)?bcb\\.gov\\.br/api/conteudo/app/normativos/exibenormativo\\?"
+        },
+        "feedTimestamp": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "capturedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "legacyPath": {
+          "type": "string",
+          "pattern": "^docs/2025/normativos_(52766|52767)/normativa\\.json$"
+        },
+        "representation": {
+          "const": "navigator-archived-plain-text"
+        },
+        "textField": {
+          "const": "conteudo.texto"
+        }
+      }
+    },
+    "revision": {
+      "type": "object",
+      "required": [
+        "id",
+        "snapshotSha256",
+        "gitBlobSha1",
+        "snapshotBytes",
+        "contentSha256",
+        "textSha256",
+        "bcbReportedVersion",
+        "snapshotFile"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "snapshotSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "gitBlobSha1": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "snapshotBytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "contentSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "textSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "bcbReportedVersion": {
+          "type": [
+            "number",
+            "string",
+            "null"
+          ]
+        },
+        "snapshotFile": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}\\.snapshot\\.json$"
+        }
+      }
+    },
+    "dates": {
+      "type": "object",
+      "required": [
+        "publishedInDou",
+        "douRaw",
+        "effectiveFrom",
+        "effectiveFromEvidence",
+        "effectiveFromBasis"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "publishedInDou": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "douRaw": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effectiveFrom": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effectiveFromEvidence": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^art-[0-9]+-(caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effectiveFromBasis": {
+          "enum": [
+            "publication-explicit-in-text",
+            "unresolved"
+          ]
+        }
+      }
+    },
+    "reportedStatus": {
+      "type": "object",
+      "required": [
+        "revoked",
+        "cancelled",
+        "updatesRaw"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "revoked": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "cancelled": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "updatesRaw": {}
+      }
+    },
+    "linkedNorms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "relationship",
+          "type",
+          "number",
+          "year",
+          "raw"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "relationship": {
+            "const": "listed-by-bcb"
+          },
+          "type": {
+            "type": "string"
+          },
+          "number": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "raw": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "referencesRaw": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "fragmentTextNormalization": {
+      "const": "collapse-whitespace-remove-format-characters-v1"
+    },
+    "spanConvention": {
+      "const": "half-open-unicode-code-points-in-conteudo.texto"
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[IVXLCDM]+$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 7,
+      "maxItems": 8
+    },
+    "articleCount": {
+      "enum": [
+        14,
+        25
+      ]
+    },
+    "fragmentCount": {
+      "enum": [
+        47,
+        173
+      ]
+    },
+    "fragments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "chapter",
+          "parent",
+          "span",
+          "text",
+          "sha256",
+          "raw_block_sha256"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^art-[0-9]+-(caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$"
+          },
+          "kind": {
+            "enum": [
+              "caput",
+              "par",
+              "inc",
+              "al",
+              "item"
+            ]
+          },
+          "chapter": {
+            "type": "string",
+            "pattern": "^[IVXLCDM]+$"
+          },
+          "parent": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^art-[0-9]+-(caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "span": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "raw_block_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      },
+      "minItems": 47,
+      "maxItems": 173
+    }
+  }
+}

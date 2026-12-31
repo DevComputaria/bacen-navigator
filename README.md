@@ -110,6 +110,15 @@ python3 scripts/extract_bacen_texts.py \
   --output-dir docs --refresh-days 45
 ```
 
+Para as RC 16/17, o contrato de [proveniência v1](docs/provenance/README.md)
+preserva snapshots imutáveis, identidade, datas, 220 fragmentos e hashes
+para integração com LexFlow e PRD as Code. Exporte e valide antes de publicar:
+
+```bash
+python3 scripts/export_normative_provenance.py
+python3 scripts/export_normative_provenance.py --check
+```
+
 Valide o conjunto e monte o artefato publicado:
 
 ```bash

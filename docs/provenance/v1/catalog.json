@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "bacen-provenance/v1",
+  "scope": "RC 16 and RC 17 of 2025",
+  "currentMeans": "byte identity of current legacy snapshot, not legal validity",
+  "records": {
+    "2025/normativos_52766": {
+      "actId": "br/bcb-cmn/resolucao-conjunta/2025/16/2025-11-28",
+      "currentSnapshotSha256": "c67577fad810d225d1feb0c269b17fc69ef01665c650b146bfa76fcb2ccefa77",
+      "revisions": [
+        {
+          "snapshotSha256": "c67577fad810d225d1feb0c269b17fc69ef01665c650b146bfa76fcb2ccefa77",
+          "capturedAt": "2026-10-12T18:37:21.205519+00:00",
+          "bcbReportedVersion": 1.0,
+          "manifestPath": "2025/normativos_52766/c67577fad810d225d1feb0c269b17fc69ef01665c650b146bfa76fcb2ccefa77.manifest.json",
+          "snapshotPath": "2025/normativos_52766/c67577fad810d225d1feb0c269b17fc69ef01665c650b146bfa76fcb2ccefa77.snapshot.json"
+        }
+      ]
+    },
+    "2025/normativos_52767": {
+      "actId": "br/bcb-cmn/resolucao-conjunta/2025/17/2025-11-28",
+      "currentSnapshotSha256": "c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d",
+      "revisions": [
+        {
+          "snapshotSha256": "c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d",
+          "capturedAt": "2026-10-12T18:37:20.078266+00:00",
+          "bcbReportedVersion": 1.0,
+          "manifestPath": "2025/normativos_52767/c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.manifest.json",
+          "snapshotPath": "2025/normativos_52767/c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.snapshot.json"
+        }
+      ]
+    }
+  }
+}

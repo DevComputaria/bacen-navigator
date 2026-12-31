@@ -69,6 +69,11 @@ jobs:
           fi
           python3 scripts/extract_bacen_texts.py "${args[@]}"
 
+      - name: Export regulatory provenance
+        run: |
+          python3 scripts/export_normative_provenance.py
+          python3 scripts/export_normative_provenance.py --check
+
       - name: Validate generated data
         run: |
           python3 scripts/validate_bacen_data.py \

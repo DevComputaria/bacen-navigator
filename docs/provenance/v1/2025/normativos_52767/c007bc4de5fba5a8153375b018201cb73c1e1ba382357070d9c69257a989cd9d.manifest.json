@@ -1,0 +1,707 @@
+{
+  "schemaVersion": "bacen-provenance/v1",
+  "act": {
+    "id": "br/bcb-cmn/resolucao-conjunta/2025/17/2025-11-28",
+    "jurisdiction": "BR",
+    "issuers": [
+      "BCB",
+      "CMN"
+    ],
+    "type": "Resolução Conjunta",
+    "number": 17,
+    "actYear": 2025,
+    "actDate": "2025-11-28",
+    "bcbId": 52767
+  },
+  "source": {
+    "documentKey": "2025/normativos_52767",
+    "archiveYear": 2025,
+    "feedId": "normativos_52767",
+    "officialUrl": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=17",
+    "apiUrl": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o+Conjunta&p2=17",
+    "feedTimestamp": "2025-11-28T10:33:18-03:00",
+    "capturedAt": "2026-10-12T18:37:20.078266+00:00",
+    "legacyPath": "docs/2025/normativos_52767/normativa.json",
+    "representation": "navigator-archived-plain-text",
+    "textField": "conteudo.texto"
+  },
+  "revision": {
+    "id": "sha256:c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d",
+    "snapshotSha256": "c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d",
+    "gitBlobSha1": "f7c0112634d3a2498e9f57b4cad397a2aae81e0f",
+    "snapshotBytes": 11859,
+    "contentSha256": "ed4a56df9db4cea256f8504245fd2e4b1ab82364da3717eb962f9f3cc1b45252",
+    "textSha256": "37b4eee8419efb3e7fd3bf1da27ec784a910b65beebf764c64426fbae3c221eb",
+    "bcbReportedVersion": 1.0,
+    "snapshotFile": "c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.snapshot.json"
+  },
+  "dates": {
+    "publishedInDou": "2025-12-01",
+    "douRaw": "Publicada no DOU de 1º/12/2025, Seção 1, p. 117/118.",
+    "effectiveFrom": "2025-12-01",
+    "effectiveFromEvidence": "art-14-caput",
+    "effectiveFromBasis": "publication-explicit-in-text"
+  },
+  "reportedStatus": {
+    "revoked": false,
+    "cancelled": false,
+    "updatesRaw": null
+  },
+  "linkedNorms": [
+    {
+      "relationship": "listed-by-bcb",
+      "type": "RESOLUÇÃO CMN",
+      "number": 4935,
+      "year": 2021,
+      "raw": "RESOLUÇÃO CMN;@4935;@2021"
+    }
+  ],
+  "referencesRaw": "Lei Complementar nº 130/2009, art. 1º, § 1º.;#Lei nº 4.595/1964, arts. 4º, inciso VIII, e 9º.;#Lei nº 4.728/1965, art. 9º-A.;#Lei nº 6.099/1974, arts. 7º e 23, \"a\".;#Lei nº 10.194/2001, art. 1º, inciso II.;#Lei nº 11.795/2008, arts. 6º e 7º.;#Lei nº 12.865/2013, art. 9º, incisos II e X.;#Lei nº 14.478/2022, art. 6º.;#Decreto-Lei nº 70/1966, art. 1º.;#Decreto nº 11.563/2023, arts. 1º e 2º.;#Altera Resolução CMN nº 4.935/2021 - Revoga: art. 8º.;#",
+  "fragmentTextNormalization": "collapse-whitespace-remove-format-characters-v1",
+  "spanConvention": "half-open-unicode-code-points-in-conteudo.texto",
+  "chapters": [
+    {
+      "id": "I",
+      "title": "DO OBJETO E DO ÂMBITO DE APLICAÇÃO"
+    },
+    {
+      "id": "II",
+      "title": "DA NOMENCLATURA"
+    },
+    {
+      "id": "III",
+      "title": "DA APRESENTAÇÃO AO PÚBLICO"
+    },
+    {
+      "id": "IV",
+      "title": "DOS CONTRATOS E PARCERIAS"
+    },
+    {
+      "id": "V",
+      "title": "DO PLANO DE ADEQUAÇÃO"
+    },
+    {
+      "id": "VI",
+      "title": "DISPOSIÇÕES GERAIS"
+    },
+    {
+      "id": "VII",
+      "title": "DISPOSIÇÕES FINAIS"
+    }
+  ],
+  "articleCount": 14,
+  "fragmentCount": 47,
+  "fragments": [
+    {
+      "id": "art-1-caput",
+      "kind": "caput",
+      "chapter": "I",
+      "parent": null,
+      "span": [
+        1238,
+        1404
+      ],
+      "text": "Esta Resolução Conjunta disciplina a nomenclatura e a forma de apresentação ao público das instituições autorizadas a funcionar pelo Banco Central do Brasil.",
+      "sha256": "0fee57964040856325030e7b8c4cb122931723bc44774d768c2f78a5f36ac119",
+      "raw_block_sha256": "b24b9ec4c1f428099c50025db5743ac3707aa200f2eb460e5cd3a06477e2f50e"
+    },
+    {
+      "id": "art-1-par-unico",
+      "kind": "par",
+      "chapter": "I",
+      "parent": "art-1-caput",
+      "span": [
+        1406,
+        1474
+      ],
+      "text": "Para fins desta Resolução Conjunta, consideram-se:",
+      "sha256": "cd7c8d28111749252d427ea73ef5c10853c6ca89a6bdda2ae96b88c6cd27dd37",
+      "raw_block_sha256": "d113fadf51c08c70737e93bcbba0abec21bd6fcf3256a039077a375ab2523430"
+    },
+    {
+      "id": "art-1-par-unico-inc-I",
+      "kind": "inc",
+      "chapter": "I",
+      "parent": "art-1-par-unico",
+      "span": [
+        1476,
+        1563
+      ],
+      "text": "nomenclatura: o nome empresarial, o nome fantasia, a marca e o domínio de internet;",
+      "sha256": "848aaaa5ae6a426859b36ffa3330bf0effe10222c2ff3ecab5c8684783a2b06c",
+      "raw_block_sha256": "be6fc57ac8b04e8b4c964a452a172a001ad17b78a191198d14b3fda332262c39"
+    },
+    {
+      "id": "art-1-par-unico-inc-II",
+      "kind": "inc",
+      "chapter": "I",
+      "parent": "art-1-par-unico",
+      "span": [
+        1565,
+        1764
+      ],
+      "text": "termo: palavra, fragmento de palavra, expressão ou frase, em português ou em língua estrangeira, utilizado na nomenclatura de instituições autorizadas a funcionar pelo Banco Central do Brasil; e",
+      "sha256": "b949f59f8cbb5d434f37ded4eebc66316431530b7283c2ec8a99642fd86dfd4f",
+      "raw_block_sha256": "c33eebbddac4979ced30182aa8e206c68a119e442421fa3204b23ae8c1156d0f"
+    },
+    {
+      "id": "art-1-par-unico-inc-III",
+      "kind": "inc",
+      "chapter": "I",
+      "parent": "art-1-par-unico",
+      "span": [
+        1766,
+        1949
+      ],
+      "text": "apresentação ao público: conteúdo do conjunto de canais de comunicação e de atendimento a clientes e usuários da instituição autorizada a funcionar pelo Banco Central do Brasil.",
+      "sha256": "13a2684ce1e248d9b655509ddb1c09a2d101bc6aace511d89ee778c1ae8c8cb1",
+      "raw_block_sha256": "5dfe4761125a164ceba664c339917d184775166eb9b3ad5f8446f6832a4eab23"
+    },
+    {
+      "id": "art-2-caput",
+      "kind": "caput",
+      "chapter": "II",
+      "parent": null,
+      "span": [
+        1980,
+        2190
+      ],
+      "text": "As instituições referidas no art. 1º devem utilizar, em seu nome empresarial, termos que estabeleçam clara referência ao objeto da autorização para funcionamento concedida pelo Banco Central do Brasil.",
+      "sha256": "47e59fe5ed87359e7423d0c2d98a123e59f6e2ae47804e4e8f1e44f2ddd7d567",
+      "raw_block_sha256": "225c547c5c97d6e6895fb0acf07177db1f761a7c3077ac98d74c10d2127fcacc"
+    },
+    {
+      "id": "art-3-caput",
+      "kind": "caput",
+      "chapter": "II",
+      "parent": null,
+      "span": [
+        2192,
+        2447
+      ],
+      "text": "É vedado às instituições referidas no art. 1º utilizar, em sua nomenclatura, termo que sugira, literalmente ou por semelhança morfológica ou fonética, atividade ou tipo de instituição para a qual não tenha autorização de funcionamento específica.",
+      "sha256": "9dc4db32e64f3525eb4fff9bababee8811eb5025a08e43bd63177baa5e5fca93",
+      "raw_block_sha256": "44ffc574c0dfeeda1254b60d49275d71ad2b19c12a5842f5c955f70a9ef59eec"
+    },
+    {
+      "id": "art-3-par-1",
+      "kind": "par",
+      "chapter": "II",
+      "parent": "art-3-caput",
+      "span": [
+        2449,
+        2590
+      ],
+      "text": "É permitido às instituições integrantes de conglomerado prudencial a utilização do nome do conglomerado em sua nomenclatura, desde que:",
+      "sha256": "b92af3aa3d8ecc96011f3b5fd3520d5314b09acfdca4d55c2640aba8a17fbc10",
+      "raw_block_sha256": "ec39ade7cfcb419f7e38e6f65d5a2169bd41dc41e70f94c25a1839ec9e426ab7"
+    },
+    {
+      "id": "art-3-par-1-inc-I",
+      "kind": "inc",
+      "chapter": "II",
+      "parent": "art-3-par-1",
+      "span": [
+        2592,
+        2723
+      ],
+      "text": "fique claro para o cliente com que tipo de instituição do conglomerado está se relacionando, observado o disposto no art. 2º; e",
+      "sha256": "23ea4648847516ce746966ca0b205b7d790460dad0780f569ab903a5ffe77e8d",
+      "raw_block_sha256": "82771888e43ad2d1148ff03d09c99fad84eee7b5eb5b967eae07e09fc791854a"
+    },
+    {
+      "id": "art-3-par-1-inc-II",
+      "kind": "inc",
+      "chapter": "II",
+      "parent": "art-3-par-1",
+      "span": [
+        2725,
+        2905
+      ],
+      "text": "o nome do conglomerado não contenha termo que identifique ou caracterize tipo de instituição sujeita à autorização pelo Banco Central do Brasil que não integre o conglomerado.",
+      "sha256": "df8200b9b91f2cff704ac7efec782d39b20cdddd640d4058785d1aed18a84523",
+      "raw_block_sha256": "e9faec961005897d688b94fdaa7d9910b61a717818d66c38ef8fa5c126b87807"
+    },
+    {
+      "id": "art-3-par-2",
+      "kind": "par",
+      "chapter": "II",
+      "parent": "art-3-caput",
+      "span": [
+        2907,
+        3097
+      ],
+      "text": "É permitido à cooperativa de crédito e demais instituições integrantes de sistema cooperativo utilizar, em sua nomenclatura, termo que identifique o sistema cooperativo a que pertença.",
+      "sha256": "67f5ea28df910ed72a9044e46c8361f785adc8885a3316a719ea2bb002bc224f",
+      "raw_block_sha256": "8fea9abd03a1614995ed4cdc55cfc65fa9866244800399ab85c142041940c6a0"
+    },
+    {
+      "id": "art-4-caput",
+      "kind": "caput",
+      "chapter": "III",
+      "parent": null,
+      "span": [
+        3140,
+        3384
+      ],
+      "text": "As instituições referidas no art. 1º devem utilizar, em sua apresentação ao público, termos que deixem claro aos clientes e usuários o tipo de instituição objeto da autorização para funcionamento concedida pelo Banco Central do Brasil.",
+      "sha256": "4bae8cd05f49d643d8744d1b9d3df64137a0a74e6ece79c5d9684e12a110a542",
+      "raw_block_sha256": "b556ce17a4c3f55ad7dbd20552256ebe8a0064a03eab285b93fce71cf78a54b8"
+    },
+    {
+      "id": "art-5-caput",
+      "kind": "caput",
+      "chapter": "III",
+      "parent": null,
+      "span": [
+        3386,
+        3597
+      ],
+      "text": "É vedado às instituições referidas no art. 1º utilizar, em sua apresentação ao público, termos que sugiram atividade ou tipo de instituição para a qual não tenha autorização de funcionamento específica.",
+      "sha256": "f427cef72b96701e6c5ece9af01529a6cb89f8023502189b03f63d436e28353c",
+      "raw_block_sha256": "7d9e8523b3544697915f9ed75a3dc1ffd9ae47dd0890d9e5beb5ae8f691a36fa"
+    },
+    {
+      "id": "art-5-par-1",
+      "kind": "par",
+      "chapter": "III",
+      "parent": "art-5-caput",
+      "span": [
+        3599,
+        3900
+      ],
+      "text": "É permitido às instituições integrantes de conglomerado prudencial utilizar, em sua apresentação ao público, termo que sugira a atividade, o tipo de instituição autorizada ou a nomenclatura de uma das instituições autorizadas a funcionar pelo Banco Central do Brasil que integrem o conglomerado.",
+      "sha256": "6c29240f1c0848a59bdc09a0e7f7aad4cba3cec43cd62b6e535f37f18da9e68d",
+      "raw_block_sha256": "b49405e6680ef06f5fb687f8f3eddd20fd03bb309f3296c401ee74828050004a"
+    },
+    {
+      "id": "art-5-par-2",
+      "kind": "par",
+      "chapter": "III",
+      "parent": "art-5-caput",
+      "span": [
+        3902,
+        4116
+      ],
+      "text": "É permitido ao conglomerado prudencial utilizar, em sua apresentação ao público, termo ou nomenclatura de uma das instituições autorizadas a funcionar pelo Banco Central do Brasil que integrem o conglomerado.",
+      "sha256": "94e899d42055b031d2839770381da94644338c357654e257580f24e882f79cea",
+      "raw_block_sha256": "9b5e9af9bdd4ee44178b07ecffb314f0e8c8b908af56a27f0afd4adc53311bc6"
+    },
+    {
+      "id": "art-5-par-3",
+      "kind": "par",
+      "chapter": "III",
+      "parent": "art-5-caput",
+      "span": [
+        4118,
+        4322
+      ],
+      "text": "É permitido à cooperativa de crédito e às demais instituições integrantes de sistema cooperativo utilizar, em sua apresentação ao público, termo que identifique o sistema cooperativo a que pertença.",
+      "sha256": "a97eb27895d0cc1bdefe0e607ba43ccfe154f55b5a1e535a1929ffa65ee63bc9",
+      "raw_block_sha256": "9ef25afb72b4f227dee2476183d6098a407612f7d1affc969a3b1026c6e769f3"
+    },
+    {
+      "id": "art-6-caput",
+      "kind": "caput",
+      "chapter": "III",
+      "parent": null,
+      "span": [
+        4324,
+        4606
+      ],
+      "text": "As instituições referidas no art. 1º devem utilizar domínio de internet próprio em todos os e-mails e hiperlinks utilizados em sua apresentação ao público e em comunicações com clientes e usuários, realizadas por meio de sistemas eletrônicos ou de aplicativos de mensagens.",
+      "sha256": "d1213ecf64d158c4cabaf1314ea951614e52de654fff0b7ac862b32763f64fa1",
+      "raw_block_sha256": "e430459ea3df6febfcc8933015cd1378dfb3dc21c93032c8abc1609a7250412d"
+    },
+    {
+      "id": "art-7-caput",
+      "kind": "caput",
+      "chapter": "III",
+      "parent": null,
+      "span": [
+        4608,
+        4722
+      ],
+      "text": "As instituições referidas no art. 1º devem fazer constar, em sua apresentação ao público, de forma clara:",
+      "sha256": "5749c422d98c6a4ecccb8bcb2bf2e8a6fccb8153fd667c81b02673a42e072df6",
+      "raw_block_sha256": "e9af71e87017650c758a66d4cbe24f2f6fc2c3f0e4450d3456393675e086187b"
+    },
+    {
+      "id": "art-7-inc-I",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-7-caput",
+      "span": [
+        4724,
+        4805
+      ],
+      "text": "as atividades específicas objeto de autorização pelo Banco Central do Brasil;",
+      "sha256": "5bdc522114ee4630d376fea6ce14cccfbccf245acb20a0b64ec1e92aec5c860b",
+      "raw_block_sha256": "5ab59951a497a45344e9baeee19e84ce889fb8394e8317afcd7f74be596f0865"
+    },
+    {
+      "id": "art-7-inc-II",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-7-caput",
+      "span": [
+        4807,
+        4900
+      ],
+      "text": "os serviços financeiros, de ativos virtuais, de consórcio ou de pagamento autorizados; e",
+      "sha256": "ba1a392cade33e82db3e85bbb32705b7a36ea0a8d323af386f14ead99b185b67",
+      "raw_block_sha256": "1e11441f74a165d8a6404bfe13cd7ee8bdc5683d38805085016c5975aff7e2ec"
+    },
+    {
+      "id": "art-7-inc-III",
+      "kind": "inc",
+      "chapter": "III",
+      "parent": "art-7-caput",
+      "span": [
+        4902,
+        4993
+      ],
+      "text": "o conglomerado prudencial ou o sistema cooperativo a que pertencem, quando aplicável.",
+      "sha256": "d8d29a060ff52328bf967879883adbbc8c967c33a86a428ce30a6db966bc2c72",
+      "raw_block_sha256": "1f75cd418d5b74eb8ec4276304bddb7fce979559b364610f36e8f0650c308f28"
+    },
+    {
+      "id": "art-7-par-unico",
+      "kind": "par",
+      "chapter": "III",
+      "parent": "art-7-caput",
+      "span": [
+        4995,
+        5171
+      ],
+      "text": "O disposto no caput se aplica inclusive quando a apresentação ao público for disponibilizada por meio de contratos de correspondentes no país ou de parcerias.",
+      "sha256": "e399965ffc9169951f3d84dc74bd6d23a0062259111589d752472a9fa4b265c1",
+      "raw_block_sha256": "39efe0dd8e2bd4caf070fe7a62aff7d5a92d66d1d34efb6dcfd403095f46d40a"
+    },
+    {
+      "id": "art-8-caput",
+      "kind": "caput",
+      "chapter": "IV",
+      "parent": null,
+      "span": [
+        5212,
+        5540
+      ],
+      "text": "É vedado às instituições referidas no art. 1º firmar contratos de correspondente no país ou estabelecer parcerias para a realização de atividades relacionadas à oferta de produtos e serviços financeiros e de pagamento com entidades não sujeitas à autorização de funcionamento pelo Banco Central do Brasil, que utilizem:",
+      "sha256": "5df82657648dc4ae060ba3de066ca71e92ea0c873d78f340c84edc948cd75996",
+      "raw_block_sha256": "458fd8e3f9c3242202c6ecfde83599ac45519620c308e2b0605587829800ecd0"
+    },
+    {
+      "id": "art-8-inc-I",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        5542,
+        5677
+      ],
+      "text": "em sua nomenclatura, termo que identifique ou caracterize tipo de instituição sujeita à autorização pelo Banco Central do Brasil; e",
+      "sha256": "26f9bc7b4de2a9ae7c9320e14d56859b305fa77966bbcbd948ab180650f7b173",
+      "raw_block_sha256": "5ef5ceb2cc8b0fb41a4f9540b40a3d92de40ecbd658f7175016321d097f589f3"
+    },
+    {
+      "id": "art-8-inc-II",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        5679,
+        5889
+      ],
+      "text": "em sua apresentação ao público, termos que não deixem claro para os clientes e usuários a sua condição de entidade contratada ou parceira da instituição autorizada a funcionar pelo Banco Central do Brasil.",
+      "sha256": "3dde1267d065b7d54348d14b65fbb099425dd351120d17d4e80a8beae49df3de",
+      "raw_block_sha256": "e990a25b69d53724041a76e0c89840196727d3c92b211eb3008178c123abbc0a"
+    },
+    {
+      "id": "art-8-par-1",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        5891,
+        6208
+      ],
+      "text": "As instituições mencionadas no art. 1º devem adotar medidas para adequar os contratos de correspondentes no país ou de parcerias, firmados antes da data de entrada em vigor desta Resolução Conjunta, ao disposto no caput, no prazo de um ano, contado a partir da data de entrada em vigor desta Resolução Conjunta.",
+      "sha256": "52f25e0cf793a3bea202c6111832be2b303d4e0e7acd11c9e0e090a1637b4198",
+      "raw_block_sha256": "3a896df3c657e23657ae767d93c51d487f2a9ff786728d2451be6557dfa5c5c3"
+    },
+    {
+      "id": "art-8-par-2",
+      "kind": "par",
+      "chapter": "IV",
+      "parent": "art-8-caput",
+      "span": [
+        6210,
+        6250
+      ],
+      "text": "O disposto no caput não se aplica:",
+      "sha256": "61764a10485fea270c0450672b7baf667301bce5897c20440277d82b4bfddf01",
+      "raw_block_sha256": "8fdaa77019f07dfed51e48fa792374732217987476c6b470c058b3fcbd18d94c"
+    },
+    {
+      "id": "art-8-par-2-inc-I",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-2",
+      "span": [
+        6252,
+        6536
+      ],
+      "text": "aos contratos ou parcerias firmados com entidades promotoras de microcrédito, ao amparo da legislação que dispõe sobre o Programa Nacional de Microcrédito Produtivo Orientado – PNMPO, e sobre os empreendimentos de economia solidária e da Política Nacional de Economia Solidária; e",
+      "sha256": "6f6804371cee5af593c335c2ab09a655d99027234904671b1c076482580e047d",
+      "raw_block_sha256": "1625575d55aa4c2afe88592b06133f7475ac86810e021cb1466f4e507e394713"
+    },
+    {
+      "id": "art-8-par-2-inc-II",
+      "kind": "inc",
+      "chapter": "IV",
+      "parent": "art-8-par-2",
+      "span": [
+        6538,
+        6813
+      ],
+      "text": "aos contratos relacionados a serviços acessórios ou operacionais que viabilizam a oferta de produtos e serviços financeiros e de pagamento, a exemplo dos serviços de tecnologia da informação, infraestrutura, logística e rede terceirizada de terminais de autoatendimento.",
+      "sha256": "cecd1e073171134a5966ff4b6addf1cf69a2dd366863c81f9c4f0cafd8cdfa9e",
+      "raw_block_sha256": "d7eae6f0d74106a0e81fe66bf0829a3029229d940e34b648812dcda125a8e554"
+    },
+    {
+      "id": "art-9-caput",
+      "kind": "caput",
+      "chapter": "V",
+      "parent": null,
+      "span": [
+        6849,
+        6960
+      ],
+      "text": "As instituições referidas no art. 1º devem avaliar sua aderência ao disposto nesta Resolução Conjunta.",
+      "sha256": "5a71b2d9526cf43ccb82b2cab9290111fa0705face86ab1f275351f35151571a",
+      "raw_block_sha256": "b425945cc13a96fba26fd80043847804b098f9e37f02e62b67e3a20817134d1b"
+    },
+    {
+      "id": "art-9-par-1",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-9-caput",
+      "span": [
+        6962,
+        7083
+      ],
+      "text": "As instituições que estejam em desacordo com o disposto nesta Resolução Conjunta devem elaborar plano de adequação.",
+      "sha256": "6399498945e5c28d8f72e47d44508a80b6a75c7ae5d6315819e20daf5f79120f",
+      "raw_block_sha256": "9bb1c4d8539e1c4abd97d19c21b741617f4b174c4efc4a794c9f1fa26654597f"
+    },
+    {
+      "id": "art-9-par-2",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-9-caput",
+      "span": [
+        7085,
+        7136
+      ],
+      "text": "O plano de adequação mencionado no § 1º deve:",
+      "sha256": "4a4fe536f2621ecaafd70091ffda1da7941ff6ddb124671d6825e9acecaab1ca",
+      "raw_block_sha256": "85d429045f929627b6247174572692f4a756f8ed5686f9d98e4115e95e6a94a7"
+    },
+    {
+      "id": "art-9-par-2-inc-I",
+      "kind": "inc",
+      "chapter": "V",
+      "parent": "art-9-par-2",
+      "span": [
+        7138,
+        7340
+      ],
+      "text": "compreender, no mínimo, os procedimentos e as etapas que serão adotados, bem como o prazo para a instituição se adequar ao disposto nesta Resolução Conjunta, com base na complexidade da adequação; e",
+      "sha256": "0b775aca590f30a4fe6ceab82c98ca8f4b2d506399209c5ab37a98a8a1bb9a41",
+      "raw_block_sha256": "f131f07b0093a275409fa224dd5391060fa0613f2dd32b5ffa583c5fbdcac20a"
+    },
+    {
+      "id": "art-9-par-2-inc-II",
+      "kind": "inc",
+      "chapter": "V",
+      "parent": "art-9-par-2",
+      "span": [
+        7342,
+        7504
+      ],
+      "text": "ser elaborado e apresentado ao Banco Central do Brasil no prazo de cento e vinte dias, contado a partir da data da entrada em vigor desta Resolução Conjunta.",
+      "sha256": "9e3cf468c85d29e3cd89417ea71d11deae9040c473ceb5c41ad108fe09866a16",
+      "raw_block_sha256": "72ff0d84ef81caca185a9312ea37c7e530ab81bb82410ef2c411c5f0f6228356"
+    },
+    {
+      "id": "art-9-par-3",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-9-caput",
+      "span": [
+        7506,
+        7579
+      ],
+      "text": "O prazo referido no inciso I do § 2º deve ser de, no máximo, um ano.",
+      "sha256": "e6785d08ba737351caf09c6337b12e54c6142e1b220a862e9bd3e3a776f17567",
+      "raw_block_sha256": "7a82a1ca7a080a6d7f4e6d8f53d7a72f6d2bd931a4280be4b35de1b55932e16b"
+    },
+    {
+      "id": "art-9-par-4",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-9-caput",
+      "span": [
+        7581,
+        7620
+      ],
+      "text": "O disposto no § 1º não se aplica:",
+      "sha256": "ded0201706dfaf99728c4cadf2fb676a870569ac35165103822bebfed73d47b2",
+      "raw_block_sha256": "e27964f517c59b8a06a9a1fc7f9c534ce10355fa69c6b795e22054d36e7161c1"
+    },
+    {
+      "id": "art-9-par-4-inc-I",
+      "kind": "inc",
+      "chapter": "V",
+      "parent": "art-9-par-4",
+      "span": [
+        7622,
+        7705
+      ],
+      "text": "à situação em que a adequação envolve apenas a alteração do nome empresarial; e",
+      "sha256": "ca62eacec82447bcc827ce277c31229b1fad607ac73a8721d01b018c8fde1699",
+      "raw_block_sha256": "9c7d3936dd7cc490e13359678387616805263d9e35396c7b76b70c165bb9f74b"
+    },
+    {
+      "id": "art-9-par-4-inc-II",
+      "kind": "inc",
+      "chapter": "V",
+      "parent": "art-9-par-4",
+      "span": [
+        7707,
+        7854
+      ],
+      "text": "à adequação dos contratos de correspondentes no país ou de parcerias, que deve observar o disposto no art. 8º, § 1º, desta Resolução Conjunta.",
+      "sha256": "604a4cbd0bbbcd1a76458999af0bf72e5484e8e34e0be0863385eaf203224ded",
+      "raw_block_sha256": "50e781b7e3a354728263ba972af14b3a2c6b8b561e9419d0559c98ed97602388"
+    },
+    {
+      "id": "art-9-par-5",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-9-caput",
+      "span": [
+        7856,
+        8218
+      ],
+      "text": "As instituições de que trata o art. 1º que estejam aderentes ao disposto nesta Resolução Conjunta, ou que se enquadrem na situação de que trata o inciso I do § 4º devem comunicar essa condição ao Banco Central do Brasil, no prazo de noventa dias, contado a partir da data da entrada em vigor desta Resolução Conjunta, na forma da regulamentação específica.",
+      "sha256": "7df5f45268e74ad95575ec8ded3ca226a2af57c72788677e71faf495e14885ef",
+      "raw_block_sha256": "3ccee02bc9ead96b205ab749bd37aa544fe4f8e0bb28a590db39344ec6c41804"
+    },
+    {
+      "id": "art-10-caput",
+      "kind": "caput",
+      "chapter": "V",
+      "parent": null,
+      "span": [
+        8220,
+        8364
+      ],
+      "text": "A alteração do nome empresarial, se consistir na única alteração necessária para adequação ao disposto nesta Resolução Conjunta, deve:",
+      "sha256": "94340ce8bc6eb77271a52334370baf23f442969104b92f1f70fa30dfadce431a",
+      "raw_block_sha256": "f14d743eb2e9a1aef83a2813a8bd3206784b450689d277f6661cfe402ea880af"
+    },
+    {
+      "id": "art-10-inc-I",
+      "kind": "inc",
+      "chapter": "V",
+      "parent": "art-10-caput",
+      "span": [
+        8366,
+        8475
+      ],
+      "text": "ser efetuada no prazo de um ano, contado a partir da data da entrada em vigor desta Resolução Conjunta; e",
+      "sha256": "699a1f4ab333f214c1e1b5892af15308ebe7bc1ccc5ff5be595374e1c1e03efd",
+      "raw_block_sha256": "65b66a468e386120186213438d198ba8e4850dfb34d170a64a14e3fc7842372c"
+    },
+    {
+      "id": "art-10-inc-II",
+      "kind": "inc",
+      "chapter": "V",
+      "parent": "art-10-caput",
+      "span": [
+        8477,
+        8571
+      ],
+      "text": "ser comunicada ao Banco Central do Brasil no prazo de noventa dias após a sua efetivação.",
+      "sha256": "4333c042a4e003bde3cca607e78be4b396d2f92bd00c421b3f9d07a8d97157f3",
+      "raw_block_sha256": "bab66ff4ffcc48b413dc98ce8c31df38063f666e51caf3391e30d1606bb6269e"
+    },
+    {
+      "id": "art-10-par-unico",
+      "kind": "par",
+      "chapter": "V",
+      "parent": "art-10-caput",
+      "span": [
+        8573,
+        8781
+      ],
+      "text": "Fica autorizada a alteração do estatuto ou do contrato social que consista exclusivamente na alteração do nome empresarial da instituição para adequação ao disposto nesta Resolução Conjunta.",
+      "sha256": "90d1b10d30750b57fdfc6109f636720598ea85d250519c1863f549c5c08fde5b",
+      "raw_block_sha256": "b5d4f9687a763dfc12c501d95f8c4117d7e6735d06f14beb6beccecf474cbcae"
+    },
+    {
+      "id": "art-11-caput",
+      "kind": "caput",
+      "chapter": "VI",
+      "parent": null,
+      "span": [
+        8815,
+        8983
+      ],
+      "text": "O disposto nos Capítulos I, II, III e IV desta Resolução Conjunta aplica-se inclusive aos pedidos de autorização já protocolizados no Banco Central do Brasil.",
+      "sha256": "3b30be165a03d182cd94b10562e41e6d41ee6b0c06fd69b8ecae746ed2cc6d93",
+      "raw_block_sha256": "958cd97b6e35932ff1761de0bacf75867cb7bc2bbf6027ae88659420def9dd89"
+    },
+    {
+      "id": "art-12-caput",
+      "kind": "caput",
+      "chapter": "VII",
+      "parent": null,
+      "span": [
+        9018,
+        9158
+      ],
+      "text": "O Banco Central do Brasil poderá baixar as normas e adotar as medidas necessárias à execução do disposto nesta Resolução Conjunta.",
+      "sha256": "da0db4a9ba5f788ebc04c5e8dbe7d45d7ce120e7bfc6937ccce470d6a65f3699",
+      "raw_block_sha256": "3e878bfd3aaeac5e9af77f0c3fbef7de0e36ac960859ce2c015f76c2fc2de3e9"
+    },
+    {
+      "id": "art-13-caput",
+      "kind": "caput",
+      "chapter": "VII",
+      "parent": null,
+      "span": [
+        9160,
+        9305
+      ],
+      "text": "Fica revogado o art. 8º da Resolução CMN nº 4.935, de 29 de julho de 2021, publicada no Diário Oficial da União de 2 de agosto de 2021.",
+      "sha256": "9f02fe0bfa54cd46cbed428087312c8728e7d79c2a390aeebbecbac53d84fc65",
+      "raw_block_sha256": "4aa3d03e317d5894527dd15dcef609235e838e8a4314883f03525c8a346e293b"
+    },
+    {
+      "id": "art-14-caput",
+      "kind": "caput",
+      "chapter": "VII",
+      "parent": null,
+      "span": [
+        9307,
+        9382
+      ],
+      "text": "Esta Resolução Conjunta entra em vigor na data de sua publicação.",
+      "sha256": "463b0a9f689e62256ebd9e2d5b46764f1f4469609716b25880c587e878f59cac",
+      "raw_block_sha256": "988fc54fcd9c5876f150b96ff9ccefbd17771cbd1ea3aac7967eb190bb3571c5"
+    }
+  ]
+}
