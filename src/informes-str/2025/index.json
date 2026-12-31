@@ -1,0 +1,444 @@
+[
+  {
+    "number": 33,
+    "title": "Informe STR 033/2025",
+    "date": "2025-12-23",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/Informe%20STR%20033-2025.pdf",
+    "pdf": "InformeSTR-033-2025.pdf",
+    "text": "InformeSTR-033-2025.md",
+    "assets": [
+      "assets/InformeSTR-033-2025/p001-001.png",
+      "assets/InformeSTR-033-2025/p001-002.png"
+    ],
+    "sha256": "e40e9be1316d2877359f4a4d0fdbc55686a762e28703f04834fef8a1e7170f66"
+  },
+  {
+    "number": 32,
+    "title": "Informe STR 032/2025",
+    "date": "2025-12-19",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/Informe%20STR%20032-2025.pdf",
+    "pdf": "InformeSTR-032-2025.pdf",
+    "text": "InformeSTR-032-2025.md",
+    "assets": [
+      "assets/InformeSTR-032-2025/p001-001.png",
+      "assets/InformeSTR-032-2025/p002-001.png",
+      "assets/InformeSTR-032-2025/p002-002.png",
+      "assets/InformeSTR-032-2025/p002-003.png"
+    ],
+    "sha256": "6f80693bf73f429ec11adb484e21e61e65fb2507950a5330efd86bee6bf87f98"
+  },
+  {
+    "number": 31,
+    "title": "Informe STR 031/2025",
+    "date": "2025-12-17",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-031-2025.pdf",
+    "pdf": "InformeSTR-031-2025.pdf",
+    "text": "InformeSTR-031-2025.md",
+    "assets": [
+      "assets/InformeSTR-031-2025/p001-001.png",
+      "assets/InformeSTR-031-2025/p002-001.png",
+      "assets/InformeSTR-031-2025/p002-002.png",
+      "assets/InformeSTR-031-2025/p002-003.png"
+    ],
+    "sha256": "3b9455230a98218f03bcdf251df1f4c45688a327b97b2763842a3182bc5a560c"
+  },
+  {
+    "number": 30,
+    "title": "Informe STR 030/2025",
+    "date": "2025-11-18",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-030-2025.pdf",
+    "pdf": "InformeSTR-030-2025.pdf",
+    "text": "InformeSTR-030-2025.md",
+    "assets": [
+      "assets/InformeSTR-030-2025/p001-001.png",
+      "assets/InformeSTR-030-2025/p001-002.png"
+    ],
+    "sha256": "5ccfcdb01484b9095f4dc062b8f063723130788711e445cc93992ce693c4a85b"
+  },
+  {
+    "number": 29,
+    "title": "Informe STR 029/2025",
+    "date": "2025-11-01",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-029-2025-retificacao.pdf",
+    "pdf": "InformeSTR-029-2025.pdf",
+    "text": "InformeSTR-029-2025.md",
+    "assets": [
+      "assets/InformeSTR-029-2025/p001-001.png",
+      "assets/InformeSTR-029-2025/p001-002.png"
+    ],
+    "sha256": "ef36a9ee00255f26fe32a7afd760af277b0247efaf392a243c387c0b46c80ce1"
+  },
+  {
+    "number": 28,
+    "title": "Informe STR 028/2025",
+    "date": "2025-10-30",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-028-2025.pdf",
+    "pdf": "InformeSTR-028-2025.pdf",
+    "text": "InformeSTR-028-2025.md",
+    "assets": [
+      "assets/InformeSTR-028-2025/p001-001.png",
+      "assets/InformeSTR-028-2025/p001-002.png"
+    ],
+    "sha256": "0f5a48cd4b83c3d8c6c892bd48945ca9720ee8bdbd74cf71070cfc121de157d8"
+  },
+  {
+    "number": 27,
+    "title": "Informe STR 027/2025",
+    "date": "2025-10-30",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-027-2025.pdf",
+    "pdf": "InformeSTR-027-2025.pdf",
+    "text": "InformeSTR-027-2025.md",
+    "assets": [
+      "assets/InformeSTR-027-2025/p001-001.png",
+      "assets/InformeSTR-027-2025/p001-002.png"
+    ],
+    "sha256": "4e32fe6d2816791e6ecde74c842bc6ce9f3f3ccafb0fec54e89701faecc539cb"
+  },
+  {
+    "number": 26,
+    "title": "Informe STR 026/2025",
+    "date": "2025-10-29",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-026-2025.pdf",
+    "pdf": "InformeSTR-026-2025.pdf",
+    "text": "InformeSTR-026-2025.md",
+    "assets": [
+      "assets/InformeSTR-026-2025/p001-001.png",
+      "assets/InformeSTR-026-2025/p001-002.png"
+    ],
+    "sha256": "4ca5b6a97b8e7ab6d71ad431d1ba912d7969b87911dcc4d9e3d76faaa17a6a74"
+  },
+  {
+    "number": 25,
+    "title": "Informe STR 025/2025",
+    "date": "2025-10-29",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-025-2025.pdf",
+    "pdf": "InformeSTR-025-2025.pdf",
+    "text": "InformeSTR-025-2025.md",
+    "assets": [
+      "assets/InformeSTR-025-2025/p001-001.png",
+      "assets/InformeSTR-025-2025/p001-002.png"
+    ],
+    "sha256": "595a7ac78a63ba8b386c0fb9c00435511e01a62b55cca0405cfabab92bbd19e3"
+  },
+  {
+    "number": 24,
+    "title": "Informe STR 024/2025",
+    "date": "2025-10-29",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-024-2025.pdf",
+    "pdf": "InformeSTR-024-2025.pdf",
+    "text": "InformeSTR-024-2025.md",
+    "assets": [
+      "assets/InformeSTR-024-2025/p001-001.png",
+      "assets/InformeSTR-024-2025/p001-002.png"
+    ],
+    "sha256": "61532dd0929d47a117c52f72a2e8e78ac206e44b421982d93e2b016ac1d10f58"
+  },
+  {
+    "number": 23,
+    "title": "Informe STR 023/2025",
+    "date": "2025-10-29",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-023-2025.pdf",
+    "pdf": "InformeSTR-023-2025.pdf",
+    "text": "InformeSTR-023-2025.md",
+    "assets": [
+      "assets/InformeSTR-023-2025/p001-001.png",
+      "assets/InformeSTR-023-2025/p001-002.png"
+    ],
+    "sha256": "25e899a25b3d588a2bf001ee4882d497a42fbf89fb44eb81132a35d0908524e5"
+  },
+  {
+    "number": 22,
+    "title": "Informe STR 022/2025",
+    "date": "2025-10-28",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-022-2025.pdf",
+    "pdf": "InformeSTR-022-2025.pdf",
+    "text": "InformeSTR-022-2025.md",
+    "assets": [
+      "assets/InformeSTR-022-2025/p001-001.png",
+      "assets/InformeSTR-022-2025/p001-002.png"
+    ],
+    "sha256": "b6828c334f93012785777615769c2e5591985fe4302a859b547da4de034bfc3c"
+  },
+  {
+    "number": 21,
+    "title": "Informe STR 021/2025",
+    "date": "2025-09-22",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-021-2025.pdf",
+    "pdf": "InformeSTR-021-2025.pdf",
+    "text": "InformeSTR-021-2025.md",
+    "assets": [
+      "assets/InformeSTR-021-2025/p001-001.png",
+      "assets/InformeSTR-021-2025/p006-001.png"
+    ],
+    "sha256": "7145e9b1cbecc47a5a7625fc080c08a233597946f393c8336035f2fba7a36ed4"
+  },
+  {
+    "number": 20,
+    "title": "Informe STR 020/2025",
+    "date": "2025-09-08",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-020-2025.pdf",
+    "pdf": "InformeSTR-020-2025.pdf",
+    "text": "InformeSTR-020-2025.md",
+    "assets": [
+      "assets/InformeSTR-020-2025/p001-001.png",
+      "assets/InformeSTR-020-2025/p001-002.png"
+    ],
+    "sha256": "18adafc35f1c0c31a44bf800ff0179e3bbc2f80b5e392c75eee19cb6a7fcb31a"
+  },
+  {
+    "number": 19,
+    "title": "Informe STR 019/2025",
+    "date": "2025-09-03",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-019-2025.pdf",
+    "pdf": "InformeSTR-019-2025.pdf",
+    "text": "InformeSTR-019-2025.md",
+    "assets": [
+      "assets/InformeSTR-019-2025/p001-001.png",
+      "assets/InformeSTR-019-2025/p002-001.png"
+    ],
+    "sha256": "e4904cd865c6622a58450f9b152a4a0b092ec03543ff9f5ffd07a2991a1ef069"
+  },
+  {
+    "number": 18,
+    "title": "Informe STR 018/2025",
+    "date": "2025-08-19",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-018-2025.pdf",
+    "pdf": "InformeSTR-018-2025.pdf",
+    "text": "InformeSTR-018-2025.md",
+    "assets": [
+      "assets/InformeSTR-018-2025/p001-001.png",
+      "assets/InformeSTR-018-2025/p001-002.png"
+    ],
+    "sha256": "71e1896a5636528f694b023bc50e8db543c7df5d6822f89e28891baccd56bf3e"
+  },
+  {
+    "number": 17,
+    "title": "Informe STR 017/2025",
+    "date": "2025-08-07",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-017-2025.pdf",
+    "pdf": "InformeSTR-017-2025.pdf",
+    "text": "InformeSTR-017-2025.md",
+    "assets": [
+      "assets/InformeSTR-017-2025/p001-001.png",
+      "assets/InformeSTR-017-2025/p001-002.png"
+    ],
+    "sha256": "5a533235e6d3dbfdcbf0e18cbd308c452bd735a720b0d8d1c79271e57108109e"
+  },
+  {
+    "number": 16,
+    "title": "Informe STR 016/2025",
+    "date": "2025-07-25",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-016-2025.pdf",
+    "pdf": "InformeSTR-016-2025.pdf",
+    "text": "InformeSTR-016-2025.md",
+    "assets": [
+      "assets/InformeSTR-016-2025/p001-001.png",
+      "assets/InformeSTR-016-2025/p001-002.png"
+    ],
+    "sha256": "67c12c90df02019d13e74e6eb789176c40acb60876b3a0d2185d71dc3749b8c5"
+  },
+  {
+    "number": 15,
+    "title": "Informe STR 015/2025",
+    "date": "2025-07-22",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-015-2025.pdf",
+    "pdf": "InformeSTR-015-2025.pdf",
+    "text": "InformeSTR-015-2025.md",
+    "assets": [
+      "assets/InformeSTR-015-2025/p001-001.png",
+      "assets/InformeSTR-015-2025/p001-002.png"
+    ],
+    "sha256": "a9ad5b5b32c5a6dd9810f0def6d1a496cddcb8fdc1df3a6c34a49793615b08c4"
+  },
+  {
+    "number": 14,
+    "title": "Informe STR 014/2025",
+    "date": "2025-06-20",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-014-2025.pdf",
+    "pdf": "InformeSTR-014-2025.pdf",
+    "text": "InformeSTR-014-2025.md",
+    "assets": [
+      "assets/InformeSTR-014-2025/p001-001.png",
+      "assets/InformeSTR-014-2025/p001-002.png"
+    ],
+    "sha256": "de4675b5743788b02c9ec2972c5ab7c95b0d0686f93cdd2ccfb8c16bd9ab0797"
+  },
+  {
+    "number": 13,
+    "title": "Informe STR 013/2025",
+    "date": "2025-06-20",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-013-2025.pdf",
+    "pdf": "InformeSTR-013-2025.pdf",
+    "text": "InformeSTR-013-2025.md",
+    "assets": [
+      "assets/InformeSTR-013-2025/p001-001.png",
+      "assets/InformeSTR-013-2025/p001-002.png"
+    ],
+    "sha256": "e3b02bf8805ee1a7e6e0ea3ec304791e15bd910d7f854b3aea8051c4fa61cb9b"
+  },
+  {
+    "number": 12,
+    "title": "Informe STR 012/2025",
+    "date": "2025-06-04",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-012-2025.pdf",
+    "pdf": "InformeSTR-012-2025.pdf",
+    "text": "InformeSTR-012-2025.md",
+    "assets": [
+      "assets/InformeSTR-012-2025/p001-001.png",
+      "assets/InformeSTR-012-2025/p002-001.png",
+      "assets/InformeSTR-012-2025/p002-002.png"
+    ],
+    "sha256": "3c6b80dada1529805b1f9c531162d4e6fe5ae77fe814b3b7788ef89af7e92c19"
+  },
+  {
+    "number": 11,
+    "title": "Informe STR 011/2025",
+    "date": "2025-06-02",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-011-2025.pdf",
+    "pdf": "InformeSTR-011-2025.pdf",
+    "text": "InformeSTR-011-2025.md",
+    "assets": [
+      "assets/InformeSTR-011-2025/p001-001.png",
+      "assets/InformeSTR-011-2025/p001-002.png"
+    ],
+    "sha256": "5ea196ff56284d60162dc3723f49ccb7a990a694c0122bd9b903e000df9de8c0"
+  },
+  {
+    "number": 10,
+    "title": "Informe STR 010/2025",
+    "date": "2025-05-26",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-010-2025.pdf",
+    "pdf": "InformeSTR-010-2025.pdf",
+    "text": "InformeSTR-010-2025.md",
+    "assets": [
+      "assets/InformeSTR-010-2025/p001-001.png",
+      "assets/InformeSTR-010-2025/p001-002.png",
+      "assets/InformeSTR-010-2025/p001-003.png"
+    ],
+    "sha256": "b507e3d1a543e4deace5bb5cf5664c37630b4b800c077f739a2ad981ff2cd210"
+  },
+  {
+    "number": 9,
+    "title": "Informe STR 009/2025",
+    "date": "2025-05-08",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-009-2025.pdf",
+    "pdf": "InformeSTR-009-2025.pdf",
+    "text": "InformeSTR-009-2025.md",
+    "assets": [
+      "assets/InformeSTR-009-2025/p001-001.png",
+      "assets/InformeSTR-009-2025/p001-002.png"
+    ],
+    "sha256": "5fe027f1cff73494b5692828309353f5ba75c77f8f204d8c5aa5296d982a8d51"
+  },
+  {
+    "number": 8,
+    "title": "Informe STR 008/2025",
+    "date": "2025-04-07",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-008-2025.pdf",
+    "pdf": "InformeSTR-008-2025.pdf",
+    "text": "InformeSTR-008-2025.md",
+    "assets": [
+      "assets/InformeSTR-008-2025/p001-001.png",
+      "assets/InformeSTR-008-2025/p001-002.png",
+      "assets/InformeSTR-008-2025/p001-003.png"
+    ],
+    "sha256": "63679ad91833a46e82f62cefada85fb7e0d27f9247abc2781bb85b84fe51610d"
+  },
+  {
+    "number": 7,
+    "title": "Informe STR 007/2025",
+    "date": "2025-03-24",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-007-2025.pdf",
+    "pdf": "InformeSTR-007-2025.pdf",
+    "text": "InformeSTR-007-2025.md",
+    "assets": [
+      "assets/InformeSTR-007-2025/p001-001.png",
+      "assets/InformeSTR-007-2025/p001-002.png",
+      "assets/InformeSTR-007-2025/p001-003.png",
+      "assets/InformeSTR-007-2025/p001-004.png"
+    ],
+    "sha256": "ea765868921507e409891cd063d3fcedde74c1ba8917f73ac1b6d346fda946f9"
+  },
+  {
+    "number": 6,
+    "title": "Informe STR 006/2025",
+    "date": "2025-03-13",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-006-2025.pdf",
+    "pdf": "InformeSTR-006-2025.pdf",
+    "text": "InformeSTR-006-2025.md",
+    "assets": [
+      "assets/InformeSTR-006-2025/p001-001.png",
+      "assets/InformeSTR-006-2025/p003-001.png",
+      "assets/InformeSTR-006-2025/p003-002.png"
+    ],
+    "sha256": "0ce268f6a5180130a3441c7a773e6d95c4ab23ba71a3d604d24e2af714be77c3"
+  },
+  {
+    "number": 5,
+    "title": "Informe STR 005/2025",
+    "date": "2025-02-24",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-005-2025.pdf",
+    "pdf": "InformeSTR-005-2025.pdf",
+    "text": "InformeSTR-005-2025.md",
+    "assets": [
+      "assets/InformeSTR-005-2025/p001-001.png",
+      "assets/InformeSTR-005-2025/p001-002.png",
+      "assets/InformeSTR-005-2025/p001-003.png"
+    ],
+    "sha256": "cc58aa2ade237693c4b3d485c6968c62afdf0eb7150957022c1ef81735de9767"
+  },
+  {
+    "number": 4,
+    "title": "Informe STR 004/2025",
+    "date": "2025-02-24",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-004-2025.pdf",
+    "pdf": "InformeSTR-004-2025.pdf",
+    "text": "InformeSTR-004-2025.md",
+    "assets": [
+      "assets/InformeSTR-004-2025/p001-001.png",
+      "assets/InformeSTR-004-2025/p001-002.png"
+    ],
+    "sha256": "eebd3462bf93906bd24e1f0d9a4badc4e2d4d5afd63cc9b2b22f4372c40e65b2"
+  },
+  {
+    "number": 3,
+    "title": "Informe STR 003/2025",
+    "date": "2025-02-17",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-003-2025.pdf",
+    "pdf": "InformeSTR-003-2025.pdf",
+    "text": "InformeSTR-003-2025.md",
+    "assets": [
+      "assets/InformeSTR-003-2025/p001-001.png",
+      "assets/InformeSTR-003-2025/p001-002.png",
+      "assets/InformeSTR-003-2025/p001-003.png"
+    ],
+    "sha256": "1fccd52e53c29da5424aa3d7db0af702b36cae182c315438819e8c578c710f5b"
+  },
+  {
+    "number": 2,
+    "title": "Informe STR 002/2025",
+    "date": "2025-01-13",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-002-2025.pdf",
+    "pdf": "InformeSTR-002-2025.pdf",
+    "text": "InformeSTR-002-2025.md",
+    "assets": [
+      "assets/InformeSTR-002-2025/p001-001.png",
+      "assets/InformeSTR-002-2025/p002-001.png",
+      "assets/InformeSTR-002-2025/p002-002.png"
+    ],
+    "sha256": "d0667ea0403f81875530c5060f18f6337f01fd8b123750c1d5cb4a4180a12d21"
+  },
+  {
+    "number": 1,
+    "title": "Informe STR 001/2025",
+    "date": "2025-01-10",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/informes_STR/InformeSTR-001-2025.pdf",
+    "pdf": "InformeSTR-001-2025.pdf",
+    "text": "InformeSTR-001-2025.md",
+    "assets": [
+      "assets/InformeSTR-001-2025/p001-001.png",
+      "assets/InformeSTR-001-2025/p001-002.png"
+    ],
+    "sha256": "82f8596eecc3c20b8cc6edc31b26b767870f0e6bba87cec475e087d0751e2e98"
+  }
+]

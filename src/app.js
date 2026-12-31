@@ -103,11 +103,78 @@ class BACENNavigator {
     }
 
     updateYearUI() {
+        for (const series of ['SPI', 'STR']) this.loadReports(this.currentYear, series);
         document.title = `BACEN Navigator - Normativas ${this.currentYear}`;
         document.getElementById('page-title').textContent =
             `Normativas do Banco Central do Brasil - ${this.currentYear}`;
         document.getElementById('help-year').textContent = this.currentYear;
         document.getElementById('year-select').value = this.currentYear;
+    }
+
+    async loadReports(year, series) {
+        if (!/^20[0-9]{2}$/.test(year) || !['SPI', 'STR'].includes(series)) return;
+        const id = series.toLowerCase();
+        const heading = document.getElementById(`${id}-heading`);
+        const list = document.getElementById(`${id}-list`);
+        const base = `./informes-${id}/${Number(year)}/`;
+        heading.textContent = `Informes ${series} · ${year}`;
+        list.textContent = 'Carregando informes…';
+        try {
+            const years = await fetch(`./informes-${id}/years.json`, { cache: 'no-store' });
+            if (!years.ok) throw new Error('Índice indisponível');
+            let items = [];
+            if ((await years.json()).includes(Number(year))) {
+                const response = await fetch(base + 'index.json', { cache: 'no-store' });
+                if (!response.ok) throw new Error('Ano indisponível');
+                items = await response.json();
+            }
+            if (this.currentYear !== year) return;
+            heading.textContent += ` (${items.length})`;
+            list.textContent = items.length ? '' : 'Nenhum informe arquivado neste ano.';
+            for (const item of items) {
+                const row = this.createElement('article', 'report-row');
+                const title = this.createElement('strong', '', item.title);
+                const date = this.createElement('span', '', item.date.split('-').reverse().join('/'));
+                row.append(title, date);
+                if (!Number.isSafeInteger(item.number) || item.number < 1) continue;
+                const stem = `Informe${series}-${String(item.number).padStart(3, '0')}-${Number(year)}`;
+                const links = [['PDF no BCB', this.getSafeNormativaLink(item.url)]];
+                if (item.pdf === stem + '.pdf') links.push(['PDF arquivado', base + item.pdf]);
+                if (item.text === stem + '.md') links.push([item.ocr ? 'Markdown (OCR)' : 'Markdown', base + item.text]);
+                for (const [label, url] of links) {
+                    if (!url) continue;
+                    const link = this.createElement('a', '', label);
+                    if (item.ocr && url.endsWith('.md')) link.title = 'Reconhecimento automático. Confira os dados no PDF.';
+                    link.href = url;
+                    link.target = '_blank';
+                    link.rel = 'noopener noreferrer';
+                    link.setAttribute('aria-label', `${item.title} — ${label}`);
+                    row.appendChild(link);
+                }
+                if (item.assets?.length) {
+                    const gallery = this.createElement('details', 'report-images');
+                    gallery.appendChild(this.createElement('summary', '', `Imagens (${item.assets.length})`));
+                    for (const path of item.assets) {
+                        const prefix = `assets/${stem}/`;
+                        if (!path.startsWith(prefix) || !/^p[0-9]+-[0-9]+\.png$/.test(path.slice(prefix.length))) continue;
+                        const link = this.createElement('a');
+                        link.href = base + path;
+                        link.target = '_blank';
+                        link.rel = 'noopener noreferrer';
+                        const image = this.createElement('img');
+                        image.loading = 'lazy';
+                        image.alt = `${item.title} — ${path.split('/').pop()}`;
+                        image.src = base + path;
+                        link.appendChild(image);
+                        gallery.appendChild(link);
+                    }
+                    row.appendChild(gallery);
+                }
+                list.appendChild(row);
+            }
+        } catch {
+            if (this.currentYear === year) list.textContent = 'Não foi possível carregar os informes.';
+        }
     }
 
     setupEventListeners() {

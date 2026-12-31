@@ -26,3 +26,5 @@ jobs:
           globs: |
             **/*.md
             #docs/**
+            #src/informes-spi/**
+            #src/informes-str/**
