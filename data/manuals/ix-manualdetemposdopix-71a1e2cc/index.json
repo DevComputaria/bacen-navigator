@@ -1,0 +1,682 @@
+{
+  "id": "ix-manualdetemposdopix-71a1e2cc",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IX_ManualdeTemposdoPix.pdf",
+  "references": [
+    {
+      "group": "Pix · Regulamentos e Manuais",
+      "name": "Manual de Tempos do Pix"
+    }
+  ],
+  "sha256": "29a6ee1b2aa470f3499886b396a311ae2454ead31c865a2e2fb10434ab17edce",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 2,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": [
+            "assets/2f1d50f0f1a83d1a254031acba67c167aa539589bffd155b1e02937e45286187.png"
+          ]
+        },
+        {
+          "page": 2,
+          "line": 16,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        }
+      ],
+      "sha256": "76b5669cc66ea9d4dff134abd9b9159f42f1c1ad9d86cbf744882cf9a89ccdda"
+    },
+    {
+      "id": "ch-002",
+      "title": "1. TEMPO MÁXIMO PARA AS TRANSAÇÕES DE PAGAMENTO NO ÂMBITO DO PIX",
+      "path": "chapters/ch-002.md",
+      "start": 3,
+      "end": 4,
+      "sections": [
+        {
+          "title": "1.1. ORDENS DE PAGAMENTO ENVIADAS PARA O CANAL PRIMÁRIO DE TRANSMISSÃO DE MENSAGENS DO SPI",
+          "level": 2,
+          "page": 3,
+          "y": 166,
+          "line": 41
+        },
+        {
+          "title": "1.2. ORDENS DE PAGAMENTO ENVIADAS PARA O CANAL SECUNDÁRIO DE TRANSMISSÃO DE MENSAGENS DO SPI",
+          "level": 2,
+          "page": 3,
+          "y": 547,
+          "line": 43
+        },
+        {
+          "title": "1.3. ORDENS DE PAGAMENTO LIQUIDADAS FORA DO SPI",
+          "level": 2,
+          "page": 4,
+          "y": 248,
+          "line": 82
+        },
+        {
+          "title": "1.4. ENVIO DAS TRANSAÇÕES LIQUIDADAS FORA DO SPI AO BC",
+          "level": 2,
+          "page": 4,
+          "y": 626,
+          "line": 84
+        }
+      ],
+      "pages": [
+        {
+          "page": 3,
+          "line": 3,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 4,
+          "line": 47,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        }
+      ],
+      "sha256": "d8d088f008193ff11563f1c67ce41f8d1e54320d539408d04cf564618cc6f446"
+    },
+    {
+      "id": "ch-003",
+      "title": "2. TEMPO MÁXIMO PARA AUTORIZAÇÃO DE INICIAÇÃO DE TRANSAÇÕES PELO PARTICIPANTE PRESTADOR DE SERVIÇO DE PAGAMENTO DO USUÁRIO PAGADOR",
+      "path": "chapters/ch-003.md",
+      "start": 5,
+      "end": 5,
+      "sections": [],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        }
+      ],
+      "sha256": "4ba011d956e301b2a4fb864eb4f700e9113fa911c7b121ad561133ead4bd7a5a"
+    },
+    {
+      "id": "ch-004",
+      "title": "3. TEMPOS MÁXIMOS PARA O PIX AUTOMÁTICO",
+      "path": "chapters/ch-004.md",
+      "start": 5,
+      "end": 7,
+      "sections": [
+        {
+          "title": "3.1. CONFIRMAÇÃO DO RECEBIMENTO DA SOLICITAÇÃO DE PERMISSÃO PELO PSP DO PAGADOR",
+          "level": 2,
+          "page": 5,
+          "y": 541,
+          "line": 5
+        },
+        {
+          "title": "3.2. CONFIRMAÇÃO DA AUTORIZAÇÃO PELO PSP DO RECEBEDOR",
+          "level": 2,
+          "page": 6,
+          "y": 234,
+          "line": 47
+        },
+        {
+          "title": "3.3. CONFIRMAÇÃO DO RECEBIMENTO DA INFORMAÇÃO DE CANCELAMENTO DA AUTORIZAÇÃO",
+          "level": 2,
+          "page": 6,
+          "y": 492,
+          "line": 49
+        },
+        {
+          "title": "3.4. CONFIRMAÇÃO DO RECEBIMENTO DA INFORMAÇÃO DE CANCELAMENTO DO DÉBITO AGENDADO OU DE UMA COBRANÇA . 7",
+          "level": 2,
+          "page": 7,
+          "y": 261,
+          "line": 96
+        }
+      ],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 6,
+          "line": 12,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 7,
+          "line": 59,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        }
+      ],
+      "sha256": "4b7d5bfa636cc95f459b2799737d2cf9594946d7d981416223cfed962ea4c6f5"
+    },
+    {
+      "id": "ch-005",
+      "title": "4. INDICADORES PARA CÁLCULO DOS ACORDOS DE NÍVEL DE SERVIÇO (ANS) DOS PARTICIPANTES",
+      "path": "chapters/ch-005.md",
+      "start": 7,
+      "end": 24,
+      "sections": [
+        {
+          "title": "4.1. ANS DO CICLO DE LIQUIDAÇÃO DE UM PIX",
+          "level": 2,
+          "page": 7,
+          "y": 708,
+          "line": 5
+        },
+        {
+          "title": "4.1.1. Indicadores calculados pelo SPI",
+          "level": 3,
+          "page": 10,
+          "y": 271,
+          "line": 104
+        },
+        {
+          "title": "4.1.2. Indicadores informados pelos participantes do Pix",
+          "level": 3,
+          "page": 11,
+          "y": 248,
+          "line": 171
+        },
+        {
+          "title": "4.2. ANS DO DICT",
+          "level": 2,
+          "page": 12,
+          "y": 355,
+          "line": 256
+        },
+        {
+          "title": "4.2.1. Indicadores calculados pelo DICT",
+          "level": 3,
+          "page": 12,
+          "y": 519,
+          "line": 258
+        },
+        {
+          "title": "4.2.2. Indicadores informados pelos participantes do Pix",
+          "level": 3,
+          "page": 15,
+          "y": 407,
+          "line": 476
+        },
+        {
+          "title": "4.3. ÍNDICE DE DISPONIBILIDADE DOS PARTICIPANTES",
+          "level": 2,
+          "page": 18,
+          "y": 319,
+          "line": 781
+        },
+        {
+          "title": "4.4. ANS DO CICLO DE CONCESSÃO DA AUTORIZAÇÃO DO PIX AUTOMÁTICO PELO USUÁRIO PAGADOR",
+          "level": 2,
+          "page": 20,
+          "y": 210,
+          "line": 892
+        },
+        {
+          "title": "4.4.1. Indicadores calculados pelo SPI",
+          "level": 3,
+          "page": 22,
+          "y": 369,
+          "line": 961
+        },
+        {
+          "title": "4.4.2. Indicadores informados pelos participantes do Pix",
+          "level": 3,
+          "page": 23,
+          "y": 221,
+          "line": 1017
+        },
+        {
+          "title": "4.5. ANS DO ENVIO DE INFORMAÇÕES AO BANCO CENTRAL",
+          "level": 2,
+          "page": 23,
+          "y": 500,
+          "line": 1049
+        },
+        {
+          "title": "4.5.1. Envio das transações Pix liquidadas no participante ao BC",
+          "level": 3,
+          "page": 23,
+          "y": 529,
+          "line": 1051
+        }
+      ],
+      "pages": [
+        {
+          "page": 7,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 8,
+          "line": 9,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png",
+            "assets/a9876f9889337ded84171cd65f75579d61f584aa54fe111417e3a9fefab68dbf.png"
+          ]
+        },
+        {
+          "page": 9,
+          "line": 51,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png",
+            "assets/7adfe88f2958bb790e63f031c17f8b518e4e18559d9b35dc3332b511eff50643.png"
+          ]
+        },
+        {
+          "page": 10,
+          "line": 91,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png",
+            "assets/aed407e705e66fd3e7967f150238929528a864e025e922f87d634358b2c46275.png"
+          ]
+        },
+        {
+          "page": 11,
+          "line": 154,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 12,
+          "line": 224,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 13,
+          "line": 282,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 14,
+          "line": 358,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 15,
+          "line": 434,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 16,
+          "line": 516,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 17,
+          "line": 613,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 18,
+          "line": 720,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 19,
+          "line": 802,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 20,
+          "line": 852,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 21,
+          "line": 899,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png",
+            "assets/036623c620046871dedaa1afbcc5f11d5dcfd3791e8085dac1e92c38109cdb4a.png"
+          ]
+        },
+        {
+          "page": 22,
+          "line": 931,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 23,
+          "line": 1002,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 24,
+          "line": 1060,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        }
+      ],
+      "sha256": "f080dbb91ab8dd182bac5e264e93c377321f0b70855247b7b9207e17f9c309d5"
+    },
+    {
+      "id": "ch-006",
+      "title": "5. OBSERVÂNCIA DOS ACORDOS DE NÍVEL DE SERVIÇO (ANS) DOS PARTICIPANTES",
+      "path": "chapters/ch-006.md",
+      "start": 24,
+      "end": 26,
+      "sections": [
+        {
+          "title": "5.1. INDICADORES DE NÍVEL 1",
+          "level": 2,
+          "page": 25,
+          "y": 221,
+          "line": 50
+        },
+        {
+          "title": "5.2. INDICADORES DE NÍVEL 2",
+          "level": 2,
+          "page": 25,
+          "y": 480,
+          "line": 77
+        },
+        {
+          "title": "5.3. CATEGORIAS, METAS E REFERÊNCIAS",
+          "level": 2,
+          "page": 26,
+          "y": 302,
+          "line": 134
+        }
+      ],
+      "pages": [
+        {
+          "page": 24,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 25,
+          "line": 36,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 26,
+          "line": 102,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        }
+      ],
+      "sha256": "0930b1f1b06580e711eda0956c3dcc7aa1804cc21f915a10031e762a867ce02f"
+    },
+    {
+      "id": "ch-007",
+      "title": "6. ANS DO BANCO CENTRAL DO BRASIL",
+      "path": "chapters/ch-007.md",
+      "start": 26,
+      "end": 28,
+      "sections": [
+        {
+          "title": "6.1. ANS DO SPI",
+          "level": 2,
+          "page": 26,
+          "y": 704,
+          "line": 5
+        },
+        {
+          "title": "6.1.1. Tempo dispendido no SPI",
+          "level": 3,
+          "page": 26,
+          "y": 733,
+          "line": 7
+        },
+        {
+          "title": "6.1.2. Índice de disponibilidade do SPI",
+          "level": 3,
+          "page": 27,
+          "y": 357,
+          "line": 54
+        },
+        {
+          "title": "6.2. ANS DO DICT",
+          "level": 2,
+          "page": 27,
+          "y": 552,
+          "line": 66
+        },
+        {
+          "title": "6.2.1. Tempo dispendido no DICT (consulta)",
+          "level": 3,
+          "page": 27,
+          "y": 581,
+          "line": 68
+        },
+        {
+          "title": "6.2.2. Tempo dispendido no DICT (atualização)",
+          "level": 3,
+          "page": 27,
+          "y": 695,
+          "line": 81
+        },
+        {
+          "title": "6.2.3. Índice de disponibilidade do DICT",
+          "level": 3,
+          "page": 28,
+          "y": 196,
+          "line": 111
+        }
+      ],
+      "pages": [
+        {
+          "page": 26,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 27,
+          "line": 11,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 28,
+          "line": 85,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        }
+      ],
+      "sha256": "6411fb71ad4594f708ad5ea8d8ae67f198e624e0e0e9e9684c317cf6b9a277cd"
+    },
+    {
+      "id": "ch-008",
+      "title": "7. HISTÓRICO DE REVISÃO",
+      "path": "chapters/ch-008.md",
+      "start": 29,
+      "end": 35,
+      "sections": [],
+      "pages": [
+        {
+          "page": 29,
+          "line": 3,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 30,
+          "line": 56,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 31,
+          "line": 110,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 32,
+          "line": 155,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 33,
+          "line": 201,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 34,
+          "line": 259,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        },
+        {
+          "page": 35,
+          "line": 314,
+          "assets": [
+            "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png"
+          ]
+        }
+      ],
+      "sha256": "bb153bfab7945b5f461ca8a354cdd0a41c9e9e32f42eb74282d1d795a5156c69"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/2f1d50f0f1a83d1a254031acba67c167aa539589bffd155b1e02937e45286187.png",
+      "width": 1767,
+      "height": 2500,
+      "pixel_sha256": "2f1d50f0f1a83d1a254031acba67c167aa539589bffd155b1e02937e45286187",
+      "diagram_status": "revisar",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "path": "assets/d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58.png",
+      "width": 1767,
+      "height": 292,
+      "pixel_sha256": "d834f64995b48208b69cbae3c523a489a81096cc2c4596419933416b6d4ccb58",
+      "diagram_status": "recorrente",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "path": "assets/a9876f9889337ded84171cd65f75579d61f584aa54fe111417e3a9fefab68dbf.png",
+      "width": 1398,
+      "height": 577,
+      "pixel_sha256": "a9876f9889337ded84171cd65f75579d61f584aa54fe111417e3a9fefab68dbf",
+      "diagram_status": "revisar",
+      "pages": [
+        8
+      ]
+    },
+    {
+      "path": "assets/7adfe88f2958bb790e63f031c17f8b518e4e18559d9b35dc3332b511eff50643.png",
+      "width": 1508,
+      "height": 549,
+      "pixel_sha256": "7adfe88f2958bb790e63f031c17f8b518e4e18559d9b35dc3332b511eff50643",
+      "diagram_status": "revisar",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "path": "assets/aed407e705e66fd3e7967f150238929528a864e025e922f87d634358b2c46275.png",
+      "width": 940,
+      "height": 506,
+      "pixel_sha256": "aed407e705e66fd3e7967f150238929528a864e025e922f87d634358b2c46275",
+      "diagram_status": "revisar",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "path": "assets/036623c620046871dedaa1afbcc5f11d5dcfd3791e8085dac1e92c38109cdb4a.png",
+      "width": 952,
+      "height": 445,
+      "pixel_sha256": "036623c620046871dedaa1afbcc5f11d5dcfd3791e8085dac1e92c38109cdb4a",
+      "diagram_status": "revisar",
+      "pages": [
+        21
+      ]
+    }
+  ],
+  "pages": 35,
+  "review": []
+}

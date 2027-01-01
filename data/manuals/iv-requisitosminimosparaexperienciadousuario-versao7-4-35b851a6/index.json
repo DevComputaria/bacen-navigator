@@ -1,0 +1,1124 @@
+{
+  "id": "iv-requisitosminimosparaexperienciadousuario-versao7-4-35b851a6",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao7-4.pdf",
+  "references": [
+    {
+      "group": "Pix · Versões futuras",
+      "name": "Requisitos Mínimos para a Experiência do Usuário · 7.4"
+    }
+  ],
+  "sha256": "524f1fe978c8b776841b226024e9359ac13b949ffcf198ecabc29ff0a978a403",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 3,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 2,
+          "line": 12,
+          "assets": []
+        },
+        {
+          "page": 3,
+          "line": 44,
+          "assets": []
+        }
+      ],
+      "sha256": "6907b399ef11e5d18b2918584ad257852ad3120797c6906d5b488b7b9f6395b0"
+    },
+    {
+      "id": "ch-002",
+      "title": "Introdução",
+      "path": "chapters/ch-002.md",
+      "start": 4,
+      "end": 4,
+      "sections": [],
+      "pages": [
+        {
+          "page": 4,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "4b7d6b8d7873010b0babdf04bc03e34901fecf0978091a382328e2719d83f844"
+    },
+    {
+      "id": "ch-003",
+      "title": "Obrigações e Recomendações Gerais",
+      "path": "chapters/ch-003.md",
+      "start": 5,
+      "end": 10,
+      "sections": [],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 6,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 7,
+          "line": 201,
+          "assets": []
+        },
+        {
+          "page": 8,
+          "line": 404,
+          "assets": []
+        },
+        {
+          "page": 9,
+          "line": 581,
+          "assets": []
+        },
+        {
+          "page": 10,
+          "line": 681,
+          "assets": []
+        }
+      ],
+      "sha256": "f1ba6d325f67ecd1811085790c40f95d7dc82846623bcd6c1f3a0ecced9c0f83"
+    },
+    {
+      "id": "ch-004",
+      "title": "Pix com chave Pix",
+      "path": "chapters/ch-004.md",
+      "start": 11,
+      "end": 17,
+      "sections": [],
+      "pages": [
+        {
+          "page": 11,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 12,
+          "line": 18,
+          "assets": []
+        },
+        {
+          "page": 13,
+          "line": 170,
+          "assets": []
+        },
+        {
+          "page": 14,
+          "line": 375,
+          "assets": []
+        },
+        {
+          "page": 15,
+          "line": 620,
+          "assets": []
+        },
+        {
+          "page": 16,
+          "line": 813,
+          "assets": []
+        },
+        {
+          "page": 17,
+          "line": 944,
+          "assets": []
+        }
+      ],
+      "sha256": "609220bd808722cae12afccb3c8fc7377d530dc38f834e46ad826de23d724526"
+    },
+    {
+      "id": "ch-005",
+      "title": "Pix com inserção manual dos dados de conta transacional",
+      "path": "chapters/ch-005.md",
+      "start": 18,
+      "end": 21,
+      "sections": [],
+      "pages": [
+        {
+          "page": 18,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 19,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 20,
+          "line": 193,
+          "assets": []
+        },
+        {
+          "page": 21,
+          "line": 399,
+          "assets": []
+        }
+      ],
+      "sha256": "8f1fe7be4e59ae976ed6be3637b617fbbf7f972bfd9f4b612e9fd3342db9f4b7"
+    },
+    {
+      "id": "ch-006",
+      "title": "Geração de QR Code estático",
+      "path": "chapters/ch-006.md",
+      "start": 22,
+      "end": 25,
+      "sections": [],
+      "pages": [
+        {
+          "page": 22,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 23,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 24,
+          "line": 145,
+          "assets": []
+        },
+        {
+          "page": 25,
+          "line": 358,
+          "assets": []
+        }
+      ],
+      "sha256": "15dd3b8c8b61a2b1d67d389b78ec43926d967105581b4883331792c6ed47cd20"
+    },
+    {
+      "id": "ch-007",
+      "title": "Pagamento através de QR Code estático",
+      "path": "chapters/ch-007.md",
+      "start": 26,
+      "end": 31,
+      "sections": [],
+      "pages": [
+        {
+          "page": 26,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 27,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 28,
+          "line": 188,
+          "assets": []
+        },
+        {
+          "page": 29,
+          "line": 294,
+          "assets": []
+        },
+        {
+          "page": 30,
+          "line": 415,
+          "assets": []
+        },
+        {
+          "page": 31,
+          "line": 547,
+          "assets": []
+        }
+      ],
+      "sha256": "cba772f314eb2633a605357375e239543a9d9ad7042bcefab82f1f12e49fd749"
+    },
+    {
+      "id": "ch-008",
+      "title": "Pagamento imediato ou com vencimento através de QR Code dinâmico",
+      "path": "chapters/ch-008.md",
+      "start": 32,
+      "end": 38,
+      "sections": [],
+      "pages": [
+        {
+          "page": 32,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 33,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 34,
+          "line": 277,
+          "assets": []
+        },
+        {
+          "page": 35,
+          "line": 416,
+          "assets": []
+        },
+        {
+          "page": 36,
+          "line": 583,
+          "assets": []
+        },
+        {
+          "page": 37,
+          "line": 736,
+          "assets": []
+        },
+        {
+          "page": 38,
+          "line": 943,
+          "assets": []
+        }
+      ],
+      "sha256": "0bc55e598f23477424b5093705149f9cbaf8f11c5fc2d5a75d1714cc3b66a039"
+    },
+    {
+      "id": "ch-009",
+      "title": "Extrato",
+      "path": "chapters/ch-009.md",
+      "start": 39,
+      "end": 41,
+      "sections": [],
+      "pages": [
+        {
+          "page": 39,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 40,
+          "line": 20,
+          "assets": []
+        },
+        {
+          "page": 41,
+          "line": 203,
+          "assets": []
+        }
+      ],
+      "sha256": "b473c86ebcc9e8f7691199f120edd6a75a5f35180e41067e07719135c1b926d8"
+    },
+    {
+      "id": "ch-010",
+      "title": "Devolução",
+      "path": "chapters/ch-010.md",
+      "start": 42,
+      "end": 46,
+      "sections": [],
+      "pages": [
+        {
+          "page": 42,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 43,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 44,
+          "line": 182,
+          "assets": []
+        },
+        {
+          "page": 45,
+          "line": 378,
+          "assets": []
+        },
+        {
+          "page": 46,
+          "line": 598,
+          "assets": []
+        }
+      ],
+      "sha256": "e15435303bb9bc6a739811466c8d7009cdb5e2b16f2f4e2fb1fa8ded337dcbf8"
+    },
+    {
+      "id": "ch-011",
+      "title": "Minhas Chaves",
+      "path": "chapters/ch-011.md",
+      "start": 47,
+      "end": 53,
+      "sections": [],
+      "pages": [
+        {
+          "page": 47,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 48,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 49,
+          "line": 147,
+          "assets": []
+        },
+        {
+          "page": 50,
+          "line": 328,
+          "assets": []
+        },
+        {
+          "page": 51,
+          "line": 473,
+          "assets": []
+        },
+        {
+          "page": 52,
+          "line": 611,
+          "assets": []
+        },
+        {
+          "page": 53,
+          "line": 745,
+          "assets": []
+        }
+      ],
+      "sha256": "34d3766c52bd34c2373eec5d3c2a81e6e01b7720513af1a1b951a7e8e1631545"
+    },
+    {
+      "id": "ch-012",
+      "title": "Meus Limites Pix",
+      "path": "chapters/ch-012.md",
+      "start": 54,
+      "end": 63,
+      "sections": [],
+      "pages": [
+        {
+          "page": 54,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 55,
+          "line": 20,
+          "assets": []
+        },
+        {
+          "page": 56,
+          "line": 264,
+          "assets": []
+        },
+        {
+          "page": 57,
+          "line": 404,
+          "assets": []
+        },
+        {
+          "page": 58,
+          "line": 537,
+          "assets": []
+        },
+        {
+          "page": 59,
+          "line": 695,
+          "assets": []
+        },
+        {
+          "page": 60,
+          "line": 808,
+          "assets": []
+        },
+        {
+          "page": 61,
+          "line": 985,
+          "assets": []
+        },
+        {
+          "page": 62,
+          "line": 1137,
+          "assets": []
+        },
+        {
+          "page": 63,
+          "line": 1267,
+          "assets": []
+        }
+      ],
+      "sha256": "3cd4e250e5b968eda5b6007924955baea067fb815d56e232f808b46982a09ed4"
+    },
+    {
+      "id": "ch-013",
+      "title": "Pix Agendado",
+      "path": "chapters/ch-013.md",
+      "start": 64,
+      "end": 70,
+      "sections": [],
+      "pages": [
+        {
+          "page": 64,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 65,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 66,
+          "line": 302,
+          "assets": []
+        },
+        {
+          "page": 67,
+          "line": 620,
+          "assets": []
+        },
+        {
+          "page": 68,
+          "line": 872,
+          "assets": []
+        },
+        {
+          "page": 69,
+          "line": 1028,
+          "assets": []
+        },
+        {
+          "page": 70,
+          "line": 1244,
+          "assets": []
+        }
+      ],
+      "sha256": "a56bf728fb8a8c4dc7d88d273315bfa561260a0c4d6986231128f26ac98584de"
+    },
+    {
+      "id": "ch-014",
+      "title": "Pix Copia e Cola",
+      "path": "chapters/ch-014.md",
+      "start": 71,
+      "end": 74,
+      "sections": [],
+      "pages": [
+        {
+          "page": 71,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 72,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 73,
+          "line": 129,
+          "assets": []
+        },
+        {
+          "page": 74,
+          "line": 302,
+          "assets": []
+        }
+      ],
+      "sha256": "24b530c3a516cc7cecaa8e26f6de31cb15d450e3c9cec4a77c97009e3de6373e"
+    },
+    {
+      "id": "ch-015",
+      "title": "Pix Saque e Pix Troco",
+      "path": "chapters/ch-015.md",
+      "start": 75,
+      "end": 82,
+      "sections": [],
+      "pages": [
+        {
+          "page": 75,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 76,
+          "line": 20,
+          "assets": []
+        },
+        {
+          "page": 77,
+          "line": 133,
+          "assets": []
+        },
+        {
+          "page": 78,
+          "line": 286,
+          "assets": []
+        },
+        {
+          "page": 79,
+          "line": 462,
+          "assets": []
+        },
+        {
+          "page": 80,
+          "line": 636,
+          "assets": []
+        },
+        {
+          "page": 81,
+          "line": 793,
+          "assets": []
+        },
+        {
+          "page": 82,
+          "line": 965,
+          "assets": []
+        }
+      ],
+      "sha256": "b650cb2d8fbd486ab7b70c21d3c1559b29466a0da5aeddb2aee8b1893d825ac6"
+    },
+    {
+      "id": "ch-016",
+      "title": "Pix Automático",
+      "path": "chapters/ch-016.md",
+      "start": 83,
+      "end": 104,
+      "sections": [],
+      "pages": [
+        {
+          "page": 83,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 84,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 85,
+          "line": 184,
+          "assets": []
+        },
+        {
+          "page": 86,
+          "line": 347,
+          "assets": []
+        },
+        {
+          "page": 87,
+          "line": 580,
+          "assets": []
+        },
+        {
+          "page": 88,
+          "line": 744,
+          "assets": []
+        },
+        {
+          "page": 89,
+          "line": 935,
+          "assets": []
+        },
+        {
+          "page": 90,
+          "line": 1095,
+          "assets": []
+        },
+        {
+          "page": 91,
+          "line": 1342,
+          "assets": []
+        },
+        {
+          "page": 92,
+          "line": 1457,
+          "assets": []
+        },
+        {
+          "page": 93,
+          "line": 1713,
+          "assets": []
+        },
+        {
+          "page": 94,
+          "line": 2015,
+          "assets": []
+        },
+        {
+          "page": 95,
+          "line": 2180,
+          "assets": []
+        },
+        {
+          "page": 96,
+          "line": 2309,
+          "assets": []
+        },
+        {
+          "page": 97,
+          "line": 2496,
+          "assets": []
+        },
+        {
+          "page": 98,
+          "line": 2656,
+          "assets": []
+        },
+        {
+          "page": 99,
+          "line": 2807,
+          "assets": []
+        },
+        {
+          "page": 100,
+          "line": 3000,
+          "assets": []
+        },
+        {
+          "page": 101,
+          "line": 3162,
+          "assets": []
+        },
+        {
+          "page": 102,
+          "line": 3290,
+          "assets": []
+        },
+        {
+          "page": 103,
+          "line": 3448,
+          "assets": []
+        },
+        {
+          "page": 104,
+          "line": 3607,
+          "assets": []
+        }
+      ],
+      "sha256": "25efb04686e71c134b0339c122de21f1243d948cb10aa6ce3bb0e79203115817"
+    },
+    {
+      "id": "ch-017",
+      "title": "Autoatendimento MED",
+      "path": "chapters/ch-017.md",
+      "start": 105,
+      "end": 119,
+      "sections": [],
+      "pages": [
+        {
+          "page": 105,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 106,
+          "line": 22,
+          "assets": []
+        },
+        {
+          "page": 107,
+          "line": 258,
+          "assets": []
+        },
+        {
+          "page": 108,
+          "line": 455,
+          "assets": []
+        },
+        {
+          "page": 109,
+          "line": 725,
+          "assets": []
+        },
+        {
+          "page": 110,
+          "line": 1039,
+          "assets": []
+        },
+        {
+          "page": 111,
+          "line": 1383,
+          "assets": []
+        },
+        {
+          "page": 112,
+          "line": 1721,
+          "assets": []
+        },
+        {
+          "page": 113,
+          "line": 1995,
+          "assets": []
+        },
+        {
+          "page": 114,
+          "line": 2131,
+          "assets": []
+        },
+        {
+          "page": 115,
+          "line": 2326,
+          "assets": []
+        },
+        {
+          "page": 116,
+          "line": 2529,
+          "assets": []
+        },
+        {
+          "page": 117,
+          "line": 2662,
+          "assets": []
+        },
+        {
+          "page": 118,
+          "line": 2815,
+          "assets": []
+        },
+        {
+          "page": 119,
+          "line": 2933,
+          "assets": []
+        }
+      ],
+      "sha256": "93cae17b398dd066c625556692e81792d650ce25720a0e404da86b13efc1ca6c"
+    },
+    {
+      "id": "ch-018",
+      "title": "Serviços de iniciação de transação de pagamento no Pix",
+      "path": "chapters/ch-018.md",
+      "start": 120,
+      "end": 124,
+      "sections": [],
+      "pages": [
+        {
+          "page": 120,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 121,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 122,
+          "line": 115,
+          "assets": []
+        },
+        {
+          "page": 123,
+          "line": 195,
+          "assets": []
+        },
+        {
+          "page": 124,
+          "line": 281,
+          "assets": []
+        }
+      ],
+      "sha256": "a181882ac307ccbe2eaf690ed55527dde716dd6dd1b77578a65f049de9382e57"
+    },
+    {
+      "id": "ch-019",
+      "title": "Integração com Lista de Contatos",
+      "path": "chapters/ch-019.md",
+      "start": 125,
+      "end": 126,
+      "sections": [],
+      "pages": [
+        {
+          "page": 125,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 126,
+          "line": 19,
+          "assets": []
+        }
+      ],
+      "sha256": "ddac0dfae2e5d12bfa59da166734a785512218fab9f60d5776fa5a515b928e08"
+    },
+    {
+      "id": "ch-020",
+      "title": "Pix em Internet Banking",
+      "path": "chapters/ch-020.md",
+      "start": 127,
+      "end": 132,
+      "sections": [],
+      "pages": [
+        {
+          "page": 127,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 128,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 129,
+          "line": 102,
+          "assets": []
+        },
+        {
+          "page": 130,
+          "line": 204,
+          "assets": []
+        },
+        {
+          "page": 131,
+          "line": 381,
+          "assets": []
+        },
+        {
+          "page": 132,
+          "line": 592,
+          "assets": []
+        }
+      ],
+      "sha256": "e504c6eb2384108cd6a56dbc0eec2b39c38503ac7dbb40f3fffa99fdc3a5d93e"
+    },
+    {
+      "id": "ch-021",
+      "title": "Acessibilidade no Pix",
+      "path": "chapters/ch-021.md",
+      "start": 133,
+      "end": 134,
+      "sections": [],
+      "pages": [
+        {
+          "page": 133,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 134,
+          "line": 19,
+          "assets": []
+        }
+      ],
+      "sha256": "7b111f8d4ef5e4f642e7ead8407caac048b343f0b54f6dce5ed870b1e61195e1"
+    },
+    {
+      "id": "ch-022",
+      "title": "Anexo I",
+      "path": "chapters/ch-022.md",
+      "start": 135,
+      "end": 142,
+      "sections": [],
+      "pages": [
+        {
+          "page": 135,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 136,
+          "line": 35,
+          "assets": []
+        },
+        {
+          "page": 137,
+          "line": 108,
+          "assets": []
+        },
+        {
+          "page": 138,
+          "line": 195,
+          "assets": []
+        },
+        {
+          "page": 139,
+          "line": 290,
+          "assets": []
+        },
+        {
+          "page": 140,
+          "line": 388,
+          "assets": []
+        },
+        {
+          "page": 141,
+          "line": 464,
+          "assets": []
+        },
+        {
+          "page": 142,
+          "line": 544,
+          "assets": []
+        }
+      ],
+      "sha256": "b66ffdaa182d7bef9d34652cfd9fa6215ec5c44e8a039a42500093e7793bf4c7"
+    },
+    {
+      "id": "ch-023",
+      "title": "Histórico de revisão",
+      "path": "chapters/ch-023.md",
+      "start": 143,
+      "end": 171,
+      "sections": [],
+      "pages": [
+        {
+          "page": 143,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 144,
+          "line": 77,
+          "assets": []
+        },
+        {
+          "page": 145,
+          "line": 161,
+          "assets": []
+        },
+        {
+          "page": 146,
+          "line": 237,
+          "assets": []
+        },
+        {
+          "page": 147,
+          "line": 257,
+          "assets": []
+        },
+        {
+          "page": 148,
+          "line": 350,
+          "assets": []
+        },
+        {
+          "page": 149,
+          "line": 375,
+          "assets": []
+        },
+        {
+          "page": 150,
+          "line": 450,
+          "assets": []
+        },
+        {
+          "page": 151,
+          "line": 483,
+          "assets": []
+        },
+        {
+          "page": 152,
+          "line": 538,
+          "assets": []
+        },
+        {
+          "page": 153,
+          "line": 607,
+          "assets": []
+        },
+        {
+          "page": 154,
+          "line": 658,
+          "assets": []
+        },
+        {
+          "page": 155,
+          "line": 740,
+          "assets": []
+        },
+        {
+          "page": 156,
+          "line": 817,
+          "assets": []
+        },
+        {
+          "page": 157,
+          "line": 902,
+          "assets": []
+        },
+        {
+          "page": 158,
+          "line": 979,
+          "assets": []
+        },
+        {
+          "page": 159,
+          "line": 1058,
+          "assets": []
+        },
+        {
+          "page": 160,
+          "line": 1138,
+          "assets": []
+        },
+        {
+          "page": 161,
+          "line": 1190,
+          "assets": []
+        },
+        {
+          "page": 162,
+          "line": 1284,
+          "assets": []
+        },
+        {
+          "page": 163,
+          "line": 1368,
+          "assets": []
+        },
+        {
+          "page": 164,
+          "line": 1458,
+          "assets": []
+        },
+        {
+          "page": 165,
+          "line": 1554,
+          "assets": []
+        },
+        {
+          "page": 166,
+          "line": 1654,
+          "assets": []
+        },
+        {
+          "page": 167,
+          "line": 1754,
+          "assets": []
+        },
+        {
+          "page": 168,
+          "line": 1830,
+          "assets": []
+        },
+        {
+          "page": 169,
+          "line": 1889,
+          "assets": []
+        },
+        {
+          "page": 170,
+          "line": 1981,
+          "assets": []
+        },
+        {
+          "page": 171,
+          "line": 2081,
+          "assets": []
+        }
+      ],
+      "sha256": "4287bfae6514dd32301e5dcaf58ecb5286bf346c743c1408200109aa68d75c61"
+    }
+  ],
+  "images": [],
+  "pages": 171,
+  "review": []
+}

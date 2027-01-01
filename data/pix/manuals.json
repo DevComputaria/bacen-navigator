@@ -1,0 +1,87 @@
+{
+  "manuals": {
+    "Manual de Redes do SFN": [
+      "../manuals/manual-de-redes-do-sfn-ver-9-4-c54920ec/index.json"
+    ],
+    "Manual de Segurança do SFN": [
+      "../manuals/manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9/index.json",
+      "../manuals/manual-de-seguranca-do-sfn-vol-i-v6-01-242e321a/index.json"
+    ],
+    "Catálogo de Serviços do SFN": [
+      "../manuals/catalogo-de-servicos-do-sfn-volume-vi-versao-513-96e0c5b3/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-i-versao-513-11acb007/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-ii-versao-513-ef0cef82/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-iii-versao-513-8c804e55/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-i-versao-512-61f7742b/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-ii-versao-512-c31a422a/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-iii-versao-512-59d2feed/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-iv-versao-512-d8b70034/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-v-versao-512-ebfcb837/index.json",
+      "../manuals/catalogo-de-servicos-do-sfn-volume-vi-versao-512-a5574fee/index.json"
+    ],
+    "Manual das Interfaces de Comunicação": [
+      "../manuals/manual-das-interfaces-de-comunicacao-1-12-577d8e7c/index.json"
+    ],
+    "Manual de Uso da Marca": [
+      "../manuals/i-manual-uso-marca-pix-eb27af0a/index.json"
+    ],
+    "Manual de Padrões para Iniciação do Pix": [
+      "../manuals/ii-manualdepadroesparainiciacaodopix-f4be47d1/index.json"
+    ],
+    "Manual de Fluxos do Processo de Efetivação do Pix": [
+      "../manuals/iii-manualdefluxosdoprocessodeefetivacaodopix-9cbcfafc/index.json"
+    ],
+    "Requisitos Mínimos para a Experiência do Usuário": [
+      "../manuals/iv-requisitosminimosparaexperienciadousuario-7bd8cd13/index.json"
+    ],
+    "Manual de Tempos do Pix": [
+      "../manuals/ix-manualdetemposdopix-71a1e2cc/index.json"
+    ],
+    "Manual Operacional do DICT": [
+      "../manuals/x-manualoperacionaldodict-bf031245/index.json"
+    ],
+    "Manual de Resolução de Disputas": [
+      "../manuals/xi-manual-de-resolucao-de-disputa-245642a0/index.json"
+    ],
+    "Manual de Penalidades": [
+      "normas/resolucao-bcb-507/normativa.md"
+    ]
+  },
+  "future": [
+    {
+      "id": "iii-manualdefluxosdoprocessodeefetivacaodopix-versao2-2-b23d81fc",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/III_ManualdeFluxosdoProcessodeEfetivacaodoPix-versao2-2.pdf",
+      "references": [
+        {
+          "group": "Pix · Versões futuras",
+          "name": "Manual de Fluxos do Processo de Efetivação do Pix · 2.2"
+        }
+      ],
+      "index": "../manuals/iii-manualdefluxosdoprocessodeefetivacaodopix-versao2-2-b23d81fc/index.json"
+    },
+    {
+      "id": "iv-requisitosminimosparaexperienciadousuario-versao7-4-35b851a6",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao7-4.pdf",
+      "references": [
+        {
+          "group": "Pix · Versões futuras",
+          "name": "Requisitos Mínimos para a Experiência do Usuário · 7.4"
+        }
+      ],
+      "index": "../manuals/iv-requisitosminimosparaexperienciadousuario-versao7-4-35b851a6/index.json"
+    },
+    {
+      "id": "iv-requisitosminimosparaexperienciadousuario-versao8-0-e239c590",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/versoes_futuras/IV_RequisitosMinimosparaExperienciadoUsuario-versao8-0.pdf",
+      "references": [
+        {
+          "group": "Pix · Versões futuras",
+          "name": "Requisitos Mínimos para a Experiência do Usuário · 8.0"
+        }
+      ],
+      "index": "../manuals/iv-requisitosminimosparaexperienciadousuario-versao8-0-e239c590/index.json"
+    }
+  ]
+}

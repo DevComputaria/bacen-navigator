@@ -1,0 +1,2507 @@
+{
+  "id": "x-manualoperacionaldodict-bf031245",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/X_ManualOperacionaldoDICT.pdf",
+  "references": [
+    {
+      "group": "Pix · Regulamentos e Manuais",
+      "name": "Manual Operacional do DICT"
+    }
+  ],
+  "sha256": "b97a2ae8ec2086ccf74c6b23d7caac84c46913c3e153df2509629955983eb713",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 4,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": [
+            "assets/617d98ffea13fdff47633fecc652b496f36835eabc72a377133a1cfb29024633.png"
+          ]
+        },
+        {
+          "page": 2,
+          "line": 19,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 3,
+          "line": 124,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 4,
+          "line": 234,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "62e5d3d218337173993a280c925cb56689493bd4bda42a5b420435f5a1082ce5"
+    },
+    {
+      "id": "ch-002",
+      "title": "1 CHAVES PIX",
+      "path": "chapters/ch-002.md",
+      "start": 5,
+      "end": 5,
+      "sections": [
+        {
+          "title": "1.1 CHAVES BLOQUEADAS POR ORDEM JUDICIAL",
+          "level": 2,
+          "page": 5,
+          "y": 477,
+          "line": 61
+        }
+      ],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "44b288fd081d702b80eb0953c47da363719496032c6eb882ea138b6cd2809e6e"
+    },
+    {
+      "id": "ch-003",
+      "title": "2 VALIDAÇÃO DAS CHAVES PIX",
+      "path": "chapters/ch-003.md",
+      "start": 5,
+      "end": 8,
+      "sections": [
+        {
+          "title": "2.1 VALIDAÇÃO DA POSSE DA CHAVE",
+          "level": 2,
+          "page": 5,
+          "y": 633,
+          "line": 5
+        },
+        {
+          "title": "2.2 VALIDAÇÃO DA SITUAÇÃO CADASTRAL DO USUÁRIO NA RECEITA FEDERAL",
+          "level": 2,
+          "page": 6,
+          "y": 235,
+          "line": 33
+        },
+        {
+          "title": "2.3 VALIDAÇÃO DOS NOMES VINCULADOS ÀS CHAVES PIX",
+          "level": 2,
+          "page": 6,
+          "y": 578,
+          "line": 71
+        }
+      ],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 6,
+          "line": 15,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 7,
+          "line": 75,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 8,
+          "line": 138,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "aad1bcbaf6e0c313a6595c148d05187cde345574b11a0b175b67bc9f1e104275"
+    },
+    {
+      "id": "ch-004",
+      "title": "3 FLUXO DE REGISTRO DE CHAVE",
+      "path": "chapters/ch-004.md",
+      "start": 8,
+      "end": 16,
+      "sections": [
+        {
+          "title": "3.1 FLUXO DE REGISTRO DE CHAVE POR SOLICITAÇÃO DO USUÁRIO FINAL (PARTICIPANTES DO PIX COM ACESSO DIRETO AO DICT) 8",
+          "level": 2,
+          "page": 8,
+          "y": 494,
+          "line": 5
+        },
+        {
+          "title": "3.2 FLUXO DE REGISTRO DE CHAVE POR SOLICITAÇÃO DO USUÁRIO FINAL (PARTICIPANTES DO PIX COM ACESSO INDIRETO AO DICT)",
+          "level": 2,
+          "page": 11,
+          "y": 155,
+          "line": 194
+        },
+        {
+          "title": "3.3 FLUXO DE REGISTRO DE CHAVE INICIADO PELO PARTICIPANTE (PARTICIPANTES DO PIX COM ACESSO DIRETO AO DICT)",
+          "level": 2,
+          "page": 14,
+          "y": 114,
+          "line": 420
+        },
+        {
+          "title": "3.4 FLUXO DE REGISTRO DE CHAVE INICIADO PELO PARTICIPANTE (PARTICIPANTES DO PIX COM ACESSO INDIRETO AO DICT)",
+          "level": 2,
+          "page": 15,
+          "y": 237,
+          "line": 514
+        }
+      ],
+      "pages": [
+        {
+          "page": 8,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 9,
+          "line": 11,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/40f5cd4efaace166d6052c0b92a89e5054c64ba55e150cc4c20ede1a71418ddd.png"
+          ]
+        },
+        {
+          "page": 10,
+          "line": 73,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 11,
+          "line": 186,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/4ba7d67025bef42aa0c545a1659da2e2dfe23867ef3ec8254032eef5fb8c80ac.png"
+          ]
+        },
+        {
+          "page": 12,
+          "line": 235,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 13,
+          "line": 358,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 14,
+          "line": 416,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/7857f24c350188b9c10a8bd79cf12e1cb669d9635568f2206a2ade5595da3fb6.png"
+          ]
+        },
+        {
+          "page": 15,
+          "line": 486,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/65f584a1c34e1017e65365c4534ca8ae331a82c6bb726ae1fe7afe62970dc19c.png"
+          ]
+        },
+        {
+          "page": 16,
+          "line": 543,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "31de3066353a8094b73fee8b0b19d612db275d07e878a77b64ad687d02526136"
+    },
+    {
+      "id": "ch-005",
+      "title": "4 FLUXO DE EXCLUSÃO DE CHAVE",
+      "path": "chapters/ch-005.md",
+      "start": 17,
+      "end": 23,
+      "sections": [
+        {
+          "title": "4.1 EXCLUSÃO DE CHAVE POR INCOMPATIBILIDADE DE DADOS COM A RECEITA FEDERAL",
+          "level": 2,
+          "page": 17,
+          "y": 160,
+          "line": 13
+        },
+        {
+          "title": "4.2 FLUXO DE EXCLUSÃO DE CHAVE POR SOLICITAÇÃO DO USUÁRIO FINAL (PARTICIPANTES DO PIX COM ACESSO DIRETO AO DICT)",
+          "level": 2,
+          "page": 17,
+          "y": 350,
+          "line": 27
+        },
+        {
+          "title": "4.3 FLUXO DE EXCLUSÃO DE CHAVE POR SOLICITAÇÃO DO USUÁRIO FINAL (PARTICIPANTES DO PIX COM ACESSO INDIRETO AO DICT)",
+          "level": 2,
+          "page": 18,
+          "y": 484,
+          "line": 128
+        },
+        {
+          "title": "4.4 FLUXO DE EXCLUSÃO DE CHAVE INICIADO PELO PARTICIPANTE (PARTICIPANTES DO PIX COM ACESSO DIRETO AO DICT)",
+          "level": 2,
+          "page": 20,
+          "y": 414,
+          "line": 251
+        },
+        {
+          "title": "4.5 FLUXO DE EXCLUSÃO DE CHAVE INICIADO PELO PARTICIPANTE (PARTICIPANTES DO PIX COM ACESSO INDIRETO AO DICT)",
+          "level": 2,
+          "page": 22,
+          "y": 114,
+          "line": 334
+        }
+      ],
+      "pages": [
+        {
+          "page": 17,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/5915284e24dfa9d28f63d478a5d753bd38624c5ee58a184344c1a0f5001e70bb.png"
+          ]
+        },
+        {
+          "page": 18,
+          "line": 51,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 19,
+          "line": 134,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/6a818ea22b05406162bad331d99013f121e17874ad55798755da58a8eebe02cd.png"
+          ]
+        },
+        {
+          "page": 20,
+          "line": 197,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 21,
+          "line": 257,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/420b1d2006e283f83df0f9527e117e2a7605bcb69a89c664448081db9a56b677.png"
+          ]
+        },
+        {
+          "page": 22,
+          "line": 330,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/a7145e9a8935e3e0e381fc2508fd3bad8db5112b7f06bfd466c4c2a2b7d7515c.png"
+          ]
+        },
+        {
+          "page": 23,
+          "line": 379,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "4920fb2baadcdd4a4d70b860705c5b3cbe9a5a0996e38101fa95db0eb860097e"
+    },
+    {
+      "id": "ch-006",
+      "title": "5 FLUXO DE PORTABILIDADE DE CHAVE",
+      "path": "chapters/ch-006.md",
+      "start": 23,
+      "end": 32,
+      "sections": [
+        {
+          "title": "5.1 FLUXO DE PORTABILIDADE PARA O PSP REIVINDICADOR COM ACESSO DIRETO AO DICT",
+          "level": 2,
+          "page": 24,
+          "y": 154,
+          "line": 18
+        },
+        {
+          "title": "5.2 FLUXO DE PORTABILIDADE PARA O PSP REIVINDICADOR COM ACESSO INDIRETO AO DICT",
+          "level": 2,
+          "page": 26,
+          "y": 127,
+          "line": 171
+        },
+        {
+          "title": "5.3 FLUXO DE PORTABILIDADE PARA O PSP DOADOR COM ACESSO DIRETO AO DICT",
+          "level": 2,
+          "page": 28,
+          "y": 356,
+          "line": 383
+        },
+        {
+          "title": "5.4 FLUXO DE PORTABILIDADE PARA O PSP DOADOR COM ACESSO INDIRETO AO DICT",
+          "level": 2,
+          "page": 30,
+          "y": 603,
+          "line": 500
+        }
+      ],
+      "pages": [
+        {
+          "page": 23,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 24,
+          "line": 10,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/e5701432c822c1c88abe045b4442bdda8033ac962cd89d425869658f63d6ff2c.png"
+          ]
+        },
+        {
+          "page": 25,
+          "line": 65,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 26,
+          "line": 165,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/ba097348b3db2c80afe292edf0f4508dac5b861ed4742ffcb9eaadee27bbadad.png"
+          ]
+        },
+        {
+          "page": 27,
+          "line": 199,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 28,
+          "line": 330,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 29,
+          "line": 387,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/5f911d32756f2d8e149941244f9d4d1cd15587bae890a167b34d38ee5386b655.png"
+          ]
+        },
+        {
+          "page": 30,
+          "line": 436,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 31,
+          "line": 504,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/51237f6842ac61897cadd1464440b9904ade73a2cb03abb02c890cada0f1b60b.png"
+          ]
+        },
+        {
+          "page": 32,
+          "line": 544,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "2e3ec42d0e241ee2f05d7eacceb3bb07eefa55fdf25dfaf95badea7d6a5c2fc1"
+    },
+    {
+      "id": "ch-007",
+      "title": "6 FLUXO DE REIVINDICAÇÃO DE POSSE DE CHAVE",
+      "path": "chapters/ch-007.md",
+      "start": 33,
+      "end": 46,
+      "sections": [
+        {
+          "title": "6.1 FLUXO DE REIVINDICAÇÃO DE POSSE PARA O PSP REIVINDICADOR COM ACESSO DIRETO AO DICT",
+          "level": 2,
+          "page": 33,
+          "y": 658,
+          "line": 46
+        },
+        {
+          "title": "6.2 FLUXO DE REIVINDICAÇÃO DE POSSE PARA O PSP REIVINDICADOR COM ACESSO INDIRETO AO DICT",
+          "level": 2,
+          "page": 36,
+          "y": 366,
+          "line": 236
+        },
+        {
+          "title": "6.3 FLUXO DE REIVINDICAÇÃO DE POSSE PARA O PSP DOADOR COM ACESSO DIRETO AO DICT",
+          "level": 2,
+          "page": 40,
+          "y": 114,
+          "line": 481
+        },
+        {
+          "title": "6.4 FLUXO DE REIVINDICAÇÃO DE POSSE PARA O PSP DOADOR COM ACESSO INDIRETO AO DICT",
+          "level": 2,
+          "page": 43,
+          "y": 182,
+          "line": 737
+        }
+      ],
+      "pages": [
+        {
+          "page": 33,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 34,
+          "line": 55,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/a9abe96d8c51b00cde0aa9aca5bbcb47852048fda6922e93324a1f9fa185cd22.png"
+          ]
+        },
+        {
+          "page": 35,
+          "line": 113,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 36,
+          "line": 193,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 37,
+          "line": 242,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/f5467766fe95be324a61b93c3e583513770dafc2db7fb42d5e3c52501e625869.png"
+          ]
+        },
+        {
+          "page": 38,
+          "line": 281,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 39,
+          "line": 379,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 40,
+          "line": 477,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/812d024b2bf9e390afc0e8400b7389ef4e8d36f2e127992e9c9ab984325ec516.png"
+          ]
+        },
+        {
+          "page": 41,
+          "line": 519,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 42,
+          "line": 629,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 43,
+          "line": 723,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/6bb6594cfe5c9e05a06e1e4e64e9410f5fb80941d53b9599832765b7263950d3.png"
+          ]
+        },
+        {
+          "page": 44,
+          "line": 759,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 45,
+          "line": 866,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 46,
+          "line": 972,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "bbba5bd0270cd2f2768f939ec9286c5b539feb36f58d74585f32a994aa7dac78"
+    },
+    {
+      "id": "ch-008",
+      "title": "7 FLUXO DE ALTERAÇÃO DOS DADOS VINCULADOS À CHAVE",
+      "path": "chapters/ch-008.md",
+      "start": 46,
+      "end": 51,
+      "sections": [
+        {
+          "title": "7.1 FLUXO DE ALTERAÇÃO DOS DADOS VINCULADOS À CHAVE (PARTICIPANTES DO PIX COM ACESSO DIRETO AO DICT)",
+          "level": 2,
+          "page": 46,
+          "y": 681,
+          "line": 8
+        },
+        {
+          "title": "7.2 FLUXO DE ALTERAÇÃO DOS DADOS VINCULADOS À CHAVE (PARTICIPANTES DO PIX COM ACESSO INDIRETO AO DICT)",
+          "level": 2,
+          "page": 48,
+          "y": 568,
+          "line": 100
+        },
+        {
+          "title": "7.3 ALTERAÇÃO DOS DADOS VINCULADOS À CHAVE PARA CORREÇÃO DE INCONSISTÊNCIAS",
+          "level": 2,
+          "page": 51,
+          "y": 526,
+          "line": 242
+        }
+      ],
+      "pages": [
+        {
+          "page": 46,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 47,
+          "line": 14,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/5af2a5056c21be0f58a85050734e002776cbcd08a2442e755185ca40f09aecad.png",
+            "assets/9b9a1150438d4948b44895ce8f78df2b63fcc76237007b4f434bb03ba0012ff8.png"
+          ]
+        },
+        {
+          "page": 48,
+          "line": 24,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 49,
+          "line": 106,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/b8734a53b31bc87d4e8078f9476107c084224966b0f815678764e367824b8f4a.png"
+          ]
+        },
+        {
+          "page": 50,
+          "line": 114,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/bafc0191175af38b82261b1482054ff51620889c6e703755d4f8d2875a47176e.png"
+          ]
+        },
+        {
+          "page": 51,
+          "line": 162,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "1ce0363c6b86cfdddff78c416250d2bb32926846eebed8ca0efbca5d4945600b"
+    },
+    {
+      "id": "ch-009",
+      "title": "8 FLUXO DE CONSULTA DE CHAVE",
+      "path": "chapters/ch-009.md",
+      "start": 51,
+      "end": 60,
+      "sections": [
+        {
+          "title": "8.1 DADOS DE CHAVE PERMITIDOS NA EXIBIÇÃO AO USUÁRIO",
+          "level": 2,
+          "page": 52,
+          "y": 396,
+          "line": 57
+        },
+        {
+          "title": "8.2 FLUXO DE CONSULTA PARA O PARTICIPANTE DO PIX COM ACESSO DIRETO AO DICT",
+          "level": 2,
+          "page": 52,
+          "y": 586,
+          "line": 73
+        },
+        {
+          "title": "8.3 FLUXO DE CONSULTA PARA O PARTICIPANTE DO PIX COM ACESSO INDIRETO AO DICT",
+          "level": 2,
+          "page": 54,
+          "y": 508,
+          "line": 211
+        },
+        {
+          "title": "8.4 FLUXO DE CONSULTA PARA O PARTICIPANTE DO PIX QUE ATUA COMO PRESTADOR DE SERVIÇO DE INICIAÇÃO DE TRANSAÇÃO DE PAGAMENTO, COM ACESSO DIRETO AO DICT",
+          "level": 2,
+          "page": 57,
+          "y": 196,
+          "line": 394
+        },
+        {
+          "title": "8.5 FLUXO DE CONSULTA PARA O PARTICIPANTE DO PIX QUE ATUA COMO PRESTADOR DE SERVIÇO DE INICIAÇÃO DE TRANSAÇÃO DE PAGAMENTO, COM ACESSO INDIRETO AO DICT",
+          "level": 2,
+          "page": 58,
+          "y": 551,
+          "line": 518
+        }
+      ],
+      "pages": [
+        {
+          "page": 51,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 52,
+          "line": 22,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 53,
+          "line": 81,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/30ba1db25fdbcf92c4d60668de2b21183f6ead9cb80845a0670ece94104ea5b8.png"
+          ]
+        },
+        {
+          "page": 54,
+          "line": 143,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 55,
+          "line": 215,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/654a7d9dfbae985beb9d2f83ff0d9cfec41e2d2ad122c17cdb36fb9f2ad3ecb1.png"
+          ]
+        },
+        {
+          "page": 56,
+          "line": 264,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 57,
+          "line": 380,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/5893dde172fa44335e55fd981f1fdde5ee291cc8e7a943e6223993778507db96.png"
+          ]
+        },
+        {
+          "page": 58,
+          "line": 447,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 59,
+          "line": 524,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/3f8ab4fdc0cc78b903a640f6eace8ce4ce18d410c3bd49481ed26246499ab6c8.png"
+          ]
+        },
+        {
+          "page": 60,
+          "line": 574,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "1e6aa6c194de0dcbe57c378d6d9a132ca1145744f709752f028fe65abdc37b64"
+    },
+    {
+      "id": "ch-010",
+      "title": "9 FLUXO DE VERIFICAÇÃO DE SINCRONISMO",
+      "path": "chapters/ch-010.md",
+      "start": 61,
+      "end": 68,
+      "sections": [
+        {
+          "title": "9.1 VERIFICAÇÃO DE VSYNC (PARTICIPANTE DO PIX COM ACESSO DIRETO AO DICT)",
+          "level": 2,
+          "page": 62,
+          "y": 545,
+          "line": 84
+        },
+        {
+          "title": "9.2 VERIFICAÇÃO DE VSYNC (PARTICIPANTE DO PIX COM ACESSO INDIRETO AO DICT)",
+          "level": 2,
+          "page": 63,
+          "y": 720,
+          "line": 142
+        },
+        {
+          "title": "9.3 LISTA DE CIDS",
+          "level": 2,
+          "page": 65,
+          "y": 404,
+          "line": 263
+        },
+        {
+          "title": "9.3.1 Participante do Pix com acesso direto",
+          "level": 3,
+          "page": 65,
+          "y": 581,
+          "line": 265
+        },
+        {
+          "title": "9.3.2 Participante do Pix com acesso indireto",
+          "level": 3,
+          "page": 66,
+          "y": 727,
+          "line": 319
+        }
+      ],
+      "pages": [
+        {
+          "page": 61,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 62,
+          "line": 48,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 63,
+          "line": 88,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/1d65b8f0d699b6e6485a781c0c7f2220c9f70c6ff221da4923e62ef695a327a8.png"
+          ]
+        },
+        {
+          "page": 64,
+          "line": 146,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/74d7096d572e0c015bc30d8ca020e54792302307ddbbd0aea356f6ab6fc06b6e.png"
+          ]
+        },
+        {
+          "page": 65,
+          "line": 189,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 66,
+          "line": 269,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/d6ede357b70822834a0ddcac8c127ba8d278f0ecb61ea72326851ec144849147.png"
+          ]
+        },
+        {
+          "page": 67,
+          "line": 323,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/22396621e7b5bbe86aae6588fc4973f39c0dae0841af1cde36cc2e38cfa6a2d7.png"
+          ]
+        },
+        {
+          "page": 68,
+          "line": 370,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "696b3bf21f8662ae44215923c2e50b29ddbfab6175b2ebe0d4e4145774a957df"
+    },
+    {
+      "id": "ch-011",
+      "title": "10 FLUXO DE NOTIFICAÇÃO DE INFRAÇÃO",
+      "path": "chapters/ch-011.md",
+      "start": 68,
+      "end": 75,
+      "sections": [
+        {
+          "title": "10.1 NOTIFICAÇÃO DE INFRAÇÃO PARA SOLICITAÇÃO DE DEVOLUÇÃO",
+          "level": 2,
+          "page": 68,
+          "y": 594,
+          "line": 5
+        },
+        {
+          "title": "10.1.1 Fluxo de notificação de infração para abertura de solicitação de devolução",
+          "level": 3,
+          "page": 72,
+          "y": 396,
+          "line": 287
+        },
+        {
+          "title": "10.2 NOTIFICAÇÃO DE INFRAÇÃO PARA MARCAÇÃO DE FRAUDE TRANSACIONAL",
+          "level": 2,
+          "page": 72,
+          "y": 477,
+          "line": 289
+        },
+        {
+          "title": "10.2.1 Fluxo de notificação de infração para marcação de fraude transacional entre participantes do Pix com acesso direto ao DICT",
+          "level": 3,
+          "page": 73,
+          "y": 634,
+          "line": 363
+        },
+        {
+          "title": "10.2.2 Fluxo de notificação de infração para marcação de fraude transacional entre participantes do Pix com acesso indireto ao DICT",
+          "level": 3,
+          "page": 74,
+          "y": 470,
+          "line": 398
+        }
+      ],
+      "pages": [
+        {
+          "page": 68,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 69,
+          "line": 16,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 70,
+          "line": 94,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 71,
+          "line": 174,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 72,
+          "line": 250,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 73,
+          "line": 298,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 74,
+          "line": 369,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/e4b7b148a6e091c43401569da7269459c3dc29434ba7e4bba54bac4094ef0a0f.png"
+          ]
+        },
+        {
+          "page": 75,
+          "line": 406,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/ceee9b050c6f79566e871e1533e7a80ab13b179a03e91250fce5baeac08ed7ec.png"
+          ]
+        }
+      ],
+      "sha256": "b08f026bc421891e5d99adedfb4844d5949daff30b7c783ed049a55f2349abb3"
+    },
+    {
+      "id": "ch-012",
+      "title": "11 INTERFACE DE COMUNICAÇÃO",
+      "path": "chapters/ch-012.md",
+      "start": 75,
+      "end": 75,
+      "sections": [],
+      "pages": [
+        {
+          "page": 75,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "3913aaf18b5af23940f5921bcca99c3d013273907050720bbf3d1ed72bafdb75"
+    },
+    {
+      "id": "ch-013",
+      "title": "12 CACHE DE CHAVES CONSULTADAS",
+      "path": "chapters/ch-013.md",
+      "start": 76,
+      "end": 76,
+      "sections": [],
+      "pages": [
+        {
+          "page": 76,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "b59173f69b217f4dafce6fc31a86d732698c44c0dfdf7bf4b69200deab3f671c"
+    },
+    {
+      "id": "ch-014",
+      "title": "13 MECANISMOS DE PREVENÇÃO A ATAQUES DE LEITURA",
+      "path": "chapters/ch-014.md",
+      "start": 76,
+      "end": 80,
+      "sections": [
+        {
+          "title": "13.1 MECANISMOS ADOTADOS PELO DICT",
+          "level": 2,
+          "page": 76,
+          "y": 462,
+          "line": 5
+        },
+        {
+          "title": "13.2 MECANISMOS QUE DEVEM SER ADOTADOS PELOS PARTICIPANTES DO PIX",
+          "level": 2,
+          "page": 78,
+          "y": 342,
+          "line": 143
+        },
+        {
+          "title": "13.2.1 Verificação de autenticidade do usuário solicitante da consulta",
+          "level": 3,
+          "page": 78,
+          "y": 479,
+          "line": 145
+        },
+        {
+          "title": "13.2.2 Estabelecimento de política interna de limitação de consultas",
+          "level": 3,
+          "page": 78,
+          "y": 707,
+          "line": 147
+        },
+        {
+          "title": "13.2.3 Monitoramento qualitativo e permanente das consultas",
+          "level": 3,
+          "page": 79,
+          "y": 275,
+          "line": 191
+        },
+        {
+          "title": "13.2.4 Plano de ação para tratamento de casos suspeitos",
+          "level": 3,
+          "page": 80,
+          "y": 329,
+          "line": 242
+        },
+        {
+          "title": "13.2.5 Restrição dos dados da chave exibidos ao usuário que faz a consulta",
+          "level": 3,
+          "page": 80,
+          "y": 503,
+          "line": 244
+        }
+      ],
+      "pages": [
+        {
+          "page": 76,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 77,
+          "line": 26,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 78,
+          "line": 100,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 79,
+          "line": 151,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 80,
+          "line": 203,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "fe6110460dd95d2583d519e87eab7864f7f8eb47eea19ab3bd14bb908fd7e5d9"
+    },
+    {
+      "id": "ch-015",
+      "title": "14 LIMITAÇÃO DE REQUISIÇÕES À API DO DICT",
+      "path": "chapters/ch-015.md",
+      "start": 81,
+      "end": 82,
+      "sections": [],
+      "pages": [
+        {
+          "page": 81,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 82,
+          "line": 134,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "f5ec31be98f8afd4b150f2931252521ccb8cf7f5699813f65276a501fcd0e3fb"
+    },
+    {
+      "id": "ch-016",
+      "title": "15 FLUXO DE VERIFICAÇÃO DE CHAVES PIX REGISTRADAS",
+      "path": "chapters/ch-016.md",
+      "start": 82,
+      "end": 84,
+      "sections": [
+        {
+          "title": "15.1 FLUXO DE VERIFICAÇÃO DE CHAVES PIX REGISTRADAS PARA O PARTICIPANTE DO PIX COM ACESSO DIRETO AO DICT",
+          "level": 2,
+          "page": 82,
+          "y": 434,
+          "line": 5
+        },
+        {
+          "title": "15.2 FLUXO DE VERIFICAÇÃO DE CHAVES PIX REGISTRADAS PARA O PARTICIPANTE DO PIX COM ACESSO INDIRETO AO DICT",
+          "level": 2,
+          "page": 83,
+          "y": 560,
+          "line": 57
+        }
+      ],
+      "pages": [
+        {
+          "page": 82,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 83,
+          "line": 17,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/aaec079f0af2555ab8e3974998ea898812f0a9399d2c25a9212b8b6517e2307f.png"
+          ]
+        },
+        {
+          "page": 84,
+          "line": 63,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/bfbf425f87ab6a649f2b95cabb173df0295b9625167899e13359384cd0614aba.png"
+          ]
+        }
+      ],
+      "sha256": "da6445524b5c5625ab97d7c0c76e75a8bb9f8bd54b206a8c60c0966facec601d"
+    },
+    {
+      "id": "ch-017",
+      "title": "16 CACHE DE EXISTÊNCIA DE CHAVE PIX",
+      "path": "chapters/ch-017.md",
+      "start": 85,
+      "end": 85,
+      "sections": [],
+      "pages": [
+        {
+          "page": 85,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "930c4fc03e32b2fe82281d7ed6d38f382dee8d190d3e22d25333ce3e4c8446a1"
+    },
+    {
+      "id": "ch-018",
+      "title": "17 FLUXO DE SOLICITAÇÃO DE DEVOLUÇÃO",
+      "path": "chapters/ch-018.md",
+      "start": 85,
+      "end": 101,
+      "sections": [
+        {
+          "title": "17.1 SOLICITAÇÃO DE DEVOLUÇÃO POR FALHA OPERACIONAL",
+          "level": 2,
+          "page": 88,
+          "y": 450,
+          "line": 227
+        },
+        {
+          "title": "17.1.1 Fluxo de solicitação de devolução por “falha operacional do PSP do pagador” (participantes do Pix com acesso direto ao DICT)",
+          "level": 3,
+          "page": 89,
+          "y": 441,
+          "line": 278
+        },
+        {
+          "title": "17.1.2 Fluxo de solicitação de devolução por “falha operacional do PSP do pagador” (participantes do Pix com acesso indireto ao DICT)",
+          "level": 3,
+          "page": 91,
+          "y": 492,
+          "line": 385
+        },
+        {
+          "title": "17.2 FLUXO DE SOLICITAÇÃO DE DEVOLUÇÃO POR “FUNDADA SUSPEITA DE FRAUDE”",
+          "level": 2,
+          "page": 95,
+          "y": 127,
+          "line": 612
+        },
+        {
+          "title": "17.3 FLUXO DE SOLICITAÇÃO DE DEVOLUÇÃO POR ERRO DO PSP DO PAGADOR NO ENVIO DE ORDEM DE PAGAMENTO REFERENTE AO PIX AUTOMÁTICO",
+          "level": 2,
+          "page": 95,
+          "y": 251,
+          "line": 614
+        },
+        {
+          "title": "17.3.1 Fluxo de solicitação de devolução por erro do PSP do pagador no envio de ordem de pagamento referente ao Pix Automático (participantes do Pix com acesso direto ao DICT)",
+          "level": 3,
+          "page": 95,
+          "y": 497,
+          "line": 632
+        },
+        {
+          "title": "17.3.2 Fluxo de solicitação de devolução por erro do PSP do pagador no envio de ordem de pagamento referente ao Pix Automático (participantes do Pix com acesso indireto ao DICT)",
+          "level": 3,
+          "page": 98,
+          "y": 209,
+          "line": 774
+        }
+      ],
+      "pages": [
+        {
+          "page": 85,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 86,
+          "line": 16,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 87,
+          "line": 93,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 88,
+          "line": 189,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 89,
+          "line": 243,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 90,
+          "line": 284,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/48f39f5b8368cada5e76b94ce1dea65aceaca6414ef9025f980526792bff5b53.png"
+          ]
+        },
+        {
+          "page": 91,
+          "line": 333,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 92,
+          "line": 391,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/621f6838f2cd09f627ec79a836a5da664d6f2b97c431f9bf93b930a0816bed40.png"
+          ]
+        },
+        {
+          "page": 93,
+          "line": 410,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 94,
+          "line": 517,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 95,
+          "line": 600,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 96,
+          "line": 640,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/1e8afb95a6f8fe9c63431f7b2e5cbc8648f74db70b3b829d6e696e54eedf0ab8.png"
+          ]
+        },
+        {
+          "page": 97,
+          "line": 660,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 98,
+          "line": 758,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 99,
+          "line": 780,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/b81058a3042af508dfe49dd9e6fb70021f384eb3c68388ae06d81eb7cc9d08e6.png"
+          ]
+        },
+        {
+          "page": 100,
+          "line": 795,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 101,
+          "line": 933,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "33c5744eb32e8960d8baa62bd7a0e7559e8e4d67953f976df68d756b55dfc307"
+    },
+    {
+      "id": "ch-019",
+      "title": "18 FLUXO DE CONSULTA A INFORMAÇÕES DE SEGURANÇA",
+      "path": "chapters/ch-019.md",
+      "start": 102,
+      "end": 106,
+      "sections": [
+        {
+          "title": "18.1 FLUXO DE CONSULTA A INFORMAÇÕES DE SEGURANÇA PARA O PARTICIPANTE DO PIX COM ACESSO DIRETO AO DICT",
+          "level": 2,
+          "page": 103,
+          "y": 423,
+          "line": 83
+        },
+        {
+          "title": "18.2 FLUXO DE CONSULTA A INFORMAÇÕES DE SEGURANÇA PARA O PARTICIPANTE DO PIX COM ACESSO INDIRETO AO DICT",
+          "level": 2,
+          "page": 104,
+          "y": 408,
+          "line": 159
+        }
+      ],
+      "pages": [
+        {
+          "page": 102,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 103,
+          "line": 61,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/f8aa9d53d5407524abe3779ca044ebdd8dd978a9434b04bdb9293ea00e3c8782.png"
+          ]
+        },
+        {
+          "page": 104,
+          "line": 96,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 105,
+          "line": 165,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/476e1da4899af447aeef4dcae543dc54032b2a52113b90d427deb3298168baaa.png"
+          ]
+        },
+        {
+          "page": 106,
+          "line": 234,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "8b6b347463cf251c3508c8c6cc845206f38137072ebafac68c14bdada4eb5007"
+    },
+    {
+      "id": "ch-020",
+      "title": "19 CONSULTA DE BALDES",
+      "path": "chapters/ch-020.md",
+      "start": 106,
+      "end": 106,
+      "sections": [],
+      "pages": [
+        {
+          "page": 106,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "1afcf9b71fc8d4002326d153a4d01f3eebd237e9bf37afba3fb1bc6b25b82604"
+    },
+    {
+      "id": "ch-021",
+      "title": "20 FLUXO DE RECUPERAÇÃO DE VALORES",
+      "path": "chapters/ch-021.md",
+      "start": 107,
+      "end": 126,
+      "sections": [
+        {
+          "title": "20.1 REGRAS GERAIS",
+          "level": 2,
+          "page": 108,
+          "y": 605,
+          "line": 147
+        },
+        {
+          "title": "20.1.1 Instauração",
+          "level": 3,
+          "page": 109,
+          "y": 278,
+          "line": 205
+        },
+        {
+          "title": "20.1.2 Rastreamento",
+          "level": 3,
+          "page": 109,
+          "y": 681,
+          "line": 207
+        },
+        {
+          "title": "20.1.3 Priorização",
+          "level": 3,
+          "page": 110,
+          "y": 248,
+          "line": 233
+        },
+        {
+          "title": "20.1.4 Solicitação de bloqueio",
+          "level": 3,
+          "page": 110,
+          "y": 423,
+          "line": 242
+        },
+        {
+          "title": "20.1.5 Análise",
+          "level": 3,
+          "page": 110,
+          "y": 651,
+          "line": 263
+        },
+        {
+          "title": "20.1.6 Devolução",
+          "level": 3,
+          "page": 111,
+          "y": 732,
+          "line": 314
+        },
+        {
+          "title": "20.1.7 Desbloqueio dos recursos",
+          "level": 3,
+          "page": 113,
+          "y": 127,
+          "line": 377
+        },
+        {
+          "title": "20.1.8 Recuperação de valores para transações liquidadas nos sistemas dos participantes",
+          "level": 3,
+          "page": 113,
+          "y": 261,
+          "line": 409
+        },
+        {
+          "title": "20.1.9 Contestação de transação de devolução por fraude",
+          "level": 3,
+          "page": 113,
+          "y": 530,
+          "line": 411
+        },
+        {
+          "title": "20.1.10 Cancelamento da Recuperação de Valores",
+          "level": 3,
+          "page": 114,
+          "y": 181,
+          "line": 441
+        },
+        {
+          "title": "20.1.11 Alteração da Recuperação de Valores",
+          "level": 3,
+          "page": 114,
+          "y": 623,
+          "line": 487
+        },
+        {
+          "title": "20.2 FLUXO DE INSTAURAÇÃO E SOLICITAÇÃO DE BLOQUEIO",
+          "level": 2,
+          "page": 115,
+          "y": 157,
+          "line": 502
+        },
+        {
+          "title": "20.3 FLUXO DE ANÁLISE",
+          "level": 2,
+          "page": 118,
+          "y": 345,
+          "line": 678
+        },
+        {
+          "title": "20.4 FLUXO DE DEVOLUÇÃO",
+          "level": 2,
+          "page": 120,
+          "y": 601,
+          "line": 814
+        }
+      ],
+      "pages": [
+        {
+          "page": 107,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 108,
+          "line": 78,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 109,
+          "line": 161,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 110,
+          "line": 216,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 111,
+          "line": 271,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 112,
+          "line": 318,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 113,
+          "line": 370,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 114,
+          "line": 428,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 115,
+          "line": 491,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/5352119e8d3b3adece6edca4829722d2a30a039932799dc290b5dbfe6a52d125.png"
+          ]
+        },
+        {
+          "page": 116,
+          "line": 508,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 117,
+          "line": 514,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 118,
+          "line": 624,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 119,
+          "line": 682,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/f60e547ff8cf85a098d49551bd67551731deaaed12b867d95f145d94852dffd6.png"
+          ]
+        },
+        {
+          "page": 120,
+          "line": 733,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 121,
+          "line": 818,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/3cb04911999299b7ebd6263b1358902a86de0a1cf21df36dc31f2792c6d01a05.png"
+          ]
+        },
+        {
+          "page": 122,
+          "line": 828,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 123,
+          "line": 947,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 124,
+          "line": 1009,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/f0341a87858e9ee8a569d4110f00b6785f057163be10834a43a76d94a8f966ff.png"
+          ]
+        },
+        {
+          "page": 125,
+          "line": 1019,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 126,
+          "line": 1165,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "60089659896e2877736314bdc19a1d7cef570543e86c018dbd0180a10802c7cb"
+    },
+    {
+      "id": "ch-022",
+      "title": "21 NOTIFICAÇÕES DE EVENTOS",
+      "path": "chapters/ch-022.md",
+      "start": 127,
+      "end": 128,
+      "sections": [
+        {
+          "title": "21.1 EVENTOS EXISTENTES",
+          "level": 2,
+          "page": 128,
+          "y": 114,
+          "line": 81
+        },
+        {
+          "title": "21.1.1 Relacionados a Recuperação de Valores",
+          "level": 3,
+          "page": 128,
+          "y": 143,
+          "line": 87
+        }
+      ],
+      "pages": [
+        {
+          "page": 127,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 128,
+          "line": 77,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "669018ba354549069dafb1ba6b5e16405ac4f2482af73c323fe3be382eb6948f"
+    },
+    {
+      "id": "ch-023",
+      "title": "22 HISTÓRICO DE REVISÃO",
+      "path": "chapters/ch-023.md",
+      "start": 129,
+      "end": 146,
+      "sections": [],
+      "pages": [
+        {
+          "page": 129,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 130,
+          "line": 60,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 131,
+          "line": 107,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 132,
+          "line": 152,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 133,
+          "line": 201,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 134,
+          "line": 245,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 135,
+          "line": 295,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 136,
+          "line": 342,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 137,
+          "line": 391,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 138,
+          "line": 440,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 139,
+          "line": 485,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 140,
+          "line": 536,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 141,
+          "line": 586,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 142,
+          "line": 631,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 143,
+          "line": 692,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 144,
+          "line": 747,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 145,
+          "line": 798,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 146,
+          "line": 854,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "efa07f68f274ad766ae07dff5139dfc96779a6b24b5e825242bc1bfc9c5e7c64"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/617d98ffea13fdff47633fecc652b496f36835eabc72a377133a1cfb29024633.png",
+      "width": 1767,
+      "height": 2500,
+      "pixel_sha256": "617d98ffea13fdff47633fecc652b496f36835eabc72a377133a1cfb29024633",
+      "diagram_status": "revisar",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "path": "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+      "width": 1767,
+      "height": 292,
+      "pixel_sha256": "0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2",
+      "diagram_status": "recorrente",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ]
+    },
+    {
+      "path": "assets/40f5cd4efaace166d6052c0b92a89e5054c64ba55e150cc4c20ede1a71418ddd.png",
+      "width": 1408,
+      "height": 896,
+      "pixel_sha256": "40f5cd4efaace166d6052c0b92a89e5054c64ba55e150cc4c20ede1a71418ddd",
+      "diagram_status": "revisar",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "path": "assets/4ba7d67025bef42aa0c545a1659da2e2dfe23867ef3ec8254032eef5fb8c80ac.png",
+      "width": 1408,
+      "height": 1106,
+      "pixel_sha256": "4ba7d67025bef42aa0c545a1659da2e2dfe23867ef3ec8254032eef5fb8c80ac",
+      "diagram_status": "revisar",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "path": "assets/7857f24c350188b9c10a8bd79cf12e1cb669d9635568f2206a2ade5595da3fb6.png",
+      "width": 802,
+      "height": 585,
+      "pixel_sha256": "7857f24c350188b9c10a8bd79cf12e1cb669d9635568f2206a2ade5595da3fb6",
+      "diagram_status": "revisar",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "path": "assets/65f584a1c34e1017e65365c4534ca8ae331a82c6bb726ae1fe7afe62970dc19c.png",
+      "width": 917,
+      "height": 800,
+      "pixel_sha256": "65f584a1c34e1017e65365c4534ca8ae331a82c6bb726ae1fe7afe62970dc19c",
+      "diagram_status": "revisar",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/5915284e24dfa9d28f63d478a5d753bd38624c5ee58a184344c1a0f5001e70bb.png",
+      "width": 1081,
+      "height": 659,
+      "pixel_sha256": "5915284e24dfa9d28f63d478a5d753bd38624c5ee58a184344c1a0f5001e70bb",
+      "diagram_status": "revisar",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "path": "assets/6a818ea22b05406162bad331d99013f121e17874ad55798755da58a8eebe02cd.png",
+      "width": 1106,
+      "height": 818,
+      "pixel_sha256": "6a818ea22b05406162bad331d99013f121e17874ad55798755da58a8eebe02cd",
+      "diagram_status": "revisar",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "path": "assets/420b1d2006e283f83df0f9527e117e2a7605bcb69a89c664448081db9a56b677.png",
+      "width": 868,
+      "height": 589,
+      "pixel_sha256": "420b1d2006e283f83df0f9527e117e2a7605bcb69a89c664448081db9a56b677",
+      "diagram_status": "revisar",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "path": "assets/a7145e9a8935e3e0e381fc2508fd3bad8db5112b7f06bfd466c4c2a2b7d7515c.png",
+      "width": 868,
+      "height": 749,
+      "pixel_sha256": "a7145e9a8935e3e0e381fc2508fd3bad8db5112b7f06bfd466c4c2a2b7d7515c",
+      "diagram_status": "revisar",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "path": "assets/e5701432c822c1c88abe045b4442bdda8033ac962cd89d425869658f63d6ff2c.png",
+      "width": 1406,
+      "height": 980,
+      "pixel_sha256": "e5701432c822c1c88abe045b4442bdda8033ac962cd89d425869658f63d6ff2c",
+      "diagram_status": "revisar",
+      "pages": [
+        24
+      ]
+    },
+    {
+      "path": "assets/ba097348b3db2c80afe292edf0f4508dac5b861ed4742ffcb9eaadee27bbadad.png",
+      "width": 1407,
+      "height": 1272,
+      "pixel_sha256": "ba097348b3db2c80afe292edf0f4508dac5b861ed4742ffcb9eaadee27bbadad",
+      "diagram_status": "revisar",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "path": "assets/5f911d32756f2d8e149941244f9d4d1cd15587bae890a167b34d38ee5386b655.png",
+      "width": 911,
+      "height": 760,
+      "pixel_sha256": "5f911d32756f2d8e149941244f9d4d1cd15587bae890a167b34d38ee5386b655",
+      "diagram_status": "revisar",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "path": "assets/51237f6842ac61897cadd1464440b9904ade73a2cb03abb02c890cada0f1b60b.png",
+      "width": 982,
+      "height": 975,
+      "pixel_sha256": "51237f6842ac61897cadd1464440b9904ade73a2cb03abb02c890cada0f1b60b",
+      "diagram_status": "revisar",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/a9abe96d8c51b00cde0aa9aca5bbcb47852048fda6922e93324a1f9fa185cd22.png",
+      "width": 1408,
+      "height": 990,
+      "pixel_sha256": "a9abe96d8c51b00cde0aa9aca5bbcb47852048fda6922e93324a1f9fa185cd22",
+      "diagram_status": "revisar",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "path": "assets/f5467766fe95be324a61b93c3e583513770dafc2db7fb42d5e3c52501e625869.png",
+      "width": 1408,
+      "height": 1281,
+      "pixel_sha256": "f5467766fe95be324a61b93c3e583513770dafc2db7fb42d5e3c52501e625869",
+      "diagram_status": "revisar",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "path": "assets/812d024b2bf9e390afc0e8400b7389ef4e8d36f2e127992e9c9ab984325ec516.png",
+      "width": 1100,
+      "height": 956,
+      "pixel_sha256": "812d024b2bf9e390afc0e8400b7389ef4e8d36f2e127992e9c9ab984325ec516",
+      "diagram_status": "revisar",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "path": "assets/6bb6594cfe5c9e05a06e1e4e64e9410f5fb80941d53b9599832765b7263950d3.png",
+      "width": 1105,
+      "height": 1164,
+      "pixel_sha256": "6bb6594cfe5c9e05a06e1e4e64e9410f5fb80941d53b9599832765b7263950d3",
+      "diagram_status": "revisar",
+      "pages": [
+        43
+      ]
+    },
+    {
+      "path": "assets/5af2a5056c21be0f58a85050734e002776cbcd08a2442e755185ca40f09aecad.png",
+      "width": 1408,
+      "height": 986,
+      "pixel_sha256": "5af2a5056c21be0f58a85050734e002776cbcd08a2442e755185ca40f09aecad",
+      "diagram_status": "revisar",
+      "pages": [
+        47
+      ]
+    },
+    {
+      "path": "assets/9b9a1150438d4948b44895ce8f78df2b63fcc76237007b4f434bb03ba0012ff8.png",
+      "width": 1408,
+      "height": 997,
+      "pixel_sha256": "9b9a1150438d4948b44895ce8f78df2b63fcc76237007b4f434bb03ba0012ff8",
+      "diagram_status": "revisar",
+      "pages": [
+        47
+      ]
+    },
+    {
+      "path": "assets/b8734a53b31bc87d4e8078f9476107c084224966b0f815678764e367824b8f4a.png",
+      "width": 1408,
+      "height": 1284,
+      "pixel_sha256": "b8734a53b31bc87d4e8078f9476107c084224966b0f815678764e367824b8f4a",
+      "diagram_status": "revisar",
+      "pages": [
+        49
+      ]
+    },
+    {
+      "path": "assets/bafc0191175af38b82261b1482054ff51620889c6e703755d4f8d2875a47176e.png",
+      "width": 1408,
+      "height": 1289,
+      "pixel_sha256": "bafc0191175af38b82261b1482054ff51620889c6e703755d4f8d2875a47176e",
+      "diagram_status": "revisar",
+      "pages": [
+        50
+      ]
+    },
+    {
+      "path": "assets/30ba1db25fdbcf92c4d60668de2b21183f6ead9cb80845a0670ece94104ea5b8.png",
+      "width": 1115,
+      "height": 831,
+      "pixel_sha256": "30ba1db25fdbcf92c4d60668de2b21183f6ead9cb80845a0670ece94104ea5b8",
+      "diagram_status": "revisar",
+      "pages": [
+        53
+      ]
+    },
+    {
+      "path": "assets/654a7d9dfbae985beb9d2f83ff0d9cfec41e2d2ad122c17cdb36fb9f2ad3ecb1.png",
+      "width": 1406,
+      "height": 1324,
+      "pixel_sha256": "654a7d9dfbae985beb9d2f83ff0d9cfec41e2d2ad122c17cdb36fb9f2ad3ecb1",
+      "diagram_status": "revisar",
+      "pages": [
+        55
+      ]
+    },
+    {
+      "path": "assets/5893dde172fa44335e55fd981f1fdde5ee291cc8e7a943e6223993778507db96.png",
+      "width": 1151,
+      "height": 729,
+      "pixel_sha256": "5893dde172fa44335e55fd981f1fdde5ee291cc8e7a943e6223993778507db96",
+      "diagram_status": "revisar",
+      "pages": [
+        57
+      ]
+    },
+    {
+      "path": "assets/3f8ab4fdc0cc78b903a640f6eace8ce4ce18d410c3bd49481ed26246499ab6c8.png",
+      "width": 1409,
+      "height": 1245,
+      "pixel_sha256": "3f8ab4fdc0cc78b903a640f6eace8ce4ce18d410c3bd49481ed26246499ab6c8",
+      "diagram_status": "revisar",
+      "pages": [
+        59
+      ]
+    },
+    {
+      "path": "assets/1d65b8f0d699b6e6485a781c0c7f2220c9f70c6ff221da4923e62ef695a327a8.png",
+      "width": 631,
+      "height": 472,
+      "pixel_sha256": "1d65b8f0d699b6e6485a781c0c7f2220c9f70c6ff221da4923e62ef695a327a8",
+      "diagram_status": "revisar",
+      "pages": [
+        63
+      ]
+    },
+    {
+      "path": "assets/74d7096d572e0c015bc30d8ca020e54792302307ddbbd0aea356f6ab6fc06b6e.png",
+      "width": 641,
+      "height": 632,
+      "pixel_sha256": "74d7096d572e0c015bc30d8ca020e54792302307ddbbd0aea356f6ab6fc06b6e",
+      "diagram_status": "revisar",
+      "pages": [
+        64
+      ]
+    },
+    {
+      "path": "assets/d6ede357b70822834a0ddcac8c127ba8d278f0ecb61ea72326851ec144849147.png",
+      "width": 631,
+      "height": 472,
+      "pixel_sha256": "d6ede357b70822834a0ddcac8c127ba8d278f0ecb61ea72326851ec144849147",
+      "diagram_status": "revisar",
+      "pages": [
+        66
+      ]
+    },
+    {
+      "path": "assets/22396621e7b5bbe86aae6588fc4973f39c0dae0841af1cde36cc2e38cfa6a2d7.png",
+      "width": 751,
+      "height": 632,
+      "pixel_sha256": "22396621e7b5bbe86aae6588fc4973f39c0dae0841af1cde36cc2e38cfa6a2d7",
+      "diagram_status": "revisar",
+      "pages": [
+        67
+      ]
+    },
+    {
+      "path": "assets/e4b7b148a6e091c43401569da7269459c3dc29434ba7e4bba54bac4094ef0a0f.png",
+      "width": 715,
+      "height": 381,
+      "pixel_sha256": "e4b7b148a6e091c43401569da7269459c3dc29434ba7e4bba54bac4094ef0a0f",
+      "diagram_status": "revisar",
+      "pages": [
+        74
+      ]
+    },
+    {
+      "path": "assets/ceee9b050c6f79566e871e1533e7a80ab13b179a03e91250fce5baeac08ed7ec.png",
+      "width": 684,
+      "height": 526,
+      "pixel_sha256": "ceee9b050c6f79566e871e1533e7a80ab13b179a03e91250fce5baeac08ed7ec",
+      "diagram_status": "revisar",
+      "pages": [
+        75
+      ]
+    },
+    {
+      "path": "assets/aaec079f0af2555ab8e3974998ea898812f0a9399d2c25a9212b8b6517e2307f.png",
+      "width": 805,
+      "height": 505,
+      "pixel_sha256": "aaec079f0af2555ab8e3974998ea898812f0a9399d2c25a9212b8b6517e2307f",
+      "diagram_status": "revisar",
+      "pages": [
+        83
+      ]
+    },
+    {
+      "path": "assets/bfbf425f87ab6a649f2b95cabb173df0295b9625167899e13359384cd0614aba.png",
+      "width": 805,
+      "height": 705,
+      "pixel_sha256": "bfbf425f87ab6a649f2b95cabb173df0295b9625167899e13359384cd0614aba",
+      "diagram_status": "revisar",
+      "pages": [
+        84
+      ]
+    },
+    {
+      "path": "assets/48f39f5b8368cada5e76b94ce1dea65aceaca6414ef9025f980526792bff5b53.png",
+      "width": 1407,
+      "height": 1018,
+      "pixel_sha256": "48f39f5b8368cada5e76b94ce1dea65aceaca6414ef9025f980526792bff5b53",
+      "diagram_status": "revisar",
+      "pages": [
+        90
+      ]
+    },
+    {
+      "path": "assets/621f6838f2cd09f627ec79a836a5da664d6f2b97c431f9bf93b930a0816bed40.png",
+      "width": 1408,
+      "height": 1804,
+      "pixel_sha256": "621f6838f2cd09f627ec79a836a5da664d6f2b97c431f9bf93b930a0816bed40",
+      "diagram_status": "revisar",
+      "pages": [
+        92
+      ]
+    },
+    {
+      "path": "assets/1e8afb95a6f8fe9c63431f7b2e5cbc8648f74db70b3b829d6e696e54eedf0ab8.png",
+      "width": 1409,
+      "height": 1817,
+      "pixel_sha256": "1e8afb95a6f8fe9c63431f7b2e5cbc8648f74db70b3b829d6e696e54eedf0ab8",
+      "diagram_status": "revisar",
+      "pages": [
+        96
+      ]
+    },
+    {
+      "path": "assets/b81058a3042af508dfe49dd9e6fb70021f384eb3c68388ae06d81eb7cc9d08e6.png",
+      "width": 1127,
+      "height": 1816,
+      "pixel_sha256": "b81058a3042af508dfe49dd9e6fb70021f384eb3c68388ae06d81eb7cc9d08e6",
+      "diagram_status": "revisar",
+      "pages": [
+        99
+      ]
+    },
+    {
+      "path": "assets/f8aa9d53d5407524abe3779ca044ebdd8dd978a9434b04bdb9293ea00e3c8782.png",
+      "width": 903,
+      "height": 504,
+      "pixel_sha256": "f8aa9d53d5407524abe3779ca044ebdd8dd978a9434b04bdb9293ea00e3c8782",
+      "diagram_status": "revisar",
+      "pages": [
+        103
+      ]
+    },
+    {
+      "path": "assets/476e1da4899af447aeef4dcae543dc54032b2a52113b90d427deb3298168baaa.png",
+      "width": 907,
+      "height": 664,
+      "pixel_sha256": "476e1da4899af447aeef4dcae543dc54032b2a52113b90d427deb3298168baaa",
+      "diagram_status": "revisar",
+      "pages": [
+        105
+      ]
+    },
+    {
+      "path": "assets/5352119e8d3b3adece6edca4829722d2a30a039932799dc290b5dbfe6a52d125.png",
+      "width": 1032,
+      "height": 1138,
+      "pixel_sha256": "5352119e8d3b3adece6edca4829722d2a30a039932799dc290b5dbfe6a52d125",
+      "diagram_status": "revisar",
+      "pages": [
+        115
+      ]
+    },
+    {
+      "path": "assets/f60e547ff8cf85a098d49551bd67551731deaaed12b867d95f145d94852dffd6.png",
+      "width": 1042,
+      "height": 766,
+      "pixel_sha256": "f60e547ff8cf85a098d49551bd67551731deaaed12b867d95f145d94852dffd6",
+      "diagram_status": "revisar",
+      "pages": [
+        119
+      ]
+    },
+    {
+      "path": "assets/3cb04911999299b7ebd6263b1358902a86de0a1cf21df36dc31f2792c6d01a05.png",
+      "width": 1054,
+      "height": 1433,
+      "pixel_sha256": "3cb04911999299b7ebd6263b1358902a86de0a1cf21df36dc31f2792c6d01a05",
+      "diagram_status": "revisar",
+      "pages": [
+        121
+      ]
+    },
+    {
+      "path": "assets/f0341a87858e9ee8a569d4110f00b6785f057163be10834a43a76d94a8f966ff.png",
+      "width": 1408,
+      "height": 1920,
+      "pixel_sha256": "f0341a87858e9ee8a569d4110f00b6785f057163be10834a43a76d94a8f966ff",
+      "diagram_status": "revisar",
+      "pages": [
+        124
+      ]
+    }
+  ],
+  "pages": 146,
+  "review": []
+}

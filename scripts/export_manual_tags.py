@@ -26,7 +26,21 @@ def sha(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
+PIX_FAMILIES = {
+    "i-manual-uso-marca-pix": "pix-marca",
+    "ii-manualdepadroesparainiciacaodopix": "pix-iniciacao",
+    "iii-manualdefluxosdoprocessodeefetivacaodopix": "pix-fluxos",
+    "iv-requisitosminimosparaexperienciadousuario": "pix-experiencia",
+    "ix-manualdetemposdopix": "pix-tempos",
+    "x-manualoperacionaldodict": "pix-dict",
+    "xi-manual-de-resolucao-de-disputa": "pix-disputas",
+}
+
+
 def family(key):
+    base = re.sub(r"(-versao[0-9-]+)?-[a-f0-9]{8}$", "", key)
+    if base in PIX_FAMILIES:
+        return PIX_FAMILIES[base]
     volume = re.fullmatch(r"catalogo-de-servicos-do-sfn-volume-([ivx]+)-versao-\d+-[a-f0-9]{8}", key)
     if volume:
         return "catalogo-sfn-" + volume[1]

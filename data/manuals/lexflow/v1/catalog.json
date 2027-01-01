@@ -171,6 +171,96 @@
       "fragments": "drt-alteracao-de-manual-sftp-v1-3-195c858f.jsonl",
       "fragmentsSha256": "0615fd87678895a4f1405d14bd48ea03d15bf257551181ac44048d7e13ec82ac",
       "count": 127
+    },
+    {
+      "documentId": "bcb:manual:pix-marca",
+      "documentKey": "i-manual-uso-marca-pix-eb27af0a",
+      "revision": "3b78591861e4db6d34317d552fcc2f76de4feeae0c0b35e263df953631eec4d9",
+      "index": "../../i-manual-uso-marca-pix-eb27af0a/index.json",
+      "fragments": "i-manual-uso-marca-pix-eb27af0a.jsonl",
+      "fragmentsSha256": "a2d222729c57de47f5d166f75c5f773f8c954cd6396cd34cf0d7efa3d8688a35",
+      "count": 1909
+    },
+    {
+      "documentId": "bcb:manual:pix-iniciacao",
+      "documentKey": "ii-manualdepadroesparainiciacaodopix-f4be47d1",
+      "revision": "65c5e9beef7c6f2ea94ea2056cdaa7e4a327581948e02744d7e5c7e81b68709d",
+      "index": "../../ii-manualdepadroesparainiciacaodopix-f4be47d1/index.json",
+      "fragments": "ii-manualdepadroesparainiciacaodopix-f4be47d1.jsonl",
+      "fragmentsSha256": "e66b7eba7c4bf39ffc90c3cf6308c0361a12e93747ce94e4c11806a22de70aa7",
+      "count": 1997
+    },
+    {
+      "documentId": "bcb:manual:pix-fluxos",
+      "documentKey": "iii-manualdefluxosdoprocessodeefetivacaodopix-9cbcfafc",
+      "revision": "0c312291c48ab12d973f5ef62bdd83a6ade75b178daa7852650877740fe7ebca",
+      "index": "../../iii-manualdefluxosdoprocessodeefetivacaodopix-9cbcfafc/index.json",
+      "fragments": "iii-manualdefluxosdoprocessodeefetivacaodopix-9cbcfafc.jsonl",
+      "fragmentsSha256": "de064bd195783106c18c66fe55c5f1738ab80447f5f12c1d91f302d912c840c2",
+      "count": 1635
+    },
+    {
+      "documentId": "bcb:manual:pix-experiencia",
+      "documentKey": "iv-requisitosminimosparaexperienciadousuario-7bd8cd13",
+      "revision": "8521eb72c1eb4bd2ed141a9996b26acb9009f21186b77903f08e2cbeab1b1b0b",
+      "index": "../../iv-requisitosminimosparaexperienciadousuario-7bd8cd13/index.json",
+      "fragments": "iv-requisitosminimosparaexperienciadousuario-7bd8cd13.jsonl",
+      "fragmentsSha256": "f89d1dc086b2184c19faee6518b6f99c0f2a21d2839f7e08fa7c47814ec297d9",
+      "count": 9509
+    },
+    {
+      "documentId": "bcb:manual:pix-tempos",
+      "documentKey": "ix-manualdetemposdopix-71a1e2cc",
+      "revision": "29a6ee1b2aa470f3499886b396a311ae2454ead31c865a2e2fb10434ab17edce",
+      "index": "../../ix-manualdetemposdopix-71a1e2cc/index.json",
+      "fragments": "ix-manualdetemposdopix-71a1e2cc.jsonl",
+      "fragmentsSha256": "33a0a19aa79f0985ab73ad48efa0da7e26335d04d8702c20de05e505827ffff3",
+      "count": 347
+    },
+    {
+      "documentId": "bcb:manual:pix-dict",
+      "documentKey": "x-manualoperacionaldodict-bf031245",
+      "revision": "b97a2ae8ec2086ccf74c6b23d7caac84c46913c3e153df2509629955983eb713",
+      "index": "../../x-manualoperacionaldodict-bf031245/index.json",
+      "fragments": "x-manualoperacionaldodict-bf031245.jsonl",
+      "fragmentsSha256": "4ee018cbcb5c7498a51f1014389d8b6b9274c08fac5e69a754127daf12d00228",
+      "count": 1746
+    },
+    {
+      "documentId": "bcb:manual:pix-disputas",
+      "documentKey": "xi-manual-de-resolucao-de-disputa-245642a0",
+      "revision": "886badef635d1a0b3346065eeae04f5bbfc8c9f247d9d697aa70a554dcb6a27e",
+      "index": "../../xi-manual-de-resolucao-de-disputa-245642a0/index.json",
+      "fragments": "xi-manual-de-resolucao-de-disputa-245642a0.jsonl",
+      "fragmentsSha256": "4a394c48b5ba69aeed9a5217a782fc16a85b08f37848f97304788d29b788b464",
+      "count": 26
+    },
+    {
+      "documentId": "bcb:manual:pix-fluxos",
+      "documentKey": "iii-manualdefluxosdoprocessodeefetivacaodopix-versao2-2-b23d81fc",
+      "revision": "674ce803f1ca51d3dab701c75a3de89e0ea00c2d7cef1a0e7576ac1d8b7151dc",
+      "index": "../../iii-manualdefluxosdoprocessodeefetivacaodopix-versao2-2-b23d81fc/index.json",
+      "fragments": "iii-manualdefluxosdoprocessodeefetivacaodopix-versao2-2-b23d81fc.jsonl",
+      "fragmentsSha256": "7be8223b79c6bd19368aa9e7a1ca5ae4cad3e2ed5949c2f6c19328d902d1ce7f",
+      "count": 1636
+    },
+    {
+      "documentId": "bcb:manual:pix-experiencia",
+      "documentKey": "iv-requisitosminimosparaexperienciadousuario-versao7-4-35b851a6",
+      "revision": "524f1fe978c8b776841b226024e9359ac13b949ffcf198ecabc29ff0a978a403",
+      "index": "../../iv-requisitosminimosparaexperienciadousuario-versao7-4-35b851a6/index.json",
+      "fragments": "iv-requisitosminimosparaexperienciadousuario-versao7-4-35b851a6.jsonl",
+      "fragmentsSha256": "1fe7f4d76362770fa5d70daedb04758eddc33154f98149198831cb59559e77c6",
+      "count": 9436
+    },
+    {
+      "documentId": "bcb:manual:pix-experiencia",
+      "documentKey": "iv-requisitosminimosparaexperienciadousuario-versao8-0-e239c590",
+      "revision": "355fb46b71091e6cee120bf1dbfb2ea0ece65f88ea0da38c69871cb75800e7b1",
+      "index": "../../iv-requisitosminimosparaexperienciadousuario-versao8-0-e239c590/index.json",
+      "fragments": "iv-requisitosminimosparaexperienciadousuario-versao8-0-e239c590.jsonl",
+      "fragmentsSha256": "df47924bea976e5f70f2d5f49f51d58fa1803b9adc01e5dfb9755ee6f237bd63",
+      "count": 11334
     }
   ]
 }

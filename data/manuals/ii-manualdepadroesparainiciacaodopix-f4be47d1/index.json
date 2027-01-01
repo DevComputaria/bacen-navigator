@@ -1,0 +1,2760 @@
+{
+  "id": "ii-manualdepadroesparainiciacaodopix-f4be47d1",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf",
+  "references": [
+    {
+      "group": "Pix · Regulamentos e Manuais",
+      "name": "Manual de Padrões para Iniciação do Pix"
+    }
+  ],
+  "sha256": "65c5e9beef7c6f2ea94ea2056cdaa7e4a327581948e02744d7e5c7e81b68709d",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 5,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": [
+            "assets/617d98ffea13fdff47633fecc652b496f36835eabc72a377133a1cfb29024633.png"
+          ]
+        },
+        {
+          "page": 2,
+          "line": 16,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 3,
+          "line": 119,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 4,
+          "line": 229,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 5,
+          "line": 341,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "20f4a7ccb64e37a7decac281fcd11c66e9babb352941191db6dbc898bd6c85cd"
+    },
+    {
+      "id": "ch-002",
+      "title": "1. INTRODUÇÃO",
+      "path": "chapters/ch-002.md",
+      "start": 6,
+      "end": 6,
+      "sections": [],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "55e54bd989041b66aaf9030ba691b26eb0e09129047e7e7f81341175c311269f"
+    },
+    {
+      "id": "ch-003",
+      "title": "2. INICIAÇÃO POR QR CODE",
+      "path": "chapters/ch-003.md",
+      "start": 6,
+      "end": 39,
+      "sections": [
+        {
+          "title": "2.1. INFORMAÇÕES GERAIS SOBRE INICIAÇÃO VIA QR CODE PIX",
+          "level": 2,
+          "page": 6,
+          "y": 220,
+          "line": 5
+        },
+        {
+          "title": "2.2. ATORES HABILITADOS A APRESENTAR QR CODE PIX",
+          "level": 2,
+          "page": 6,
+          "y": 384,
+          "line": 7
+        },
+        {
+          "title": "2.3. CONTEÚDO DE UM QR CODE PIX",
+          "level": 2,
+          "page": 6,
+          "y": 490,
+          "line": 21
+        },
+        {
+          "title": "2.4. TIPOS DE QR CODES",
+          "level": 2,
+          "page": 7,
+          "y": 114,
+          "line": 40
+        },
+        {
+          "title": "2.4.1. QR Code Estático",
+          "level": 3,
+          "page": 7,
+          "y": 184,
+          "line": 74
+        },
+        {
+          "title": "2.4.2. QR Code Dinâmico",
+          "level": 3,
+          "page": 7,
+          "y": 358,
+          "line": 76
+        },
+        {
+          "title": "2.4.3. QR Code Composto",
+          "level": 3,
+          "page": 7,
+          "y": 560,
+          "line": 78
+        },
+        {
+          "title": "2.5. DEFINIÇÕES GERAIS EM RELAÇÃO AO BR CODE",
+          "level": 2,
+          "page": 8,
+          "y": 490,
+          "line": 125
+        },
+        {
+          "title": "2.5.1. Formatação das chaves do DICT no BR Code",
+          "level": 3,
+          "page": 9,
+          "y": 393,
+          "line": 216
+        },
+        {
+          "title": "2.5.2. Formatação das URLs presentes nos QR Codes",
+          "level": 3,
+          "page": 10,
+          "y": 114,
+          "line": 259
+        },
+        {
+          "title": "2.6. INICIAÇÃO VIA QR CODE ESTÁTICO",
+          "level": 2,
+          "page": 11,
+          "y": 208,
+          "line": 332
+        },
+        {
+          "title": "2.6.1. Campos chave, infoAdicional e fss",
+          "level": 3,
+          "page": 11,
+          "y": 539,
+          "line": 386
+        },
+        {
+          "title": "2.6.2. Identificador de transação: txid no QR Code estático",
+          "level": 3,
+          "page": 12,
+          "y": 412,
+          "line": 435
+        },
+        {
+          "title": "2.6.3. Exemplo de QR Code estático",
+          "level": 3,
+          "page": 12,
+          "y": 589,
+          "line": 451
+        },
+        {
+          "title": "2.6.4. QR Code Estático na API Pix",
+          "level": 3,
+          "page": 14,
+          "y": 329,
+          "line": 576
+        },
+        {
+          "title": "2.7. INICIAÇÃO VIA QR CODE DINÂMICO",
+          "level": 2,
+          "page": 14,
+          "y": 476,
+          "line": 578
+        },
+        {
+          "title": "2.7.1. O payload JSON",
+          "level": 3,
+          "page": 15,
+          "y": 349,
+          "line": 644
+        },
+        {
+          "title": "2.7.2. Exemplo de QR Code Dinâmico",
+          "level": 3,
+          "page": 27,
+          "y": 541,
+          "line": 2000
+        },
+        {
+          "title": "2.7.3. Sobre cobranças concluídas",
+          "level": 3,
+          "page": 30,
+          "y": 264,
+          "line": 2183
+        },
+        {
+          "title": "2.7.4. QR Code Dinâmico na API Pix",
+          "level": 3,
+          "page": 30,
+          "y": 358,
+          "line": 2185
+        },
+        {
+          "title": "2.8. INICIAÇÃO VIA QR CODE COMPOSTO",
+          "level": 2,
+          "page": 31,
+          "y": 114,
+          "line": 2204
+        },
+        {
+          "title": "2.8.1. QR Code composto apenas com os dados de recorrência",
+          "level": 3,
+          "page": 31,
+          "y": 184,
+          "line": 2212
+        },
+        {
+          "title": "2.8.2. QR Code composto com dados estáticos e recorrência",
+          "level": 3,
+          "page": 31,
+          "y": 308,
+          "line": 2228
+        },
+        {
+          "title": "2.8.3. QR Code composto com dados dinâmicos (pagamento imediato ou com vencimento) e recorrência",
+          "level": 3,
+          "page": 31,
+          "y": 448,
+          "line": 2248
+        },
+        {
+          "title": "2.8.4. O payload JSON",
+          "level": 3,
+          "page": 32,
+          "y": 445,
+          "line": 2327
+        },
+        {
+          "title": "2.8.5. Exemplos de QR Code Composto",
+          "level": 3,
+          "page": 33,
+          "y": 566,
+          "line": 2481
+        }
+      ],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 7,
+          "line": 34,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 8,
+          "line": 92,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 9,
+          "line": 146,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 10,
+          "line": 253,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 11,
+          "line": 318,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 12,
+          "line": 398,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 13,
+          "line": 460,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 14,
+          "line": 553,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/1d4b414aeec89ff964a61565920c718ba9e8593b0b2d607362435b9f7658282c.png"
+          ]
+        },
+        {
+          "page": 15,
+          "line": 605,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 16,
+          "line": 667,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 17,
+          "line": 890,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 18,
+          "line": 998,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 19,
+          "line": 1092,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 20,
+          "line": 1193,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 21,
+          "line": 1283,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 22,
+          "line": 1437,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 23,
+          "line": 1496,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 24,
+          "line": 1549,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 25,
+          "line": 1743,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 26,
+          "line": 1884,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 27,
+          "line": 1946,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 28,
+          "line": 2007,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 29,
+          "line": 2101,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/8b26c5af89ecfa16bb41cd2029420a95c8742e1ec9d0bcf2388cc651d5a34b81.png"
+          ]
+        },
+        {
+          "page": 30,
+          "line": 2140,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 31,
+          "line": 2198,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 32,
+          "line": 2277,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 33,
+          "line": 2342,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 34,
+          "line": 2494,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 35,
+          "line": 2598,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/995e3a77bcc3e25ccbb1e3be98de773b4996335aa71ce4ec54f8667f0744fbad.png"
+          ]
+        },
+        {
+          "page": 36,
+          "line": 2636,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 37,
+          "line": 2751,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/f0f03990a2da65216b1e0bbc2593a7906d7098e93677e0c9e26a6d94fa345efe.png"
+          ]
+        },
+        {
+          "page": 38,
+          "line": 2794,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 39,
+          "line": 2907,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/d271611b569bc54c0519abbb463f5bf02adb3a12ecdc9aec86cf1674cab4a4ea.png"
+          ]
+        }
+      ],
+      "sha256": "f1b36a93f8b26dc2eac4e8e729dcf9ab68dceeee92255d4395481ebfd2bd06c6"
+    },
+    {
+      "id": "ch-004",
+      "title": "3. OUTRAS FORMAS DE INICIAÇÃO",
+      "path": "chapters/ch-004.md",
+      "start": 40,
+      "end": 43,
+      "sections": [
+        {
+          "title": "3.1. PIX COPIA E COLA",
+          "level": 2,
+          "page": 40,
+          "y": 147,
+          "line": 11
+        },
+        {
+          "title": "3.2. SERVIÇO DE INICIAÇÃO DE TRANSAÇÃO DE PAGAMENTO",
+          "level": 2,
+          "page": 40,
+          "y": 337,
+          "line": 26
+        },
+        {
+          "title": "3.3. PIX AUTOMÁTICO",
+          "level": 2,
+          "page": 41,
+          "y": 209,
+          "line": 208
+        },
+        {
+          "title": "3.3.1. Jornadas de autorização",
+          "level": 3,
+          "page": 41,
+          "y": 440,
+          "line": 210
+        },
+        {
+          "title": "3.3.2. QR Codes no Pix Automático",
+          "level": 3,
+          "page": 41,
+          "y": 605,
+          "line": 230
+        },
+        {
+          "title": "3.4. PIX POR APROXIMAÇÃO",
+          "level": 2,
+          "page": 42,
+          "y": 262,
+          "line": 256
+        }
+      ],
+      "pages": [
+        {
+          "page": 40,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 41,
+          "line": 177,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 42,
+          "line": 236,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 43,
+          "line": 291,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "d620fc815b40cb915ed50ef2f50d73a51ce12f535a45a2b5d2e2302131ddaa7d"
+    },
+    {
+      "id": "ch-005",
+      "title": "ANEXO I – API PIX: CONCEITOS DE NEGÓCIO",
+      "path": "chapters/ch-005.md",
+      "start": 44,
+      "end": 44,
+      "sections": [],
+      "pages": [
+        {
+          "page": 44,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "54106b587a958c277383dbdff63ba625c75544d66a93490c03f4044586203618"
+    },
+    {
+      "id": "ch-006",
+      "title": "1. INTRODUÇÃO",
+      "path": "chapters/ch-006.md",
+      "start": 44,
+      "end": 44,
+      "sections": [],
+      "pages": [
+        {
+          "page": 44,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "48c5a3756a628b01d8cbcddc05a37adb1e842d85cab9845675727e9683acb244"
+    },
+    {
+      "id": "ch-007",
+      "title": "2. DOCUMENTAÇÃO DA API PIX",
+      "path": "chapters/ch-007.md",
+      "start": 44,
+      "end": 44,
+      "sections": [],
+      "pages": [
+        {
+          "page": 44,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "06fb84332068808e1faffd9b774655a6041aa7f2ed37da37a934f6c2c0dd3bc4"
+    },
+    {
+      "id": "ch-008",
+      "title": "3. CONTEXTO DA API PIX",
+      "path": "chapters/ch-008.md",
+      "start": 45,
+      "end": 46,
+      "sections": [],
+      "pages": [
+        {
+          "page": 45,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/4ecf31d78218a304bfcb3484260d956588d9ef4f5e6cdfe8025e490ea1226d5d.png"
+          ]
+        },
+        {
+          "page": 46,
+          "line": 41,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "bc32b3a784e0a9d92107deb1d78586f2ab1e982a9239f9d53702fc22988ee1c4"
+    },
+    {
+      "id": "ch-009",
+      "title": "4. CONCEITOS GERAIS",
+      "path": "chapters/ch-009.md",
+      "start": 46,
+      "end": 47,
+      "sections": [],
+      "pages": [
+        {
+          "page": 46,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 47,
+          "line": 46,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "bd6efb74ee65c82ffc1cd5134dcdd70f527eecb41d6b35b35902ed552295a304"
+    },
+    {
+      "id": "ch-010",
+      "title": "5. FUNCIONALIDADES DA API PIX",
+      "path": "chapters/ch-010.md",
+      "start": 47,
+      "end": 52,
+      "sections": [
+        {
+          "title": "5.1 DEFINIÇÕES DAS ENTIDADES",
+          "level": 2,
+          "page": 47,
+          "y": 676,
+          "line": 10
+        },
+        {
+          "title": "5.2 CARDINALIDADE ENTRE AS ENTIDADES",
+          "level": 2,
+          "page": 50,
+          "y": 490,
+          "line": 185
+        },
+        {
+          "title": "5.3 CICLO DE VIDA DO TRANSACTIONID (TXID)",
+          "level": 2,
+          "page": 51,
+          "y": 160,
+          "line": 227
+        },
+        {
+          "title": "5.3.1 txid no contexto das Cobranças",
+          "level": 3,
+          "page": 51,
+          "y": 230,
+          "line": 229
+        },
+        {
+          "title": "5.3.2 txid no contexto dos QR Codes Estáticos",
+          "level": 3,
+          "page": 51,
+          "y": 442,
+          "line": 257
+        },
+        {
+          "title": "5.4 GRUPOS DE FUNCIONALIDADES",
+          "level": 2,
+          "page": 52,
+          "y": 168,
+          "line": 291
+        },
+        {
+          "title": "5.4.1 Funcionalidades obrigatórias por produtos",
+          "level": 3,
+          "page": 52,
+          "y": 237,
+          "line": 293
+        }
+      ],
+      "pages": [
+        {
+          "page": 47,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 48,
+          "line": 14,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 49,
+          "line": 80,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 50,
+          "line": 147,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 51,
+          "line": 212,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 52,
+          "line": 274,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "935a220599b3197606d09d360a1ff2a872a4e8f554c0b640d536a207daa77679"
+    },
+    {
+      "id": "ch-011",
+      "title": "6. CASOS DE USO",
+      "path": "chapters/ch-011.md",
+      "start": 53,
+      "end": 69,
+      "sections": [
+        {
+          "title": "6.1 QR CODE ESTÁTICO",
+          "level": 2,
+          "page": 53,
+          "y": 214,
+          "line": 37
+        },
+        {
+          "title": "6.1.1 Pagamento no ato da compra com QR Code Estático fixo e sem valor definido.",
+          "level": 3,
+          "page": 53,
+          "y": 270,
+          "line": 39
+        },
+        {
+          "title": "6.1.2 Pagamento no ato da compra com QR Code Estático fixo com valor definido",
+          "level": 3,
+          "page": 54,
+          "y": 114,
+          "line": 66
+        },
+        {
+          "title": "6.1.3 Pagamento no ato da compra com QR Code Estático gerado no ato da compra",
+          "level": 3,
+          "page": 54,
+          "y": 584,
+          "line": 116
+        },
+        {
+          "title": "6.2 QR CODE DINÂMICO",
+          "level": 2,
+          "page": 55,
+          "y": 298,
+          "line": 154
+        },
+        {
+          "title": "6.2.1 Pagamento imediato (no ato da compra) com QR Code Dinâmico",
+          "level": 3,
+          "page": 55,
+          "y": 327,
+          "line": 161
+        },
+        {
+          "title": "6.2.2 QR Code dinâmico para pagamentos com vencimento",
+          "level": 3,
+          "page": 56,
+          "y": 193,
+          "line": 213
+        },
+        {
+          "title": "6.2.3 Lote de Cobranças com vencimento",
+          "level": 3,
+          "page": 56,
+          "y": 677,
+          "line": 261
+        },
+        {
+          "title": "6.2.4 O QR Code dinâmico “impresso”",
+          "level": 3,
+          "page": 57,
+          "y": 519,
+          "line": 323
+        },
+        {
+          "title": "6.3 QR CODE COMPOSTO",
+          "level": 2,
+          "page": 58,
+          "y": 451,
+          "line": 382
+        },
+        {
+          "title": "6.3.1 Utilização de QR Code Composto apenas para ofertar uma recorrência",
+          "level": 3,
+          "page": 58,
+          "y": 481,
+          "line": 390
+        },
+        {
+          "title": "6.3.2 Pagamento de QR Composto com dados estáticos e recorrência",
+          "level": 3,
+          "page": 59,
+          "y": 450,
+          "line": 450
+        },
+        {
+          "title": "6.3.3 Pagamento imediato via QR Code Composto com dados dinâmicos e recorrência",
+          "level": 3,
+          "page": 60,
+          "y": 301,
+          "line": 506
+        },
+        {
+          "title": "6.3.4 Pagamento com vencimento via QR Code Composto com dados dinâmicos e recorrência",
+          "level": 3,
+          "page": 61,
+          "y": 299,
+          "line": 573
+        },
+        {
+          "title": "6.4 PIX AUTOMÁTICO",
+          "level": 2,
+          "page": 62,
+          "y": 266,
+          "line": 635
+        },
+        {
+          "title": "6.4.1 Inclusão de recorrências",
+          "level": 3,
+          "page": 62,
+          "y": 336,
+          "line": 637
+        },
+        {
+          "title": "6.4.2 Envio de solicitação de confirmação de recorrência",
+          "level": 3,
+          "page": 63,
+          "y": 114,
+          "line": 676
+        },
+        {
+          "title": "6.4.3 Agendamento de cobrança recorrente",
+          "level": 3,
+          "page": 63,
+          "y": 559,
+          "line": 722
+        },
+        {
+          "title": "6.4.4 Solicitação de retentativa de pagamento de cobrança após o vencimento",
+          "level": 3,
+          "page": 64,
+          "y": 312,
+          "line": 766
+        },
+        {
+          "title": "6.4.5 Cancelamento de agendamento de pagamento de cobrança recorrente",
+          "level": 3,
+          "page": 64,
+          "y": 684,
+          "line": 799
+        },
+        {
+          "title": "6.4.6 Cancelamento de recorrência",
+          "level": 3,
+          "page": 65,
+          "y": 372,
+          "line": 839
+        },
+        {
+          "title": "6.5 OUTROS CASOS DE USO",
+          "level": 2,
+          "page": 65,
+          "y": 601,
+          "line": 860
+        },
+        {
+          "title": "6.5.1 Efetuar uma devolução",
+          "level": 3,
+          "page": 65,
+          "y": 630,
+          "line": 862
+        },
+        {
+          "title": "6.5.2 Remover uma Cobrança",
+          "level": 3,
+          "page": 66,
+          "y": 481,
+          "line": 919
+        },
+        {
+          "title": "6.5.3 Alterar uma cobrança",
+          "level": 3,
+          "page": 67,
+          "y": 302,
+          "line": 968
+        },
+        {
+          "title": "6.5.4 Configuração de Webhooks de Pix",
+          "level": 3,
+          "page": 68,
+          "y": 114,
+          "line": 1015
+        },
+        {
+          "title": "6.5.5 Configuração de Webhooks de Cobranças Recorrentes",
+          "level": 3,
+          "page": 68,
+          "y": 359,
+          "line": 1044
+        },
+        {
+          "title": "6.5.6 Configuração de Webhooks de Recorrências",
+          "level": 3,
+          "page": 68,
+          "y": 579,
+          "line": 1066
+        },
+        {
+          "title": "6.5.7 Configuração de Webhooks cob (NR)",
+          "level": 3,
+          "page": 69,
+          "y": 166,
+          "line": 1090
+        },
+        {
+          "title": "6.5.8 Configuração de Webhooks cobv (NR)",
+          "level": 3,
+          "page": 69,
+          "y": 363,
+          "line": 1110
+        }
+      ],
+      "pages": [
+        {
+          "page": 53,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 54,
+          "line": 60,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 55,
+          "line": 130,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 56,
+          "line": 202,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 57,
+          "line": 271,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 58,
+          "line": 345,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 59,
+          "line": 413,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 60,
+          "line": 476,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 61,
+          "line": 544,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 62,
+          "line": 606,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 63,
+          "line": 670,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 64,
+          "line": 735,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 65,
+          "line": 803,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 66,
+          "line": 872,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 67,
+          "line": 939,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 68,
+          "line": 1009,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 69,
+          "line": 1080,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "935d2a3776002361621643a537236eae4e85d97a18cad69f66c1a4155ff831fc"
+    },
+    {
+      "id": "ch-012",
+      "title": "ANEXO II – API PIX: ESPECIFICAÇÃO TÉCNICA",
+      "path": "chapters/ch-012.md",
+      "start": 70,
+      "end": 70,
+      "sections": [],
+      "pages": [
+        {
+          "page": 70,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "b1156fd397cf39940cd9f3416fa68e072a55d92f9a545a43b40685ed0db79c86"
+    },
+    {
+      "id": "ch-013",
+      "title": "1. INTRODUÇÃO",
+      "path": "chapters/ch-013.md",
+      "start": 70,
+      "end": 70,
+      "sections": [],
+      "pages": [
+        {
+          "page": 70,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "c998a491f6c786c207e94d79b8737ae43c5d29a59b4ca26a68964e377c292afc"
+    },
+    {
+      "id": "ch-014",
+      "title": "2. PROTOCOLOS E TECNOLOGIAS",
+      "path": "chapters/ch-014.md",
+      "start": 70,
+      "end": 70,
+      "sections": [],
+      "pages": [
+        {
+          "page": 70,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "895fbf5ca8fbcb9d69cd9883e2863e6f2058638d1699a7d8679412d985586b8d"
+    },
+    {
+      "id": "ch-015",
+      "title": "3. SEGURANÇA",
+      "path": "chapters/ch-015.md",
+      "start": 70,
+      "end": 72,
+      "sections": [
+        {
+          "title": "3.1 REQUISITOS DE SEGURANÇA OBRIGATÓRIOS",
+          "level": 2,
+          "page": 70,
+          "y": 480,
+          "line": 5
+        },
+        {
+          "title": "3.2 RECOMENDAÇÕES DE SEGURANÇA",
+          "level": 2,
+          "page": 71,
+          "y": 503,
+          "line": 78
+        },
+        {
+          "title": "3.3 JORNADA DE ADESÃO",
+          "level": 2,
+          "page": 72,
+          "y": 436,
+          "line": 138
+        }
+      ],
+      "pages": [
+        {
+          "page": 70,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 71,
+          "line": 30,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 72,
+          "line": 101,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "5ccd0700be82ebf6931c776d29777ae0d37911eed4022be2ce46a5d4ec4bddce"
+    },
+    {
+      "id": "ch-016",
+      "title": "ANEXO III – COBRANÇAS PARA PAGAMENTOS COM VENCIMENTO: CRIAÇÃO, ALTERAÇÃO E CÁLCULO",
+      "path": "chapters/ch-016.md",
+      "start": 73,
+      "end": 73,
+      "sections": [],
+      "pages": [
+        {
+          "page": 73,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "46306b901487e77d7ed90bc0f3b4a9fb383927d66dac97fbad9aa42eabf835a9"
+    },
+    {
+      "id": "ch-017",
+      "title": "1. INTRODUÇÃO",
+      "path": "chapters/ch-017.md",
+      "start": 73,
+      "end": 73,
+      "sections": [],
+      "pages": [
+        {
+          "page": 73,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "abd0b8ce5ca4123413eb752bcc4a19ef67bdf2602ced48a96b58a1f042293710"
+    },
+    {
+      "id": "ch-018",
+      "title": "2. CRIANDO UMA COBRANÇA PARA PAGAMENTO COM VENCIMENTO",
+      "path": "chapters/ch-018.md",
+      "start": 73,
+      "end": 73,
+      "sections": [],
+      "pages": [
+        {
+          "page": 73,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "f369975aa6918e14a4402d5acf1d40eede99575912263db04d9f8122197a6236"
+    },
+    {
+      "id": "ch-019",
+      "title": "3. ESTRUTURA PARA CRIAÇÃO E ATUALIZAÇÃO DE UMA COBRANÇA PARA PAGAMENTO COM VENCIMENTO",
+      "path": "chapters/ch-019.md",
+      "start": 73,
+      "end": 78,
+      "sections": [],
+      "pages": [
+        {
+          "page": 73,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 74,
+          "line": 115,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 75,
+          "line": 259,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/b2660d808ebc41699a3803dfe5ab86738752a413b5130f2b458bec75cc6e142d.png"
+          ]
+        },
+        {
+          "page": 76,
+          "line": 320,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/b2660d808ebc41699a3803dfe5ab86738752a413b5130f2b458bec75cc6e142d.png"
+          ]
+        },
+        {
+          "page": 77,
+          "line": 396,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 78,
+          "line": 446,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "e0f5213e6f493d156147e66ad3e554f0d31a570f0acfc8b0e854adb16f4f78ef"
+    },
+    {
+      "id": "ch-020",
+      "title": "4. CÁLCULO DO VALOR DA COBRANÇA",
+      "path": "chapters/ch-020.md",
+      "start": 78,
+      "end": 87,
+      "sections": [
+        {
+          "title": "4.1. CÁLCULO DO VALOR DE ABATIMENTO (VA)",
+          "level": 2,
+          "page": 79,
+          "y": 311,
+          "line": 45
+        },
+        {
+          "title": "4.1 CÁLCULO DO VALOR DE DESCONTO (VD)",
+          "level": 2,
+          "page": 80,
+          "y": 114,
+          "line": 87
+        },
+        {
+          "title": "4.1.1. Fixo até a data informada",
+          "level": 3,
+          "page": 80,
+          "y": 143,
+          "line": 97
+        },
+        {
+          "title": "4.1.2. Desconto por dia de antecipação",
+          "level": 3,
+          "page": 81,
+          "y": 252,
+          "line": 166
+        },
+        {
+          "title": "4.2 CÁLCULO DO VALOR DE JUROS (VJ)",
+          "level": 2,
+          "page": 83,
+          "y": 418,
+          "line": 299
+        },
+        {
+          "title": "4.1.3. Valor absoluto diário:",
+          "level": 3,
+          "page": 83,
+          "y": 487,
+          "line": 308
+        },
+        {
+          "title": "4.1.4. Percentual de juros diário, mensal ou anual:",
+          "level": 3,
+          "page": 84,
+          "y": 543,
+          "line": 381
+        },
+        {
+          "title": "4.3 CÁLCULO DO VALOR DE MULTA (VM)",
+          "level": 2,
+          "page": 86,
+          "y": 114,
+          "line": 482
+        }
+      ],
+      "pages": [
+        {
+          "page": 78,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 79,
+          "line": 13,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 80,
+          "line": 81,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/b2660d808ebc41699a3803dfe5ab86738752a413b5130f2b458bec75cc6e142d.png"
+          ]
+        },
+        {
+          "page": 81,
+          "line": 143,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/b2660d808ebc41699a3803dfe5ab86738752a413b5130f2b458bec75cc6e142d.png"
+          ]
+        },
+        {
+          "page": 82,
+          "line": 208,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 83,
+          "line": 265,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 84,
+          "line": 334,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/b2660d808ebc41699a3803dfe5ab86738752a413b5130f2b458bec75cc6e142d.png"
+          ]
+        },
+        {
+          "page": 85,
+          "line": 402,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/b2660d808ebc41699a3803dfe5ab86738752a413b5130f2b458bec75cc6e142d.png"
+          ]
+        },
+        {
+          "page": 86,
+          "line": 476,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 87,
+          "line": 544,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/b2660d808ebc41699a3803dfe5ab86738752a413b5130f2b458bec75cc6e142d.png"
+          ]
+        }
+      ],
+      "sha256": "3cc1c56da439e88b61ccc91b42c5271239d89b13d8b3b2a419b2c9ed85776053"
+    },
+    {
+      "id": "ch-021",
+      "title": "ANEXO IV – PIX AUTOMÁTICO",
+      "path": "chapters/ch-021.md",
+      "start": 88,
+      "end": 88,
+      "sections": [],
+      "pages": [
+        {
+          "page": 88,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "f041230116cd5af2438e2883ed3db018991a308db7c906423a45c665943bd970"
+    },
+    {
+      "id": "ch-022",
+      "title": "1. INTRODUÇÃO",
+      "path": "chapters/ch-022.md",
+      "start": 88,
+      "end": 88,
+      "sections": [],
+      "pages": [
+        {
+          "page": 88,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "d36ad9727423edfcd177ab7285af5fc5c98971e853512e051d06464d30b01a8f"
+    },
+    {
+      "id": "ch-023",
+      "title": "2. ENTIDADES",
+      "path": "chapters/ch-023.md",
+      "start": 88,
+      "end": 93,
+      "sections": [
+        {
+          "title": "2.1 REC",
+          "level": 2,
+          "page": 88,
+          "y": 300,
+          "line": 5
+        },
+        {
+          "title": "2.1.1 Atributo idRec",
+          "level": 3,
+          "page": 88,
+          "y": 409,
+          "line": 7
+        },
+        {
+          "title": "2.1.2 Atributo recebedor",
+          "level": 3,
+          "page": 89,
+          "y": 195,
+          "line": 41
+        },
+        {
+          "title": "2.1.3 Atributo calendario",
+          "level": 3,
+          "page": 89,
+          "y": 289,
+          "line": 43
+        },
+        {
+          "title": "2.1.4 Atributo atualizacao",
+          "level": 3,
+          "page": 89,
+          "y": 356,
+          "line": 45
+        },
+        {
+          "title": "2.1.5 Atributo politicaRetentativa",
+          "level": 3,
+          "page": 89,
+          "y": 423,
+          "line": 47
+        },
+        {
+          "title": "2.1.6 Atributo encerramento",
+          "level": 3,
+          "page": 89,
+          "y": 571,
+          "line": 56
+        },
+        {
+          "title": "2.1.7 Atributo ativacao",
+          "level": 3,
+          "page": 90,
+          "y": 302,
+          "line": 114
+        },
+        {
+          "title": "2.2 SOLICREC",
+          "level": 2,
+          "page": 90,
+          "y": 517,
+          "line": 116
+        },
+        {
+          "title": "2.2.1 Atributo idSolicRec",
+          "level": 3,
+          "page": 90,
+          "y": 586,
+          "line": 118
+        },
+        {
+          "title": "2.2.2 Atributo destinatario",
+          "level": 3,
+          "page": 91,
+          "y": 168,
+          "line": 168
+        },
+        {
+          "title": "2.2.3 Atributo atualizacao",
+          "level": 3,
+          "page": 91,
+          "y": 262,
+          "line": 170
+        },
+        {
+          "title": "2.2.4 Atributo recPayload",
+          "level": 3,
+          "page": 91,
+          "y": 329,
+          "line": 172
+        },
+        {
+          "title": "2.2.5 Atributo encerramento",
+          "level": 3,
+          "page": 91,
+          "y": 436,
+          "line": 174
+        },
+        {
+          "title": "2.3 COBR",
+          "level": 2,
+          "page": 91,
+          "y": 530,
+          "line": 176
+        },
+        {
+          "title": "2.3.1 Atributo infoAdicional",
+          "level": 3,
+          "page": 91,
+          "y": 694,
+          "line": 178
+        },
+        {
+          "title": "2.3.2 Atributo calendario",
+          "level": 3,
+          "page": 92,
+          "y": 114,
+          "line": 188
+        },
+        {
+          "title": "2.3.3 Atributo recebedor",
+          "level": 3,
+          "page": 92,
+          "y": 168,
+          "line": 228
+        },
+        {
+          "title": "2.3.4 Atributo politicaRetentativa",
+          "level": 3,
+          "page": 92,
+          "y": 315,
+          "line": 230
+        },
+        {
+          "title": "2.3.5 Atributo encerramento",
+          "level": 3,
+          "page": 92,
+          "y": 396,
+          "line": 232
+        },
+        {
+          "title": "2.3.6 Atributo devedor",
+          "level": 3,
+          "page": 92,
+          "y": 611,
+          "line": 234
+        },
+        {
+          "title": "2.3.7 Atributo tentativas",
+          "level": 3,
+          "page": 92,
+          "y": 678,
+          "line": 236
+        },
+        {
+          "title": "2.3.8 Atributo status x tentativas.status",
+          "level": 3,
+          "page": 93,
+          "y": 195,
+          "line": 254
+        },
+        {
+          "title": "2.3.9 Atributo ajusteDiaUtil",
+          "level": 3,
+          "page": 93,
+          "y": 391,
+          "line": 283
+        },
+        {
+          "title": "2.3.10 Atributo tributo (NR)",
+          "level": 3,
+          "page": 93,
+          "y": 579,
+          "line": 285
+        }
+      ],
+      "pages": [
+        {
+          "page": 88,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 89,
+          "line": 11,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 90,
+          "line": 71,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 91,
+          "line": 122,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 92,
+          "line": 182,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 93,
+          "line": 240,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "accabe8aac2c454fd9b263f3feced62a2a82e9741c5dc6bf474bb0834611ce16"
+    },
+    {
+      "id": "ch-024",
+      "title": "3. ESTADOS DAS ENTIDADES",
+      "path": "chapters/ch-024.md",
+      "start": 94,
+      "end": 100,
+      "sections": [
+        {
+          "title": "3.1 ESTADOS DA REC",
+          "level": 2,
+          "page": 94,
+          "y": 187,
+          "line": 15
+        },
+        {
+          "title": "3.2 ESTADOS DA SOLICREC",
+          "level": 2,
+          "page": 95,
+          "y": 114,
+          "line": 36
+        },
+        {
+          "title": "3.3 ESTADOS DA COBR",
+          "level": 2,
+          "page": 96,
+          "y": 114,
+          "line": 70
+        },
+        {
+          "title": "3.3.1 Cobrança paga na primeira tentativa (data normal)",
+          "level": 3,
+          "page": 96,
+          "y": 237,
+          "line": 81
+        },
+        {
+          "title": "3.3.2 Cobrança paga em uma retentativa",
+          "level": 3,
+          "page": 97,
+          "y": 114,
+          "line": 104
+        },
+        {
+          "title": "3.3.3 Cobrança não paga (sem retentativas)",
+          "level": 3,
+          "page": 98,
+          "y": 114,
+          "line": 135
+        },
+        {
+          "title": "3.3.4 Cobrança não paga (com retentativas)",
+          "level": 3,
+          "page": 98,
+          "y": 389,
+          "line": 149
+        },
+        {
+          "title": "3.3.5 Agendamento rejeitado pelo PSP Pagador",
+          "level": 3,
+          "page": 99,
+          "y": 208,
+          "line": 171
+        },
+        {
+          "title": "3.3.6 Cobrança cancelada pelo recebedor",
+          "level": 3,
+          "page": 100,
+          "y": 235,
+          "line": 259
+        },
+        {
+          "title": "3.3.7 Agendamento de cobrança cancelado pelo usuário pagador",
+          "level": 3,
+          "page": 100,
+          "y": 519,
+          "line": 272
+        }
+      ],
+      "pages": [
+        {
+          "page": 94,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/91b95ebf08c1ce2f214be263aa7b7cefb8820172f485a718ba375e05ab0fd1b4.png"
+          ]
+        },
+        {
+          "page": 95,
+          "line": 30,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/fa41012bcfa35fc5e2a6aa6f3b97c5fea13ce07525c99b69ccfd69c29710c07f.png"
+          ]
+        },
+        {
+          "page": 96,
+          "line": 64,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/1b6fb467a5f2364d3496623414e1605f8c2e9254e36d52b451d64735a6fdcda0.png"
+          ]
+        },
+        {
+          "page": 97,
+          "line": 98,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/25f1b7a59d01d677395c04de42d5b79da1e5a8db7c81dcbd22f31fef65ec2c44.png"
+          ]
+        },
+        {
+          "page": 98,
+          "line": 129,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/deb7454745a4d7ffb1ed61e46d4905bd7de509698d925d01bf5512c13d26cf15.png",
+            "assets/fe8a8ee29b7d8f59a6108d493f78ff7879f191cc9d2e7b86d89e5d25cab78f04.png"
+          ]
+        },
+        {
+          "page": 99,
+          "line": 157,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/650fb46d9a46d8f8325041f64ff4fff49b59e7edd03a33e23c2b9dc26b55f9a9.png"
+          ]
+        },
+        {
+          "page": 100,
+          "line": 232,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+            "assets/960d5256c0c2824bdbc7071815f759e347c587dd47764fcc99d70ec854aa70f9.png"
+          ]
+        }
+      ],
+      "sha256": "f74e9e4c939693ef47f272f179edc5a61e2ff1ebd360d4958ae2f4ea4f2dd093"
+    },
+    {
+      "id": "ch-025",
+      "title": "4. REGRAS DE NEGÓCIO",
+      "path": "chapters/ch-025.md",
+      "start": 101,
+      "end": 104,
+      "sections": [
+        {
+          "title": "4.1 RECORRÊNCIA",
+          "level": 2,
+          "page": 101,
+          "y": 241,
+          "line": 46
+        },
+        {
+          "title": "4.1.1 Alteração de recorrência",
+          "level": 3,
+          "page": 101,
+          "y": 270,
+          "line": 48
+        },
+        {
+          "title": "4.1.2 Confirmação de recorrência",
+          "level": 3,
+          "page": 101,
+          "y": 431,
+          "line": 50
+        },
+        {
+          "title": "4.1.3 Cancelamento de recorrência",
+          "level": 3,
+          "page": 101,
+          "y": 539,
+          "line": 52
+        },
+        {
+          "title": "4.1.4 Recorrências com retentativas",
+          "level": 3,
+          "page": 101,
+          "y": 646,
+          "line": 54
+        },
+        {
+          "title": "4.1.5 Confirmação da recorrência na Jornada 3",
+          "level": 3,
+          "page": 102,
+          "y": 329,
+          "line": 98
+        },
+        {
+          "title": "4.2 SOLICITAÇÃO DE CONFIRMAÇÃO DE RECORRÊNCIA",
+          "level": 2,
+          "page": 102,
+          "y": 503,
+          "line": 100
+        },
+        {
+          "title": "4.2.1 Alteração de solicitação de confirmação de recorrência",
+          "level": 3,
+          "page": 102,
+          "y": 533,
+          "line": 102
+        },
+        {
+          "title": "4.3 COBRANÇA RECORRENTE",
+          "level": 2,
+          "page": 103,
+          "y": 114,
+          "line": 112
+        },
+        {
+          "title": "4.3.1 Data de início dos ciclos no Pix Automático",
+          "level": 3,
+          "page": 103,
+          "y": 143,
+          "line": 160
+        },
+        {
+          "title": "4.3.2 Alteração de cobrança recorrente",
+          "level": 3,
+          "page": 103,
+          "y": 506,
+          "line": 162
+        },
+        {
+          "title": "4.3.3 Retentativa intradia por erro na liquidação",
+          "level": 3,
+          "page": 104,
+          "y": 154,
+          "line": 196
+        },
+        {
+          "title": "4.3.4 Retentativa após o vencimento (de acordo com a política de retentativa)",
+          "level": 3,
+          "page": 104,
+          "y": 235,
+          "line": 198
+        },
+        {
+          "title": "4.4 QR CODE COMPOSTO",
+          "level": 2,
+          "page": 104,
+          "y": 423,
+          "line": 200
+        }
+      ],
+      "pages": [
+        {
+          "page": 101,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 102,
+          "line": 58,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 103,
+          "line": 106,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 104,
+          "line": 168,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "8df957ddae0cdaee2a7598177a8429f50baa46119f2f9b41278b8a12802386de"
+    },
+    {
+      "id": "ch-026",
+      "title": "5. TAGS ESPECÍFICAS PARA O PIX AUTOMÁTICO",
+      "path": "chapters/ch-026.md",
+      "start": 105,
+      "end": 105,
+      "sections": [],
+      "pages": [
+        {
+          "page": 105,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "820c6efe6d55a43e13c863e5472d1e11e101b0726799b66799caf255d9a67f33"
+    },
+    {
+      "id": "ch-027",
+      "title": "ANEXO V – MAPEAMENTO PARA MENSAGENS ISO 20022",
+      "path": "chapters/ch-027.md",
+      "start": 106,
+      "end": 106,
+      "sections": [],
+      "pages": [
+        {
+          "page": 106,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "f2a6e1018aa73d77650f395bb89337108ad84d8ad8717b58c691cfd8bda8a09f"
+    },
+    {
+      "id": "ch-028",
+      "title": "1. INTRODUÇÃO",
+      "path": "chapters/ch-028.md",
+      "start": 106,
+      "end": 106,
+      "sections": [],
+      "pages": [
+        {
+          "page": 106,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "0fc90a019e45db26b1ad3904b9c3466e47ab30c241fd3c8375d69da4b8bc3677"
+    },
+    {
+      "id": "ch-029",
+      "title": "2. MAPEAMENTO DE QR CODES PARA MENSAGEM PACS.008",
+      "path": "chapters/ch-029.md",
+      "start": 107,
+      "end": 111,
+      "sections": [
+        {
+          "title": "2.1 MAPEAMENTO DO QR CODE ESTÁTICO PARA PACS.008",
+          "level": 2,
+          "page": 107,
+          "y": 352,
+          "line": 32
+        },
+        {
+          "title": "2.2 MAPEAMENTO DO QR CODE DINÂMICO PARA PACS.008",
+          "level": 2,
+          "page": 108,
+          "y": 524,
+          "line": 147
+        },
+        {
+          "title": "2.3 MAPEAMENTO DO SERVIÇO DE INICIAÇÃO DE TRANSAÇÃO DE PAGAMENTO PARA PACS.008",
+          "level": 2,
+          "page": 111,
+          "y": 246,
+          "line": 386
+        }
+      ],
+      "pages": [
+        {
+          "page": 107,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 108,
+          "line": 67,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 109,
+          "line": 176,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 110,
+          "line": 265,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 111,
+          "line": 355,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "9d06f07e48b0e0b012c7cf9065b5245367c214786139169436af3063bd87c5af"
+    },
+    {
+      "id": "ch-030",
+      "title": "3. MAPEAMENTO PARA AS MENSAGENS DO PIX AUTOMÁTICO",
+      "path": "chapters/ch-030.md",
+      "start": 112,
+      "end": 122,
+      "sections": [
+        {
+          "title": "3.1 MAPEAMENTO DOS DADOS DE RECORRÊNCIA PARA PAIN.009",
+          "level": 2,
+          "page": 112,
+          "y": 281,
+          "line": 28
+        },
+        {
+          "title": "3.2 MAPEAMENTO DOS DADOS DE RECORRÊNCIA PARA PAIN.012",
+          "level": 2,
+          "page": 113,
+          "y": 555,
+          "line": 297
+        },
+        {
+          "title": "3.3 MAPEAMENTO DOS DADOS DO CANCELAMENTO DA RECORRÊNCIA OU DA SOLICITAÇÃO DE CONFIRMAÇÃO DA RECORRÊNCIA (PAIN.009) PARA PAIN.011",
+          "level": 2,
+          "page": 116,
+          "y": 114,
+          "line": 612
+        },
+        {
+          "title": "3.4 MAPEAMENTO DE UMA COBRANÇA RECORRENTE PARA PAIN.013",
+          "level": 2,
+          "page": 117,
+          "y": 534,
+          "line": 880
+        },
+        {
+          "title": "3.5 MAPEAMENTO DA RESPOSTA À SOLICITAÇÃO DE UM AGENDAMENTO (PAIN.014)",
+          "level": 2,
+          "page": 120,
+          "y": 263,
+          "line": 1212
+        },
+        {
+          "title": "3.6 MAPEAMENTO DE UM CANCELAMENTO DE UM AGENDAMENTO (CAMT.055)",
+          "level": 2,
+          "page": 121,
+          "y": 114,
+          "line": 1296
+        },
+        {
+          "title": "3.7 MAPEAMENTO DA RESPOSTA A UM CANCELAMENTO DE UM AGENDAMENTO (CAMT.029)",
+          "level": 2,
+          "page": 121,
+          "y": 647,
+          "line": 1423
+        }
+      ],
+      "pages": [
+        {
+          "page": 112,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 113,
+          "line": 146,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 114,
+          "line": 301,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 115,
+          "line": 425,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 116,
+          "line": 606,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 117,
+          "line": 741,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 118,
+          "line": 888,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 119,
+          "line": 1042,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 120,
+          "line": 1189,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 121,
+          "line": 1290,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 122,
+          "line": 1427,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "193838ffadb6e383a2f717cb61300a8386d921515ce1b4ba226adef6b593d340"
+    },
+    {
+      "id": "ch-031",
+      "title": "ANEXO VI – ARQUIVO PADRONIZADO DO PIX AUTOMÁTICO",
+      "path": "chapters/ch-031.md",
+      "start": 123,
+      "end": 123,
+      "sections": [],
+      "pages": [
+        {
+          "page": 123,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "9d175226cb631aa18759fc39ecfd60672d43a299ef57dbadabb0b4747495de37"
+    },
+    {
+      "id": "ch-032",
+      "title": "ANEXO VII – SPLIT TRIBUTÁRIO (NR)",
+      "path": "chapters/ch-032.md",
+      "start": 124,
+      "end": 124,
+      "sections": [],
+      "pages": [
+        {
+          "page": 124,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "45ad66294516cee982c5d97c431d5e393c0ab44d312bb8320db1466ab74d726d"
+    },
+    {
+      "id": "ch-033",
+      "title": "1. INTRODUÇÃO",
+      "path": "chapters/ch-033.md",
+      "start": 124,
+      "end": 124,
+      "sections": [],
+      "pages": [
+        {
+          "page": 124,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "3b080aa44ec94b560f8ecb47e517041ba475053446448253e0d3c27c5f847dfd"
+    },
+    {
+      "id": "ch-034",
+      "title": "2. CAMPOS ADICIONADOS",
+      "path": "chapters/ch-034.md",
+      "start": 124,
+      "end": 125,
+      "sections": [
+        {
+          "title": "2.1 CAMPOS ADICIONADOS NA PACS.008 DENTRO DO CAMPO CDTTRFTXINF:",
+          "level": 2,
+          "page": 125,
+          "y": 114,
+          "line": 16
+        },
+        {
+          "title": "2.2 CAMPOS ADICIONADOS NA PAIN.013 DENTRO DO CAMPO PMTINF/CDTTRFTX:",
+          "level": 2,
+          "page": 125,
+          "y": 346,
+          "line": 67
+        }
+      ],
+      "pages": [
+        {
+          "page": 124,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 125,
+          "line": 10,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "06fb3cf4e6e44dc419899361a1f9b8ce58735cce942734de9cac3bc46ab851a6"
+    },
+    {
+      "id": "ch-035",
+      "title": "3. REGRAS DE PREENCHIMENTO",
+      "path": "chapters/ch-035.md",
+      "start": 125,
+      "end": 126,
+      "sections": [],
+      "pages": [
+        {
+          "page": 125,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 126,
+          "line": 17,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "9002fd6bf97b12bddd4ca1eb318b285707507cbedd98cc69e960e2bfd73b04a7"
+    },
+    {
+      "id": "ch-036",
+      "title": "ANEXO VIII – PRAZOS PARA IMPLEMENTAÇÃO DAS FUNCIONALIDADES",
+      "path": "chapters/ch-036.md",
+      "start": 127,
+      "end": 133,
+      "sections": [],
+      "pages": [
+        {
+          "page": 127,
+          "line": 3,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 128,
+          "line": 27,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 129,
+          "line": 113,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 130,
+          "line": 188,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 131,
+          "line": 271,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 132,
+          "line": 347,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        },
+        {
+          "page": 133,
+          "line": 430,
+          "assets": [
+            "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png"
+          ]
+        }
+      ],
+      "sha256": "7c3297ee3b837751af1563b5c8e64ca96718b70e6e0a07c96b8b0c1a53163bc0"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/617d98ffea13fdff47633fecc652b496f36835eabc72a377133a1cfb29024633.png",
+      "width": 1767,
+      "height": 2500,
+      "pixel_sha256": "617d98ffea13fdff47633fecc652b496f36835eabc72a377133a1cfb29024633",
+      "diagram_status": "revisar",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "path": "assets/0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2.png",
+      "width": 1767,
+      "height": 292,
+      "pixel_sha256": "0903beb404998277b131106d1a8e0b33ca71aa31b114d9d0a3873faf09f5d8a2",
+      "diagram_status": "recorrente",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133
+      ]
+    },
+    {
+      "path": "assets/1d4b414aeec89ff964a61565920c718ba9e8593b0b2d607362435b9f7658282c.png",
+      "width": 333,
+      "height": 334,
+      "pixel_sha256": "1d4b414aeec89ff964a61565920c718ba9e8593b0b2d607362435b9f7658282c",
+      "diagram_status": "revisar",
+      "pages": [
+        14
+      ]
+    },
+    {
+      "path": "assets/8b26c5af89ecfa16bb41cd2029420a95c8742e1ec9d0bcf2388cc651d5a34b81.png",
+      "width": 372,
+      "height": 375,
+      "pixel_sha256": "8b26c5af89ecfa16bb41cd2029420a95c8742e1ec9d0bcf2388cc651d5a34b81",
+      "diagram_status": "revisar",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "path": "assets/995e3a77bcc3e25ccbb1e3be98de773b4996335aa71ce4ec54f8667f0744fbad.png",
+      "width": 337,
+      "height": 339,
+      "pixel_sha256": "995e3a77bcc3e25ccbb1e3be98de773b4996335aa71ce4ec54f8667f0744fbad",
+      "diagram_status": "revisar",
+      "pages": [
+        35
+      ]
+    },
+    {
+      "path": "assets/f0f03990a2da65216b1e0bbc2593a7906d7098e93677e0c9e26a6d94fa345efe.png",
+      "width": 340,
+      "height": 342,
+      "pixel_sha256": "f0f03990a2da65216b1e0bbc2593a7906d7098e93677e0c9e26a6d94fa345efe",
+      "diagram_status": "revisar",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "path": "assets/d271611b569bc54c0519abbb463f5bf02adb3a12ecdc9aec86cf1674cab4a4ea.png",
+      "width": 321,
+      "height": 322,
+      "pixel_sha256": "d271611b569bc54c0519abbb463f5bf02adb3a12ecdc9aec86cf1674cab4a4ea",
+      "diagram_status": "revisar",
+      "pages": [
+        39
+      ]
+    },
+    {
+      "path": "assets/4ecf31d78218a304bfcb3484260d956588d9ef4f5e6cdfe8025e490ea1226d5d.png",
+      "width": 1374,
+      "height": 819,
+      "pixel_sha256": "4ecf31d78218a304bfcb3484260d956588d9ef4f5e6cdfe8025e490ea1226d5d",
+      "diagram_status": "revisar",
+      "pages": [
+        45
+      ]
+    },
+    {
+      "path": "assets/b2660d808ebc41699a3803dfe5ab86738752a413b5130f2b458bec75cc6e142d.png",
+      "width": 55,
+      "height": 49,
+      "pixel_sha256": "b2660d808ebc41699a3803dfe5ab86738752a413b5130f2b458bec75cc6e142d",
+      "pages": [
+        75,
+        76,
+        80,
+        81,
+        84,
+        85,
+        87
+      ]
+    },
+    {
+      "path": "assets/91b95ebf08c1ce2f214be263aa7b7cefb8820172f485a718ba375e05ab0fd1b4.png",
+      "width": 642,
+      "height": 441,
+      "pixel_sha256": "91b95ebf08c1ce2f214be263aa7b7cefb8820172f485a718ba375e05ab0fd1b4",
+      "diagram_status": "revisar",
+      "pages": [
+        94
+      ]
+    },
+    {
+      "path": "assets/fa41012bcfa35fc5e2a6aa6f3b97c5fea13ce07525c99b69ccfd69c29710c07f.png",
+      "width": 1210,
+      "height": 559,
+      "pixel_sha256": "fa41012bcfa35fc5e2a6aa6f3b97c5fea13ce07525c99b69ccfd69c29710c07f",
+      "diagram_status": "revisar",
+      "pages": [
+        95
+      ]
+    },
+    {
+      "path": "assets/1b6fb467a5f2364d3496623414e1605f8c2e9254e36d52b451d64735a6fdcda0.png",
+      "width": 1085,
+      "height": 315,
+      "pixel_sha256": "1b6fb467a5f2364d3496623414e1605f8c2e9254e36d52b451d64735a6fdcda0",
+      "diagram_status": "revisar",
+      "pages": [
+        96
+      ]
+    },
+    {
+      "path": "assets/25f1b7a59d01d677395c04de42d5b79da1e5a8db7c81dcbd22f31fef65ec2c44.png",
+      "width": 1166,
+      "height": 708,
+      "pixel_sha256": "25f1b7a59d01d677395c04de42d5b79da1e5a8db7c81dcbd22f31fef65ec2c44",
+      "diagram_status": "revisar",
+      "pages": [
+        97
+      ]
+    },
+    {
+      "path": "assets/deb7454745a4d7ffb1ed61e46d4905bd7de509698d925d01bf5512c13d26cf15.png",
+      "width": 1085,
+      "height": 315,
+      "pixel_sha256": "deb7454745a4d7ffb1ed61e46d4905bd7de509698d925d01bf5512c13d26cf15",
+      "diagram_status": "revisar",
+      "pages": [
+        98
+      ]
+    },
+    {
+      "path": "assets/fe8a8ee29b7d8f59a6108d493f78ff7879f191cc9d2e7b86d89e5d25cab78f04.png",
+      "width": 1166,
+      "height": 708,
+      "pixel_sha256": "fe8a8ee29b7d8f59a6108d493f78ff7879f191cc9d2e7b86d89e5d25cab78f04",
+      "diagram_status": "revisar",
+      "pages": [
+        98
+      ]
+    },
+    {
+      "path": "assets/650fb46d9a46d8f8325041f64ff4fff49b59e7edd03a33e23c2b9dc26b55f9a9.png",
+      "width": 797,
+      "height": 314,
+      "pixel_sha256": "650fb46d9a46d8f8325041f64ff4fff49b59e7edd03a33e23c2b9dc26b55f9a9",
+      "diagram_status": "revisar",
+      "pages": [
+        99
+      ]
+    },
+    {
+      "path": "assets/960d5256c0c2824bdbc7071815f759e347c587dd47764fcc99d70ec854aa70f9.png",
+      "width": 1085,
+      "height": 377,
+      "pixel_sha256": "960d5256c0c2824bdbc7071815f759e347c587dd47764fcc99d70ec854aa70f9",
+      "diagram_status": "revisar",
+      "pages": [
+        100
+      ]
+    }
+  ],
+  "pages": 133,
+  "review": []
+}
