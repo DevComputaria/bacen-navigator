@@ -80,3 +80,59 @@ após a validação do documento. Em caso de erro o job falha antes do commit.
 A Action versiona apenas `data/manuals/`. Alterações na mesma URL preservam
 o histórico no Git. Documentos retirados do catálogo deixam o índice ativo,
 mas seus diretórios anteriores permanecem no repositório.
+
+## Tags de correlação para o LexFlow
+
+O [catálogo de correlação v1](lexflow/v1/catalog.json) aponta para um arquivo
+JSON Lines por documento. Cada linha representa um capítulo, seção ou bloco
+de texto extraído. Esta extensão para manuais segue a separação de identidade
+e revisão da [proveniência regulatória](../../docs/provenance/README.md).
+O contrato das resoluções continua independente.
+
+Para localizar o capítulo de fluxos nas versões 5.12 e 5.13 do volume VI,
+execute na raiz do repositório
+
+```bash
+python3 scripts/export_manual_tags.py --tag 'bcb:manual:catalogo-sfn-vi#fluxos-de-operacoes'
+```
+
+Para localizar o trecho sobre os endpoints da API do SPI no Manual das
+Interfaces de Comunicação, use
+
+```bash
+python3 scripts/export_manual_tags.py \
+  --tag 'bcb:manual:interfaces-comunicacao#icom-interface-de-comunicacao-do-spi/api/p-17d73e7695876de5d8210179' \
+  --revision 913d7f0a8274c1e86aa7b3990021a83fb5a20fb003c85414af71b42ecb779fa9
+```
+
+| Campo | Uso pelo consumidor |
+| --- | --- |
+| `documentId` | Família e volume sem versão. Uma família ainda não catalogada recebe uma identidade própria. |
+| `documentKey` | Diretório da publicação no acervo. |
+| `revision` | SHA-256 dos bytes do PDF. |
+| `tag`, `parent` | Caminho lógico e vínculo hierárquico. |
+| `chapter`, `page`, `line` | Localização no índice, no PDF físico e no Markdown. |
+| `span` | Intervalo semiaberto de pontos de código Unicode no capítulo, começando em zero. |
+| `sha256` | Hash SHA-256 dos bytes UTF-8 do trecho exato do Markdown, incluindo quebras internas. |
+| `ambiguous`, `occurrence` | Identificam repetições no documento. A ordem só tem significado dentro da revisão. |
+
+O LexFlow deve guardar a tag, o commit do acervo, a chave do documento,
+a revisão do PDF, o hash do capítulo e o hash do trecho. Guarde também a
+ocorrência se houver repetição. Use `--occurrence N` com `--revision` para
+selecioná-la. A consulta retorna uma lista e confere os hashes. Para recuperar
+uma versão substituída na mesma URL, consulte o commit guardado.
+
+Títulos são normalizados sem o número inicial da seção. O sufixo de parágrafo
+usa os primeiros 24 dígitos hexadecimais do SHA-256 do texto em NFC com espaços
+normalizados. Uma quebra de linha ou inserção de outro bloco não muda a tag
+de um trecho único. Alterações de redação, título ou hierarquia podem mudar a
+tag e exigem revisão. A mesma tag não implica equivalência normativa.
+Blocos podem conter tabelas e cabeçalhos. Imagens, diagramas Mermaid e
+marcadores de página ficam fora dos parágrafos candidatos.
+
+A Action exporta e verifica os índices após a coleta. Para reproduzir localmente
+
+```bash
+python3 scripts/export_manual_tags.py
+python3 scripts/export_manual_tags.py --check
+```

@@ -40,6 +40,10 @@ jobs:
           args=()
           if [[ "$FORCE" == "true" ]]; then args+=(--force); fi
           python3 scripts/update_manuals.py "${args[@]}"
+      - name: Exportar e conferir referências para o LexFlow
+        run: |
+          python3 scripts/export_manual_tags.py
+          python3 scripts/export_manual_tags.py --check
       - run: python3 -m unittest discover -s scripts/manuals -v
       - name: Versionar apenas o acervo
         env:

@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "documentId": "bcb:manual:interfaces-comunicacao",
+      "documentKey": "manual-das-interfaces-de-comunicacao-1-12-577d8e7c",
+      "revision": "913d7f0a8274c1e86aa7b3990021a83fb5a20fb003c85414af71b42ecb779fa9",
+      "index": "../../manual-das-interfaces-de-comunicacao-1-12-577d8e7c/index.json",
+      "fragments": "manual-das-interfaces-de-comunicacao-1-12-577d8e7c.jsonl",
+      "fragmentsSha256": "5ed73c16ae46ada8c8b505e2b6a24bbfa0fa04fe55ae4b82340aa93f3875070e",
+      "count": 434
+    },
+    {
+      "documentId": "bcb:manual:seguranca-sfn-ii",
+      "documentKey": "manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9",
+      "revision": "31d25ad3c1b64e91cc9304989b262a99e69f2fbf8901a41b5c549e54fbe32ddf",
+      "index": "../../manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9/index.json",
+      "fragments": "manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9.jsonl",
+      "fragmentsSha256": "c0509b66447c83c96c30c53ea536b300910b9108ecef6024e74614d6a5d06e93",
+      "count": 513
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-vi",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-vi-versao-513-96e0c5b3",
+      "revision": "0780ff8befd73e70c40e798dc16e90f6a296dd132d59f2d4d3e57ca4c5e3f541",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-vi-versao-513-96e0c5b3/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-vi-versao-513-96e0c5b3.jsonl",
+      "fragmentsSha256": "b310307a87bba7b2faf8b8bf7f97a82aafa9448b91327a744ce3ae095b4f2891",
+      "count": 350
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-i",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-i-versao-513-11acb007",
+      "revision": "288b9dff65a6ae42b073d549404a6b712b53aafcd3c49b481a9514c977e9568e",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-i-versao-513-11acb007/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-i-versao-513-11acb007.jsonl",
+      "fragmentsSha256": "9280765dc33580f0e0f45cd63940c3caf080894306c9608654e58f9f137d7c85",
+      "count": 3300
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-ii",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-ii-versao-513-ef0cef82",
+      "revision": "104699ee99838d01faf5ed69997102d6eff4536116e9fdb70e3e4f06ef58a8ad",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-ii-versao-513-ef0cef82/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-ii-versao-513-ef0cef82.jsonl",
+      "fragmentsSha256": "6a7327d3275c508bbde4671900478d10d1c42960adb894a8fdd8dbeef0cdd8d0",
+      "count": 3289
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-iii",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-iii-versao-513-8c804e55",
+      "revision": "19fbf49da1e05c138c1bda2ead4826bfde718a70c6943294a484be454d6a37a3",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-iii-versao-513-8c804e55/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-iii-versao-513-8c804e55.jsonl",
+      "fragmentsSha256": "de612062df4831a109193de6f3e87673d1af8eb916b792781f53a08d5d4ad5d5",
+      "count": 1976
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-iv",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e",
+      "revision": "216154cc37f93b401139199c5e903640727f4953acbd7b40d5228fcaf1ac49ed",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e.jsonl",
+      "fragmentsSha256": "47bf208e74be77786b937f21f4d5c7c5eca042fa2efbfc393de41f5209578fb1",
+      "count": 6574
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-v",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a",
+      "revision": "f4422086bb41f86379b7eb8326f93facaf85f2fa01d6cf9bcd14d9da1b3b6d95",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a.jsonl",
+      "fragmentsSha256": "16b54c514203e5d0188c66464d408219225aec444ae03571911da26640cc0ebe",
+      "count": 813
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-i",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-i-versao-512-61f7742b",
+      "revision": "2c752778d04eb66ea57d440ff6e032ffea7fd7535e0e44fd107ec342432ba459",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-i-versao-512-61f7742b/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-i-versao-512-61f7742b.jsonl",
+      "fragmentsSha256": "bff4f129e20fbab5612e0154d3eb9c427a11f6646cdf87c0d63bec17d3dee4e1",
+      "count": 3302
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-ii",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-ii-versao-512-c31a422a",
+      "revision": "e0d4e2bb94a6688670bca64074306f21233b16b4f4c0ca22985c6dfc895851f3",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-ii-versao-512-c31a422a/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-ii-versao-512-c31a422a.jsonl",
+      "fragmentsSha256": "0104e3a08fb27b68db16e3a830c361a10649821e31ea67a88b3a1a1eb2f5647f",
+      "count": 3090
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-iii",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-iii-versao-512-59d2feed",
+      "revision": "dc0c33a658d336d88e50ec3eabf885ec5efb89a1df26c9ecc128324ead80591b",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-iii-versao-512-59d2feed/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-iii-versao-512-59d2feed.jsonl",
+      "fragmentsSha256": "d8fe3cadfbc48632b521fbc89ea1c23b4ac8c1898b686f1dc90869da5efe90ac",
+      "count": 1960
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-iv",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-iv-versao-512-d8b70034",
+      "revision": "accc0132469e88ca3c12017f49f6fc50a0af7b0569ec587fc3576796aff022fa",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-iv-versao-512-d8b70034/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-iv-versao-512-d8b70034.jsonl",
+      "fragmentsSha256": "cd28c3a5ee2977426a7d31c65b64018235c922dad09a6ca69c923df38f7e38c3",
+      "count": 6386
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-v",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-v-versao-512-ebfcb837",
+      "revision": "21749008404ab10769c2f8ed70383012d418bd01e8d35ee972970f603d5ff312",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-v-versao-512-ebfcb837/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-v-versao-512-ebfcb837.jsonl",
+      "fragmentsSha256": "aa2eeb2205736afc358730c3c91eabe29820d2acee9b40e150b244d3b6f44b04",
+      "count": 811
+    },
+    {
+      "documentId": "bcb:manual:catalogo-sfn-vi",
+      "documentKey": "catalogo-de-servicos-do-sfn-volume-vi-versao-512-a5574fee",
+      "revision": "245db2162002de78a9f193e5c956fde05e666abbc69bade1b692ebe8c4d9e3ed",
+      "index": "../../catalogo-de-servicos-do-sfn-volume-vi-versao-512-a5574fee/index.json",
+      "fragments": "catalogo-de-servicos-do-sfn-volume-vi-versao-512-a5574fee.jsonl",
+      "fragmentsSha256": "ed7d1b5026af790c296689ba2907e2795c77830fd1b5b67f951eb1f5ebf3d501",
+      "count": 350
+    },
+    {
+      "documentId": "bcb:manual:redes-sfn",
+      "documentKey": "manual-de-redes-do-sfn-ver-9-4-c54920ec",
+      "revision": "7e09c64698f073c6fbd21332df60741018dd035203020b2d47efdda79b806916",
+      "index": "../../manual-de-redes-do-sfn-ver-9-4-c54920ec/index.json",
+      "fragments": "manual-de-redes-do-sfn-ver-9-4-c54920ec.jsonl",
+      "fragmentsSha256": "cf8da1c7352086fbb073d05f895a0ab69ddb0421762a8b3368e7ff57dd91cc62",
+      "count": 838
+    },
+    {
+      "documentId": "bcb:manual:drt-redes",
+      "documentKey": "drt-redes-aprovados-9-4-0e81ca23",
+      "revision": "e47085d802da25a2401846051161d8661b77fddcb3d39182395c79ebd0d82c2d",
+      "index": "../../drt-redes-aprovados-9-4-0e81ca23/index.json",
+      "fragments": "drt-redes-aprovados-9-4-0e81ca23.jsonl",
+      "fragmentsSha256": "3ca4d1d6742e61e86242fd79a0c0c99de3e9a308bd57c067e3b15ccfe3d0397b",
+      "count": 76
+    },
+    {
+      "documentId": "bcb:manual:seguranca-sfn-i",
+      "documentKey": "manual-de-seguranca-do-sfn-vol-i-v6-01-242e321a",
+      "revision": "41a93c8a3d88d91fbb8caa93d16b34f560f20b5f1b848b7d67bfdf338e50924b",
+      "index": "../../manual-de-seguranca-do-sfn-vol-i-v6-01-242e321a/index.json",
+      "fragments": "manual-de-seguranca-do-sfn-vol-i-v6-01-242e321a.jsonl",
+      "fragmentsSha256": "26510972a6f1d9ce64a9ba65e1205c463850691300f4561936354f8358158838",
+      "count": 726
+    },
+    {
+      "documentId": "bcb:manual:drt-seguranca",
+      "documentKey": "drt-alteracao-de-manual-6-01-537bcdcb",
+      "revision": "c654fb3df62034951fa4dbc7b2d45cc1323e7f1b4483c7a8a54dbfcc67f71538",
+      "index": "../../drt-alteracao-de-manual-6-01-537bcdcb/index.json",
+      "fragments": "drt-alteracao-de-manual-6-01-537bcdcb.jsonl",
+      "fragmentsSha256": "6dc6db8cc512165ed767845e42196ad74e4274640082a39683a0937316f879b5",
+      "count": 91
+    },
+    {
+      "documentId": "bcb:manual:drt-sftp",
+      "documentKey": "drt-alteracao-de-manual-sftp-v1-3-195c858f",
+      "revision": "a586051d22138f9e0945422a6a08412fb62eaf9981714f342678687736c28c24",
+      "index": "../../drt-alteracao-de-manual-sftp-v1-3-195c858f/index.json",
+      "fragments": "drt-alteracao-de-manual-sftp-v1-3-195c858f.jsonl",
+      "fragmentsSha256": "0615fd87678895a4f1405d14bd48ea03d15bf257551181ac44048d7e13ec82ac",
+      "count": 127
+    }
+  ]
+}
