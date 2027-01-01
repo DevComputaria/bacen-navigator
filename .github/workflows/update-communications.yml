@@ -1,0 +1,53 @@
+name: Monitorar manuais e avisos do BCB
+
+on:
+  schedule:
+    - cron: '40 11 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: update-bacen-data
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      saved: ${{ steps.save.outputs.saved }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/update_communications.py
+      - run: python3 -m unittest discover -s tests
+      - id: save
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/communications src/communications.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: registra manuais e avisos do BCB'
+          gh auth setup-git
+          git push origin HEAD:main
+          echo 'saved=true' >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: capture
+    if: needs.capture.outputs.saved == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/github-pages.yml

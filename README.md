@@ -93,6 +93,34 @@ Os dados são extraídos dos feeds RSS do Banco Central do Brasil:
 - URL Base: <https://www.bcb.gov.br/>
 - Categoria: Normativos
 
+## Manuais e avisos do BCB
+
+A Action `Monitorar manuais e avisos do BCB` consulta diariamente às 08h40
+de Brasília a [página de comunicação eletrônica do BCB](https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados).
+Também é possível executar a Action manualmente na main.
+
+- **Manuais e documentos** reúne nomes e links por seção e versão. Um mesmo
+  documento pode aparecer em mais de uma seção.
+- **Próximos avisos** apresenta os prazos de hoje em diante abaixo do quadro,
+  em ordem cronológica e independentemente do ano das normativas.
+- O alerta no Navigator mostra a última mudança detectada e abre os detalhes.
+  Uma alteração de nome, endereço ou data aparece como remoção e inclusão.
+  A primeira coleta estabelece a referência. Coletas idênticas mantêm a data
+  da última mudança e não geram novos alertas.
+
+O script `python3 scripts/update_communications.py` registra uma captura
+estruturada por dia em `data/communications/AAAA/AAAA-MM-DD.json`.
+O histórico Git preserva revisões do mesmo dia. O site lê a captura mais
+recente e a última diferença em `src/communications.json`.
+A coleta acompanha as informações da página. Substituições de arquivos que
+mantêm o mesmo nome e endereço não são detectadas.
+
+O coletor registra prazos das versões do Catálogo SFN e guarda avisos sem
+data definida fora da agenda. Novos tipos de aviso podem usar os mesmos
+campos `kind`, `name`, `date` (AAAA-MM-DD) e `url`, com `version` e
+`reference` opcionais. Execute `python3 -m unittest discover -s tests` para
+verificar o processamento e a comparação entre capturas.
+
 ## Informes SPI e STR
 
 Abra **Informes SPI** ou **Informes STR** acima da matriz para consultar o ano selecionado.
