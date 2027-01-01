@@ -147,6 +147,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/ADMI002.xlsx
     yaml: mensagens/admi.002.yaml
+    markdown: mensagens/admi.002.md
+    abas:
+    - admi.002
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/admi002/admi.002_SPI_M_msg.xml
     - exemplos/admi002/admi.002_SPI_R_msg.xml
@@ -160,6 +165,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/ADMI004.xlsx
     yaml: mensagens/admi.004.yaml
+    markdown: mensagens/admi.004.md
+    abas:
+    - admi.004
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/admi004/admi.004_msg.xml
     campos: 4
@@ -172,6 +182,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/CAMT014.xlsx
     yaml: mensagens/camt.014.yaml
+    markdown: mensagens/camt.014.md
+    abas:
+    - camt.014
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/camt014/camt.014_msg.xml
     campos: 24
@@ -184,6 +199,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/CAMT025.xlsx
     yaml: mensagens/camt.025.yaml
+    markdown: mensagens/camt.025.md
+    abas:
+    - camt.025
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/camt025/camt.025_ERRO_msg.xml
     - exemplos/camt025/camt.025_SPI_msg.xml
@@ -197,6 +217,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/CAMT029.xlsx
     yaml: mensagens/camt.029.yaml
+    markdown: mensagens/camt.029.md
+    abas:
+    - camt.029
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/camt029/camt.029_ACEITA_CANCELAMENTO_msg.xml
     - exemplos/camt029/camt.029_PSP_Pagador_Rejeita_Cancelamento.xml
@@ -212,6 +237,14 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/CAMT052.xlsx
     yaml: mensagens/camt.052.yaml
+    markdown: mensagens/camt.052.md
+    abas:
+    - camt.052
+    - Tabela de Domínios
+    - Exemplos
+    - arquivo Demonstrativo RCO CSV
+    - arquivo rel. lançamentos CSV
+    - arquivo Total RCO CSV
     exemplos:
     - exemplos/camt052/DemonstRCO.csv
     - exemplos/camt052/TotalRCO.csv
@@ -226,6 +259,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/CAMT053.xlsx
     yaml: mensagens/camt.053.yaml
+    markdown: mensagens/camt.053.md
+    abas:
+    - camt.053
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/camt053/camt.053_AVISO_REMUNERACAO_msg.xml
     - exemplos/camt053/camt.053_REMUNERACAO_SOLICITADA_msg.xml
@@ -241,6 +279,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/CAMT054.xlsx
     yaml: mensagens/camt.054.yaml
+    markdown: mensagens/camt.054.md
+    abas:
+    - camt.054
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/camt054/camt.054_det_lancamento_aporte_msg.xml
     - exemplos/camt054/camt.054_det_lancamento_dinheiro_especie_msg.xml
@@ -255,6 +298,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/CAMT055.xlsx
     yaml: mensagens/camt.055.yaml
+    markdown: mensagens/camt.055.md
+    abas:
+    - camt.055
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/camt055/camt.055_PSP_Pagador_Cancela_Agendamento.xml
     - exemplos/camt055/camt.055_PSP_Recebedor_Solicita_Cancelamento.xml
@@ -270,6 +318,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/CAMT060.xlsx
     yaml: mensagens/camt.060.yaml
+    markdown: mensagens/camt.060.md
+    abas:
+    - camt.060
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/camt060/camt.060_SALDO_DATA_ANTERIOR_msg.xml
     - exemplos/camt060/camt.060_SALDO_MOMENTO_msg.xml
@@ -284,6 +337,10 @@ mensagens:
     iso20022: head.001.001.01
     planilha: xlsx/HEAD001.xlsx
     yaml: mensagens/head.001.yaml
+    markdown: mensagens/head.001.md
+    abas:
+    - head.001
+    - Exemplos
     exemplos: []
     campos: 15
     dominios: 0
@@ -295,6 +352,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/PACS002.xlsx
     yaml: mensagens/pacs.002.yaml
+    markdown: mensagens/pacs.002.md
+    abas:
+    - pacs.002
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/pacs002/pacs.002_ERRO_1_msg.xml
     - exemplos/pacs002/pacs.002_PSP_10_msg.xml
@@ -311,6 +373,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/PACS004.xlsx
     yaml: mensagens/pacs.004.yaml
+    markdown: mensagens/pacs.004.md
+    abas:
+    - pacs.004
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/pacs004/pacs.004_SPI_10_msg.xml
     - exemplos/pacs004/pacs.004_SPI_1_msg.xml
@@ -324,6 +391,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/PACS008.xlsx
     yaml: mensagens/pacs.008.yaml
+    markdown: mensagens/pacs.008.md
+    abas:
+    - pacs.008
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/pacs008/pacs.008_COMP_TROCO_1_msg.xml
     - exemplos/pacs008/pacs.008_CONTA_10_msg.xml
@@ -342,6 +414,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/PAIN009.xlsx
     yaml: mensagens/pain.009.yaml
+    markdown: mensagens/pain.009.md
+    abas:
+    - pain.009
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/pain009/pain.009 - solicitação confirmação (1).xml
     campos: 56
@@ -354,6 +431,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/PAIN011.xlsx
     yaml: mensagens/pain.011.yaml
+    markdown: mensagens/pain.011.md
+    abas:
+    - pain.011
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/pain011/pain.011 - cancelamento autorização (1).xml
     - exemplos/pain011/pain.011 - cancelamento solicitação (2).xml
@@ -367,6 +449,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/PAIN012.xlsx
     yaml: mensagens/pain.012.yaml
+    markdown: mensagens/pain.012.md
+    abas:
+    - pain.012
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/pain012/pain.012 - aceitação cancelamento solic (pain.011).xml
     - exemplos/pain012/pain.012 - aceitação da pain.009 (jornada1-a).xml
@@ -390,6 +477,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/PAIN013.xlsx
     yaml: mensagens/pain.013.yaml
+    markdown: mensagens/pain.013.md
+    abas:
+    - pain.013
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/pain013/pain.013_Agendamento de nova tentativa de pagamento pós vencimento.xml
     - exemplos/pain013/pain.013_Agendamento_instrução de pagamento periódicos.xml
@@ -405,6 +497,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/PAIN014.xlsx
     yaml: mensagens/pain.014.yaml
+    markdown: mensagens/pain.014.md
+    abas:
+    - pain.014
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/pain014/pain.014_Erro_msg.xml
     - exemplos/pain014/pain.014_Sucesso_msg.xml
@@ -418,6 +515,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/PIBR001.xlsx
     yaml: mensagens/pibr.001.yaml
+    markdown: mensagens/pibr.001.md
+    abas:
+    - pibr.001
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/pibr001/pibr.001_msg.xml
     campos: 6
@@ -430,6 +532,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/PIBR002.xlsx
     yaml: mensagens/pibr.002.yaml
+    markdown: mensagens/pibr.002.md
+    abas:
+    - pibr.002
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/pibr002/pibr.002_msg.xml
     campos: 6
@@ -442,6 +549,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/REDA014.xlsx
     yaml: mensagens/reda.014.yaml
+    markdown: mensagens/reda.014.md
+    abas:
+    - reda.014
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/reda014/reda.014_msg.xml
     campos: 16
@@ -454,6 +566,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/REDA016.xlsx
     yaml: mensagens/reda.016.yaml
+    markdown: mensagens/reda.016.md
+    abas:
+    - reda.016
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/reda016/reda.016_erro_msg.xml
     - exemplos/reda016/reda.016_queued_msg.xml
@@ -468,6 +585,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/REDA017.xlsx
     yaml: mensagens/reda.017.yaml
+    markdown: mensagens/reda.017.md
+    abas:
+    - reda.017
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/reda017/reda.017_msg.xml
     campos: 17
@@ -484,6 +606,11 @@ mensagens:
     - ReqdModDiretor
     planilha: xlsx/REDA022.xlsx
     yaml: mensagens/reda.022.yaml
+    markdown: mensagens/reda.022.md
+    abas:
+    - reda.022
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/reda022/reda.022_msg.xml
     campos: 33
@@ -496,6 +623,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/REDA031.xlsx
     yaml: mensagens/reda.031.yaml
+    markdown: mensagens/reda.031.md
+    abas:
+    - reda.031
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/reda031/reda.031_msg.xml
     campos: 10
@@ -508,6 +640,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/REDA041.xlsx
     yaml: mensagens/reda.041.yaml
+    markdown: mensagens/reda.041.md
+    abas:
+    - reda.041
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/reda041/reda.041_msg.xml
     campos: 17
@@ -520,6 +657,11 @@ mensagens:
     grupos_xsd: []
     planilha: xlsx/TRCK002.xlsx
     yaml: mensagens/trck.002.yaml
+    markdown: mensagens/trck.002.md
+    abas:
+    - trck.002
+    - Tabela de Domínios
+    - Exemplos
     exemplos:
     - exemplos/trck002/trck.002_PSP_msg.xml
     campos: 55
