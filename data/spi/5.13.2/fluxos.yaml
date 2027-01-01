@@ -3,8 +3,8 @@ estado: referencias_para_revisao
 fluxos:
   pix-automatico:
     fonte: https://www.bcb.gov.br/estabilidadefinanceira/pix-automatico-participantes
-    guia: https://www.bcb.gov.br/content/estabilidadefinanceira/pix/guia_pix_automatico.pdf
-    situacao_guia: HTTP 404 na consulta
+    guia: https://www.bcb.gov.br/content/estabilidadefinanceira/pix/automatico/guia_pix_automatico.pdf
+    faq: https://www.bcb.gov.br/content/estabilidadefinanceira/pix/pix-automatico-FAQ-participantes.pdf
     norma: ../../pix/normas/in-bcb-513/normativa.md
     evidencias:
       - tag: bcb:manual:pix-fluxos#fluxos-do-pix-automatico

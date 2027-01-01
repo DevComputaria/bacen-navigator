@@ -237,6 +237,8 @@ def process(folder, source, diagrams):
                         chapter["sections"].append(dict(**value, line=len(lines)+1))
                         lines.extend(["#" * min(value["level"], 6) + " " + value["title"], ""])
                 elif kind == "text":
+                    if source.get("id", "").startswith("pix-automatico-faq-participantes-"):
+                        value = re.sub(r"(?m)^(\d+\.\d+)\.\s+", r"\n## Pergunta \1\n\n", value)
                     lines.extend([*value.replace("<", "&lt;").splitlines(), ""])
                 else:
                     chapter["pages"][-1]["assets"].append(value["path"])
@@ -408,6 +410,16 @@ def pix_index(results, pix, future):
     dump(PIX / "manuals.json", dict(manuals=refs, future=versions))
 
 
+def full_markdown(info):
+    folder = ARCHIVE / info["id"]
+    parts = ["# " + info["references"][0]["name"], f"[Fonte oficial]({info['url']})"]
+    for chapter in info["chapters"]:
+        body = (folder / chapter["path"]).read_text(encoding="utf8")
+        body = re.sub(r"(?m)^(#+) ", r"#\1 ", body)
+        parts.append(body.replace("](../", "](").strip())
+    (folder / "completo.md").write_text("\n\n".join(parts) + "\n", encoding="utf8")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--offline", action="store_true", help="Usa os PDFs locais")
@@ -419,12 +431,16 @@ def main():
     failures = []
     pix = load(PIX / "index.json")
     direct = {r["url"] for r in pix["documents"]}
-    queue = list(sources(dict(documents=load(CATALOG)["documents"] + pix["documents"])).values())
+    automatico = load(PIX / "automatico.json")["documents"]
+    documents = load(CATALOG)["documents"] + pix["documents"] + automatico
+    queue = list(sources(dict(documents=documents)).values())
     seen = {r["url"] for r in queue}
     future = []
     for source in queue:
         try:
             info = update(source, diagrams, args.offline, args.force)
+            if any(row["url"] == source["url"] for row in automatico):
+                full_markdown(info)
             print(source["id"], info["pages"], flush=True)
             if source["url"] in direct:
                 for row in future_versions(info):
