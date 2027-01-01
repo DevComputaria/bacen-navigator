@@ -1,0 +1,68 @@
+name: Arquivar manuais do BCB
+
+on:
+  schedule:
+    - cron: '25 12 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Reprocessar inclusive os PDFs sem alteração
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-bacen-data
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r scripts/manuals/requirements.txt
+      - name: Baixar e validar o acervo
+        env:
+          FORCE: ${{ inputs.force || 'false' }}
+        run: |
+          args=()
+          if [[ "$FORCE" == "true" ]]; then args+=(--force); fi
+          python3 scripts/update_manuals.py "${args[@]}"
+      - name: Exportar e conferir referências para o LexFlow
+        run: |
+          python3 scripts/export_manual_tags.py
+          python3 scripts/export_manual_tags.py --check
+      - run: python3 -m unittest discover -s scripts/manuals -v
+      - name: Versionar apenas o acervo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/manuals
+          if git diff --cached --quiet; then
+            echo 'Nenhuma mudança no acervo.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          {
+            echo '### PDFs e capítulos alterados'
+            echo '```'
+            git diff --cached --name-status -- 'data/manuals/*/original.pdf' 'data/manuals/*/chapters/*.md'
+            echo '```'
+            echo 'Mudanças restritas aos validadores HTTP não alteram o conteúdo do manual.'
+          } >> "$GITHUB_STEP_SUMMARY"
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: atualiza acervo técnico do BCB'
+          gh auth setup-git
+          git push origin HEAD:main

@@ -1,0 +1,803 @@
+{
+  "id": "catalogo-de-servicos-do-sfn-volume-vi-versao-512-a5574fee",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_VI_Versao_512.pdf",
+  "references": [
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Volume VI - Pagamentos Instantâneos"
+    }
+  ],
+  "sha256": "245db2162002de78a9f193e5c956fde05e666abbc69bade1b692ebe8c4d9e3ed",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 3,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 2,
+          "line": 14,
+          "assets": []
+        },
+        {
+          "page": 3,
+          "line": 41,
+          "assets": []
+        }
+      ],
+      "sha256": "309f2a565ccb80a573634e217ca3f21f76b194136d02ffff2d975697c4d73567"
+    },
+    {
+      "id": "ch-002",
+      "title": "INTRODUÇÃO",
+      "path": "chapters/ch-002.md",
+      "start": 4,
+      "end": 4,
+      "sections": [],
+      "pages": [
+        {
+          "page": 4,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "623c54019f6fc2f3a6cf073b0b3c27f8197c863ad476d1b27ead5731f77a5617"
+    },
+    {
+      "id": "ch-003",
+      "title": "Especificação Técnica de Mensagens e de Arquivos",
+      "path": "chapters/ch-003.md",
+      "start": 5,
+      "end": 5,
+      "sections": [],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "c104f44d8f3f75bf570254ed95488301618a5488e6ed048157f4890569a9f665"
+    },
+    {
+      "id": "ch-004",
+      "title": "Codificação das Mensagens",
+      "path": "chapters/ch-004.md",
+      "start": 6,
+      "end": 6,
+      "sections": [],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "397854befcc1e1a6a245d50d8951c37a9dba2d01582428b7fa740e656d6791e2"
+    },
+    {
+      "id": "ch-005",
+      "title": "APRESENTAÇÃO DO VOLUME VI",
+      "path": "chapters/ch-005.md",
+      "start": 7,
+      "end": 7,
+      "sections": [],
+      "pages": [
+        {
+          "page": 7,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "4397e5edac20f2a3b25a239c472bd61ab3a4c8040c37a4caac1a5c74f56728e2"
+    },
+    {
+      "id": "ch-006",
+      "title": "REFERÊNCIAS",
+      "path": "chapters/ch-006.md",
+      "start": 8,
+      "end": 8,
+      "sections": [],
+      "pages": [
+        {
+          "page": 8,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "0e72d9057b2ae5eea9354295dac4c39bb48971e4a47ef8c1d68743eeff168cbc"
+    },
+    {
+      "id": "ch-007",
+      "title": "RELACIONAMENTO ENTRE O CATÁLOGO DE MENSAGENS DO SPI E O CATÁLOGO DE MENSAGENS DA ISO20022",
+      "path": "chapters/ch-007.md",
+      "start": 9,
+      "end": 9,
+      "sections": [],
+      "pages": [
+        {
+          "page": 9,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "65c0561cb2937a551a3bba7d16f933ac808ce0e38960b40fee2ec394ee55b011"
+    },
+    {
+      "id": "ch-008",
+      "title": "Formato de representação das mensagens",
+      "path": "chapters/ch-008.md",
+      "start": 9,
+      "end": 9,
+      "sections": [],
+      "pages": [
+        {
+          "page": 9,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "700e7c270cbe54bdabee167490aec73d3c00401a5064bbbefe8c831f96ff8805"
+    },
+    {
+      "id": "ch-009",
+      "title": "Estrutura básica das mensagens",
+      "path": "chapters/ch-009.md",
+      "start": 9,
+      "end": 10,
+      "sections": [],
+      "pages": [
+        {
+          "page": 9,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 10,
+          "line": 19,
+          "assets": []
+        }
+      ],
+      "sha256": "15a7c385497b2bd94649e887959be4c907facd7b69ad24ae1a0464b67da35ce6"
+    },
+    {
+      "id": "ch-010",
+      "title": "Versionamento das mensagens do Catálogo do SPI",
+      "path": "chapters/ch-010.md",
+      "start": 10,
+      "end": 10,
+      "sections": [],
+      "pages": [
+        {
+          "page": 10,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "cc97637f5aaa4b11773dfa8722452a39d5fc55b5c1c08e44d6b383d1829c2356"
+    },
+    {
+      "id": "ch-011",
+      "title": "Detalhamento das mensagens do SPI",
+      "path": "chapters/ch-011.md",
+      "start": 11,
+      "end": 11,
+      "sections": [],
+      "pages": [
+        {
+          "page": 11,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "da87d226adf59aa5b0c71bdd17e843d9c1d2714a0e9d88b3199bde127c4a6918"
+    },
+    {
+      "id": "ch-012",
+      "title": "Informações de data e hora",
+      "path": "chapters/ch-012.md",
+      "start": 12,
+      "end": 12,
+      "sections": [],
+      "pages": [
+        {
+          "page": 12,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "be9a079998a5b90a17200a109c5d4962127c0d5dabb8c90ef52478f21bef5324"
+    },
+    {
+      "id": "ch-013",
+      "title": "CANAIS DE TRANSMISSÃO DE MENSAGENS",
+      "path": "chapters/ch-013.md",
+      "start": 13,
+      "end": 14,
+      "sections": [],
+      "pages": [
+        {
+          "page": 13,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 14,
+          "line": 88,
+          "assets": []
+        }
+      ],
+      "sha256": "2550274ce402a6a5232705fe1a8099b231ae8d5fe6e70476d610414acc1522f8"
+    },
+    {
+      "id": "ch-014",
+      "title": "IDEMPOTÊNCIA",
+      "path": "chapters/ch-014.md",
+      "start": 15,
+      "end": 16,
+      "sections": [],
+      "pages": [
+        {
+          "page": 15,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 16,
+          "line": 67,
+          "assets": []
+        }
+      ],
+      "sha256": "80a99387afc2d3fe1a52b53dca5b9ac2175e0fbe0a2d82498ef1411ece12e304"
+    },
+    {
+      "id": "ch-015",
+      "title": "MENSAGENS",
+      "path": "chapters/ch-015.md",
+      "start": 17,
+      "end": 17,
+      "sections": [],
+      "pages": [
+        {
+          "page": 17,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "c9327fe9997450ff35bb5ad497a7757a72166a21b4e3f03f32fead9459e926a2"
+    },
+    {
+      "id": "ch-016",
+      "title": "Mensagens de controle do processo de comunicação",
+      "path": "chapters/ch-016.md",
+      "start": 17,
+      "end": 17,
+      "sections": [],
+      "pages": [
+        {
+          "page": 17,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "9b511a83c4720305fdc394b0bd5b3089c3ca9052df9b3acad7420b7aa1054e3c"
+    },
+    {
+      "id": "ch-017",
+      "title": "Mensagens para teste de conectividade",
+      "path": "chapters/ch-017.md",
+      "start": 17,
+      "end": 17,
+      "sections": [],
+      "pages": [
+        {
+          "page": 17,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "dc95939d7e24a7c96671797e76bd39ab4e8e39b5f3f946cf7418171ff54e8f9f"
+    },
+    {
+      "id": "ch-018",
+      "title": "Mensagens trocadas com o SPI nos cenários de transferências de recursos",
+      "path": "chapters/ch-018.md",
+      "start": 18,
+      "end": 18,
+      "sections": [],
+      "pages": [
+        {
+          "page": 18,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "529d0e453d55261fa6fb947257745106bbd18d1fa00cb80d1dd4e7b2d8dd40bf"
+    },
+    {
+      "id": "ch-019",
+      "title": "Mensagens para envio de informações das transações Pix liquidadas nos sistemas dos próprios participantes",
+      "path": "chapters/ch-019.md",
+      "start": 18,
+      "end": 18,
+      "sections": [],
+      "pages": [
+        {
+          "page": 18,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "ce754bc9f30a0bce639db594071c6fe50eebb6689711033f550fa99cf895883a"
+    },
+    {
+      "id": "ch-020",
+      "title": "Mensagens para autorizações de pagamentos periódicos",
+      "path": "chapters/ch-020.md",
+      "start": 19,
+      "end": 19,
+      "sections": [],
+      "pages": [
+        {
+          "page": 19,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "c0f92a6e6057637ac312a75fe32cf787ea4686e035e90f5c65b0495d167a2d5e"
+    },
+    {
+      "id": "ch-021",
+      "title": "Mensagens para instruções de pagamentos periódicos",
+      "path": "chapters/ch-021.md",
+      "start": 20,
+      "end": 20,
+      "sections": [],
+      "pages": [
+        {
+          "page": 20,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "e92c47eda54d6f22dd706fcdf19c6950d8dc8b47192592aff86d099ff9a7f869"
+    },
+    {
+      "id": "ch-022",
+      "title": "Mensagens para gestão da conta PI",
+      "path": "chapters/ch-022.md",
+      "start": 20,
+      "end": 20,
+      "sections": [],
+      "pages": [
+        {
+          "page": 20,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "3d4d79e70adabeead8917b5d1900c1ce7a3fd42c74bb6e16c7262c0aecb5d1a4"
+    },
+    {
+      "id": "ch-023",
+      "title": "Mensagens para gestão de participantes indiretos",
+      "path": "chapters/ch-023.md",
+      "start": 21,
+      "end": 21,
+      "sections": [],
+      "pages": [
+        {
+          "page": 21,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "6a3d366ea9dc0bef89daf216b1336d8551ae30ed2db70e159dcf7463be7c7a8f"
+    },
+    {
+      "id": "ch-024",
+      "title": "Mensagens para atualização de responsáveis",
+      "path": "chapters/ch-024.md",
+      "start": 21,
+      "end": 21,
+      "sections": [],
+      "pages": [
+        {
+          "page": 21,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "9e4198c25798fe8ad4796558d3a9e3bd93769299278151bb8e76e42693b7110b"
+    },
+    {
+      "id": "ch-025",
+      "title": "Mensagens de avisos",
+      "path": "chapters/ch-025.md",
+      "start": 21,
+      "end": 22,
+      "sections": [],
+      "pages": [
+        {
+          "page": 21,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 22,
+          "line": 26,
+          "assets": []
+        }
+      ],
+      "sha256": "e9e57c77903b446fdf7ffbb9ac1fd5e471e5772b22c08743ac99a9ba7595556d"
+    },
+    {
+      "id": "ch-026",
+      "title": "HISTÓRICO DE REVISÃO DO CATÁLOGO SPI",
+      "path": "chapters/ch-026.md",
+      "start": 23,
+      "end": 24,
+      "sections": [],
+      "pages": [
+        {
+          "page": 23,
+          "line": 3,
+          "assets": [
+            "assets/a16959ef8a4b2658a2ff815d1b92c781eb3bdc0e5d187c1982f5b132448b2659.png"
+          ]
+        },
+        {
+          "page": 24,
+          "line": 143,
+          "assets": []
+        }
+      ],
+      "sha256": "3f085558d65bb0ef1c43f9228a6da9daa468fb7914329d6b4f29b81a401bc893"
+    },
+    {
+      "id": "ch-027",
+      "title": "FLUXOS DE OPERAÇÕES",
+      "path": "chapters/ch-027.md",
+      "start": 25,
+      "end": 42,
+      "sections": [],
+      "pages": [
+        {
+          "page": 25,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 26,
+          "line": 24,
+          "assets": [
+            "assets/22059c0e78f57ce81e6802b1ebf087a9208691f5a083eb7dc50d6a6278701b5d.png"
+          ]
+        },
+        {
+          "page": 27,
+          "line": 46,
+          "assets": [
+            "assets/7599d43a8fdb2f2d46953d4eb2d552725c1cdaff775d26fa7b614936fac28ef2.png"
+          ]
+        },
+        {
+          "page": 28,
+          "line": 68,
+          "assets": [
+            "assets/b4928bdf25e7f11d554147ad9d5509a6f8e87e402b97cc8f0df96e3eb4e3551e.png"
+          ]
+        },
+        {
+          "page": 29,
+          "line": 90,
+          "assets": [
+            "assets/ff0b1fe158f1b2144ac4c4e5b776754626e92733eb152e23170cae0f0530f080.png"
+          ]
+        },
+        {
+          "page": 30,
+          "line": 114,
+          "assets": [
+            "assets/b68f38def970a7ac7f0fd90a7d3f6cbd8afe8b1ca54769bb5152b1e9550aab4e.png"
+          ]
+        },
+        {
+          "page": 31,
+          "line": 140,
+          "assets": [
+            "assets/7878ad74c52fe8b7680cfe8086738a666e11cddfc2cc94fd21b39f0e421a0178.png"
+          ]
+        },
+        {
+          "page": 32,
+          "line": 162,
+          "assets": [
+            "assets/62db846cdeaadb6a05794ba2b2183272cf59d2101bc980933d30da914026fe67.png"
+          ]
+        },
+        {
+          "page": 33,
+          "line": 189,
+          "assets": [
+            "assets/7ff0442b025c018b5e09077055e4a82107a738f0862d7b647759319885774ad9.png"
+          ]
+        },
+        {
+          "page": 34,
+          "line": 213,
+          "assets": [
+            "assets/b4a5ee66ff5827058917b6494d39a52855144d36d7b7c682422d9ba7ea438139.png"
+          ]
+        },
+        {
+          "page": 35,
+          "line": 239,
+          "assets": [
+            "assets/869ab345771eda6fc45be0acd637631a084c27ce8eef11bbf950d813d8fccbaf.png"
+          ]
+        },
+        {
+          "page": 36,
+          "line": 265,
+          "assets": [
+            "assets/1808c29489ce8ec1a43ac9d00f43dcc82e75b3d0ebe0b1f9fd274029ed2d9fbc.png"
+          ]
+        },
+        {
+          "page": 37,
+          "line": 286,
+          "assets": [
+            "assets/7af0add19bb84695799a3000bfb9043f485a2a855866c486ca4983481ae4eadb.png"
+          ]
+        },
+        {
+          "page": 38,
+          "line": 307,
+          "assets": [
+            "assets/90e228ac38be6bf0d0677e8e845b005a62fd7b3ab47a82a804b10716b0c482f3.png"
+          ]
+        },
+        {
+          "page": 39,
+          "line": 328,
+          "assets": [
+            "assets/21207f32fa15c0bbea1ad0e0bdf49a0095fa597e7caf01a93eb495b04db0c325.png"
+          ]
+        },
+        {
+          "page": 40,
+          "line": 349,
+          "assets": [
+            "assets/7e0e1f00e17853c967229dc1e9d0916448f0b54a0cd3a378a66b0e1a3e44deac.png"
+          ]
+        },
+        {
+          "page": 41,
+          "line": 370,
+          "assets": [
+            "assets/0eac8c117c401f5be3ba4c10e0c64c56539458f600d7e47df972db13aa8e38c1.png"
+          ]
+        },
+        {
+          "page": 42,
+          "line": 392,
+          "assets": [
+            "assets/a9ccfd158385ea5ef7aeb8f05cf354f7aab96b35dfed2705937d462c61c0c386.png"
+          ]
+        }
+      ],
+      "sha256": "0904372c783c05df13206e86551909a14b6be8b91fc341526e70070d4680fc4f"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/a16959ef8a4b2658a2ff815d1b92c781eb3bdc0e5d187c1982f5b132448b2659.png",
+      "width": 953,
+      "height": 1348,
+      "pixel_sha256": "a16959ef8a4b2658a2ff815d1b92c781eb3bdc0e5d187c1982f5b132448b2659",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "path": "assets/22059c0e78f57ce81e6802b1ebf087a9208691f5a083eb7dc50d6a6278701b5d.png",
+      "width": 738,
+      "height": 338,
+      "pixel_sha256": "22059c0e78f57ce81e6802b1ebf087a9208691f5a083eb7dc50d6a6278701b5d",
+      "diagram": "diagrams/22059c0e78f57ce81e6802b1ebf087a9208691f5a083eb7dc50d6a6278701b5d.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        26
+      ]
+    },
+    {
+      "path": "assets/7599d43a8fdb2f2d46953d4eb2d552725c1cdaff775d26fa7b614936fac28ef2.png",
+      "width": 738,
+      "height": 309,
+      "pixel_sha256": "7599d43a8fdb2f2d46953d4eb2d552725c1cdaff775d26fa7b614936fac28ef2",
+      "diagram": "diagrams/7599d43a8fdb2f2d46953d4eb2d552725c1cdaff775d26fa7b614936fac28ef2.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "path": "assets/b4928bdf25e7f11d554147ad9d5509a6f8e87e402b97cc8f0df96e3eb4e3551e.png",
+      "width": 738,
+      "height": 329,
+      "pixel_sha256": "b4928bdf25e7f11d554147ad9d5509a6f8e87e402b97cc8f0df96e3eb4e3551e",
+      "diagram": "diagrams/b4928bdf25e7f11d554147ad9d5509a6f8e87e402b97cc8f0df96e3eb4e3551e.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "path": "assets/ff0b1fe158f1b2144ac4c4e5b776754626e92733eb152e23170cae0f0530f080.png",
+      "width": 1303,
+      "height": 424,
+      "pixel_sha256": "ff0b1fe158f1b2144ac4c4e5b776754626e92733eb152e23170cae0f0530f080",
+      "diagram": "diagrams/ff0b1fe158f1b2144ac4c4e5b776754626e92733eb152e23170cae0f0530f080.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "path": "assets/b68f38def970a7ac7f0fd90a7d3f6cbd8afe8b1ca54769bb5152b1e9550aab4e.png",
+      "width": 1207,
+      "height": 363,
+      "pixel_sha256": "b68f38def970a7ac7f0fd90a7d3f6cbd8afe8b1ca54769bb5152b1e9550aab4e",
+      "diagram": "diagrams/b68f38def970a7ac7f0fd90a7d3f6cbd8afe8b1ca54769bb5152b1e9550aab4e.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        30
+      ]
+    },
+    {
+      "path": "assets/7878ad74c52fe8b7680cfe8086738a666e11cddfc2cc94fd21b39f0e421a0178.png",
+      "width": 738,
+      "height": 338,
+      "pixel_sha256": "7878ad74c52fe8b7680cfe8086738a666e11cddfc2cc94fd21b39f0e421a0178",
+      "diagram": "diagrams/7878ad74c52fe8b7680cfe8086738a666e11cddfc2cc94fd21b39f0e421a0178.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/62db846cdeaadb6a05794ba2b2183272cf59d2101bc980933d30da914026fe67.png",
+      "width": 1207,
+      "height": 333,
+      "pixel_sha256": "62db846cdeaadb6a05794ba2b2183272cf59d2101bc980933d30da914026fe67",
+      "diagram": "diagrams/62db846cdeaadb6a05794ba2b2183272cf59d2101bc980933d30da914026fe67.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        32
+      ]
+    },
+    {
+      "path": "assets/7ff0442b025c018b5e09077055e4a82107a738f0862d7b647759319885774ad9.png",
+      "width": 1303,
+      "height": 424,
+      "pixel_sha256": "7ff0442b025c018b5e09077055e4a82107a738f0862d7b647759319885774ad9",
+      "diagram": "diagrams/7ff0442b025c018b5e09077055e4a82107a738f0862d7b647759319885774ad9.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        33
+      ]
+    },
+    {
+      "path": "assets/b4a5ee66ff5827058917b6494d39a52855144d36d7b7c682422d9ba7ea438139.png",
+      "width": 1207,
+      "height": 349,
+      "pixel_sha256": "b4a5ee66ff5827058917b6494d39a52855144d36d7b7c682422d9ba7ea438139",
+      "diagram": "diagrams/b4a5ee66ff5827058917b6494d39a52855144d36d7b7c682422d9ba7ea438139.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "path": "assets/869ab345771eda6fc45be0acd637631a084c27ce8eef11bbf950d813d8fccbaf.png",
+      "width": 1207,
+      "height": 349,
+      "pixel_sha256": "869ab345771eda6fc45be0acd637631a084c27ce8eef11bbf950d813d8fccbaf",
+      "diagram": "diagrams/869ab345771eda6fc45be0acd637631a084c27ce8eef11bbf950d813d8fccbaf.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        35
+      ]
+    },
+    {
+      "path": "assets/1808c29489ce8ec1a43ac9d00f43dcc82e75b3d0ebe0b1f9fd274029ed2d9fbc.png",
+      "width": 834,
+      "height": 424,
+      "pixel_sha256": "1808c29489ce8ec1a43ac9d00f43dcc82e75b3d0ebe0b1f9fd274029ed2d9fbc",
+      "diagram": "diagrams/1808c29489ce8ec1a43ac9d00f43dcc82e75b3d0ebe0b1f9fd274029ed2d9fbc.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "path": "assets/7af0add19bb84695799a3000bfb9043f485a2a855866c486ca4983481ae4eadb.png",
+      "width": 834,
+      "height": 424,
+      "pixel_sha256": "7af0add19bb84695799a3000bfb9043f485a2a855866c486ca4983481ae4eadb",
+      "diagram": "diagrams/7af0add19bb84695799a3000bfb9043f485a2a855866c486ca4983481ae4eadb.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "path": "assets/90e228ac38be6bf0d0677e8e845b005a62fd7b3ab47a82a804b10716b0c482f3.png",
+      "width": 834,
+      "height": 424,
+      "pixel_sha256": "90e228ac38be6bf0d0677e8e845b005a62fd7b3ab47a82a804b10716b0c482f3",
+      "diagram": "diagrams/90e228ac38be6bf0d0677e8e845b005a62fd7b3ab47a82a804b10716b0c482f3.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        38
+      ]
+    },
+    {
+      "path": "assets/21207f32fa15c0bbea1ad0e0bdf49a0095fa597e7caf01a93eb495b04db0c325.png",
+      "width": 732,
+      "height": 334,
+      "pixel_sha256": "21207f32fa15c0bbea1ad0e0bdf49a0095fa597e7caf01a93eb495b04db0c325",
+      "diagram": "diagrams/21207f32fa15c0bbea1ad0e0bdf49a0095fa597e7caf01a93eb495b04db0c325.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        39
+      ]
+    },
+    {
+      "path": "assets/7e0e1f00e17853c967229dc1e9d0916448f0b54a0cd3a378a66b0e1a3e44deac.png",
+      "width": 732,
+      "height": 334,
+      "pixel_sha256": "7e0e1f00e17853c967229dc1e9d0916448f0b54a0cd3a378a66b0e1a3e44deac",
+      "diagram": "diagrams/7e0e1f00e17853c967229dc1e9d0916448f0b54a0cd3a378a66b0e1a3e44deac.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        40
+      ]
+    },
+    {
+      "path": "assets/0eac8c117c401f5be3ba4c10e0c64c56539458f600d7e47df972db13aa8e38c1.png",
+      "width": 735,
+      "height": 231,
+      "pixel_sha256": "0eac8c117c401f5be3ba4c10e0c64c56539458f600d7e47df972db13aa8e38c1",
+      "diagram": "diagrams/0eac8c117c401f5be3ba4c10e0c64c56539458f600d7e47df972db13aa8e38c1.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        41
+      ]
+    },
+    {
+      "path": "assets/a9ccfd158385ea5ef7aeb8f05cf354f7aab96b35dfed2705937d462c61c0c386.png",
+      "width": 827,
+      "height": 337,
+      "pixel_sha256": "a9ccfd158385ea5ef7aeb8f05cf354f7aab96b35dfed2705937d462c61c0c386",
+      "diagram": "diagrams/a9ccfd158385ea5ef7aeb8f05cf354f7aab96b35dfed2705937d462c61c0c386.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        42
+      ]
+    }
+  ],
+  "pages": 42,
+  "review": []
+}

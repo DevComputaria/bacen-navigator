@@ -1,0 +1,3186 @@
+{
+  "id": "catalogo-de-servicos-do-sfn-volume-iv-versao-512-d8b70034",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_IV_Versao_512.pdf",
+  "references": [
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Volume IV"
+    }
+  ],
+  "sha256": "accc0132469e88ca3c12017f49f6fc50a0af7b0569ec587fc3576796aff022fa",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 4,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 2,
+          "line": 13,
+          "assets": []
+        },
+        {
+          "page": 3,
+          "line": 42,
+          "assets": []
+        },
+        {
+          "page": 4,
+          "line": 59,
+          "assets": []
+        }
+      ],
+      "sha256": "13541961afc35e292d535595492cb774c01c715fa7c66f800c4ad50558ae5d23"
+    },
+    {
+      "id": "ch-002",
+      "title": "Dicionário de Abreviaturas",
+      "path": "chapters/ch-002.md",
+      "start": 5,
+      "end": 22,
+      "sections": [],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 6,
+          "line": 38,
+          "assets": []
+        },
+        {
+          "page": 7,
+          "line": 84,
+          "assets": []
+        },
+        {
+          "page": 8,
+          "line": 231,
+          "assets": []
+        },
+        {
+          "page": 9,
+          "line": 378,
+          "assets": []
+        },
+        {
+          "page": 10,
+          "line": 525,
+          "assets": []
+        },
+        {
+          "page": 11,
+          "line": 672,
+          "assets": []
+        },
+        {
+          "page": 12,
+          "line": 819,
+          "assets": []
+        },
+        {
+          "page": 13,
+          "line": 966,
+          "assets": []
+        },
+        {
+          "page": 14,
+          "line": 1113,
+          "assets": []
+        },
+        {
+          "page": 15,
+          "line": 1260,
+          "assets": []
+        },
+        {
+          "page": 16,
+          "line": 1407,
+          "assets": []
+        },
+        {
+          "page": 17,
+          "line": 1554,
+          "assets": []
+        },
+        {
+          "page": 18,
+          "line": 1701,
+          "assets": []
+        },
+        {
+          "page": 19,
+          "line": 1848,
+          "assets": []
+        },
+        {
+          "page": 20,
+          "line": 1995,
+          "assets": []
+        },
+        {
+          "page": 21,
+          "line": 2142,
+          "assets": []
+        },
+        {
+          "page": 22,
+          "line": 2289,
+          "assets": []
+        }
+      ],
+      "sha256": "b88f78d46aceb01853a3a0a2bec63a382df71c226e1be15d5bab84c5a6cb69f6"
+    },
+    {
+      "id": "ch-003",
+      "title": "Dicionário de Campos",
+      "path": "chapters/ch-003.md",
+      "start": 23,
+      "end": 82,
+      "sections": [],
+      "pages": [
+        {
+          "page": 23,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 24,
+          "line": 17,
+          "assets": []
+        },
+        {
+          "page": 25,
+          "line": 21,
+          "assets": []
+        },
+        {
+          "page": 26,
+          "line": 203,
+          "assets": []
+        },
+        {
+          "page": 27,
+          "line": 379,
+          "assets": []
+        },
+        {
+          "page": 28,
+          "line": 560,
+          "assets": []
+        },
+        {
+          "page": 29,
+          "line": 729,
+          "assets": []
+        },
+        {
+          "page": 30,
+          "line": 907,
+          "assets": []
+        },
+        {
+          "page": 31,
+          "line": 1074,
+          "assets": []
+        },
+        {
+          "page": 32,
+          "line": 1241,
+          "assets": []
+        },
+        {
+          "page": 33,
+          "line": 1414,
+          "assets": []
+        },
+        {
+          "page": 34,
+          "line": 1585,
+          "assets": []
+        },
+        {
+          "page": 35,
+          "line": 1759,
+          "assets": []
+        },
+        {
+          "page": 36,
+          "line": 1933,
+          "assets": []
+        },
+        {
+          "page": 37,
+          "line": 2114,
+          "assets": []
+        },
+        {
+          "page": 38,
+          "line": 2291,
+          "assets": []
+        },
+        {
+          "page": 39,
+          "line": 2466,
+          "assets": []
+        },
+        {
+          "page": 40,
+          "line": 2636,
+          "assets": []
+        },
+        {
+          "page": 41,
+          "line": 2814,
+          "assets": []
+        },
+        {
+          "page": 42,
+          "line": 2988,
+          "assets": []
+        },
+        {
+          "page": 43,
+          "line": 3166,
+          "assets": []
+        },
+        {
+          "page": 44,
+          "line": 3348,
+          "assets": []
+        },
+        {
+          "page": 45,
+          "line": 3529,
+          "assets": []
+        },
+        {
+          "page": 46,
+          "line": 3703,
+          "assets": []
+        },
+        {
+          "page": 47,
+          "line": 3880,
+          "assets": []
+        },
+        {
+          "page": 48,
+          "line": 4044,
+          "assets": []
+        },
+        {
+          "page": 49,
+          "line": 4211,
+          "assets": []
+        },
+        {
+          "page": 50,
+          "line": 4375,
+          "assets": []
+        },
+        {
+          "page": 51,
+          "line": 4546,
+          "assets": []
+        },
+        {
+          "page": 52,
+          "line": 4724,
+          "assets": []
+        },
+        {
+          "page": 53,
+          "line": 4902,
+          "assets": []
+        },
+        {
+          "page": 54,
+          "line": 5073,
+          "assets": []
+        },
+        {
+          "page": 55,
+          "line": 5249,
+          "assets": []
+        },
+        {
+          "page": 56,
+          "line": 5428,
+          "assets": []
+        },
+        {
+          "page": 57,
+          "line": 5606,
+          "assets": []
+        },
+        {
+          "page": 58,
+          "line": 5788,
+          "assets": []
+        },
+        {
+          "page": 59,
+          "line": 5960,
+          "assets": []
+        },
+        {
+          "page": 60,
+          "line": 6137,
+          "assets": []
+        },
+        {
+          "page": 61,
+          "line": 6317,
+          "assets": []
+        },
+        {
+          "page": 62,
+          "line": 6497,
+          "assets": []
+        },
+        {
+          "page": 63,
+          "line": 6674,
+          "assets": []
+        },
+        {
+          "page": 64,
+          "line": 6850,
+          "assets": []
+        },
+        {
+          "page": 65,
+          "line": 7032,
+          "assets": []
+        },
+        {
+          "page": 66,
+          "line": 7210,
+          "assets": []
+        },
+        {
+          "page": 67,
+          "line": 7388,
+          "assets": []
+        },
+        {
+          "page": 68,
+          "line": 7562,
+          "assets": []
+        },
+        {
+          "page": 69,
+          "line": 7736,
+          "assets": []
+        },
+        {
+          "page": 70,
+          "line": 7918,
+          "assets": []
+        },
+        {
+          "page": 71,
+          "line": 8089,
+          "assets": []
+        },
+        {
+          "page": 72,
+          "line": 8268,
+          "assets": []
+        },
+        {
+          "page": 73,
+          "line": 8449,
+          "assets": []
+        },
+        {
+          "page": 74,
+          "line": 8627,
+          "assets": []
+        },
+        {
+          "page": 75,
+          "line": 8802,
+          "assets": []
+        },
+        {
+          "page": 76,
+          "line": 8977,
+          "assets": []
+        },
+        {
+          "page": 77,
+          "line": 9145,
+          "assets": []
+        },
+        {
+          "page": 78,
+          "line": 9327,
+          "assets": []
+        },
+        {
+          "page": 79,
+          "line": 9505,
+          "assets": []
+        },
+        {
+          "page": 80,
+          "line": 9685,
+          "assets": []
+        },
+        {
+          "page": 81,
+          "line": 9863,
+          "assets": []
+        },
+        {
+          "page": 82,
+          "line": 10037,
+          "assets": []
+        }
+      ],
+      "sha256": "2fbf245c288f324214e6acb8d22a7db4ad549decef7f0721dc1ebc3d39418561"
+    },
+    {
+      "id": "ch-004",
+      "title": "Dicionário de Tipos",
+      "path": "chapters/ch-004.md",
+      "start": 83,
+      "end": 106,
+      "sections": [],
+      "pages": [
+        {
+          "page": 83,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 84,
+          "line": 41,
+          "assets": []
+        },
+        {
+          "page": 85,
+          "line": 45,
+          "assets": []
+        },
+        {
+          "page": 86,
+          "line": 235,
+          "assets": []
+        },
+        {
+          "page": 87,
+          "line": 429,
+          "assets": []
+        },
+        {
+          "page": 88,
+          "line": 614,
+          "assets": []
+        },
+        {
+          "page": 89,
+          "line": 790,
+          "assets": []
+        },
+        {
+          "page": 90,
+          "line": 967,
+          "assets": []
+        },
+        {
+          "page": 91,
+          "line": 1158,
+          "assets": []
+        },
+        {
+          "page": 92,
+          "line": 1324,
+          "assets": []
+        },
+        {
+          "page": 93,
+          "line": 1510,
+          "assets": []
+        },
+        {
+          "page": 94,
+          "line": 1695,
+          "assets": []
+        },
+        {
+          "page": 95,
+          "line": 1859,
+          "assets": []
+        },
+        {
+          "page": 96,
+          "line": 2048,
+          "assets": []
+        },
+        {
+          "page": 97,
+          "line": 2224,
+          "assets": []
+        },
+        {
+          "page": 98,
+          "line": 2426,
+          "assets": []
+        },
+        {
+          "page": 99,
+          "line": 2619,
+          "assets": []
+        },
+        {
+          "page": 100,
+          "line": 2791,
+          "assets": []
+        },
+        {
+          "page": 101,
+          "line": 2986,
+          "assets": []
+        },
+        {
+          "page": 102,
+          "line": 3180,
+          "assets": []
+        },
+        {
+          "page": 103,
+          "line": 3372,
+          "assets": []
+        },
+        {
+          "page": 104,
+          "line": 3579,
+          "assets": []
+        },
+        {
+          "page": 105,
+          "line": 3752,
+          "assets": []
+        },
+        {
+          "page": 106,
+          "line": 3919,
+          "assets": []
+        }
+      ],
+      "sha256": "0bd8574303fca6dfbd30d8c30b1b1dfe334bc874c7998fcf10863e3e987e5778"
+    },
+    {
+      "id": "ch-005",
+      "title": "Leiaute do Dicionário de Domínios",
+      "path": "chapters/ch-005.md",
+      "start": 107,
+      "end": 110,
+      "sections": [],
+      "pages": [
+        {
+          "page": 107,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 108,
+          "line": 42,
+          "assets": []
+        },
+        {
+          "page": 109,
+          "line": 86,
+          "assets": []
+        },
+        {
+          "page": 110,
+          "line": 123,
+          "assets": []
+        }
+      ],
+      "sha256": "e47e50f8d4bbb9e93c131ecbcbb7b83cac0c9a3be535554d207ec52d0a291e0a"
+    },
+    {
+      "id": "ch-006",
+      "title": "Dicionário de Regras",
+      "path": "chapters/ch-006.md",
+      "start": 111,
+      "end": 118,
+      "sections": [],
+      "pages": [
+        {
+          "page": 111,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 112,
+          "line": 19,
+          "assets": [
+            "assets/63574a0e8ba67deea60c51362b27ec8abf29e7a4ba07c71ff50c43e0fb01a7af.png"
+          ]
+        },
+        {
+          "page": 113,
+          "line": 120,
+          "assets": []
+        },
+        {
+          "page": 114,
+          "line": 216,
+          "assets": []
+        },
+        {
+          "page": 115,
+          "line": 313,
+          "assets": []
+        },
+        {
+          "page": 116,
+          "line": 410,
+          "assets": []
+        },
+        {
+          "page": 117,
+          "line": 505,
+          "assets": []
+        },
+        {
+          "page": 118,
+          "line": 604,
+          "assets": []
+        }
+      ],
+      "sha256": "13c70e6d71779ac6ba0aa0adc3f38e0bed326b3eab85a4a52ebf919619bf0557"
+    },
+    {
+      "id": "ch-007",
+      "title": "Referência Cruzada dos Campos",
+      "path": "chapters/ch-007.md",
+      "start": 119,
+      "end": 184,
+      "sections": [],
+      "pages": [
+        {
+          "page": 119,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 120,
+          "line": 15,
+          "assets": []
+        },
+        {
+          "page": 121,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 122,
+          "line": 124,
+          "assets": []
+        },
+        {
+          "page": 123,
+          "line": 225,
+          "assets": []
+        },
+        {
+          "page": 124,
+          "line": 333,
+          "assets": []
+        },
+        {
+          "page": 125,
+          "line": 446,
+          "assets": []
+        },
+        {
+          "page": 126,
+          "line": 559,
+          "assets": []
+        },
+        {
+          "page": 127,
+          "line": 666,
+          "assets": []
+        },
+        {
+          "page": 128,
+          "line": 778,
+          "assets": []
+        },
+        {
+          "page": 129,
+          "line": 866,
+          "assets": []
+        },
+        {
+          "page": 130,
+          "line": 926,
+          "assets": []
+        },
+        {
+          "page": 131,
+          "line": 1025,
+          "assets": []
+        },
+        {
+          "page": 132,
+          "line": 1140,
+          "assets": []
+        },
+        {
+          "page": 133,
+          "line": 1247,
+          "assets": []
+        },
+        {
+          "page": 134,
+          "line": 1361,
+          "assets": []
+        },
+        {
+          "page": 135,
+          "line": 1474,
+          "assets": []
+        },
+        {
+          "page": 136,
+          "line": 1589,
+          "assets": []
+        },
+        {
+          "page": 137,
+          "line": 1673,
+          "assets": []
+        },
+        {
+          "page": 138,
+          "line": 1767,
+          "assets": []
+        },
+        {
+          "page": 139,
+          "line": 1886,
+          "assets": []
+        },
+        {
+          "page": 140,
+          "line": 1982,
+          "assets": []
+        },
+        {
+          "page": 141,
+          "line": 2042,
+          "assets": []
+        },
+        {
+          "page": 142,
+          "line": 2135,
+          "assets": []
+        },
+        {
+          "page": 143,
+          "line": 2245,
+          "assets": []
+        },
+        {
+          "page": 144,
+          "line": 2351,
+          "assets": []
+        },
+        {
+          "page": 145,
+          "line": 2431,
+          "assets": []
+        },
+        {
+          "page": 146,
+          "line": 2524,
+          "assets": []
+        },
+        {
+          "page": 147,
+          "line": 2629,
+          "assets": []
+        },
+        {
+          "page": 148,
+          "line": 2741,
+          "assets": []
+        },
+        {
+          "page": 149,
+          "line": 2848,
+          "assets": []
+        },
+        {
+          "page": 150,
+          "line": 2963,
+          "assets": []
+        },
+        {
+          "page": 151,
+          "line": 3081,
+          "assets": []
+        },
+        {
+          "page": 152,
+          "line": 3200,
+          "assets": []
+        },
+        {
+          "page": 153,
+          "line": 3315,
+          "assets": []
+        },
+        {
+          "page": 154,
+          "line": 3427,
+          "assets": []
+        },
+        {
+          "page": 155,
+          "line": 3546,
+          "assets": []
+        },
+        {
+          "page": 156,
+          "line": 3637,
+          "assets": []
+        },
+        {
+          "page": 157,
+          "line": 3712,
+          "assets": []
+        },
+        {
+          "page": 158,
+          "line": 3814,
+          "assets": []
+        },
+        {
+          "page": 159,
+          "line": 3913,
+          "assets": []
+        },
+        {
+          "page": 160,
+          "line": 4019,
+          "assets": []
+        },
+        {
+          "page": 161,
+          "line": 4136,
+          "assets": []
+        },
+        {
+          "page": 162,
+          "line": 4250,
+          "assets": []
+        },
+        {
+          "page": 163,
+          "line": 4369,
+          "assets": []
+        },
+        {
+          "page": 164,
+          "line": 4486,
+          "assets": []
+        },
+        {
+          "page": 165,
+          "line": 4601,
+          "assets": []
+        },
+        {
+          "page": 166,
+          "line": 4713,
+          "assets": []
+        },
+        {
+          "page": 167,
+          "line": 4828,
+          "assets": []
+        },
+        {
+          "page": 168,
+          "line": 4936,
+          "assets": []
+        },
+        {
+          "page": 169,
+          "line": 5048,
+          "assets": []
+        },
+        {
+          "page": 170,
+          "line": 5167,
+          "assets": []
+        },
+        {
+          "page": 171,
+          "line": 5277,
+          "assets": []
+        },
+        {
+          "page": 172,
+          "line": 5395,
+          "assets": []
+        },
+        {
+          "page": 173,
+          "line": 5513,
+          "assets": []
+        },
+        {
+          "page": 174,
+          "line": 5627,
+          "assets": []
+        },
+        {
+          "page": 175,
+          "line": 5744,
+          "assets": []
+        },
+        {
+          "page": 176,
+          "line": 5859,
+          "assets": []
+        },
+        {
+          "page": 177,
+          "line": 5978,
+          "assets": []
+        },
+        {
+          "page": 178,
+          "line": 6097,
+          "assets": []
+        },
+        {
+          "page": 179,
+          "line": 6211,
+          "assets": []
+        },
+        {
+          "page": 180,
+          "line": 6308,
+          "assets": []
+        },
+        {
+          "page": 181,
+          "line": 6416,
+          "assets": []
+        },
+        {
+          "page": 182,
+          "line": 6531,
+          "assets": []
+        },
+        {
+          "page": 183,
+          "line": 6649,
+          "assets": []
+        },
+        {
+          "page": 184,
+          "line": 6761,
+          "assets": []
+        }
+      ],
+      "sha256": "50cb5e6ec7c4ce56beabbbf412dbb16b4a9eb948933c2cb056a8904ea89b30ad"
+    },
+    {
+      "id": "ch-008",
+      "title": "Referência Cruzada das Regras",
+      "path": "chapters/ch-008.md",
+      "start": 185,
+      "end": 190,
+      "sections": [],
+      "pages": [
+        {
+          "page": 185,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 186,
+          "line": 15,
+          "assets": []
+        },
+        {
+          "page": 187,
+          "line": 133,
+          "assets": []
+        },
+        {
+          "page": 188,
+          "line": 251,
+          "assets": []
+        },
+        {
+          "page": 189,
+          "line": 369,
+          "assets": []
+        },
+        {
+          "page": 190,
+          "line": 487,
+          "assets": []
+        }
+      ],
+      "sha256": "8202458ab8514dcd61611f15ad99c27b4cdc4fe21ec201e0f0c8f1f94f6d3a9b"
+    },
+    {
+      "id": "ch-009",
+      "title": "Dicionário de Entidades",
+      "path": "chapters/ch-009.md",
+      "start": 191,
+      "end": 195,
+      "sections": [],
+      "pages": [
+        {
+          "page": 191,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 192,
+          "line": 18,
+          "assets": []
+        },
+        {
+          "page": 193,
+          "line": 22,
+          "assets": []
+        },
+        {
+          "page": 194,
+          "line": 117,
+          "assets": []
+        },
+        {
+          "page": 195,
+          "line": 212,
+          "assets": []
+        }
+      ],
+      "sha256": "059eaedc8b1f473565315f1da6f1954963c64e1552721488062ce075b725bae4"
+    },
+    {
+      "id": "ch-010",
+      "title": "Fluxos de Eventos",
+      "path": "chapters/ch-010.md",
+      "start": 196,
+      "end": 211,
+      "sections": [],
+      "pages": [
+        {
+          "page": 196,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 197,
+          "line": 37,
+          "assets": [
+            "assets/b16b6188d2dc81807013dcf060db79e56e4248ba408185810e417862dafc01e2.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 198,
+          "line": 68,
+          "assets": [
+            "assets/4215de0146a1013bfd1eb08e31d94db72ee0385120859ffa8af190230d156e66.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 199,
+          "line": 106,
+          "assets": [
+            "assets/e5c8c3cd5eab0c94aeeaf176636fad44f218ce3379da34cc9e9c4d28c28b0296.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/da6012b794ef2697163e53abd14e667c4aedce22dc75f4a828cfc18f5bb04ba4.png"
+          ]
+        },
+        {
+          "page": 200,
+          "line": 156,
+          "assets": [
+            "assets/5fab2d2c9625d29e830165f29259904c7be7a5a3aecb302b68860f17c506c4df.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/a2a3f1cc4ab47475dba8eb3c910b760c84860a17da905818f7ee65e3c470b6c7.png"
+          ]
+        },
+        {
+          "page": 201,
+          "line": 188,
+          "assets": [
+            "assets/49599936877818a6e0364914c7b87877c542fb133396b88dd390792514c87113.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 202,
+          "line": 213,
+          "assets": [
+            "assets/52703475ae1f6f88e39ba4ab9dc36b4f0a5be3dcfe43e685ce62ce343b64b81e.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 203,
+          "line": 246,
+          "assets": [
+            "assets/68b32d32aad29a142267c30cf400d2844a059d1048e6f874cf5434abed5a9442.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/5d3bee108471760fac35c7e587e7bdaa37512f72a35935bb88f94a85773c9fa3.png"
+          ]
+        },
+        {
+          "page": 204,
+          "line": 278,
+          "assets": [
+            "assets/09e4a3d3b9fa6a9ef111385c8c0fcadf5cd3684d33e426fc42cfa94b92614eeb.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 205,
+          "line": 306,
+          "assets": [
+            "assets/533dcc73f1bb856a554a3c946216e3071c684ec902cc12738cc5f3844d40977e.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 206,
+          "line": 341,
+          "assets": [
+            "assets/141e20f1d658dba4efa833ab59e542680c27bef31bbfab5b738ae67fb8a917dc.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 207,
+          "line": 370,
+          "assets": [
+            "assets/73726cce5aa998c836f7cdfc3aa74b95f1586e56d51dac1d48e14afc61a13a53.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 208,
+          "line": 410,
+          "assets": [
+            "assets/37843d9dffb59de773f8aa8b249adde01bf58fb3b23902fe7e140be239a82e2b.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 209,
+          "line": 450,
+          "assets": [
+            "assets/61f25360b9b014488975f343735b2f84469eea759c39e2a9c0209225ca9beddd.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/da6012b794ef2697163e53abd14e667c4aedce22dc75f4a828cfc18f5bb04ba4.png"
+          ]
+        },
+        {
+          "page": 210,
+          "line": 496,
+          "assets": [
+            "assets/c3d440f7b3c4b18a5b8c0e515bf183660322229c737fa0b5b57745b200270868.png",
+            "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 211,
+          "line": 529,
+          "assets": [
+            "assets/a0513b1ed142e9890b39fc0c5f3af033b871e6adb3d6a5c27e9176dbcc1bc357.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        }
+      ],
+      "sha256": "9feac7e64b18e28b8b0f7098e33e3e31ee85e2ac933ae40eba1766eeb7af28fc"
+    },
+    {
+      "id": "ch-011",
+      "title": "Fluxos de Operações",
+      "path": "chapters/ch-011.md",
+      "start": 212,
+      "end": 283,
+      "sections": [],
+      "pages": [
+        {
+          "page": 212,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 213,
+          "line": 23,
+          "assets": [
+            "assets/5f9905e93340ded5c8fd28b0d79df0fbc137fdd795520b3910e9fe52a458e7c1.png",
+            "assets/3b389e22c7c0f2d24104be4ffd4befe1df3f318a4f7dda0a44b81602fa52ecb3.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 214,
+          "line": 102,
+          "assets": [
+            "assets/5e3d23aee6231e87374ccfbbbb753f7bd3b184cb49bbed60c6027200772a6ec5.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 215,
+          "line": 180,
+          "assets": [
+            "assets/ff0a5c69058e850ebdd62f62d7047377316d4142b2558e88415423df5333c012.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 216,
+          "line": 241,
+          "assets": [
+            "assets/3be7c48151964141588ff41e5a82cd67ab2ff9e94d497b7ac8ca95b6b90e1aa6.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png",
+            "assets/ed6403e497e852ebd976a34db6b258faae7e07d6710476d6c6af42b99f34b458.png"
+          ]
+        },
+        {
+          "page": 217,
+          "line": 290,
+          "assets": [
+            "assets/961328f801d12bb61f6d082b24fb149ed5a817c906fc94c8e2cc8f4bc238b608.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png",
+            "assets/ed6403e497e852ebd976a34db6b258faae7e07d6710476d6c6af42b99f34b458.png"
+          ]
+        },
+        {
+          "page": 218,
+          "line": 326,
+          "assets": [
+            "assets/a7bfb7157da4a9e59360909321a66bb8c97c047fcac193fcabd3d5a7c5658a99.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 219,
+          "line": 381,
+          "assets": [
+            "assets/902ee9f996f5192934a64efb74b8e4eeaff20367a468ace5de36415562539e57.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 220,
+          "line": 440,
+          "assets": [
+            "assets/ba17b6fb2e9c133487359c7fdd63da2d845dabcc256848f7647423d71170d88b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png",
+            "assets/ed6403e497e852ebd976a34db6b258faae7e07d6710476d6c6af42b99f34b458.png"
+          ]
+        },
+        {
+          "page": 221,
+          "line": 518,
+          "assets": [
+            "assets/fa830648d1048ce076d87438e2918ea3cc04de3cd849830142f7b93e990530ca.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 222,
+          "line": 570,
+          "assets": [
+            "assets/82ede2ee18e173e5bd6820df77feef28cb894ac9e58d353282c898c66200c182.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 223,
+          "line": 624,
+          "assets": [
+            "assets/05672410e041e362c185a2546d69b468dcc2ccd5a0d4e56e360a9ab5aa09bd04.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 224,
+          "line": 652,
+          "assets": [
+            "assets/40a903b413cddfc8082ed77dd432b3d2139d5986cdb656c0b9d4161df6bbf0a3.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 225,
+          "line": 716,
+          "assets": [
+            "assets/a8ae2b81ba49db20ec0b9725794b369c85bcfb1706ceac37d02fa7e3f2b5efcb.png",
+            "assets/ed6403e497e852ebd976a34db6b258faae7e07d6710476d6c6af42b99f34b458.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 226,
+          "line": 761,
+          "assets": [
+            "assets/a538a8161292bdd03e1fc03e07cacef38772e81ae8f66135f5df1aade1751559.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 227,
+          "line": 809,
+          "assets": [
+            "assets/6b282a3fe61666e9d44f7203e10d52a34290fff22c2673450dee1cb765208188.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 228,
+          "line": 853,
+          "assets": [
+            "assets/ffcf16fbbe5c58d3185fa6556f7f9a39a8ad60e184dd6419d5919f6116319131.png",
+            "assets/a883d23e02d093c763c0414bb3b3b0710453383f03e401cca96ca4e1120d97c0.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 229,
+          "line": 905,
+          "assets": [
+            "assets/02292d44ad527634f3d08454eacd99c8bd63ac8ec4cfc5500244f4f965c9549b.png",
+            "assets/a883d23e02d093c763c0414bb3b3b0710453383f03e401cca96ca4e1120d97c0.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 230,
+          "line": 940,
+          "assets": [
+            "assets/f48bdb6d77f5db4c2569b0a27a8558f0b3733e1bde16852bcb9681d3dcb7d7f1.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ed6403e497e852ebd976a34db6b258faae7e07d6710476d6c6af42b99f34b458.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 231,
+          "line": 985,
+          "assets": [
+            "assets/cfa93d09ea159f6b62490e66e24f83a1f3a55a6d7403c0cd5ea036725b820512.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 232,
+          "line": 1056,
+          "assets": [
+            "assets/c303d50363c855133ee5dbc844e0c8e8a8b76dcb1f1f7623824d802f8b63fe01.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/f5df41b7b3d0e98504b68e8ea282b5f993d49ec62a8520c743cb5d076adcd2d3.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 233,
+          "line": 1172,
+          "assets": [
+            "assets/a57c2f7ea4ba049c3c04b35c0a958d76cf2ffe01b7b72847122150da322371fa.png",
+            "assets/f5df41b7b3d0e98504b68e8ea282b5f993d49ec62a8520c743cb5d076adcd2d3.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 234,
+          "line": 1250,
+          "assets": [
+            "assets/727236b78c13c463ade4e04a0b60f07f137ef616839c35891a05f3553b1c7325.png",
+            "assets/f5df41b7b3d0e98504b68e8ea282b5f993d49ec62a8520c743cb5d076adcd2d3.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 235,
+          "line": 1296,
+          "assets": [
+            "assets/5628853b1883ed0ff2c6584c4c0bec45737e24828492ca51d0fef725fa6c7313.png",
+            "assets/f5df41b7b3d0e98504b68e8ea282b5f993d49ec62a8520c743cb5d076adcd2d3.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 236,
+          "line": 1334,
+          "assets": [
+            "assets/d769506ec5bb44a1344731545a3d92de04d25d3ea0b405a96259c003f5cd053d.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/f5df41b7b3d0e98504b68e8ea282b5f993d49ec62a8520c743cb5d076adcd2d3.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 237,
+          "line": 1376,
+          "assets": [
+            "assets/1946e8745ddadb8191713cc5179d15dc734f4ee34ff46ed124e07fda0e8044c8.png",
+            "assets/f5df41b7b3d0e98504b68e8ea282b5f993d49ec62a8520c743cb5d076adcd2d3.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 238,
+          "line": 1433,
+          "assets": [
+            "assets/1c21e2ead657e228e36bef449aee028108a38e64e92f0e783e03a60e5be70266.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png"
+          ]
+        },
+        {
+          "page": 239,
+          "line": 1475,
+          "assets": [
+            "assets/d3eeb9538f6eae3f8b0d84153f5a797f2d38d6bac5521eb166eeffdb1c13dc67.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 240,
+          "line": 1534,
+          "assets": [
+            "assets/c41312773efe0634c98730a73539d6f8c76498b2d44bb97cb81f700a00d33626.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 241,
+          "line": 1629,
+          "assets": [
+            "assets/9e1634906ffca5f959dd5005ee011b184bfac8094c5a2bf8f22755d2ee6709f8.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 242,
+          "line": 1673,
+          "assets": [
+            "assets/da435b5362853a974bdeb952dfc62598aec9fd8e9effd825b9ab088d478a729a.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 243,
+          "line": 1734,
+          "assets": [
+            "assets/654656ddb180469d44b8fd15e5d4b979ee42f0fdf2cc3d92c7b519c2fcee9fbb.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 244,
+          "line": 1774,
+          "assets": [
+            "assets/3f1ff76f61a60ee77ef5f63d17acce3fa9d17f5050c1b9c2139c38a363e2b072.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 245,
+          "line": 1824,
+          "assets": [
+            "assets/f617978f896fb0de0fa4afbe01d828112e026a24b914c34cdd2ba814c0e9c886.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 246,
+          "line": 1856,
+          "assets": [
+            "assets/974f8eb445118560ca7d6f5a0567a8cce76da8b7b592cbe1e7e5f33f3412721b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 247,
+          "line": 1898,
+          "assets": [
+            "assets/8953f3c727aac7d1c0254741933abe411ea03355ef976b09546833375567f2d9.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 248,
+          "line": 1944,
+          "assets": [
+            "assets/62e444c3429d450d09c40ae3466ab1d2a18ea231d0a2e2fe027e1cc0a6e45e3d.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 249,
+          "line": 1997,
+          "assets": [
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 250,
+          "line": 2050,
+          "assets": [
+            "assets/6634306ea0c2aa9992a42b0d2d67d22a7d2072ce214745ddf3b71c804031648a.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 251,
+          "line": 2078,
+          "assets": [
+            "assets/6e1b60b636cd4975c511706ffddd7098d81482b43a54b6d13dee99c1cdd5babe.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 252,
+          "line": 2106,
+          "assets": [
+            "assets/96e51e8c44d34ca3a23ae694e4214085b2aaff41edab02b31a158f2a2e55f747.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 253,
+          "line": 2146,
+          "assets": [
+            "assets/0ffbc9f16268c94a9857d66709740094a8d913e82f2a139d50ff65081e7dbbeb.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 254,
+          "line": 2190,
+          "assets": [
+            "assets/674744eaccfb4c9ff30d1ee82624d79abccec9ace439a2363fe975f12a8b8f72.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 255,
+          "line": 2231,
+          "assets": [
+            "assets/4ac78b8ee164b48dd8a89194aff26f2a66867d88a31287bf639c2862f3a75504.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 256,
+          "line": 2298,
+          "assets": [
+            "assets/009d7dbac178e174ba96e22e8b6b683226706f943cb5bf117ba49ef7c725717d.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 257,
+          "line": 2358,
+          "assets": [
+            "assets/00441dd53aff74696afdb7a6844918955c553011b6dec66baca9dc698178355b.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 258,
+          "line": 2425,
+          "assets": [
+            "assets/f2ed37753156f6d7c424a0bf75d5a1757428efa258c087cf628ba2af138c4262.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 259,
+          "line": 2501,
+          "assets": [
+            "assets/f9f8f90b174243a0f70ba6d89c704ab1f31db588249f279bc47032fa787f341f.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 260,
+          "line": 2561,
+          "assets": []
+        },
+        {
+          "page": 261,
+          "line": 2565,
+          "assets": [
+            "assets/417717dcac4cb5d6474302e2def03e0ab56398abd388fef4a4d5b456467d0fb1.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 262,
+          "line": 2624,
+          "assets": [
+            "assets/d42b557982f3a094a4f0f496bd85bac77dd775a9623fb4d62c693b0c9b2ded94.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/b61d285582252e6f09d883f127cb3ddac751aefe3ffc6f17165a6931f803b519.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 263,
+          "line": 2707,
+          "assets": [
+            "assets/455bf095ebfcea0729ff825ee951b5d31801a6dce1f84637f8349bc88f71dee9.png"
+          ]
+        },
+        {
+          "page": 264,
+          "line": 2738,
+          "assets": [
+            "assets/734dd9a24ffa0d993d96b4933e0f184b4bf03ae4f7864da631d186cf8b2220b1.png"
+          ]
+        },
+        {
+          "page": 265,
+          "line": 2775,
+          "assets": [
+            "assets/ea17b17847a90db7ed47c6c6ffc8a571a982624dc9fa08ff75eb750d220b6bb2.png"
+          ]
+        },
+        {
+          "page": 266,
+          "line": 2816,
+          "assets": [
+            "assets/50e2c0529ed4f683fb4390c3e23d128669c8b66b8c92416067c3d5a938bbdd96.png"
+          ]
+        },
+        {
+          "page": 267,
+          "line": 2861,
+          "assets": [
+            "assets/0ac2e16959608ac45ec22e69d0b141b19070c6614f267b07656addbbaadcd244.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 268,
+          "line": 2914,
+          "assets": [
+            "assets/29b3b1c4e90eb28223237baeadb2263149ecba1f17bff1f29b8721c2f7687f2a.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 269,
+          "line": 2968,
+          "assets": [
+            "assets/9a63f7a6e405d949d9737a819d90f6d4804940d060867ebfd45155fbd4ff6e2f.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 270,
+          "line": 3011,
+          "assets": [
+            "assets/3a57cbf810569ae87ebb83f48329a9265d684ab96fd95e457579e1285dc05239.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 271,
+          "line": 3055,
+          "assets": [
+            "assets/021927df25eaaa47e5b4192b114bc54d1f0c11d1ee7f66765b7f934112be8a96.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 272,
+          "line": 3100,
+          "assets": [
+            "assets/17338f45715af5484dc56123b6d591dac8579d30b25b0b136386b944ad6838cb.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 273,
+          "line": 3144,
+          "assets": [
+            "assets/a95e98c999babdafd97d95e1333772929288175cc24a1f22fca6ea9bf30c9f60.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        },
+        {
+          "page": 274,
+          "line": 3201,
+          "assets": [
+            "assets/ec174e7bf74657ee1af68eb17943065dad699026329644f215d0406bedabd903.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png",
+            "assets/a883d23e02d093c763c0414bb3b3b0710453383f03e401cca96ca4e1120d97c0.png"
+          ]
+        },
+        {
+          "page": 275,
+          "line": 3241,
+          "assets": [
+            "assets/e2e4831a660a452f4d0fd771fd9d17e51ad866888a018d9e3f26820622337949.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png",
+            "assets/a883d23e02d093c763c0414bb3b3b0710453383f03e401cca96ca4e1120d97c0.png"
+          ]
+        },
+        {
+          "page": 276,
+          "line": 3280,
+          "assets": [
+            "assets/7ee187ea2afd1554e89f83871142ae6d45b027343e60582b06c19b7920975903.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 277,
+          "line": 3311,
+          "assets": [
+            "assets/405512c4e0e0c79c667e34e2666a2fd098c57410de97c0cd333acb0fa064bf4e.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 278,
+          "line": 3342,
+          "assets": [
+            "assets/d51be652c6f93d5a2e199cf37cf7c6e77e85f652f511f3ca167cce6b28640e8b.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png"
+          ]
+        },
+        {
+          "page": 279,
+          "line": 3363,
+          "assets": [
+            "assets/44bfa4f3839f052056821c6a08e8bb6d2f32c32363c7a07a1f5c189603c30e96.png",
+            "assets/dda2c90215d9d44c765adfd85f1bcea0bef447f10351f7198de6cdbc86d338c3.png",
+            "assets/110e6e67f8908ea298d02a3d3ab9b70a852f6c6fc8f8a853b63e78a2c9f648f6.png",
+            "assets/c7594f8b1f0efc21d19f479e26c995fa34af98336ce19e68d5919c62f73b05a0.png"
+          ]
+        },
+        {
+          "page": 280,
+          "line": 3421,
+          "assets": [
+            "assets/602e2b95640e0359fe2abc4a4c7f015a7a347d113f05afa6741d40c63d7de62c.png",
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png"
+          ]
+        },
+        {
+          "page": 281,
+          "line": 3462,
+          "assets": [
+            "assets/b49a4c63fe5c1e9e2d0e290e0682b0df3c2b2891f29d806fe829a53fa363985f.png"
+          ]
+        },
+        {
+          "page": 282,
+          "line": 3485,
+          "assets": [
+            "assets/2bc27d476ac6b1c4d9865fb0fb8059ae0220f701aa0b1a0e5e312b058cce31f5.png"
+          ]
+        },
+        {
+          "page": 283,
+          "line": 3508,
+          "assets": [
+            "assets/a5fe5545b516774f8bd5839bd3e6f3d0d41d14efba36ab5d66187ddfb6bd0331.png"
+          ]
+        }
+      ],
+      "sha256": "4c9d63e13b3703b39452bfeb64dca7bf081ca28c3330995bfd4f6e1b4c11c14d"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/63574a0e8ba67deea60c51362b27ec8abf29e7a4ba07c71ff50c43e0fb01a7af.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "63574a0e8ba67deea60c51362b27ec8abf29e7a4ba07c71ff50c43e0fb01a7af",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        112
+      ]
+    },
+    {
+      "path": "assets/02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b.png",
+      "width": 153,
+      "height": 136,
+      "pixel_sha256": "02ccbfc6690f30e7eb7967ac69f71705b29fdf820a1b106853e64b3604fae73b",
+      "pages": [
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210
+      ]
+    },
+    {
+      "path": "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png",
+      "width": 236,
+      "height": 155,
+      "pixel_sha256": "ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead",
+      "pages": [
+        197,
+        198,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        210,
+        262,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275
+      ]
+    },
+    {
+      "path": "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+      "width": 263,
+      "height": 135,
+      "pixel_sha256": "f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c",
+      "pages": [
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        261,
+        262,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        280
+      ]
+    },
+    {
+      "path": "assets/b16b6188d2dc81807013dcf060db79e56e4248ba408185810e417862dafc01e2.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "b16b6188d2dc81807013dcf060db79e56e4248ba408185810e417862dafc01e2",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        197
+      ]
+    },
+    {
+      "path": "assets/4215de0146a1013bfd1eb08e31d94db72ee0385120859ffa8af190230d156e66.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "4215de0146a1013bfd1eb08e31d94db72ee0385120859ffa8af190230d156e66",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        198
+      ]
+    },
+    {
+      "path": "assets/da6012b794ef2697163e53abd14e667c4aedce22dc75f4a828cfc18f5bb04ba4.png",
+      "width": 196,
+      "height": 124,
+      "pixel_sha256": "da6012b794ef2697163e53abd14e667c4aedce22dc75f4a828cfc18f5bb04ba4",
+      "pages": [
+        199,
+        209
+      ]
+    },
+    {
+      "path": "assets/e5c8c3cd5eab0c94aeeaf176636fad44f218ce3379da34cc9e9c4d28c28b0296.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "e5c8c3cd5eab0c94aeeaf176636fad44f218ce3379da34cc9e9c4d28c28b0296",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        199
+      ]
+    },
+    {
+      "path": "assets/a2a3f1cc4ab47475dba8eb3c910b760c84860a17da905818f7ee65e3c470b6c7.png",
+      "width": 224,
+      "height": 148,
+      "pixel_sha256": "a2a3f1cc4ab47475dba8eb3c910b760c84860a17da905818f7ee65e3c470b6c7",
+      "pages": [
+        200
+      ]
+    },
+    {
+      "path": "assets/5fab2d2c9625d29e830165f29259904c7be7a5a3aecb302b68860f17c506c4df.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "5fab2d2c9625d29e830165f29259904c7be7a5a3aecb302b68860f17c506c4df",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        200
+      ]
+    },
+    {
+      "path": "assets/49599936877818a6e0364914c7b87877c542fb133396b88dd390792514c87113.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "49599936877818a6e0364914c7b87877c542fb133396b88dd390792514c87113",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        201
+      ]
+    },
+    {
+      "path": "assets/52703475ae1f6f88e39ba4ab9dc36b4f0a5be3dcfe43e685ce62ce343b64b81e.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "52703475ae1f6f88e39ba4ab9dc36b4f0a5be3dcfe43e685ce62ce343b64b81e",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        202
+      ]
+    },
+    {
+      "path": "assets/5d3bee108471760fac35c7e587e7bdaa37512f72a35935bb88f94a85773c9fa3.png",
+      "width": 224,
+      "height": 146,
+      "pixel_sha256": "5d3bee108471760fac35c7e587e7bdaa37512f72a35935bb88f94a85773c9fa3",
+      "pages": [
+        203
+      ]
+    },
+    {
+      "path": "assets/68b32d32aad29a142267c30cf400d2844a059d1048e6f874cf5434abed5a9442.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "68b32d32aad29a142267c30cf400d2844a059d1048e6f874cf5434abed5a9442",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        203
+      ]
+    },
+    {
+      "path": "assets/09e4a3d3b9fa6a9ef111385c8c0fcadf5cd3684d33e426fc42cfa94b92614eeb.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "09e4a3d3b9fa6a9ef111385c8c0fcadf5cd3684d33e426fc42cfa94b92614eeb",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        204
+      ]
+    },
+    {
+      "path": "assets/533dcc73f1bb856a554a3c946216e3071c684ec902cc12738cc5f3844d40977e.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "533dcc73f1bb856a554a3c946216e3071c684ec902cc12738cc5f3844d40977e",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        205
+      ]
+    },
+    {
+      "path": "assets/141e20f1d658dba4efa833ab59e542680c27bef31bbfab5b738ae67fb8a917dc.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "141e20f1d658dba4efa833ab59e542680c27bef31bbfab5b738ae67fb8a917dc",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        206
+      ]
+    },
+    {
+      "path": "assets/73726cce5aa998c836f7cdfc3aa74b95f1586e56d51dac1d48e14afc61a13a53.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "73726cce5aa998c836f7cdfc3aa74b95f1586e56d51dac1d48e14afc61a13a53",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        207
+      ]
+    },
+    {
+      "path": "assets/37843d9dffb59de773f8aa8b249adde01bf58fb3b23902fe7e140be239a82e2b.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "37843d9dffb59de773f8aa8b249adde01bf58fb3b23902fe7e140be239a82e2b",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        208
+      ]
+    },
+    {
+      "path": "assets/61f25360b9b014488975f343735b2f84469eea759c39e2a9c0209225ca9beddd.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "61f25360b9b014488975f343735b2f84469eea759c39e2a9c0209225ca9beddd",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        209
+      ]
+    },
+    {
+      "path": "assets/c3d440f7b3c4b18a5b8c0e515bf183660322229c737fa0b5b57745b200270868.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "c3d440f7b3c4b18a5b8c0e515bf183660322229c737fa0b5b57745b200270868",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        210
+      ]
+    },
+    {
+      "path": "assets/0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102.png",
+      "width": 236,
+      "height": 155,
+      "pixel_sha256": "0cae0147f14dedc10c8dccd5c826b9b025a05cc308bf953dd872ae0d7ec42102",
+      "pages": [
+        211,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        261,
+        276,
+        277,
+        278,
+        280
+      ]
+    },
+    {
+      "path": "assets/aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034.png",
+      "width": 153,
+      "height": 136,
+      "pixel_sha256": "aa77d09236aafbe6ad4d86b06001b2ebee5f928c8743fff456ff8bbd1bd55034",
+      "pages": [
+        211,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        256,
+        258
+      ]
+    },
+    {
+      "path": "assets/a0513b1ed142e9890b39fc0c5f3af033b871e6adb3d6a5c27e9176dbcc1bc357.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "a0513b1ed142e9890b39fc0c5f3af033b871e6adb3d6a5c27e9176dbcc1bc357",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        211
+      ]
+    },
+    {
+      "path": "assets/3b389e22c7c0f2d24104be4ffd4befe1df3f318a4f7dda0a44b81602fa52ecb3.png",
+      "width": 263,
+      "height": 135,
+      "pixel_sha256": "3b389e22c7c0f2d24104be4ffd4befe1df3f318a4f7dda0a44b81602fa52ecb3",
+      "pages": [
+        213
+      ]
+    },
+    {
+      "path": "assets/5f9905e93340ded5c8fd28b0d79df0fbc137fdd795520b3910e9fe52a458e7c1.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "5f9905e93340ded5c8fd28b0d79df0fbc137fdd795520b3910e9fe52a458e7c1",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        213
+      ]
+    },
+    {
+      "path": "assets/5e3d23aee6231e87374ccfbbbb753f7bd3b184cb49bbed60c6027200772a6ec5.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "5e3d23aee6231e87374ccfbbbb753f7bd3b184cb49bbed60c6027200772a6ec5",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        214
+      ]
+    },
+    {
+      "path": "assets/ff0a5c69058e850ebdd62f62d7047377316d4142b2558e88415423df5333c012.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "ff0a5c69058e850ebdd62f62d7047377316d4142b2558e88415423df5333c012",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        215
+      ]
+    },
+    {
+      "path": "assets/ed6403e497e852ebd976a34db6b258faae7e07d6710476d6c6af42b99f34b458.png",
+      "width": 255,
+      "height": 185,
+      "pixel_sha256": "ed6403e497e852ebd976a34db6b258faae7e07d6710476d6c6af42b99f34b458",
+      "pages": [
+        216,
+        217,
+        220,
+        225,
+        230
+      ]
+    },
+    {
+      "path": "assets/3be7c48151964141588ff41e5a82cd67ab2ff9e94d497b7ac8ca95b6b90e1aa6.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "3be7c48151964141588ff41e5a82cd67ab2ff9e94d497b7ac8ca95b6b90e1aa6",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        216
+      ]
+    },
+    {
+      "path": "assets/961328f801d12bb61f6d082b24fb149ed5a817c906fc94c8e2cc8f4bc238b608.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "961328f801d12bb61f6d082b24fb149ed5a817c906fc94c8e2cc8f4bc238b608",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        217
+      ]
+    },
+    {
+      "path": "assets/a7bfb7157da4a9e59360909321a66bb8c97c047fcac193fcabd3d5a7c5658a99.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "a7bfb7157da4a9e59360909321a66bb8c97c047fcac193fcabd3d5a7c5658a99",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        218
+      ]
+    },
+    {
+      "path": "assets/902ee9f996f5192934a64efb74b8e4eeaff20367a468ace5de36415562539e57.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "902ee9f996f5192934a64efb74b8e4eeaff20367a468ace5de36415562539e57",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        219
+      ]
+    },
+    {
+      "path": "assets/ba17b6fb2e9c133487359c7fdd63da2d845dabcc256848f7647423d71170d88b.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "ba17b6fb2e9c133487359c7fdd63da2d845dabcc256848f7647423d71170d88b",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        220
+      ]
+    },
+    {
+      "path": "assets/fa830648d1048ce076d87438e2918ea3cc04de3cd849830142f7b93e990530ca.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "fa830648d1048ce076d87438e2918ea3cc04de3cd849830142f7b93e990530ca",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        221
+      ]
+    },
+    {
+      "path": "assets/82ede2ee18e173e5bd6820df77feef28cb894ac9e58d353282c898c66200c182.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "82ede2ee18e173e5bd6820df77feef28cb894ac9e58d353282c898c66200c182",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        222
+      ]
+    },
+    {
+      "path": "assets/05672410e041e362c185a2546d69b468dcc2ccd5a0d4e56e360a9ab5aa09bd04.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "05672410e041e362c185a2546d69b468dcc2ccd5a0d4e56e360a9ab5aa09bd04",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        223
+      ]
+    },
+    {
+      "path": "assets/40a903b413cddfc8082ed77dd432b3d2139d5986cdb656c0b9d4161df6bbf0a3.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "40a903b413cddfc8082ed77dd432b3d2139d5986cdb656c0b9d4161df6bbf0a3",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        224
+      ]
+    },
+    {
+      "path": "assets/a8ae2b81ba49db20ec0b9725794b369c85bcfb1706ceac37d02fa7e3f2b5efcb.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "a8ae2b81ba49db20ec0b9725794b369c85bcfb1706ceac37d02fa7e3f2b5efcb",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        225
+      ]
+    },
+    {
+      "path": "assets/a538a8161292bdd03e1fc03e07cacef38772e81ae8f66135f5df1aade1751559.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "a538a8161292bdd03e1fc03e07cacef38772e81ae8f66135f5df1aade1751559",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        226
+      ]
+    },
+    {
+      "path": "assets/6b282a3fe61666e9d44f7203e10d52a34290fff22c2673450dee1cb765208188.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "6b282a3fe61666e9d44f7203e10d52a34290fff22c2673450dee1cb765208188",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        227
+      ]
+    },
+    {
+      "path": "assets/a883d23e02d093c763c0414bb3b3b0710453383f03e401cca96ca4e1120d97c0.png",
+      "width": 320,
+      "height": 218,
+      "pixel_sha256": "a883d23e02d093c763c0414bb3b3b0710453383f03e401cca96ca4e1120d97c0",
+      "diagram_status": "recorrente",
+      "pages": [
+        228,
+        229,
+        274,
+        275
+      ]
+    },
+    {
+      "path": "assets/ffcf16fbbe5c58d3185fa6556f7f9a39a8ad60e184dd6419d5919f6116319131.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "ffcf16fbbe5c58d3185fa6556f7f9a39a8ad60e184dd6419d5919f6116319131",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        228
+      ]
+    },
+    {
+      "path": "assets/02292d44ad527634f3d08454eacd99c8bd63ac8ec4cfc5500244f4f965c9549b.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "02292d44ad527634f3d08454eacd99c8bd63ac8ec4cfc5500244f4f965c9549b",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        229
+      ]
+    },
+    {
+      "path": "assets/f48bdb6d77f5db4c2569b0a27a8558f0b3733e1bde16852bcb9681d3dcb7d7f1.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "f48bdb6d77f5db4c2569b0a27a8558f0b3733e1bde16852bcb9681d3dcb7d7f1",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        230
+      ]
+    },
+    {
+      "path": "assets/cfa93d09ea159f6b62490e66e24f83a1f3a55a6d7403c0cd5ea036725b820512.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "cfa93d09ea159f6b62490e66e24f83a1f3a55a6d7403c0cd5ea036725b820512",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        231
+      ]
+    },
+    {
+      "path": "assets/f5df41b7b3d0e98504b68e8ea282b5f993d49ec62a8520c743cb5d076adcd2d3.png",
+      "width": 191,
+      "height": 153,
+      "pixel_sha256": "f5df41b7b3d0e98504b68e8ea282b5f993d49ec62a8520c743cb5d076adcd2d3",
+      "pages": [
+        232,
+        233,
+        234,
+        235,
+        236,
+        237
+      ]
+    },
+    {
+      "path": "assets/c303d50363c855133ee5dbc844e0c8e8a8b76dcb1f1f7623824d802f8b63fe01.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "c303d50363c855133ee5dbc844e0c8e8a8b76dcb1f1f7623824d802f8b63fe01",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        232
+      ]
+    },
+    {
+      "path": "assets/a57c2f7ea4ba049c3c04b35c0a958d76cf2ffe01b7b72847122150da322371fa.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "a57c2f7ea4ba049c3c04b35c0a958d76cf2ffe01b7b72847122150da322371fa",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        233
+      ]
+    },
+    {
+      "path": "assets/727236b78c13c463ade4e04a0b60f07f137ef616839c35891a05f3553b1c7325.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "727236b78c13c463ade4e04a0b60f07f137ef616839c35891a05f3553b1c7325",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        234
+      ]
+    },
+    {
+      "path": "assets/5628853b1883ed0ff2c6584c4c0bec45737e24828492ca51d0fef725fa6c7313.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "5628853b1883ed0ff2c6584c4c0bec45737e24828492ca51d0fef725fa6c7313",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        235
+      ]
+    },
+    {
+      "path": "assets/d769506ec5bb44a1344731545a3d92de04d25d3ea0b405a96259c003f5cd053d.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "d769506ec5bb44a1344731545a3d92de04d25d3ea0b405a96259c003f5cd053d",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        236
+      ]
+    },
+    {
+      "path": "assets/1946e8745ddadb8191713cc5179d15dc734f4ee34ff46ed124e07fda0e8044c8.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "1946e8745ddadb8191713cc5179d15dc734f4ee34ff46ed124e07fda0e8044c8",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        237
+      ]
+    },
+    {
+      "path": "assets/1c21e2ead657e228e36bef449aee028108a38e64e92f0e783e03a60e5be70266.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "1c21e2ead657e228e36bef449aee028108a38e64e92f0e783e03a60e5be70266",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        238
+      ]
+    },
+    {
+      "path": "assets/d3eeb9538f6eae3f8b0d84153f5a797f2d38d6bac5521eb166eeffdb1c13dc67.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "d3eeb9538f6eae3f8b0d84153f5a797f2d38d6bac5521eb166eeffdb1c13dc67",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        239
+      ]
+    },
+    {
+      "path": "assets/c41312773efe0634c98730a73539d6f8c76498b2d44bb97cb81f700a00d33626.png",
+      "width": 1347,
+      "height": 953,
+      "pixel_sha256": "c41312773efe0634c98730a73539d6f8c76498b2d44bb97cb81f700a00d33626",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        240
+      ]
+    },
+    {
+      "path": "assets/9e1634906ffca5f959dd5005ee011b184bfac8094c5a2bf8f22755d2ee6709f8.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "9e1634906ffca5f959dd5005ee011b184bfac8094c5a2bf8f22755d2ee6709f8",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        241
+      ]
+    },
+    {
+      "path": "assets/da435b5362853a974bdeb952dfc62598aec9fd8e9effd825b9ab088d478a729a.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "da435b5362853a974bdeb952dfc62598aec9fd8e9effd825b9ab088d478a729a",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        242
+      ]
+    },
+    {
+      "path": "assets/654656ddb180469d44b8fd15e5d4b979ee42f0fdf2cc3d92c7b519c2fcee9fbb.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "654656ddb180469d44b8fd15e5d4b979ee42f0fdf2cc3d92c7b519c2fcee9fbb",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        243
+      ]
+    },
+    {
+      "path": "assets/3f1ff76f61a60ee77ef5f63d17acce3fa9d17f5050c1b9c2139c38a363e2b072.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "3f1ff76f61a60ee77ef5f63d17acce3fa9d17f5050c1b9c2139c38a363e2b072",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        244
+      ]
+    },
+    {
+      "path": "assets/f617978f896fb0de0fa4afbe01d828112e026a24b914c34cdd2ba814c0e9c886.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "f617978f896fb0de0fa4afbe01d828112e026a24b914c34cdd2ba814c0e9c886",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        245
+      ]
+    },
+    {
+      "path": "assets/974f8eb445118560ca7d6f5a0567a8cce76da8b7b592cbe1e7e5f33f3412721b.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "974f8eb445118560ca7d6f5a0567a8cce76da8b7b592cbe1e7e5f33f3412721b",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        246
+      ]
+    },
+    {
+      "path": "assets/8953f3c727aac7d1c0254741933abe411ea03355ef976b09546833375567f2d9.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "8953f3c727aac7d1c0254741933abe411ea03355ef976b09546833375567f2d9",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        247
+      ]
+    },
+    {
+      "path": "assets/62e444c3429d450d09c40ae3466ab1d2a18ea231d0a2e2fe027e1cc0a6e45e3d.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "62e444c3429d450d09c40ae3466ab1d2a18ea231d0a2e2fe027e1cc0a6e45e3d",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        248
+      ]
+    },
+    {
+      "path": "assets/6634306ea0c2aa9992a42b0d2d67d22a7d2072ce214745ddf3b71c804031648a.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "6634306ea0c2aa9992a42b0d2d67d22a7d2072ce214745ddf3b71c804031648a",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        250
+      ]
+    },
+    {
+      "path": "assets/6e1b60b636cd4975c511706ffddd7098d81482b43a54b6d13dee99c1cdd5babe.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "6e1b60b636cd4975c511706ffddd7098d81482b43a54b6d13dee99c1cdd5babe",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        251
+      ]
+    },
+    {
+      "path": "assets/96e51e8c44d34ca3a23ae694e4214085b2aaff41edab02b31a158f2a2e55f747.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "96e51e8c44d34ca3a23ae694e4214085b2aaff41edab02b31a158f2a2e55f747",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        252
+      ]
+    },
+    {
+      "path": "assets/0ffbc9f16268c94a9857d66709740094a8d913e82f2a139d50ff65081e7dbbeb.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "0ffbc9f16268c94a9857d66709740094a8d913e82f2a139d50ff65081e7dbbeb",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        253
+      ]
+    },
+    {
+      "path": "assets/674744eaccfb4c9ff30d1ee82624d79abccec9ace439a2363fe975f12a8b8f72.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "674744eaccfb4c9ff30d1ee82624d79abccec9ace439a2363fe975f12a8b8f72",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        254
+      ]
+    },
+    {
+      "path": "assets/4ac78b8ee164b48dd8a89194aff26f2a66867d88a31287bf639c2862f3a75504.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "4ac78b8ee164b48dd8a89194aff26f2a66867d88a31287bf639c2862f3a75504",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        255
+      ]
+    },
+    {
+      "path": "assets/009d7dbac178e174ba96e22e8b6b683226706f943cb5bf117ba49ef7c725717d.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "009d7dbac178e174ba96e22e8b6b683226706f943cb5bf117ba49ef7c725717d",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        256
+      ]
+    },
+    {
+      "path": "assets/00441dd53aff74696afdb7a6844918955c553011b6dec66baca9dc698178355b.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "00441dd53aff74696afdb7a6844918955c553011b6dec66baca9dc698178355b",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        257
+      ]
+    },
+    {
+      "path": "assets/f2ed37753156f6d7c424a0bf75d5a1757428efa258c087cf628ba2af138c4262.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "f2ed37753156f6d7c424a0bf75d5a1757428efa258c087cf628ba2af138c4262",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        258
+      ]
+    },
+    {
+      "path": "assets/f9f8f90b174243a0f70ba6d89c704ab1f31db588249f279bc47032fa787f341f.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "f9f8f90b174243a0f70ba6d89c704ab1f31db588249f279bc47032fa787f341f",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        259
+      ]
+    },
+    {
+      "path": "assets/417717dcac4cb5d6474302e2def03e0ab56398abd388fef4a4d5b456467d0fb1.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "417717dcac4cb5d6474302e2def03e0ab56398abd388fef4a4d5b456467d0fb1",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        261
+      ]
+    },
+    {
+      "path": "assets/b61d285582252e6f09d883f127cb3ddac751aefe3ffc6f17165a6931f803b519.png",
+      "width": 153,
+      "height": 136,
+      "pixel_sha256": "b61d285582252e6f09d883f127cb3ddac751aefe3ffc6f17165a6931f803b519",
+      "pages": [
+        262
+      ]
+    },
+    {
+      "path": "assets/d42b557982f3a094a4f0f496bd85bac77dd775a9623fb4d62c693b0c9b2ded94.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "d42b557982f3a094a4f0f496bd85bac77dd775a9623fb4d62c693b0c9b2ded94",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        262
+      ]
+    },
+    {
+      "path": "assets/455bf095ebfcea0729ff825ee951b5d31801a6dce1f84637f8349bc88f71dee9.png",
+      "width": 1333,
+      "height": 929,
+      "pixel_sha256": "455bf095ebfcea0729ff825ee951b5d31801a6dce1f84637f8349bc88f71dee9",
+      "diagram": "diagrams/455bf095ebfcea0729ff825ee951b5d31801a6dce1f84637f8349bc88f71dee9.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        263
+      ]
+    },
+    {
+      "path": "assets/734dd9a24ffa0d993d96b4933e0f184b4bf03ae4f7864da631d186cf8b2220b1.png",
+      "width": 1232,
+      "height": 736,
+      "pixel_sha256": "734dd9a24ffa0d993d96b4933e0f184b4bf03ae4f7864da631d186cf8b2220b1",
+      "diagram": "diagrams/734dd9a24ffa0d993d96b4933e0f184b4bf03ae4f7864da631d186cf8b2220b1.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        264
+      ]
+    },
+    {
+      "path": "assets/ea17b17847a90db7ed47c6c6ffc8a571a982624dc9fa08ff75eb750d220b6bb2.png",
+      "width": 1232,
+      "height": 799,
+      "pixel_sha256": "ea17b17847a90db7ed47c6c6ffc8a571a982624dc9fa08ff75eb750d220b6bb2",
+      "diagram": "diagrams/ea17b17847a90db7ed47c6c6ffc8a571a982624dc9fa08ff75eb750d220b6bb2.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        265
+      ]
+    },
+    {
+      "path": "assets/50e2c0529ed4f683fb4390c3e23d128669c8b66b8c92416067c3d5a938bbdd96.png",
+      "width": 1232,
+      "height": 783,
+      "pixel_sha256": "50e2c0529ed4f683fb4390c3e23d128669c8b66b8c92416067c3d5a938bbdd96",
+      "diagram": "diagrams/50e2c0529ed4f683fb4390c3e23d128669c8b66b8c92416067c3d5a938bbdd96.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        266
+      ]
+    },
+    {
+      "path": "assets/0ac2e16959608ac45ec22e69d0b141b19070c6614f267b07656addbbaadcd244.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "0ac2e16959608ac45ec22e69d0b141b19070c6614f267b07656addbbaadcd244",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        267
+      ]
+    },
+    {
+      "path": "assets/29b3b1c4e90eb28223237baeadb2263149ecba1f17bff1f29b8721c2f7687f2a.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "29b3b1c4e90eb28223237baeadb2263149ecba1f17bff1f29b8721c2f7687f2a",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        268
+      ]
+    },
+    {
+      "path": "assets/9a63f7a6e405d949d9737a819d90f6d4804940d060867ebfd45155fbd4ff6e2f.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "9a63f7a6e405d949d9737a819d90f6d4804940d060867ebfd45155fbd4ff6e2f",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        269
+      ]
+    },
+    {
+      "path": "assets/3a57cbf810569ae87ebb83f48329a9265d684ab96fd95e457579e1285dc05239.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "3a57cbf810569ae87ebb83f48329a9265d684ab96fd95e457579e1285dc05239",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        270
+      ]
+    },
+    {
+      "path": "assets/021927df25eaaa47e5b4192b114bc54d1f0c11d1ee7f66765b7f934112be8a96.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "021927df25eaaa47e5b4192b114bc54d1f0c11d1ee7f66765b7f934112be8a96",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        271
+      ]
+    },
+    {
+      "path": "assets/17338f45715af5484dc56123b6d591dac8579d30b25b0b136386b944ad6838cb.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "17338f45715af5484dc56123b6d591dac8579d30b25b0b136386b944ad6838cb",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        272
+      ]
+    },
+    {
+      "path": "assets/a95e98c999babdafd97d95e1333772929288175cc24a1f22fca6ea9bf30c9f60.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "a95e98c999babdafd97d95e1333772929288175cc24a1f22fca6ea9bf30c9f60",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        273
+      ]
+    },
+    {
+      "path": "assets/ec174e7bf74657ee1af68eb17943065dad699026329644f215d0406bedabd903.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "ec174e7bf74657ee1af68eb17943065dad699026329644f215d0406bedabd903",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        274
+      ]
+    },
+    {
+      "path": "assets/e2e4831a660a452f4d0fd771fd9d17e51ad866888a018d9e3f26820622337949.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "e2e4831a660a452f4d0fd771fd9d17e51ad866888a018d9e3f26820622337949",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        275
+      ]
+    },
+    {
+      "path": "assets/7ee187ea2afd1554e89f83871142ae6d45b027343e60582b06c19b7920975903.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "7ee187ea2afd1554e89f83871142ae6d45b027343e60582b06c19b7920975903",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        276
+      ]
+    },
+    {
+      "path": "assets/405512c4e0e0c79c667e34e2666a2fd098c57410de97c0cd333acb0fa064bf4e.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "405512c4e0e0c79c667e34e2666a2fd098c57410de97c0cd333acb0fa064bf4e",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        277
+      ]
+    },
+    {
+      "path": "assets/d51be652c6f93d5a2e199cf37cf7c6e77e85f652f511f3ca167cce6b28640e8b.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "d51be652c6f93d5a2e199cf37cf7c6e77e85f652f511f3ca167cce6b28640e8b",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        278
+      ]
+    },
+    {
+      "path": "assets/c7594f8b1f0efc21d19f479e26c995fa34af98336ce19e68d5919c62f73b05a0.png",
+      "width": 233,
+      "height": 123,
+      "pixel_sha256": "c7594f8b1f0efc21d19f479e26c995fa34af98336ce19e68d5919c62f73b05a0",
+      "pages": [
+        279
+      ]
+    },
+    {
+      "path": "assets/dda2c90215d9d44c765adfd85f1bcea0bef447f10351f7198de6cdbc86d338c3.png",
+      "width": 133,
+      "height": 113,
+      "pixel_sha256": "dda2c90215d9d44c765adfd85f1bcea0bef447f10351f7198de6cdbc86d338c3",
+      "pages": [
+        279
+      ]
+    },
+    {
+      "path": "assets/110e6e67f8908ea298d02a3d3ab9b70a852f6c6fc8f8a853b63e78a2c9f648f6.png",
+      "width": 232,
+      "height": 136,
+      "pixel_sha256": "110e6e67f8908ea298d02a3d3ab9b70a852f6c6fc8f8a853b63e78a2c9f648f6",
+      "pages": [
+        279
+      ]
+    },
+    {
+      "path": "assets/44bfa4f3839f052056821c6a08e8bb6d2f32c32363c7a07a1f5c189603c30e96.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "44bfa4f3839f052056821c6a08e8bb6d2f32c32363c7a07a1f5c189603c30e96",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        279
+      ]
+    },
+    {
+      "path": "assets/602e2b95640e0359fe2abc4a4c7f015a7a347d113f05afa6741d40c63d7de62c.png",
+      "width": 1348,
+      "height": 953,
+      "pixel_sha256": "602e2b95640e0359fe2abc4a4c7f015a7a347d113f05afa6741d40c63d7de62c",
+      "origin": "pagina_vetorial",
+      "diagram_status": "revisar",
+      "pages": [
+        280
+      ]
+    },
+    {
+      "path": "assets/b49a4c63fe5c1e9e2d0e290e0682b0df3c2b2891f29d806fe829a53fa363985f.png",
+      "width": 719,
+      "height": 443,
+      "pixel_sha256": "b49a4c63fe5c1e9e2d0e290e0682b0df3c2b2891f29d806fe829a53fa363985f",
+      "diagram": "diagrams/b49a4c63fe5c1e9e2d0e290e0682b0df3c2b2891f29d806fe829a53fa363985f.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        281
+      ]
+    },
+    {
+      "path": "assets/2bc27d476ac6b1c4d9865fb0fb8059ae0220f701aa0b1a0e5e312b058cce31f5.png",
+      "width": 875,
+      "height": 471,
+      "pixel_sha256": "2bc27d476ac6b1c4d9865fb0fb8059ae0220f701aa0b1a0e5e312b058cce31f5",
+      "diagram": "diagrams/2bc27d476ac6b1c4d9865fb0fb8059ae0220f701aa0b1a0e5e312b058cce31f5.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        282
+      ]
+    },
+    {
+      "path": "assets/a5fe5545b516774f8bd5839bd3e6f3d0d41d14efba36ab5d66187ddfb6bd0331.png",
+      "width": 811,
+      "height": 338,
+      "pixel_sha256": "a5fe5545b516774f8bd5839bd3e6f3d0d41d14efba36ab5d66187ddfb6bd0331",
+      "diagram": "diagrams/a5fe5545b516774f8bd5839bd3e6f3d0d41d14efba36ab5d66187ddfb6bd0331.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        283
+      ]
+    }
+  ],
+  "pages": 283,
+  "review": [
+    "Página 4 sem texto nativo",
+    "Página 24 sem texto nativo",
+    "Página 84 sem texto nativo",
+    "Página 120 sem texto nativo",
+    "Página 184 sem texto nativo",
+    "Página 192 sem texto nativo",
+    "Página 260 sem texto nativo"
+  ]
+}

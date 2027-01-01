@@ -1,0 +1,1089 @@
+{
+  "id": "manual-de-redes-do-sfn-ver-9-4-c54920ec",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Manual_de_Redes_do_SFN_Ver_9.4.pdf",
+  "references": [
+    {
+      "group": "Redes",
+      "name": "Manual de Redes do SFN versão 9.4"
+    }
+  ],
+  "sha256": "7e09c64698f073c6fbd21332df60741018dd035203020b2d47efdda79b806916",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 8,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 2,
+          "line": 13,
+          "assets": []
+        },
+        {
+          "page": 3,
+          "line": 41,
+          "assets": []
+        },
+        {
+          "page": 4,
+          "line": 155,
+          "assets": []
+        },
+        {
+          "page": 5,
+          "line": 239,
+          "assets": []
+        },
+        {
+          "page": 6,
+          "line": 262,
+          "assets": []
+        },
+        {
+          "page": 7,
+          "line": 295,
+          "assets": [
+            "assets/7673d8a296020fcb43165a81e218efbb7028ac953d55e9179979bb1a7d4a0aef.png",
+            "assets/4e7cb736a773e7be0e6ee6d15cc418b020ce638750090046b7a1040712d5780f.png",
+            "assets/882bda911e3766e53859d810a38d1683a7d79bcfbcd037caf72017d525117e69.png"
+          ]
+        },
+        {
+          "page": 8,
+          "line": 364,
+          "assets": []
+        }
+      ],
+      "sha256": "45a62f8f54c4634151838b9912c491b80a49764ad36f29156514d7fce9a81988"
+    },
+    {
+      "id": "ch-002",
+      "title": "1 REDES E PSTI",
+      "path": "chapters/ch-002.md",
+      "start": 9,
+      "end": 14,
+      "sections": [
+        {
+          "title": "Alterações no Manual de Redes",
+          "level": 2,
+          "page": 9,
+          "y": 424,
+          "line": 44
+        },
+        {
+          "title": "RSFN - Rede do Sistema Financeiro Nacional",
+          "level": 2,
+          "page": 9,
+          "y": 583,
+          "line": 61
+        },
+        {
+          "title": "Serviços da RSFN",
+          "level": 2,
+          "page": 10,
+          "y": 80,
+          "line": 81
+        },
+        {
+          "title": "Participantes da RSFN",
+          "level": 2,
+          "page": 10,
+          "y": 360,
+          "line": 112
+        },
+        {
+          "title": "Comunicação entre os participantes da RSFN",
+          "level": 2,
+          "page": 11,
+          "y": 444,
+          "line": 198
+        },
+        {
+          "title": "Operadoras de serviço de comunicação da RSFN",
+          "level": 2,
+          "page": 11,
+          "y": 636,
+          "line": 221
+        },
+        {
+          "title": "Provedor de Serviços de Tecnologia da Informação - PSTI",
+          "level": 2,
+          "page": 12,
+          "y": 368,
+          "line": 278
+        },
+        {
+          "title": "Gerência Integrada de Segundo Nível da RSFN",
+          "level": 2,
+          "page": 13,
+          "y": 669,
+          "line": 385
+        }
+      ],
+      "pages": [
+        {
+          "page": 9,
+          "line": 3,
+          "assets": [
+            "assets/5d645c8b3d9e42257af328353f9e01baaab1ebe24617a28d7e6f4c6c3e71d444.png",
+            "assets/572347e61c6448b53d7095bacbef0f19c8b995d830a72e167193f813f3a0a7b6.png"
+          ]
+        },
+        {
+          "page": 10,
+          "line": 75,
+          "assets": [
+            "assets/e982e789fd706ab28ba2d49ef39934c5a7d08f47114546601570aef227ba7e4f.png"
+          ]
+        },
+        {
+          "page": 11,
+          "line": 154,
+          "assets": [
+            "assets/876f2dbfc967c3401905435106f70c53071a40f266f122a326c8237d1d578ec1.png"
+          ]
+        },
+        {
+          "page": 12,
+          "line": 234,
+          "assets": [
+            "assets/4fe4afd19985d55f64fe1cf14ac26ef36f1508b655f4b1436ccad01ceb008649.png"
+          ]
+        },
+        {
+          "page": 13,
+          "line": 318,
+          "assets": [
+            "assets/6f837810c1c34c8002ae04c7bc618cf2e2687cca7c737e1e2d2db437a855f830.png"
+          ]
+        },
+        {
+          "page": 14,
+          "line": 400,
+          "assets": []
+        }
+      ],
+      "sha256": "1a68804167fc9e8e03af8a3aa397a4083759940bc46c36726940e569cb689503"
+    },
+    {
+      "id": "ch-003",
+      "title": "2 RSFN",
+      "path": "chapters/ch-003.md",
+      "start": 15,
+      "end": 20,
+      "sections": [
+        {
+          "title": "Topologia lógica da RSFN",
+          "level": 2,
+          "page": 15,
+          "y": 108,
+          "line": 11
+        },
+        {
+          "title": "Endereçamento IP na RSFN",
+          "level": 2,
+          "page": 15,
+          "y": 512,
+          "line": 38
+        },
+        {
+          "title": "Política de encaminhamento do tráfego de entrada e saída de dados",
+          "level": 2,
+          "page": 17,
+          "y": 696,
+          "line": 522
+        },
+        {
+          "title": "Conexão direta dos participantes à RSFN",
+          "level": 2,
+          "page": 18,
+          "y": 183,
+          "line": 548
+        },
+        {
+          "title": "Conexão dos participantes à RSFN por meio de um PSTI",
+          "level": 2,
+          "page": 20,
+          "y": 219,
+          "line": 660
+        },
+        {
+          "title": "Conexão híbrida à RSFN",
+          "level": 2,
+          "page": 20,
+          "y": 346,
+          "line": 674
+        }
+      ],
+      "pages": [
+        {
+          "page": 15,
+          "line": 3,
+          "assets": [
+            "assets/c95657dd27093034e3c3c88ac122c500dbf4daaf1aae4d7baa6a9f065b774b00.png",
+            "assets/6f7ef030295c44a64e0e417bdc44d7829057c88d1bdcd76620682e866df0bee1.png",
+            "assets/68a02128be1877b26a58b754c7f6c4fa386bdbdbd8c30f0e46a3f703b5903280.png"
+          ]
+        },
+        {
+          "page": 16,
+          "line": 62,
+          "assets": []
+        },
+        {
+          "page": 17,
+          "line": 297,
+          "assets": [
+            "assets/60bf2657d9bec7ae50c154b1f8bb7ae5ec2a6f0184282d31827f59a60e7a6b7e.png"
+          ]
+        },
+        {
+          "page": 18,
+          "line": 533,
+          "assets": [
+            "assets/3779eac626b99cccbde5d0391a46fa74ea9e597c5dfc6825739ba6324b5c3255.png",
+            "assets/ca375a0d3266c7f65625ef9b95481918a360e19f59dcb0917b99138ac70e5d95.png"
+          ]
+        },
+        {
+          "page": 19,
+          "line": 595,
+          "assets": [
+            "assets/4b9023f15d364ddf2845f4eae3fd6ce3c3d9d6ae7ddb812d14205375ea669e9a.png"
+          ]
+        },
+        {
+          "page": 20,
+          "line": 640,
+          "assets": [
+            "assets/1704a7d394e856f2d5e6112f633393fc2fe1f773b78a28612a3b0cc4b8a43d7c.png"
+          ]
+        }
+      ],
+      "sha256": "dfbd6f71ad0354be5a6cc3380c0c5d415991c68a4585ee5b7f0ad2d6b3dfeb47"
+    },
+    {
+      "id": "ch-004",
+      "title": "3 MODELOS DE TOPOLOGIA E ENDEREÇAMENTO",
+      "path": "chapters/ch-004.md",
+      "start": 21,
+      "end": 26,
+      "sections": [
+        {
+          "title": "Modelo 1",
+          "level": 2,
+          "page": 21,
+          "y": 108,
+          "line": 11
+        },
+        {
+          "title": "Modelo 2",
+          "level": 2,
+          "page": 22,
+          "y": 284,
+          "line": 89
+        },
+        {
+          "title": "Modelo 3 e modelo 6",
+          "level": 2,
+          "page": 23,
+          "y": 182,
+          "line": 135
+        },
+        {
+          "title": "Modelo 4 e modelo 5",
+          "level": 2,
+          "page": 25,
+          "y": 80,
+          "line": 229
+        }
+      ],
+      "pages": [
+        {
+          "page": 21,
+          "line": 3,
+          "assets": [
+            "assets/ae25b75956ed007aaf1c8a2fa3e61b58692068e8934556af8a66432bd80e1a73.png",
+            "assets/2853ed72c657062c3816d9926025d28ffc68d1c7df1901821cf7df4eec8c4c44.png"
+          ]
+        },
+        {
+          "page": 22,
+          "line": 63,
+          "assets": [
+            "assets/7519f6e0ff0d13d1ffc11ad74c6c18603b7ed783417b514f92c9df1bee377e7a.png",
+            "assets/67407059687c916744183a38c6b81e3849d7b7f3849254991419a0b2164e3ede.png"
+          ]
+        },
+        {
+          "page": 23,
+          "line": 119,
+          "assets": [
+            "assets/8fde84a8fca445cb2a020740e7ecae4e2df42125a39921438742048b490679e7.png",
+            "assets/c053cd3218b1cca9f5ab7eca0fe31302a40883c76825b8b7ac901b001fb5ca90.png"
+          ]
+        },
+        {
+          "page": 24,
+          "line": 171,
+          "assets": []
+        },
+        {
+          "page": 25,
+          "line": 223,
+          "assets": [
+            "assets/cde2d460c895e96a3e107eb861c9e4e66907268fb716a9e08b211180631c4ed9.png",
+            "assets/dc2f73c0e834e60426c4f95dd7df164ac6044dc1ca0eebd6ef5b2a4be123eaa6.png"
+          ]
+        },
+        {
+          "page": 26,
+          "line": 282,
+          "assets": []
+        }
+      ],
+      "sha256": "341ad6f203aa9228539b1c6d163d4b175cf9c87bbe869390903108ac856bebaa"
+    },
+    {
+      "id": "ch-005",
+      "title": "4 ROTEAMENTO DA RSFN",
+      "path": "chapters/ch-005.md",
+      "start": 27,
+      "end": 32,
+      "sections": [
+        {
+          "title": "Roteamento para os perfis A e B (Modelo 2)",
+          "level": 2,
+          "page": 27,
+          "y": 211,
+          "line": 20
+        },
+        {
+          "title": "Roteamento para o perfil C (Modelo 1)",
+          "level": 2,
+          "page": 28,
+          "y": 183,
+          "line": 68
+        },
+        {
+          "title": "Roteamento para o perfil D - roteadores no barramento RSFN (Modelo 3)",
+          "level": 2,
+          "page": 29,
+          "y": 80,
+          "line": 112
+        },
+        {
+          "title": "Roteamento para o perfil D - roteadores no barramento RSFN e NAT (Modelo 6)",
+          "level": 2,
+          "page": 29,
+          "y": 617,
+          "line": 149
+        },
+        {
+          "title": "Roteamento para o perfil D com firewall da entidade no barramento RSFN (Modelo 4)",
+          "level": 2,
+          "page": 31,
+          "y": 80,
+          "line": 216
+        },
+        {
+          "title": "Roteamento para o perfil D com firewall da entidade no Barramento RSFN (Modelo 5)",
+          "level": 2,
+          "page": 31,
+          "y": 672,
+          "line": 258
+        }
+      ],
+      "pages": [
+        {
+          "page": 27,
+          "line": 3,
+          "assets": [
+            "assets/0a81e8ce7602789132208001850362df2dffb27550f0f07b49355f9a3915c9bd.png",
+            "assets/c812a0c57f9f960a9427ca6d475698b0c3dac185b251bc41a6e6e4f95f6fe7c1.png"
+          ]
+        },
+        {
+          "page": 28,
+          "line": 53,
+          "assets": [
+            "assets/ca5b20ae0bfc54278dbad63a46a9008c7cd0a682a712534f575e18cd43b2afc9.png",
+            "assets/29924124d870e0fafdce7a3976fcad3f3799e877ab7d0414f8721c637e2e0e04.png"
+          ]
+        },
+        {
+          "page": 29,
+          "line": 106,
+          "assets": [
+            "assets/834f262e85583a1a0336636fc324975c3b9bca9ac8f2b0f49735c85f0115f874.png",
+            "assets/478e770f11e1127ec1e5e6dfd89e27d55df6828f803623323e45470b66ba9fdf.png"
+          ]
+        },
+        {
+          "page": 30,
+          "line": 162,
+          "assets": [
+            "assets/aa4e23496c5fa164755bfdf2ca813515d028657db89bfd81e812dd3eff473aac.png"
+          ]
+        },
+        {
+          "page": 31,
+          "line": 210,
+          "assets": [
+            "assets/3a8c4300ecff5b03282e1f14b2af3db7b702b7dbda4c90e9050046e46d8d91fd.png",
+            "assets/f5a2473191da1c79060d478e160838ddd865f6965802e109babba3a5d04c619d.png"
+          ]
+        },
+        {
+          "page": 32,
+          "line": 270,
+          "assets": []
+        }
+      ],
+      "sha256": "4f4d01c4d06acfcea3cc6468c1403f06d19ab731e14194ebcec03df60a37d36a"
+    },
+    {
+      "id": "ch-006",
+      "title": "5 CONEXÃO DA INFRAESTRUTURA DOS PSTI E DOS PARTICIPANTES À RSFN",
+      "path": "chapters/ch-006.md",
+      "start": 33,
+      "end": 33,
+      "sections": [],
+      "pages": [
+        {
+          "page": 33,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "43a82ccf85c59a4b03c52aa30201c338710aa28f1d29d65d0f69816ab2760b98"
+    },
+    {
+      "id": "ch-007",
+      "title": "6 SERVIÇOS DE REDE DA RSFN",
+      "path": "chapters/ch-007.md",
+      "start": 34,
+      "end": 37,
+      "sections": [
+        {
+          "title": "DNS (Domain Name System)",
+          "level": 2,
+          "page": 34,
+          "y": 108,
+          "line": 11
+        },
+        {
+          "title": "Servidor de tempo (time server)",
+          "level": 2,
+          "page": 36,
+          "y": 629,
+          "line": 220
+        },
+        {
+          "title": "Servidor Web da RSFN",
+          "level": 2,
+          "page": 37,
+          "y": 80,
+          "line": 243
+        },
+        {
+          "title": "Servidor FTP",
+          "level": 2,
+          "page": 37,
+          "y": 139,
+          "line": 252
+        }
+      ],
+      "pages": [
+        {
+          "page": 34,
+          "line": 3,
+          "assets": [
+            "assets/016762d078572e0aa1bc0094ef1c3e04b8adff66329a253e21ee9c20ad4a3179.png",
+            "assets/dacab6b95ac949310130216f3f870747caa1831652551e09e6d0683693b0d565.png"
+          ]
+        },
+        {
+          "page": 35,
+          "line": 52,
+          "assets": []
+        },
+        {
+          "page": 36,
+          "line": 148,
+          "assets": [
+            "assets/342ea6aedbfb7315a215bc373cea6906d4abf82ed3c8d4681ac57614f335a59c.png"
+          ]
+        },
+        {
+          "page": 37,
+          "line": 237,
+          "assets": [
+            "assets/9c5023d521e0ab7b851eeeacb54c37e724544ce785b225ff62e8801a5df2beab.png"
+          ]
+        }
+      ],
+      "sha256": "7429ef671d6c710f15a8edbced7c8bdb8b00ae2af617af3be635940e116f03e5"
+    },
+    {
+      "id": "ch-008",
+      "title": "7 INFRAESTRUTURA DE MENSAGERIA",
+      "path": "chapters/ch-008.md",
+      "start": 38,
+      "end": 49,
+      "sections": [
+        {
+          "title": "Diretrizes básicas",
+          "level": 2,
+          "page": 38,
+          "y": 108,
+          "line": 11
+        },
+        {
+          "title": "Definições do MQ",
+          "level": 2,
+          "page": 38,
+          "y": 650,
+          "line": 62
+        },
+        {
+          "title": "Configuração do Servidor MQ - Opção ADOPTNEWMCA",
+          "level": 2,
+          "page": 48,
+          "y": 80,
+          "line": 1006
+        },
+        {
+          "title": "Configuração do MQ - BCB",
+          "level": 2,
+          "page": 49,
+          "y": 80,
+          "line": 1077
+        }
+      ],
+      "pages": [
+        {
+          "page": 38,
+          "line": 3,
+          "assets": [
+            "assets/5120e6a461e8b15a3a793d43929b32838dc5e2df07a1e945e771dfce6ff07026.png",
+            "assets/5a2b07e2c05993ed2aa613ad1f14eaa0a3c2bb8a80790673d53407c00d14e08e.png"
+          ]
+        },
+        {
+          "page": 39,
+          "line": 77,
+          "assets": []
+        },
+        {
+          "page": 40,
+          "line": 153,
+          "assets": []
+        },
+        {
+          "page": 41,
+          "line": 236,
+          "assets": []
+        },
+        {
+          "page": 42,
+          "line": 315,
+          "assets": []
+        },
+        {
+          "page": 43,
+          "line": 424,
+          "assets": []
+        },
+        {
+          "page": 44,
+          "line": 492,
+          "assets": []
+        },
+        {
+          "page": 45,
+          "line": 606,
+          "assets": []
+        },
+        {
+          "page": 46,
+          "line": 711,
+          "assets": []
+        },
+        {
+          "page": 47,
+          "line": 858,
+          "assets": []
+        },
+        {
+          "page": 48,
+          "line": 1000,
+          "assets": [
+            "assets/45180240e5cf003386d1d91bca69a757961b183d8c3a607c3e287275b608e88b.png"
+          ]
+        },
+        {
+          "page": 49,
+          "line": 1071,
+          "assets": [
+            "assets/9fa6bc748ae7f19fcf2bba08914f596e33f3dfc97cbd92c7e82db101db4fe759.png"
+          ]
+        }
+      ],
+      "sha256": "85151f14039d65b47e559f7cf7a001a569cd6d2fe90a6f31dea9ab4468082e76"
+    },
+    {
+      "id": "ch-009",
+      "title": "8 QUALIDADE DE SERVIÇO NA RSFN",
+      "path": "chapters/ch-009.md",
+      "start": 50,
+      "end": 51,
+      "sections": [],
+      "pages": [
+        {
+          "page": 50,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 51,
+          "line": 151,
+          "assets": []
+        }
+      ],
+      "sha256": "72720a6a94674b4abb7fe6d23a1c2ff351d72230cd9e085e50ffbe036f3b7f0b"
+    },
+    {
+      "id": "ch-010",
+      "title": "9 GLOSSÁRIO",
+      "path": "chapters/ch-010.md",
+      "start": 52,
+      "end": 52,
+      "sections": [],
+      "pages": [
+        {
+          "page": 52,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "18abe67c443f0fe37d05d51c59beaecbda36163e29a56237ebb5d8e53a748052"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/7673d8a296020fcb43165a81e218efbb7028ac953d55e9179979bb1a7d4a0aef.png",
+      "width": 36,
+      "height": 21,
+      "pixel_sha256": "7673d8a296020fcb43165a81e218efbb7028ac953d55e9179979bb1a7d4a0aef",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "path": "assets/4e7cb736a773e7be0e6ee6d15cc418b020ce638750090046b7a1040712d5780f.png",
+      "width": 37,
+      "height": 21,
+      "pixel_sha256": "4e7cb736a773e7be0e6ee6d15cc418b020ce638750090046b7a1040712d5780f",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "path": "assets/882bda911e3766e53859d810a38d1683a7d79bcfbcd037caf72017d525117e69.png",
+      "width": 38,
+      "height": 21,
+      "pixel_sha256": "882bda911e3766e53859d810a38d1683a7d79bcfbcd037caf72017d525117e69",
+      "pages": [
+        7
+      ]
+    },
+    {
+      "path": "assets/5d645c8b3d9e42257af328353f9e01baaab1ebe24617a28d7e6f4c6c3e71d444.png",
+      "width": 40,
+      "height": 25,
+      "pixel_sha256": "5d645c8b3d9e42257af328353f9e01baaab1ebe24617a28d7e6f4c6c3e71d444",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "path": "assets/572347e61c6448b53d7095bacbef0f19c8b995d830a72e167193f813f3a0a7b6.png",
+      "width": 43,
+      "height": 25,
+      "pixel_sha256": "572347e61c6448b53d7095bacbef0f19c8b995d830a72e167193f813f3a0a7b6",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "path": "assets/e982e789fd706ab28ba2d49ef39934c5a7d08f47114546601570aef227ba7e4f.png",
+      "width": 44,
+      "height": 25,
+      "pixel_sha256": "e982e789fd706ab28ba2d49ef39934c5a7d08f47114546601570aef227ba7e4f",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "path": "assets/876f2dbfc967c3401905435106f70c53071a40f266f122a326c8237d1d578ec1.png",
+      "width": 44,
+      "height": 25,
+      "pixel_sha256": "876f2dbfc967c3401905435106f70c53071a40f266f122a326c8237d1d578ec1",
+      "pages": [
+        11
+      ]
+    },
+    {
+      "path": "assets/4fe4afd19985d55f64fe1cf14ac26ef36f1508b655f4b1436ccad01ceb008649.png",
+      "width": 44,
+      "height": 25,
+      "pixel_sha256": "4fe4afd19985d55f64fe1cf14ac26ef36f1508b655f4b1436ccad01ceb008649",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "path": "assets/6f837810c1c34c8002ae04c7bc618cf2e2687cca7c737e1e2d2db437a855f830.png",
+      "width": 44,
+      "height": 25,
+      "pixel_sha256": "6f837810c1c34c8002ae04c7bc618cf2e2687cca7c737e1e2d2db437a855f830",
+      "pages": [
+        13
+      ]
+    },
+    {
+      "path": "assets/c95657dd27093034e3c3c88ac122c500dbf4daaf1aae4d7baa6a9f065b774b00.png",
+      "width": 41,
+      "height": 25,
+      "pixel_sha256": "c95657dd27093034e3c3c88ac122c500dbf4daaf1aae4d7baa6a9f065b774b00",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/68a02128be1877b26a58b754c7f6c4fa386bdbdbd8c30f0e46a3f703b5903280.png",
+      "width": 45,
+      "height": 25,
+      "pixel_sha256": "68a02128be1877b26a58b754c7f6c4fa386bdbdbd8c30f0e46a3f703b5903280",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/6f7ef030295c44a64e0e417bdc44d7829057c88d1bdcd76620682e866df0bee1.png",
+      "width": 750,
+      "height": 650,
+      "pixel_sha256": "6f7ef030295c44a64e0e417bdc44d7829057c88d1bdcd76620682e866df0bee1",
+      "diagram": "diagrams/6f7ef030295c44a64e0e417bdc44d7829057c88d1bdcd76620682e866df0bee1.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/60bf2657d9bec7ae50c154b1f8bb7ae5ec2a6f0184282d31827f59a60e7a6b7e.png",
+      "width": 45,
+      "height": 25,
+      "pixel_sha256": "60bf2657d9bec7ae50c154b1f8bb7ae5ec2a6f0184282d31827f59a60e7a6b7e",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "path": "assets/ca375a0d3266c7f65625ef9b95481918a360e19f59dcb0917b99138ac70e5d95.png",
+      "width": 46,
+      "height": 25,
+      "pixel_sha256": "ca375a0d3266c7f65625ef9b95481918a360e19f59dcb0917b99138ac70e5d95",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "path": "assets/3779eac626b99cccbde5d0391a46fa74ea9e597c5dfc6825739ba6324b5c3255.png",
+      "width": 1200,
+      "height": 650,
+      "pixel_sha256": "3779eac626b99cccbde5d0391a46fa74ea9e597c5dfc6825739ba6324b5c3255",
+      "diagram": "diagrams/3779eac626b99cccbde5d0391a46fa74ea9e597c5dfc6825739ba6324b5c3255.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "path": "assets/4b9023f15d364ddf2845f4eae3fd6ce3c3d9d6ae7ddb812d14205375ea669e9a.png",
+      "width": 716,
+      "height": 1196,
+      "pixel_sha256": "4b9023f15d364ddf2845f4eae3fd6ce3c3d9d6ae7ddb812d14205375ea669e9a",
+      "diagram": "diagrams/4b9023f15d364ddf2845f4eae3fd6ce3c3d9d6ae7ddb812d14205375ea669e9a.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "path": "assets/1704a7d394e856f2d5e6112f633393fc2fe1f773b78a28612a3b0cc4b8a43d7c.png",
+      "width": 46,
+      "height": 25,
+      "pixel_sha256": "1704a7d394e856f2d5e6112f633393fc2fe1f773b78a28612a3b0cc4b8a43d7c",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "path": "assets/ae25b75956ed007aaf1c8a2fa3e61b58692068e8934556af8a66432bd80e1a73.png",
+      "width": 41,
+      "height": 25,
+      "pixel_sha256": "ae25b75956ed007aaf1c8a2fa3e61b58692068e8934556af8a66432bd80e1a73",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "path": "assets/2853ed72c657062c3816d9926025d28ffc68d1c7df1901821cf7df4eec8c4c44.png",
+      "width": 799,
+      "height": 799,
+      "pixel_sha256": "2853ed72c657062c3816d9926025d28ffc68d1c7df1901821cf7df4eec8c4c44",
+      "diagram": "diagrams/2853ed72c657062c3816d9926025d28ffc68d1c7df1901821cf7df4eec8c4c44.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "path": "assets/7519f6e0ff0d13d1ffc11ad74c6c18603b7ed783417b514f92c9df1bee377e7a.png",
+      "width": 45,
+      "height": 25,
+      "pixel_sha256": "7519f6e0ff0d13d1ffc11ad74c6c18603b7ed783417b514f92c9df1bee377e7a",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "path": "assets/67407059687c916744183a38c6b81e3849d7b7f3849254991419a0b2164e3ede.png",
+      "width": 929,
+      "height": 819,
+      "pixel_sha256": "67407059687c916744183a38c6b81e3849d7b7f3849254991419a0b2164e3ede",
+      "diagram": "diagrams/67407059687c916744183a38c6b81e3849d7b7f3849254991419a0b2164e3ede.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        22
+      ]
+    },
+    {
+      "path": "assets/8fde84a8fca445cb2a020740e7ecae4e2df42125a39921438742048b490679e7.png",
+      "width": 45,
+      "height": 25,
+      "pixel_sha256": "8fde84a8fca445cb2a020740e7ecae4e2df42125a39921438742048b490679e7",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "path": "assets/c053cd3218b1cca9f5ab7eca0fe31302a40883c76825b8b7ac901b001fb5ca90.png",
+      "width": 998,
+      "height": 816,
+      "pixel_sha256": "c053cd3218b1cca9f5ab7eca0fe31302a40883c76825b8b7ac901b001fb5ca90",
+      "diagram": "diagrams/c053cd3218b1cca9f5ab7eca0fe31302a40883c76825b8b7ac901b001fb5ca90.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "path": "assets/cde2d460c895e96a3e107eb861c9e4e66907268fb716a9e08b211180631c4ed9.png",
+      "width": 46,
+      "height": 25,
+      "pixel_sha256": "cde2d460c895e96a3e107eb861c9e4e66907268fb716a9e08b211180631c4ed9",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "path": "assets/dc2f73c0e834e60426c4f95dd7df164ac6044dc1ca0eebd6ef5b2a4be123eaa6.png",
+      "width": 1123,
+      "height": 919,
+      "pixel_sha256": "dc2f73c0e834e60426c4f95dd7df164ac6044dc1ca0eebd6ef5b2a4be123eaa6",
+      "diagram": "diagrams/dc2f73c0e834e60426c4f95dd7df164ac6044dc1ca0eebd6ef5b2a4be123eaa6.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        25
+      ]
+    },
+    {
+      "path": "assets/0a81e8ce7602789132208001850362df2dffb27550f0f07b49355f9a3915c9bd.png",
+      "width": 42,
+      "height": 25,
+      "pixel_sha256": "0a81e8ce7602789132208001850362df2dffb27550f0f07b49355f9a3915c9bd",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "path": "assets/c812a0c57f9f960a9427ca6d475698b0c3dac185b251bc41a6e6e4f95f6fe7c1.png",
+      "width": 600,
+      "height": 600,
+      "pixel_sha256": "c812a0c57f9f960a9427ca6d475698b0c3dac185b251bc41a6e6e4f95f6fe7c1",
+      "diagram": "diagrams/c812a0c57f9f960a9427ca6d475698b0c3dac185b251bc41a6e6e4f95f6fe7c1.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        27
+      ]
+    },
+    {
+      "path": "assets/ca5b20ae0bfc54278dbad63a46a9008c7cd0a682a712534f575e18cd43b2afc9.png",
+      "width": 45,
+      "height": 25,
+      "pixel_sha256": "ca5b20ae0bfc54278dbad63a46a9008c7cd0a682a712534f575e18cd43b2afc9",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "path": "assets/29924124d870e0fafdce7a3976fcad3f3799e877ab7d0414f8721c637e2e0e04.png",
+      "width": 1159,
+      "height": 1016,
+      "pixel_sha256": "29924124d870e0fafdce7a3976fcad3f3799e877ab7d0414f8721c637e2e0e04",
+      "diagram": "diagrams/29924124d870e0fafdce7a3976fcad3f3799e877ab7d0414f8721c637e2e0e04.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        28
+      ]
+    },
+    {
+      "path": "assets/834f262e85583a1a0336636fc324975c3b9bca9ac8f2b0f49735c85f0115f874.png",
+      "width": 46,
+      "height": 25,
+      "pixel_sha256": "834f262e85583a1a0336636fc324975c3b9bca9ac8f2b0f49735c85f0115f874",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "path": "assets/478e770f11e1127ec1e5e6dfd89e27d55df6828f803623323e45470b66ba9fdf.png",
+      "width": 1074,
+      "height": 879,
+      "pixel_sha256": "478e770f11e1127ec1e5e6dfd89e27d55df6828f803623323e45470b66ba9fdf",
+      "diagram": "diagrams/478e770f11e1127ec1e5e6dfd89e27d55df6828f803623323e45470b66ba9fdf.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        29
+      ]
+    },
+    {
+      "path": "assets/aa4e23496c5fa164755bfdf2ca813515d028657db89bfd81e812dd3eff473aac.png",
+      "width": 1149,
+      "height": 1149,
+      "pixel_sha256": "aa4e23496c5fa164755bfdf2ca813515d028657db89bfd81e812dd3eff473aac",
+      "diagram": "diagrams/aa4e23496c5fa164755bfdf2ca813515d028657db89bfd81e812dd3eff473aac.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        30
+      ]
+    },
+    {
+      "path": "assets/3a8c4300ecff5b03282e1f14b2af3db7b702b7dbda4c90e9050046e46d8d91fd.png",
+      "width": 46,
+      "height": 25,
+      "pixel_sha256": "3a8c4300ecff5b03282e1f14b2af3db7b702b7dbda4c90e9050046e46d8d91fd",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/f5a2473191da1c79060d478e160838ddd865f6965802e109babba3a5d04c619d.png",
+      "width": 1151,
+      "height": 995,
+      "pixel_sha256": "f5a2473191da1c79060d478e160838ddd865f6965802e109babba3a5d04c619d",
+      "diagram": "diagrams/f5a2473191da1c79060d478e160838ddd865f6965802e109babba3a5d04c619d.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/016762d078572e0aa1bc0094ef1c3e04b8adff66329a253e21ee9c20ad4a3179.png",
+      "width": 41,
+      "height": 25,
+      "pixel_sha256": "016762d078572e0aa1bc0094ef1c3e04b8adff66329a253e21ee9c20ad4a3179",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "path": "assets/dacab6b95ac949310130216f3f870747caa1831652551e09e6d0683693b0d565.png",
+      "width": 1236,
+      "height": 1003,
+      "pixel_sha256": "dacab6b95ac949310130216f3f870747caa1831652551e09e6d0683693b0d565",
+      "diagram": "diagrams/dacab6b95ac949310130216f3f870747caa1831652551e09e6d0683693b0d565.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "path": "assets/342ea6aedbfb7315a215bc373cea6906d4abf82ed3c8d4681ac57614f335a59c.png",
+      "width": 44,
+      "height": 25,
+      "pixel_sha256": "342ea6aedbfb7315a215bc373cea6906d4abf82ed3c8d4681ac57614f335a59c",
+      "pages": [
+        36
+      ]
+    },
+    {
+      "path": "assets/9c5023d521e0ab7b851eeeacb54c37e724544ce785b225ff62e8801a5df2beab.png",
+      "width": 45,
+      "height": 25,
+      "pixel_sha256": "9c5023d521e0ab7b851eeeacb54c37e724544ce785b225ff62e8801a5df2beab",
+      "pages": [
+        37
+      ]
+    },
+    {
+      "path": "assets/5120e6a461e8b15a3a793d43929b32838dc5e2df07a1e945e771dfce6ff07026.png",
+      "width": 41,
+      "height": 25,
+      "pixel_sha256": "5120e6a461e8b15a3a793d43929b32838dc5e2df07a1e945e771dfce6ff07026",
+      "pages": [
+        38
+      ]
+    },
+    {
+      "path": "assets/5a2b07e2c05993ed2aa613ad1f14eaa0a3c2bb8a80790673d53407c00d14e08e.png",
+      "width": 44,
+      "height": 25,
+      "pixel_sha256": "5a2b07e2c05993ed2aa613ad1f14eaa0a3c2bb8a80790673d53407c00d14e08e",
+      "pages": [
+        38
+      ]
+    },
+    {
+      "path": "assets/45180240e5cf003386d1d91bca69a757961b183d8c3a607c3e287275b608e88b.png",
+      "width": 45,
+      "height": 25,
+      "pixel_sha256": "45180240e5cf003386d1d91bca69a757961b183d8c3a607c3e287275b608e88b",
+      "pages": [
+        48
+      ]
+    },
+    {
+      "path": "assets/9fa6bc748ae7f19fcf2bba08914f596e33f3dfc97cbd92c7e82db101db4fe759.png",
+      "width": 45,
+      "height": 25,
+      "pixel_sha256": "9fa6bc748ae7f19fcf2bba08914f596e33f3dfc97cbd92c7e82db101db4fe759",
+      "pages": [
+        49
+      ]
+    }
+  ],
+  "pages": 52,
+  "review": []
+}

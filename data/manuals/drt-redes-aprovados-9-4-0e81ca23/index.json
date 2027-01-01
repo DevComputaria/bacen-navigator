@@ -1,0 +1,189 @@
+{
+  "id": "drt-redes-aprovados-9-4-0e81ca23",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/DRT-Redes-Aprovados-9.4.pdf",
+  "references": [
+    {
+      "group": "Redes",
+      "name": "Documento de Requisitos Técnicos aprovado (14/08/2026)"
+    }
+  ],
+  "sha256": "e47085d802da25a2401846051161d8661b77fddcb3d39182395c79ebd0d82c2d",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 3,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 2,
+          "line": 12,
+          "assets": []
+        },
+        {
+          "page": 3,
+          "line": 33,
+          "assets": []
+        }
+      ],
+      "sha256": "308a28912491575440b65312c42e9b1486a7e57f305159cca5362f267419bd62"
+    },
+    {
+      "id": "ch-002",
+      "title": "1. CONTEXTUALIZAÇÃO DO NEGÓCIO",
+      "path": "chapters/ch-002.md",
+      "start": 4,
+      "end": 9,
+      "sections": [
+        {
+          "title": "1.1 DEFINIÇÕES",
+          "level": 2,
+          "page": 4,
+          "y": 207,
+          "line": 10
+        },
+        {
+          "title": "1.2 PROBLEMA E/OU OPORTUNIDADE",
+          "level": 2,
+          "page": 4,
+          "y": 267,
+          "line": 16
+        },
+        {
+          "title": "1.3 SOLICITAÇÃO",
+          "level": 2,
+          "page": 4,
+          "y": 360,
+          "line": 25
+        },
+        {
+          "title": "1.4 GRUPOS DE USUÁRIOS E BENEFÍCIOS",
+          "level": 2,
+          "page": 4,
+          "y": 463,
+          "line": 32
+        },
+        {
+          "title": "1.5 CENÁRIOS DE NEGÓCIO",
+          "level": 2,
+          "page": 4,
+          "y": 686,
+          "line": 43
+        },
+        {
+          "title": "1.6 COMPROMISSOS ASSUMIDOS PELOS ENVOLVIDOS",
+          "level": 2,
+          "page": 5,
+          "y": 184,
+          "line": 55
+        },
+        {
+          "title": "1.7 COMENTÁRIOS E RECOMENDAÇÕES",
+          "level": 2,
+          "page": 5,
+          "y": 244,
+          "line": 61
+        },
+        {
+          "title": "1.8 ESPECIFICAÇÕES TÉCNICAS",
+          "level": 2,
+          "page": 6,
+          "y": 130,
+          "line": 73
+        },
+        {
+          "title": "1.9 ALTERAÇÕES NO MANUAL DE REDES DO SFN",
+          "level": 2,
+          "page": 6,
+          "y": 190,
+          "line": 79
+        },
+        {
+          "title": "1.10 ALTERAÇÕES NO MANUAL DE SEGURANÇA DO SFN",
+          "level": 2,
+          "page": 9,
+          "y": 332,
+          "line": 192
+        },
+        {
+          "title": "1.11 VERSÃO DO CATÁLOGO DE SERVIÇOS",
+          "level": 2,
+          "page": 9,
+          "y": 420,
+          "line": 198
+        },
+        {
+          "title": "1.12 OUTRAS ESPECIFICAÇÕES",
+          "level": 2,
+          "page": 9,
+          "y": 507,
+          "line": 204
+        }
+      ],
+      "pages": [
+        {
+          "page": 4,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 5,
+          "line": 51,
+          "assets": []
+        },
+        {
+          "page": 6,
+          "line": 71,
+          "assets": []
+        },
+        {
+          "page": 7,
+          "line": 113,
+          "assets": []
+        },
+        {
+          "page": 8,
+          "line": 145,
+          "assets": []
+        },
+        {
+          "page": 9,
+          "line": 180,
+          "assets": []
+        }
+      ],
+      "sha256": "de8230213809ca769324a9a1efdede1f5f93091218e2096fae2749910c60c0a4"
+    },
+    {
+      "id": "ch-003",
+      "title": "2. REFERÊNCIAS",
+      "path": "chapters/ch-003.md",
+      "start": 9,
+      "end": 10,
+      "sections": [],
+      "pages": [
+        {
+          "page": 9,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 10,
+          "line": 22,
+          "assets": []
+        }
+      ],
+      "sha256": "833558877793314ee86a57e9184f31cf3183b5d05ee2b98af21b7b33bd073017"
+    }
+  ],
+  "images": [],
+  "pages": 10,
+  "review": []
+}
