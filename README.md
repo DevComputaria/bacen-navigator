@@ -95,6 +95,8 @@ Os dados são extraídos dos feeds RSS do Banco Central do Brasil:
 
 ## Manuais e avisos do BCB
 
+Consulte o [acervo técnico por capítulo](data/manuals/README.md) para obter PDFs, Markdown, figuras e índices destinados à análise SBVR.
+
 A Action `Monitorar manuais e avisos do BCB` consulta diariamente às 08h40
 de Brasília a [página de comunicação eletrônica do BCB](https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados).
 Também é possível executar a Action manualmente na main.

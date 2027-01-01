@@ -1,0 +1,54 @@
+name: Arquivar manuais do BCB
+
+on:
+  schedule:
+    - cron: '25 12 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Reprocessar inclusive os PDFs sem alteração
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-bacen-data
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r scripts/manuals/requirements.txt
+      - name: Baixar e validar o acervo
+        env:
+          FORCE: ${{ inputs.force || 'false' }}
+        run: |
+          args=()
+          if [[ "$FORCE" == "true" ]]; then args+=(--force); fi
+          python3 scripts/update_manuals.py "${args[@]}"
+      - run: python3 -m unittest discover -s scripts/manuals -v
+      - name: Versionar apenas o acervo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/manuals
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: atualiza acervo técnico do BCB'
+          gh auth setup-git
+          git push origin HEAD:main

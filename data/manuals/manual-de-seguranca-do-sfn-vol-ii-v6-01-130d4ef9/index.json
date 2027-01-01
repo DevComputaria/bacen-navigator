@@ -1,0 +1,725 @@
+{
+  "id": "manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Manual%20de%20Seguran%C3%A7a%20do%20SFN%20-%20Vol.II%20-%20v6.01.pdf",
+  "references": [
+    {
+      "group": "Pix e SPI",
+      "name": "Manual de Segurança do SFN - Volume II: Segurança do Pix versão 6.01 (09/11/2026)"
+    },
+    {
+      "group": "Segurança",
+      "name": "Manual de Segurança do SFN - Volume II: Segurança do Pix versão 6.01"
+    }
+  ],
+  "sha256": "31d25ad3c1b64e91cc9304989b262a99e69f2fbf8901a41b5c549e54fbe32ddf",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 2,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 2,
+          "line": 21,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "8e1605e2d4bbe8dea01d0043483b1d6ba6b8d3f0de702551c663693e2bfafa6f"
+    },
+    {
+      "id": "ch-002",
+      "title": "HISTÓRICO DE REVISÃO",
+      "path": "chapters/ch-002.md",
+      "start": 3,
+      "end": 5,
+      "sections": [],
+      "pages": [
+        {
+          "page": 3,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 4,
+          "line": 85,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 5,
+          "line": 167,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "35da6815d2a6a096953732dbb7e9a69a43aedb6048d8089012465a60c9ed1944"
+    },
+    {
+      "id": "ch-003",
+      "title": "OBJETIVO E ESTRUTURA",
+      "path": "chapters/ch-003.md",
+      "start": 5,
+      "end": 5,
+      "sections": [],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "5f93e7a07731deb27908dd6a4d02b4c2bbcf667e9024b277276e18f0ab2fa28b"
+    },
+    {
+      "id": "ch-004",
+      "title": "PROCESSO DE ALTERAÇÃO DO MANUAL",
+      "path": "chapters/ch-004.md",
+      "start": 6,
+      "end": 6,
+      "sections": [],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "ef1e08bbdd4cf68c9f1a058e3ed8f6e6bff54d4f74c8e6ad2a5bec2d75cdf2d0"
+    },
+    {
+      "id": "ch-005",
+      "title": "SOBRE O PIX E O SPI",
+      "path": "chapters/ch-005.md",
+      "start": 6,
+      "end": 6,
+      "sections": [],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "7f355f84ae3e324e6eda9753b4c6b6b10733629f4d31a9945be06677314a7368"
+    },
+    {
+      "id": "ch-006",
+      "title": "APRESENTAÇÃO",
+      "path": "chapters/ch-006.md",
+      "start": 7,
+      "end": 7,
+      "sections": [],
+      "pages": [
+        {
+          "page": 7,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "243e44d4d01d3ff433ae6074eaddb47463e5176e1394c1d1525096df850f3667"
+    },
+    {
+      "id": "ch-007",
+      "title": "REFERÊNCIAS",
+      "path": "chapters/ch-007.md",
+      "start": 8,
+      "end": 9,
+      "sections": [],
+      "pages": [
+        {
+          "page": 8,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 9,
+          "line": 104,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "030825a2f8386d7ccf7926afd286c0c1bb13d63ed7023b1e188c67f05b08c037"
+    },
+    {
+      "id": "ch-008",
+      "title": "1. INTRODUÇÃO",
+      "path": "chapters/ch-008.md",
+      "start": 10,
+      "end": 11,
+      "sections": [
+        {
+          "title": "1.1. Boas práticas em segurança cibernética",
+          "level": 2,
+          "page": 10,
+          "y": 359,
+          "line": 27
+        }
+      ],
+      "pages": [
+        {
+          "page": 10,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 11,
+          "line": 63,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "b7fb2d6e8041fdb7adb82c624cd5559e4de3bcfd73553d4f394905630a0e6a73"
+    },
+    {
+      "id": "ch-009",
+      "title": "2. COMUNICAÇÃO SEGURA",
+      "path": "chapters/ch-009.md",
+      "start": 12,
+      "end": 13,
+      "sections": [
+        {
+          "title": "2.1. Lista de IPs autorizados",
+          "level": 2,
+          "page": 12,
+          "y": 447,
+          "line": 42
+        }
+      ],
+      "pages": [
+        {
+          "page": 12,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 13,
+          "line": 65,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "d680d758abac31d6f1bea1aa62ef10c117c0bdf64429bd10061a16e5f480feba"
+    },
+    {
+      "id": "ch-010",
+      "title": "3. ASSINATURA DIGITAL",
+      "path": "chapters/ch-010.md",
+      "start": 14,
+      "end": 25,
+      "sections": [
+        {
+          "title": "3.1. Informações a serem assinadas",
+          "level": 2,
+          "page": 15,
+          "y": 491,
+          "line": 167
+        },
+        {
+          "title": "3.2. Processo de assinatura digital seção 3.2;",
+          "level": 2,
+          "page": 16,
+          "y": 514,
+          "line": 279
+        },
+        {
+          "title": "3.3. Verificação da assinatura digital",
+          "level": 2,
+          "page": 22,
+          "y": 71,
+          "line": 478
+        }
+      ],
+      "pages": [
+        {
+          "page": 14,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 15,
+          "line": 77,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 16,
+          "line": 186,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 17,
+          "line": 302,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 18,
+          "line": 323,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png",
+            "assets/e862e402e8b3906074cd989a4b447be0f9bc3bf5ebbf562f65f7046e6c48d387.png"
+          ]
+        },
+        {
+          "page": 19,
+          "line": 351,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 20,
+          "line": 417,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 21,
+          "line": 450,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png",
+            "assets/974e7d57ebc98c7f1861c987ef1723ff46bb60506c6d4695dc67edbb2a884cb8.png"
+          ]
+        },
+        {
+          "page": 22,
+          "line": 474,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 23,
+          "line": 518,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png",
+            "assets/7e57cbaefa2ac92fa1748c5a55db13d0ff6eb5eff421e6dd8ca9397fc50dd293.png"
+          ]
+        },
+        {
+          "page": 24,
+          "line": 553,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 25,
+          "line": 589,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png",
+            "assets/88d30ca9865370a672a8f39f15c970e34118c62211cdd3daae27f5b8754e4ec0.png"
+          ]
+        }
+      ],
+      "sha256": "263a5ae65c6fdce2ca5afe4ba62d81d991a6bedddfe617d0a8efdbbbe84a319a"
+    },
+    {
+      "id": "ch-011",
+      "title": "4. SEGURANÇA DE QR CODES DINÂMICOS",
+      "path": "chapters/ch-011.md",
+      "start": 26,
+      "end": 31,
+      "sections": [
+        {
+          "title": "4.1. Segurança no acesso às URLs",
+          "level": 2,
+          "page": 26,
+          "y": 244,
+          "line": 19
+        },
+        {
+          "title": "4.2. Definições do padrão JWS",
+          "level": 2,
+          "page": 27,
+          "y": 510,
+          "line": 105
+        },
+        {
+          "title": "4.3. Validações a serem feitas pelos aplicativos",
+          "level": 2,
+          "page": 30,
+          "y": 71,
+          "line": 264
+        },
+        {
+          "title": "4.4. Pix por aproximação (com pagador online)",
+          "level": 2,
+          "page": 31,
+          "y": 272,
+          "line": 341
+        }
+      ],
+      "pages": [
+        {
+          "page": 26,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 27,
+          "line": 59,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 28,
+          "line": 125,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 29,
+          "line": 193,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 30,
+          "line": 260,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 31,
+          "line": 324,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "edb20c7bab6f9ec63e5a5a4278524cdc5f1af24bd899d9021da6f262d0009e1c"
+    },
+    {
+      "id": "ch-012",
+      "title": "5. CERTIFICADOS DIGITAIS",
+      "path": "chapters/ch-012.md",
+      "start": 32,
+      "end": 38,
+      "sections": [
+        {
+          "title": "5.1. Certificados digitais a serem utilizados",
+          "level": 2,
+          "page": 32,
+          "y": 162,
+          "line": 13
+        },
+        {
+          "title": "5.2. Ativação de certificados digitais dos participantes",
+          "level": 2,
+          "page": 33,
+          "y": 536,
+          "line": 109
+        },
+        {
+          "title": "5.3. Boas práticas",
+          "level": 2,
+          "page": 35,
+          "y": 603,
+          "line": 267
+        },
+        {
+          "title": "5.4. Ativação de certificados digitais do BC",
+          "level": 2,
+          "page": 36,
+          "y": 287,
+          "line": 299
+        },
+        {
+          "title": "5.5. Desativação de certificados digitais",
+          "level": 2,
+          "page": 37,
+          "y": 176,
+          "line": 350
+        },
+        {
+          "title": "5.6. Verificação da revogação de certificados",
+          "level": 2,
+          "page": 37,
+          "y": 362,
+          "line": 366
+        }
+      ],
+      "pages": [
+        {
+          "page": 32,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 33,
+          "line": 63,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 34,
+          "line": 134,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 35,
+          "line": 217,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 36,
+          "line": 279,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 37,
+          "line": 336,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 38,
+          "line": 398,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "c5e2f6001b48cb2d94d3e94cc4b05160f4a3caac79ec0d4bbe10ce2300e5fa65"
+    },
+    {
+      "id": "ch-013",
+      "title": "6. IMPLEMENTAÇÃO SEGURA DE APLICATIVOS, APIS E OUTROS SISTEMAS",
+      "path": "chapters/ch-013.md",
+      "start": 39,
+      "end": 40,
+      "sections": [],
+      "pages": [
+        {
+          "page": 39,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 40,
+          "line": 69,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "c4e8e80cb4aca0c18a55d4868251d5de8576e63b190ac150167784883b5d3d0b"
+    },
+    {
+      "id": "ch-014",
+      "title": "7. DADOS DE AUDITORIA",
+      "path": "chapters/ch-014.md",
+      "start": 41,
+      "end": 43,
+      "sections": [
+        {
+          "title": "7.1. Requisitos gerais",
+          "level": 2,
+          "page": 41,
+          "y": 177,
+          "line": 14
+        },
+        {
+          "title": "7.2. Dados da ICOM",
+          "level": 2,
+          "page": 41,
+          "y": 509,
+          "line": 46
+        },
+        {
+          "title": "7.3. Dados do DICT",
+          "level": 2,
+          "page": 42,
+          "y": 190,
+          "line": 78
+        },
+        {
+          "title": "7.4. Dados de APIs do Participante",
+          "level": 2,
+          "page": 42,
+          "y": 524,
+          "line": 107
+        }
+      ],
+      "pages": [
+        {
+          "page": 41,
+          "line": 3,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 42,
+          "line": 65,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        },
+        {
+          "page": 43,
+          "line": 132,
+          "assets": [
+            "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png"
+          ]
+        }
+      ],
+      "sha256": "968d18ec2947e937c8ffdcb11f6b0a979e2e0560406f1facb6f42e92911229e3"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434.png",
+      "width": 1000,
+      "height": 1415,
+      "pixel_sha256": "75ef9a8032e6dede5a5c25978e615bac5fab999d594efd029a6b9f4163436434",
+      "diagram_status": "recorrente",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "path": "assets/e862e402e8b3906074cd989a4b447be0f9bc3bf5ebbf562f65f7046e6c48d387.png",
+      "width": 538,
+      "height": 982,
+      "pixel_sha256": "e862e402e8b3906074cd989a4b447be0f9bc3bf5ebbf562f65f7046e6c48d387",
+      "diagram": "diagrams/e862e402e8b3906074cd989a4b447be0f9bc3bf5ebbf562f65f7046e6c48d387.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "path": "assets/974e7d57ebc98c7f1861c987ef1723ff46bb60506c6d4695dc67edbb2a884cb8.png",
+      "width": 358,
+      "height": 1016,
+      "pixel_sha256": "974e7d57ebc98c7f1861c987ef1723ff46bb60506c6d4695dc67edbb2a884cb8",
+      "diagram": "diagrams/974e7d57ebc98c7f1861c987ef1723ff46bb60506c6d4695dc67edbb2a884cb8.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        21
+      ]
+    },
+    {
+      "path": "assets/7e57cbaefa2ac92fa1748c5a55db13d0ff6eb5eff421e6dd8ca9397fc50dd293.png",
+      "width": 684,
+      "height": 1256,
+      "pixel_sha256": "7e57cbaefa2ac92fa1748c5a55db13d0ff6eb5eff421e6dd8ca9397fc50dd293",
+      "diagram": "diagrams/7e57cbaefa2ac92fa1748c5a55db13d0ff6eb5eff421e6dd8ca9397fc50dd293.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        23
+      ]
+    },
+    {
+      "path": "assets/88d30ca9865370a672a8f39f15c970e34118c62211cdd3daae27f5b8754e4ec0.png",
+      "width": 684,
+      "height": 1168,
+      "pixel_sha256": "88d30ca9865370a672a8f39f15c970e34118c62211cdd3daae27f5b8754e4ec0",
+      "diagram": "diagrams/88d30ca9865370a672a8f39f15c970e34118c62211cdd3daae27f5b8754e4ec0.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        25
+      ]
+    }
+  ],
+  "pages": 43,
+  "review": []
+}

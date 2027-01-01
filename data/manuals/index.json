@@ -1,0 +1,333 @@
+{
+  "documents": [
+    {
+      "id": "manual-das-interfaces-de-comunicacao-1-12-577d8e7c",
+      "index": "manual-das-interfaces-de-comunicacao-1-12-577d8e7c/index.json",
+      "sha256": "913d7f0a8274c1e86aa7b3990021a83fb5a20fb003c85414af71b42ecb779fa9",
+      "references": [
+        {
+          "group": "Pix e SPI",
+          "name": "Manual das Interfaces de Comunicação versão 1.12 (23/12/2025)"
+        }
+      ],
+      "pages": 32,
+      "chapters": 8,
+      "images": 2,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9",
+      "index": "manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9/index.json",
+      "sha256": "31d25ad3c1b64e91cc9304989b262a99e69f2fbf8901a41b5c549e54fbe32ddf",
+      "references": [
+        {
+          "group": "Pix e SPI",
+          "name": "Manual de Segurança do SFN - Volume II: Segurança do Pix versão 6.01 (09/11/2026)"
+        },
+        {
+          "group": "Segurança",
+          "name": "Manual de Segurança do SFN - Volume II: Segurança do Pix versão 6.01"
+        }
+      ],
+      "pages": 43,
+      "chapters": 14,
+      "images": 5,
+      "diagrams": 4,
+      "review": []
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-vi-versao-513-96e0c5b3",
+      "index": "catalogo-de-servicos-do-sfn-volume-vi-versao-513-96e0c5b3/index.json",
+      "sha256": "0780ff8befd73e70c40e798dc16e90f6a296dd132d59f2d4d3e57ca4c5e3f541",
+      "references": [
+        {
+          "group": "Pix e SPI",
+          "name": "Volume VI - Pagamentos Instantâneos versão 5.13"
+        },
+        {
+          "group": "Catálogo SFN · 5.13",
+          "name": "Volume VI - Pagamentos Instantâneos"
+        }
+      ],
+      "pages": 42,
+      "chapters": 27,
+      "images": 18,
+      "diagrams": 17,
+      "review": []
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-i-versao-513-11acb007",
+      "index": "catalogo-de-servicos-do-sfn-volume-i-versao-513-11acb007/index.json",
+      "sha256": "288b9dff65a6ae42b073d549404a6b712b53aafcd3c49b481a9514c977e9568e",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.13",
+          "name": "Volume I"
+        }
+      ],
+      "pages": 323,
+      "chapters": 25,
+      "images": 1,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-ii-versao-513-ef0cef82",
+      "index": "catalogo-de-servicos-do-sfn-volume-ii-versao-513-ef0cef82/index.json",
+      "sha256": "104699ee99838d01faf5ed69997102d6eff4536116e9fdb70e3e4f06ef58a8ad",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.13",
+          "name": "Volume II"
+        }
+      ],
+      "pages": 357,
+      "chapters": 23,
+      "images": 1,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-iii-versao-513-8c804e55",
+      "index": "catalogo-de-servicos-do-sfn-volume-iii-versao-513-8c804e55/index.json",
+      "sha256": "19fbf49da1e05c138c1bda2ead4826bfde718a70c6943294a484be454d6a37a3",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.13",
+          "name": "Volume III"
+        }
+      ],
+      "pages": 205,
+      "chapters": 24,
+      "images": 1,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e",
+      "index": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e/index.json",
+      "sha256": "216154cc37f93b401139199c5e903640727f4953acbd7b40d5228fcaf1ac49ed",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.13",
+          "name": "Volume IV"
+        }
+      ],
+      "pages": 291,
+      "chapters": 11,
+      "images": 101,
+      "diagrams": 7,
+      "review": [
+        "Página 4 sem texto nativo",
+        "Página 24 sem texto nativo",
+        "Página 26 sem texto nativo",
+        "Página 88 sem texto nativo",
+        "Página 112 sem texto nativo",
+        "Página 126 sem texto nativo",
+        "Página 200 sem texto nativo",
+        "Página 268 sem texto nativo"
+      ]
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a",
+      "index": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a/index.json",
+      "sha256": "f4422086bb41f86379b7eb8326f93facaf85f2fa01d6cf9bcd14d9da1b3b6d95",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.13",
+          "name": "Volume V"
+        }
+      ],
+      "pages": 88,
+      "chapters": 22,
+      "images": 9,
+      "diagrams": 7,
+      "review": []
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-i-versao-512-61f7742b",
+      "index": "catalogo-de-servicos-do-sfn-volume-i-versao-512-61f7742b/index.json",
+      "sha256": "2c752778d04eb66ea57d440ff6e032ffea7fd7535e0e44fd107ec342432ba459",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.12",
+          "name": "Volume I"
+        }
+      ],
+      "pages": 324,
+      "chapters": 25,
+      "images": 1,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-ii-versao-512-c31a422a",
+      "index": "catalogo-de-servicos-do-sfn-volume-ii-versao-512-c31a422a/index.json",
+      "sha256": "e0d4e2bb94a6688670bca64074306f21233b16b4f4c0ca22985c6dfc895851f3",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.12",
+          "name": "Volume II"
+        }
+      ],
+      "pages": 328,
+      "chapters": 23,
+      "images": 1,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-iii-versao-512-59d2feed",
+      "index": "catalogo-de-servicos-do-sfn-volume-iii-versao-512-59d2feed/index.json",
+      "sha256": "dc0c33a658d336d88e50ec3eabf885ec5efb89a1df26c9ecc128324ead80591b",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.12",
+          "name": "Volume III"
+        }
+      ],
+      "pages": 204,
+      "chapters": 24,
+      "images": 1,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-iv-versao-512-d8b70034",
+      "index": "catalogo-de-servicos-do-sfn-volume-iv-versao-512-d8b70034/index.json",
+      "sha256": "accc0132469e88ca3c12017f49f6fc50a0af7b0569ec587fc3576796aff022fa",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.12",
+          "name": "Volume IV"
+        }
+      ],
+      "pages": 283,
+      "chapters": 11,
+      "images": 101,
+      "diagrams": 7,
+      "review": [
+        "Página 4 sem texto nativo",
+        "Página 24 sem texto nativo",
+        "Página 84 sem texto nativo",
+        "Página 120 sem texto nativo",
+        "Página 184 sem texto nativo",
+        "Página 192 sem texto nativo",
+        "Página 260 sem texto nativo"
+      ]
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-v-versao-512-ebfcb837",
+      "index": "catalogo-de-servicos-do-sfn-volume-v-versao-512-ebfcb837/index.json",
+      "sha256": "21749008404ab10769c2f8ed70383012d418bd01e8d35ee972970f603d5ff312",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.12",
+          "name": "Volume V"
+        }
+      ],
+      "pages": 87,
+      "chapters": 22,
+      "images": 9,
+      "diagrams": 7,
+      "review": []
+    },
+    {
+      "id": "catalogo-de-servicos-do-sfn-volume-vi-versao-512-a5574fee",
+      "index": "catalogo-de-servicos-do-sfn-volume-vi-versao-512-a5574fee/index.json",
+      "sha256": "245db2162002de78a9f193e5c956fde05e666abbc69bade1b692ebe8c4d9e3ed",
+      "references": [
+        {
+          "group": "Catálogo SFN · 5.12",
+          "name": "Volume VI - Pagamentos Instantâneos"
+        }
+      ],
+      "pages": 42,
+      "chapters": 27,
+      "images": 18,
+      "diagrams": 17,
+      "review": []
+    },
+    {
+      "id": "manual-de-redes-do-sfn-ver-9-4-c54920ec",
+      "index": "manual-de-redes-do-sfn-ver-9-4-c54920ec/index.json",
+      "sha256": "7e09c64698f073c6fbd21332df60741018dd035203020b2d47efdda79b806916",
+      "references": [
+        {
+          "group": "Redes",
+          "name": "Manual de Redes do SFN versão 9.4"
+        }
+      ],
+      "pages": 52,
+      "chapters": 10,
+      "images": 42,
+      "diagrams": 13,
+      "review": []
+    },
+    {
+      "id": "drt-redes-aprovados-9-4-0e81ca23",
+      "index": "drt-redes-aprovados-9-4-0e81ca23/index.json",
+      "sha256": "e47085d802da25a2401846051161d8661b77fddcb3d39182395c79ebd0d82c2d",
+      "references": [
+        {
+          "group": "Redes",
+          "name": "Documento de Requisitos Técnicos aprovado (14/08/2026)"
+        }
+      ],
+      "pages": 10,
+      "chapters": 3,
+      "images": 0,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "manual-de-seguranca-do-sfn-vol-i-v6-01-242e321a",
+      "index": "manual-de-seguranca-do-sfn-vol-i-v6-01-242e321a/index.json",
+      "sha256": "41a93c8a3d88d91fbb8caa93d16b34f560f20b5f1b848b7d67bfdf338e50924b",
+      "references": [
+        {
+          "group": "Segurança",
+          "name": "Manual de Segurança do SFN - Volume I: Aspectos gerais de segurança versão 6.01"
+        }
+      ],
+      "pages": 37,
+      "chapters": 10,
+      "images": 0,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "drt-alteracao-de-manual-6-01-537bcdcb",
+      "index": "drt-alteracao-de-manual-6-01-537bcdcb/index.json",
+      "sha256": "c654fb3df62034951fa4dbc7b2d45cc1323e7f1b4483c7a8a54dbfcc67f71538",
+      "references": [
+        {
+          "group": "Segurança",
+          "name": "Documento de Requisitos Técnicos aprovado (09/11/2026)"
+        }
+      ],
+      "pages": 7,
+      "chapters": 4,
+      "images": 0,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "drt-alteracao-de-manual-sftp-v1-3-195c858f",
+      "index": "drt-alteracao-de-manual-sftp-v1-3-195c858f/index.json",
+      "sha256": "a586051d22138f9e0945422a6a08412fb62eaf9981714f342678687736c28c24",
+      "references": [
+        {
+          "group": "Procedimentos e prazos revogados pelo Comunicado nº 40.480, de 1º de agosto de 2023",
+          "name": "Documento de Requisitos Técnicos aprovado - Migração para SFTP v. 1.3 (1/8/2023)"
+        }
+      ],
+      "pages": 10,
+      "chapters": 4,
+      "images": 0,
+      "diagrams": 0,
+      "review": []
+    }
+  ]
+}

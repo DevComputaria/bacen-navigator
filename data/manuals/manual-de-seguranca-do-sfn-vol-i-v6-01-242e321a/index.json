@@ -1,0 +1,484 @@
+{
+  "id": "manual-de-seguranca-do-sfn-vol-i-v6-01-242e321a",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Manual%20de%20Seguran%C3%A7a%20do%20SFN%20-%20Vol.I%20-%20v6.01.pdf",
+  "references": [
+    {
+      "group": "Segurança",
+      "name": "Manual de Segurança do SFN - Volume I: Aspectos gerais de segurança versão 6.01"
+    }
+  ],
+  "sha256": "41a93c8a3d88d91fbb8caa93d16b34f560f20b5f1b848b7d67bfdf338e50924b",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "MANUAL DE SEGURANÇA DO SFN",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 1,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "3d19a9aec53f08c2b0eae0b13e3756513ae9d20240eefdd8a55a165a76ed5ffd"
+    },
+    {
+      "id": "ch-002",
+      "title": "HISTÓRICO DE REVISÃO",
+      "path": "chapters/ch-002.md",
+      "start": 2,
+      "end": 4,
+      "sections": [],
+      "pages": [
+        {
+          "page": 2,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 3,
+          "line": 177,
+          "assets": []
+        },
+        {
+          "page": 4,
+          "line": 226,
+          "assets": []
+        }
+      ],
+      "sha256": "b10ad175fc3c4924ec1e894104b80f21589dcc9fa7f7334be78ffbe97e836c80"
+    },
+    {
+      "id": "ch-003",
+      "title": "1 INTRODUÇÃO",
+      "path": "chapters/ch-003.md",
+      "start": 5,
+      "end": 6,
+      "sections": [
+        {
+          "title": "1.1 OBJETIVO E ESTRUTURA",
+          "level": 2,
+          "page": 5,
+          "y": 94,
+          "line": 9
+        },
+        {
+          "title": "1.2 PROCESSO DE ALTERAÇÃO DO MANUAL",
+          "level": 2,
+          "page": 5,
+          "y": 445,
+          "line": 33
+        },
+        {
+          "title": "1.3 SOBRE O PIX E O SPI",
+          "level": 2,
+          "page": 6,
+          "y": 43,
+          "line": 68
+        }
+      ],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 6,
+          "line": 64,
+          "assets": []
+        }
+      ],
+      "sha256": "dd570d7b417834fddaf60132b371d5cf104386d744adca7168427414c5275a08"
+    },
+    {
+      "id": "ch-004",
+      "title": "2 ESCOPO",
+      "path": "chapters/ch-004.md",
+      "start": 7,
+      "end": 7,
+      "sections": [],
+      "pages": [
+        {
+          "page": 7,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "bae702e8ab6dabba459a6852148c7619a9ea285a552ce50f53b5cd6d0ada4dcb"
+    },
+    {
+      "id": "ch-005",
+      "title": "3 POLÍTICA DE SEGURANÇA DA RSFN",
+      "path": "chapters/ch-005.md",
+      "start": 8,
+      "end": 11,
+      "sections": [
+        {
+          "title": "3.1 SUMÁRIO",
+          "level": 2,
+          "page": 8,
+          "y": 74,
+          "line": 9
+        },
+        {
+          "title": "3.2 ABREVIATURAS",
+          "level": 2,
+          "page": 8,
+          "y": 225,
+          "line": 23
+        },
+        {
+          "title": "3.3 CONSCIENTIZAÇÃO",
+          "level": 2,
+          "page": 8,
+          "y": 333,
+          "line": 33
+        },
+        {
+          "title": "3.4 OBJETIVO",
+          "level": 2,
+          "page": 8,
+          "y": 484,
+          "line": 47
+        },
+        {
+          "title": "3.5 PREMISSAS",
+          "level": 2,
+          "page": 8,
+          "y": 560,
+          "line": 55
+        },
+        {
+          "title": "3.6 DIRETRIZES",
+          "level": 2,
+          "page": 10,
+          "y": 257,
+          "line": 120
+        }
+      ],
+      "pages": [
+        {
+          "page": 8,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 9,
+          "line": 79,
+          "assets": []
+        },
+        {
+          "page": 10,
+          "line": 96,
+          "assets": []
+        },
+        {
+          "page": 11,
+          "line": 170,
+          "assets": []
+        }
+      ],
+      "sha256": "ae437968beb0076e303c975f91b28e26207431ab64f9763fcf93285e0e165818"
+    },
+    {
+      "id": "ch-006",
+      "title": "4 CERTIFICAÇÃO DIGITAL NA RSFN",
+      "path": "chapters/ch-006.md",
+      "start": 12,
+      "end": 17,
+      "sections": [
+        {
+          "title": "4.1 CREDENCIAMENTO DE AUTORIDADES CERTIFICADORAS",
+          "level": 2,
+          "page": 12,
+          "y": 74,
+          "line": 9
+        },
+        {
+          "title": "4.2 ESPECIFICAÇÕES PARA A GERAÇÃO DE CERTIFICADOS DIGITAIS PADRÃO SPB",
+          "level": 2,
+          "page": 12,
+          "y": 401,
+          "line": 40
+        },
+        {
+          "title": "4.3 EXEMPLOS ILUSTRATIVOS DE PREENCHIMENTO DE CSRS",
+          "level": 2,
+          "page": 13,
+          "y": 662,
+          "line": 127
+        },
+        {
+          "title": "4.4 PROCESSO DE OBTENÇÃO E HABILITAÇÃO DE CERTIFICADOS",
+          "level": 2,
+          "page": 14,
+          "y": 418,
+          "line": 171
+        },
+        {
+          "title": "4.5 PROCESSOS DE ATIVAÇÃO, SUBSTITUIÇÃO E DESATIVAÇÃO DE CERTIFICADOS",
+          "level": 2,
+          "page": 16,
+          "y": 173,
+          "line": 267
+        }
+      ],
+      "pages": [
+        {
+          "page": 12,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 13,
+          "line": 71,
+          "assets": []
+        },
+        {
+          "page": 14,
+          "line": 139,
+          "assets": []
+        },
+        {
+          "page": 15,
+          "line": 195,
+          "assets": []
+        },
+        {
+          "page": 16,
+          "line": 252,
+          "assets": []
+        },
+        {
+          "page": 17,
+          "line": 322,
+          "assets": []
+        }
+      ],
+      "sha256": "94aceade9c61eaa29300eca101cbc8a65f40bc1d39eb7c6aa6fde33358365f95"
+    },
+    {
+      "id": "ch-007",
+      "title": "5 ESPECIFICAÇÕES PARA SEGURANÇA DE MENSAGENS E ARQUIVOS",
+      "path": "chapters/ch-007.md",
+      "start": 18,
+      "end": 31,
+      "sections": [
+        {
+          "title": "5.1 CABEÇALHO (\"HEADER\") DE SEGURANÇA",
+          "level": 2,
+          "page": 18,
+          "y": 74,
+          "line": 9
+        },
+        {
+          "title": "5.2 AGREGAÇÃO DA SEGURANÇA NA EMISSÃO DE MENSAGENS E ARQUIVOS",
+          "level": 2,
+          "page": 21,
+          "y": 43,
+          "line": 266
+        },
+        {
+          "title": "5.3 VERIFICAÇÃO DA SEGURANÇA PARA A RECEPÇÃO DE MENSAGENS E ARQUIVOS",
+          "level": 2,
+          "page": 22,
+          "y": 116,
+          "line": 321
+        },
+        {
+          "title": "5.4 GERAÇÃO DE ARQUIVOS DE AUDITORIA (LOGS) DAS MENSAGENS TRAFEGADAS",
+          "level": 2,
+          "page": 22,
+          "y": 470,
+          "line": 354
+        },
+        {
+          "title": "5.5 TRATAMENTOS DE ERROS NA RECEPÇÃO DAS MENSAGENS",
+          "level": 2,
+          "page": 24,
+          "y": 43,
+          "line": 443
+        },
+        {
+          "title": "5.6 CÓDIGOS INDICATIVOS DE TRATAMENTOS ESPECIAIS QUANTO À SEGURANÇA",
+          "level": 2,
+          "page": 25,
+          "y": 343,
+          "line": 562
+        },
+        {
+          "title": "5.7 TROCA DE ARQUIVOS ATRAVÉS DE SERVIDORES FTP",
+          "level": 2,
+          "page": 26,
+          "y": 87,
+          "line": 608
+        },
+        {
+          "title": "5.8 TROCA DE ARQUIVOS ATRAVÉS DE SERVIDORES SFTP",
+          "level": 2,
+          "page": 28,
+          "y": 286,
+          "line": 742
+        }
+      ],
+      "pages": [
+        {
+          "page": 18,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 19,
+          "line": 119,
+          "assets": []
+        },
+        {
+          "page": 20,
+          "line": 197,
+          "assets": []
+        },
+        {
+          "page": 21,
+          "line": 262,
+          "assets": []
+        },
+        {
+          "page": 22,
+          "line": 310,
+          "assets": []
+        },
+        {
+          "page": 23,
+          "line": 398,
+          "assets": []
+        },
+        {
+          "page": 24,
+          "line": 439,
+          "assets": []
+        },
+        {
+          "page": 25,
+          "line": 529,
+          "assets": []
+        },
+        {
+          "page": 26,
+          "line": 599,
+          "assets": []
+        },
+        {
+          "page": 27,
+          "line": 697,
+          "assets": []
+        },
+        {
+          "page": 28,
+          "line": 718,
+          "assets": []
+        },
+        {
+          "page": 29,
+          "line": 820,
+          "assets": []
+        },
+        {
+          "page": 30,
+          "line": 885,
+          "assets": []
+        },
+        {
+          "page": 31,
+          "line": 950,
+          "assets": []
+        }
+      ],
+      "sha256": "2dfc31912ad59f80491fe1b7a85f5da44ebd2734adcf29cf9fa956bd18b92bdd"
+    },
+    {
+      "id": "ch-008",
+      "title": "6 INFORMAÇÕES PARA A ATIVAÇÃO DE CERTIFICADO",
+      "path": "chapters/ch-008.md",
+      "start": 32,
+      "end": 33,
+      "sections": [
+        {
+          "title": "6.1 ATIVAÇÃO DE CERTIFICADO",
+          "level": 2,
+          "page": 32,
+          "y": 74,
+          "line": 9
+        },
+        {
+          "title": "6.2 INFORMAÇÕES SOBRE O USO DO SISTEMA DE TRANSFERÊNCIA DE ARQUIVOS - STA",
+          "level": 2,
+          "page": 33,
+          "y": 201,
+          "line": 74
+        }
+      ],
+      "pages": [
+        {
+          "page": 32,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 33,
+          "line": 55,
+          "assets": []
+        }
+      ],
+      "sha256": "fa17ee0a95dd84a8270125fc7e7d78bb9e2a2d0c2b8c549def91e9c76799e8b0"
+    },
+    {
+      "id": "ch-009",
+      "title": "7 GLOSSÁRIO DE TERMOS",
+      "path": "chapters/ch-009.md",
+      "start": 34,
+      "end": 36,
+      "sections": [],
+      "pages": [
+        {
+          "page": 34,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 35,
+          "line": 48,
+          "assets": []
+        },
+        {
+          "page": 36,
+          "line": 93,
+          "assets": []
+        }
+      ],
+      "sha256": "a749a12a47753804499b08d42a6b0da34b854d55fa4087a58806d666f14986dc"
+    },
+    {
+      "id": "ch-010",
+      "title": "ANEXO A (CABEÇALHO DE SEGURANÇA)",
+      "path": "chapters/ch-010.md",
+      "start": 37,
+      "end": 37,
+      "sections": [],
+      "pages": [
+        {
+          "page": 37,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "6a93af6045120c676bc50ef6e2412f707eee9800c85295fee7fb7a99c202345f"
+    }
+  ],
+  "images": [],
+  "pages": 37,
+  "review": []
+}

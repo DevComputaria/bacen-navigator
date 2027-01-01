@@ -1,0 +1,165 @@
+{
+  "id": "drt-alteracao-de-manual-6-01-537bcdcb",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/DRT_Alteracao_de_Manual_6.01.pdf",
+  "references": [
+    {
+      "group": "Segurança",
+      "name": "Documento de Requisitos Técnicos aprovado (09/11/2026)"
+    }
+  ],
+  "sha256": "c654fb3df62034951fa4dbc7b2d45cc1323e7f1b4483c7a8a54dbfcc67f71538",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 3,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 2,
+          "line": 15,
+          "assets": []
+        },
+        {
+          "page": 3,
+          "line": 35,
+          "assets": []
+        }
+      ],
+      "sha256": "e5b5bf03d7388c556de3401cd23f42dab9877b37d2d9b7310cfb16147165b4e1"
+    },
+    {
+      "id": "ch-002",
+      "title": "1. CONTEXTUALIZAÇÃO DO NEGÓCIO",
+      "path": "chapters/ch-002.md",
+      "start": 4,
+      "end": 5,
+      "sections": [
+        {
+          "title": "1.1 RESPONSÁVEIS",
+          "level": 2,
+          "page": 4,
+          "y": 152,
+          "line": 9
+        },
+        {
+          "title": "1.2 DEFINIÇÕES",
+          "level": 2,
+          "page": 4,
+          "y": 412,
+          "line": 37
+        },
+        {
+          "title": "1.3 PROBLEMA E/OU OPORTUNIDADE",
+          "level": 2,
+          "page": 4,
+          "y": 527,
+          "line": 46
+        },
+        {
+          "title": "1.4 SOLICITAÇÃO",
+          "level": 2,
+          "page": 5,
+          "y": 225,
+          "line": 76
+        },
+        {
+          "title": "1.5 GRUPOS DE USUÁRIOS E BENEFÍCIOS",
+          "level": 2,
+          "page": 5,
+          "y": 332,
+          "line": 84
+        },
+        {
+          "title": "1.6 COMPROMISSOS ASSUMIDOS PELOS ENVOLVIDOS",
+          "level": 2,
+          "page": 5,
+          "y": 496,
+          "line": 95
+        }
+      ],
+      "pages": [
+        {
+          "page": 4,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 5,
+          "line": 65,
+          "assets": []
+        }
+      ],
+      "sha256": "0c52bc445315babe1678c684918a26fc7956672ff34c463e4004bbdd4fb0d2d1"
+    },
+    {
+      "id": "ch-003",
+      "title": "2. ESPECIFICAÇÕES TÉCNICAS",
+      "path": "chapters/ch-003.md",
+      "start": 6,
+      "end": 6,
+      "sections": [
+        {
+          "title": "2.1 ALTERAÇÕES NO MANUAL DE SEGURANÇA DO SFN – VOL. II",
+          "level": 2,
+          "page": 6,
+          "y": 184,
+          "line": 11
+        },
+        {
+          "title": "2.2 ALTERAÇÕES NO MANUAL DE REDES DO SFN",
+          "level": 2,
+          "page": 6,
+          "y": 556,
+          "line": 40
+        },
+        {
+          "title": "2.3 ALTERAÇÕES NO CATÁLOGO DE SERVIÇOS DO SFN",
+          "level": 2,
+          "page": 6,
+          "y": 625,
+          "line": 46
+        }
+      ],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "5146e7d5ad92450fd0de59803126f3dcef0a2e83d2d25de9a01ec7835b50a6f3"
+    },
+    {
+      "id": "ch-004",
+      "title": "3. REFERÊNCIAS",
+      "path": "chapters/ch-004.md",
+      "start": 6,
+      "end": 7,
+      "sections": [],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 7,
+          "line": 11,
+          "assets": []
+        }
+      ],
+      "sha256": "fbf8f83c7c296166e4bf73149930962b7927d8ca5db8feab6f98fd1ed9dfd70d"
+    }
+  ],
+  "images": [],
+  "pages": 7,
+  "review": []
+}

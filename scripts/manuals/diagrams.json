@@ -1,0 +1,194 @@
+{
+  "22059c0e78f57ce81e6802b1ebf087a9208691f5a083eb7dc50d6a6278701b5d": {
+    "source": "Catálogo SFN 5.13 VI, p. 26",
+    "mermaid": "sequenceDiagram\n    participant P as Participante direto do SPI\n    participant S as SPI\n    P->>S: 1. CAMT.060\n    S->>P: 2. CAMT.054 - Detalhes do lançamento"
+  },
+  "7599d43a8fdb2f2d46953d4eb2d552725c1cdaff775d26fa7b614936fac28ef2": {
+    "source": "Catálogo SFN 5.13 VI, p. 27",
+    "mermaid": "sequenceDiagram\n    participant P as Participante direto do SPI\n    participant S as SPI\n    P->>S: 1. CAMT.060\n    S->>P: 2. CAMT.052 - Arquivo para download"
+  },
+  "b4928bdf25e7f11d554147ad9d5509a6f8e87e402b97cc8f0df96e3eb4e3551e": {
+    "source": "Catálogo SFN 5.13 VI, p. 28",
+    "mermaid": "sequenceDiagram\n    participant P as Participante direto do SPI\n    participant S as SPI\n    P->>S: 1. CAMT.060\n    S->>P: 2. CAMT.053 - Saldo da Conta PI"
+  },
+  "0eac8c117c401f5be3ba4c10e0c64c56539458f600d7e47df972db13aa8e38c1": {
+    "source": "Catálogo SFN 5.13 VI, p. 41",
+    "mermaid": "sequenceDiagram\n    participant P as Participante direto do SPI\n    participant S as SPI\n    P->>S: 1. CAMT.060\n    S->>P: 2. CAMT.053 - Demonstrativo da remuneração da Conta PI"
+  },
+  "ff0b1fe158f1b2144ac4c4e5b776754626e92733eb152e23170cae0f0530f080": {
+    "source": "Catálogo SFN 5.13 VI, p. 29",
+    "mermaid": "sequenceDiagram\n    participant P as Participante direto do SPI (liquidante)\n    participant S as SPI\n    participant R as Participantes diretos do SPI\n    P->>S: 1. REDA.031\n    S->>P: 2. REDA.016 (COMP) - Encerramento do relacionamento\n    S->>R: 3. CAMT.014 - Exclusão do participante indireto"
+  },
+  "b68f38def970a7ac7f0fd90a7d3f6cbd8afe8b1ca54769bb5152b1e9550aab4e": {
+    "source": "Catálogo SFN 5.13 VI, p. 30",
+    "mermaid": "sequenceDiagram\n    participant P as Participante debitado (direto do SPI)\n    participant S as SPI\n    participant R as Participante creditado (direto do SPI)\n    P->>S: 1. PACS.008 ou PACS.004\n    S->>R: 2. Encaminha PACS.008 ou PACS.004\n    R->>S: 3. PACS.002 - Impossibilidade de recebimento\n    S->>P: 4.1. PACS.002 - Repassa impossibilidade\n    S->>R: 4.2. PACS.002 - Confirma insucesso na liquidação"
+  },
+  "7878ad74c52fe8b7680cfe8086738a666e11cddfc2cc94fd21b39f0e421a0178": {
+    "source": "Catálogo SFN 5.13 VI, p. 31",
+    "mermaid": "sequenceDiagram\n    participant P as Participante direto do SPI\n    participant S as SPI\n    P->>S: 1. REDA.022\n    S->>P: 2. REDA.016 - Registro de responsáveis"
+  },
+  "62db846cdeaadb6a05794ba2b2183272cf59d2101bc980933d30da914026fe67": {
+    "source": "Catálogo SFN 5.13 VI, p. 32",
+    "mermaid": "sequenceDiagram\n    participant P as Participante direto do SPI (novo liquidante)\n    participant S as SPI\n    participant R as Participante direto do SPI (liquidante anterior)\n    P->>S: 1. REDA.014\n    S->>P: 2.1. REDA.016 (QUED) - Pendência\n    S->>R: 2.2. REDA.017 - Prazo para confirmação\n    R->>S: 3. REDA.031 - Encerra relacionamento\n    S->>R: 4.1. REDA.016 (COMP) - Encerramento do relacionamento\n    S->>P: 4.2. REDA.016 (COMP) - Registro de relacionamento"
+  },
+  "7ff0442b025c018b5e09077055e4a82107a738f0862d7b647759319885774ad9": {
+    "source": "Catálogo SFN 5.13 VI, p. 33",
+    "mermaid": "sequenceDiagram\n    participant P as Participante direto do SPI (liquidante)\n    participant S as SPI\n    participant R as Participantes diretos do SPI\n    P->>S: 1. REDA.014\n    S->>P: 2. REDA.016 (COMP) - Registro de relacionamento\n    S->>R: 3. CAMT.014 - Registro do participante indireto"
+  },
+  "b4a5ee66ff5827058917b6494d39a52855144d36d7b7c682422d9ba7ea438139": {
+    "source": "Catálogo SFN 5.13 VI, p. 34",
+    "mermaid": "sequenceDiagram\n    participant P as Participante debitado (direto do SPI)\n    participant S as SPI\n    participant R as Participante creditado (direto do SPI)\n    P->>S: 1. PACS.004\n    S->>R: 2. Encaminha PACS.004\n    R->>S: 3. PACS.002 - Confirma capacidade de recebimento\n    S->>P: 4.1. PACS.002 - Liquidação\n    S->>R: 4.2. PACS.002 - Liquidação"
+  },
+  "869ab345771eda6fc45be0acd637631a084c27ce8eef11bbf950d813d8fccbaf": {
+    "source": "Catálogo SFN 5.13 VI, p. 35",
+    "mermaid": "sequenceDiagram\n    participant P as Participante debitado (direto do SPI)\n    participant S as SPI\n    participant R as Participante creditado (direto do SPI)\n    P->>S: 1. PACS.008\n    S->>R: 2. Encaminha PACS.008\n    R->>S: 3. PACS.002 - Confirma capacidade de recebimento\n    S->>P: 4.1. PACS.002 - Liquidação\n    S->>R: 4.2. PACS.002 - Liquidação"
+  },
+  "1808c29489ce8ec1a43ac9d00f43dcc82e75b3d0ebe0b1f9fd274029ed2d9fbc": {
+    "source": "Catálogo SFN 5.13 VI, p. 36",
+    "mermaid": "sequenceDiagram\n    participant S as SPI\n    participant R as Participantes diretos do SPI\n    S->>R: 1. REDA.041 - Alteração de dados cadastrais"
+  },
+  "7af0add19bb84695799a3000bfb9043f485a2a855866c486ca4983481ae4eadb": {
+    "source": "Catálogo SFN 5.13 VI, p. 37",
+    "mermaid": "sequenceDiagram\n    participant S as SPI\n    participant R as Participantes diretos do SPI\n    S->>R: 1. CAMT.014 - Inclusão ou exclusão de participante direto"
+  },
+  "90e228ac38be6bf0d0677e8e845b005a62fd7b3ab47a82a804b10716b0c482f3": {
+    "source": "Catálogo SFN 5.13 VI, p. 38",
+    "mermaid": "sequenceDiagram\n    participant S as SPI\n    participant R as Participantes diretos do SPI\n    S->>R: 1. ADMI.004 - Aviso operacional"
+  },
+  "21207f32fa15c0bbea1ad0e0bdf49a0095fa597e7caf01a93eb495b04db0c325": {
+    "source": "Catálogo SFN 5.13 VI, p. 39",
+    "mermaid": "sequenceDiagram\n    participant S as SPI\n    participant R as Participante direto do SPI\n    S->>R: 1. ADMI.004 - Aviso operacional"
+  },
+  "7e0e1f00e17853c967229dc1e9d0916448f0b54a0cd3a378a66b0e1a3e44deac": {
+    "source": "Catálogo SFN 5.13 VI, p. 40",
+    "mermaid": "sequenceDiagram\n    participant S as SPI\n    participant R as Participante direto do SPI\n    S->>R: 1. CAMT.014 - Inclusão ou exclusão de participante"
+  },
+  "a9ccfd158385ea5ef7aeb8f05cf354f7aab96b35dfed2705937d462c61c0c386": {
+    "source": "Catálogo SFN 5.13 VI, p. 42",
+    "mermaid": "sequenceDiagram\n    participant S as SPI\n    participant R as Participantes diretos do SPI\n    S->>R: 1. CAMT.053 - Remuneração da Conta PI"
+  },
+  "e862e402e8b3906074cd989a4b447be0f9bc3bf5ebbf562f65f7046e6c48d387": {
+    "source": "manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9, p. 18",
+    "mermaid": "flowchart TD\n    A[Mensagem completa] --> B[Extrair AppHdr]\n    A --> C[Extrair Document]\n    B --> E[Transformação enveloped signature]\n    K[Construir KeyInfo]\n    E --> E1[Canonicalizar] --> E2[Gerar digest] --> E3[Inserir DigestValue em Reference] --> J\n    C --> C1[Canonicalizar] --> C2[Gerar digest] --> C3[Inserir DigestValue em Reference] --> J\n    K --> K1[Canonicalizar] --> K2[Gerar digest] --> K3[Inserir DigestValue em Reference] --> J\n    J[Canonicalizar SignedInfo] --> F[Assinar digitalmente] --> G[Inserir em SignatureValue]"
+  },
+  "974e7d57ebc98c7f1861c987ef1723ff46bb60506c6d4695dc67edbb2a884cb8": {
+    "source": "manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9, p. 21",
+    "mermaid": "flowchart TD\n    B[Obter elemento raiz do XML]\n    B --> E[Transformação enveloped signature]\n    K[Construir KeyInfo]\n    E --> E1[Canonicalizar] --> E2[Gerar digest] --> E3[Inserir DigestValue em Reference] --> J\n    K --> K1[Canonicalizar] --> K2[Gerar digest] --> K3[Inserir DigestValue em Reference] --> J\n    J[Canonicalizar SignedInfo] --> F[Assinar digitalmente] --> G[Inserir em SignatureValue]"
+  },
+  "7e57cbaefa2ac92fa1748c5a55db13d0ff6eb5eff421e6dd8ca9397fc50dd293": {
+    "source": "manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9, p. 23",
+    "mermaid": "flowchart TD\n    A[Mensagem completa] --> B[Extrair AppHdr]\n    A --> C[Extrair Document]\n    B --> E[Transformação enveloped signature]\n    K[Extrair KeyInfo]\n    E --> E1[Canonicalizar] --> E2[Gerar digest] --> E3[Comparar com Reference] --> J\n    C --> C1[Canonicalizar] --> C2[Gerar digest] --> C3[Comparar com Reference] --> J\n    K --> K1[Canonicalizar] --> K2[Gerar digest] --> K3[Comparar com Reference] --> J\n    J{Digests correspondem?} -->|Não| X[Falha]\n    J -->|Sim| L[Obter certificado via KeyInfo]\n    J -->|Sim| M[Canonicalizar SignedInfo]\n    J -->|Sim| N[Obter SignatureValue]\n    L --> V[Verificar assinatura digital]\n    M --> V\n    N --> V\n    V --> W{Válida?}\n    W -->|Não| X\n    W -->|Sim| Z[Sucesso]"
+  },
+  "88d30ca9865370a672a8f39f15c970e34118c62211cdd3daae27f5b8754e4ec0": {
+    "source": "manual-de-seguranca-do-sfn-vol-ii-v6-01-130d4ef9, p. 25",
+    "mermaid": "flowchart TD\n    B[Obter elemento raiz do XML]\n    B --> E[Transformação enveloped signature]\n    K[Extrair KeyInfo]\n    E --> E1[Canonicalizar] --> E2[Gerar digest] --> E3[Comparar com Reference] --> J\n    K --> K1[Canonicalizar] --> K2[Gerar digest] --> K3[Comparar com Reference] --> J\n    J{Digests correspondem?} -->|Não| X[Falha]\n    J -->|Sim| L[Obter certificado via KeyInfo]\n    J -->|Sim| M[Canonicalizar SignedInfo]\n    J -->|Sim| N[Obter SignatureValue]\n    L --> V[Verificar assinatura digital]\n    M --> V\n    N --> V\n    V --> W{Válida?}\n    W -->|Não| X\n    W -->|Sim| Z[Sucesso]"
+  },
+  "6f7ef030295c44a64e0e417bdc44d7829057c88d1bdcd76620682e866df0bee1": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 15",
+    "mermaid": "flowchart TD\n    B[BCB] --- V[Operadora vermelha]\n    B --- A[Operadora azul]\n    C[Câmaras] --- V\n    C --- A\n    V --- P[Entidades participantes]\n    A --- P"
+  },
+  "3779eac626b99cccbde5d0391a46fa74ea9e597c5dfc6825739ba6324b5c3255": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 18",
+    "mermaid": "flowchart TD\n    B[BCB - grupo B] <-->|Mesmo grupo| P[Participante do grupo B]\n    C[Câmaras - grupo A] <-->|Mesmo grupo| Q[Participante do grupo A]\n    B <-->|Grupos diferentes| Q\n    C <-->|Grupos diferentes| P"
+  },
+  "4b9023f15d364ddf2845f4eae3fd6ce3c3d9d6ae7ddb812d14205375ea669e9a": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 19",
+    "mermaid": "flowchart TD\n    A[Perfil A] --- A1[Uma dupla de CPE no mesmo ambiente]\n    B[Perfil B] --- B1[CPE azul e vermelho em ambientes distintos]\n    C[Perfil C] --- C1[Duas duplas de CPE interligadas]\n    D[Perfil D] --- D1[Duas duplas de CPE separadas]\n    E[Perfil E] --- E1[Dupla de CPE e CPE combinado interligados]\n    F[Perfil F] --- F1[Dupla de CPE e CPE combinado separados]"
+  },
+  "2853ed72c657062c3816d9926025d28ffc68d1c7df1901821cf7df4eec8c4c44": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 21",
+    "mermaid": "flowchart TD\n    V[Operadora vermelha] --- P[Site principal]\n    A[Operadora azul] --- B[Site de backup]\n    A --- P\n    V --- B\n    P -.-|Rede interna| B"
+  },
+  "67407059687c916744183a38c6b81e3849d7b7f3849254991419a0b2164e3ede": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 22",
+    "mermaid": "flowchart TD\n    V[Operadora vermelha] --- P[Site principal]\n    A[Operadora azul] --- B[Site de backup]\n    P -.-|Rede interna| B"
+  },
+  "c053cd3218b1cca9f5ab7eca0fe31302a40883c76825b8b7ac901b001fb5ca90": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 23",
+    "mermaid": "flowchart TD\n    V[Operadora vermelha] --- P[Site principal]\n    A[Operadora azul] --- B[Site de backup]\n    A --- P\n    V --- B\n    P <-->|iBGP| B"
+  },
+  "dc2f73c0e834e60426c4f95dd7df164ac6044dc1ca0eebd6ef5b2a4be123eaa6": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 25",
+    "mermaid": "flowchart TD\n    V[Operadora vermelha] --- P[Site principal]\n    A[Operadora azul] --- B[Site de backup]\n    A --- P\n    V --- B\n    P <-->|Firewall com NAT| B"
+  },
+  "c812a0c57f9f960a9427ca6d475698b0c3dac185b251bc41a6e6e4f95f6fe7c1": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 27",
+    "mermaid": "flowchart TD\n    V[Operadora vermelha] --- P[Site principal]\n    A[Operadora azul] --- B[Site de backup]\n    P -.-|Rede interna| B\n    P --- H[HSRP]\n    B --- H"
+  },
+  "29924124d870e0fafdce7a3976fcad3f3799e877ab7d0414f8721c637e2e0e04": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 28",
+    "mermaid": "flowchart TD\n    V[Operadora vermelha] --- P[Site principal]\n    A[Operadora azul] --- B[Site de backup]\n    A --- P\n    V --- B\n    P -.-|Rede interna| B"
+  },
+  "478e770f11e1127ec1e5e6dfd89e27d55df6828f803623323e45470b66ba9fdf": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 29",
+    "mermaid": "flowchart TD\n    V[Operadora vermelha] --- P[Site principal]\n    A[Operadora azul] --- B[Site de backup]\n    A --- P\n    V --- B\n    P <-->|iBGP| B"
+  },
+  "aa4e23496c5fa164755bfdf2ca813515d028657db89bfd81e812dd3eff473aac": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 30",
+    "mermaid": "flowchart TD\n    V[Operadora vermelha] --- P[Site principal]\n    A[Operadora azul] --- B[Site de backup]\n    A --- P\n    V --- B\n    P <-->|Roteadores da entidade e NAT interno| B\n    P --- H[HSRP]\n    B --- H"
+  },
+  "f5a2473191da1c79060d478e160838ddd865f6965802e109babba3a5d04c619d": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 31",
+    "mermaid": "flowchart TD\n    V[Operadora vermelha] --- P[Site principal]\n    A[Operadora azul] --- B[Site de backup]\n    A --- P\n    V --- B\n    P <-->|Firewall com NAT| B\n    P --- H[HSRP]\n    B --- H"
+  },
+  "dacab6b95ac949310130216f3f870747caa1831652551e09e6d0683693b0d565": {
+    "source": "manual-de-redes-do-sfn-ver-9-4-c54920ec, p. 34",
+    "mermaid": "flowchart TD\n    B[BCB - NS1 e NS2] -->|Replicação dos apontamentos| O[Operadoras vermelha e azul - IRS1 a IRS3]\n    P[IFs, clearings e provedores] -->|Consultas via forwarder| O\n    O <-->|Consulta iterativa| S[Servidores autoritativos das instituições e operadoras]"
+  },
+  "6e3d9a7b40dbe5f2e1ffabc3b1079ce50f3d7f26ae940b44424cdcc0e4095890": {
+    "source": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a, p. 81",
+    "mermaid": "sequenceDiagram\n    participant P as Participante\n    participant S as Prestador\n    S->>P: GEN0015 - Arquivo disponível"
+  },
+  "7dbe496c20e64c2b3653e7f294709c6db9a05821247059a5c2182d9ae7fca4fe": {
+    "source": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a, p. 82",
+    "mermaid": "sequenceDiagram\n    participant P as Participante\n    participant S as Prestador\n    P->>S: GEN0015 - Arquivo disponível"
+  },
+  "8f2c02c8af4d81a775b6f1d499403e34efe69cc695725494a132126a3eed6b7e": {
+    "source": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a, p. 83",
+    "mermaid": "sequenceDiagram\n    participant P as Participante\n    participant S as Prestador\n    P->>S: GEN0015 - Arquivo disponível\n    S->>P: GEN0015 - Retorno com número de controle original"
+  },
+  "fe34aee81df3fd92187f21f3d8a904b6b9aa1243f37db57ef87da09b7c84fc53": {
+    "source": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a, p. 84",
+    "mermaid": "sequenceDiagram\n    participant P as Participante\n    participant S as Prestador\n    P->>S: Consulta por mensagem\n    S->>P: Informa arquivo disponível"
+  },
+  "148dba6d95dee7cff05dd05214240c01020cb4da175419f132bb5f098553b7b2": {
+    "source": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a, p. 85",
+    "mermaid": "sequenceDiagram\n    participant P as Participante A\n    participant S as Prestador\n    participant B as Participante B\n    B->>S: GEN0017 - Arquivo disponível\n    S->>B: GEN0017R1 ou GEN0017E\n    S->>P: GEN0017R2 - Aviso"
+  },
+  "56ed6cd623941cfcbebfb872997b9fef10af6b2b88b013c6eafaaea78b9a62ba": {
+    "source": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a, p. 86",
+    "mermaid": "sequenceDiagram\n    participant P as Participante\n    participant S as Prestador\n    P->>S: GEN0014 - Requisição\n    S->>P: GEN0014R1 ou GEN0014E\n    S->>P: GEN0015 - Disponibilidade e número da requisição"
+  },
+  "58f8a37a4737fe4daceb1a2e9400ff000b1e098f8e6846be8e3d2ed5ff6cefec": {
+    "source": "catalogo-de-servicos-do-sfn-volume-v-versao-513-c491c08a, p. 87",
+    "mermaid": "sequenceDiagram\n    participant P as Participante A\n    participant S as Prestador\n    participant B as Participante B\n    P->>S: GEN0016 - Requisição\n    S->>P: GEN0016R1 ou GEN0016E\n    S->>B: GEN0016R2\n    B->>S: GEN0017 - Arquivo disponível\n    S->>B: GEN0017R1 ou GEN0017E\n    S->>P: GEN0017R2 - Aviso"
+  },
+  "455bf095ebfcea0729ff825ee951b5d31801a6dce1f84637f8349bc88f71dee9": {
+    "source": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e, p. 271",
+    "mermaid": "flowchart TD\n    I[IF compradora] -->|CAM0006| B[Câmbio - Bacen]\n    B -->|Aviso de registro| V[IF vendedora]\n    B -->|Aviso de registro| C[Câmara]\n    V -->|CAM0007| B\n    C -->|CAM0008| B\n    B -->|CAM0055 - Decurso de prazo| I\n    I -->|CAM0005 - Reativação| B\n    B -->|CAM0008R2| I\n    B -->|CAM0008R2| V\n    C -->|BMC0005| I\n    C -->|BMC0005| V"
+  },
+  "734dd9a24ffa0d993d96b4933e0f184b4bf03ae4f7864da631d186cf8b2220b1": {
+    "source": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e, p. 272",
+    "mermaid": "sequenceDiagram\n    participant I as IF compradora\n    participant B as Câmbio - Bacen\n    participant C as Câmara\n    participant V as IF vendedora\n    I->>B: CAM0006 - Registro\n    B->>I: CAM0006R1\n    B->>V: CAM0006R2\n    B->>C: CAM0006R3\n    V->>B: CAM0007 - Confirmação da IF vendedora\n    B->>I: CAM0007R2\n    B->>V: CAM0007R1\n    B->>C: CAM0007R3\n    C->>B: CAM0008 - Confirma ou rejeita\n    B->>C: CAM0008R1\n    B->>I: CAM0008R2\n    B->>V: CAM0008R2\n    C->>I: BMC0005 - Registro\n    C->>V: BMC0005 - Registro"
+  },
+  "ea17b17847a90db7ed47c6c6ffc8a571a982624dc9fa08ff75eb750d220b6bb2": {
+    "source": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e, p. 273",
+    "mermaid": "sequenceDiagram\n    participant I as IF compradora\n    participant B as Câmbio - Bacen\n    participant C as Câmara\n    participant V as IF vendedora\n    I->>B: CAM0006 - Registro\n    B->>I: CAM0006R1\n    B->>V: CAM0006R2\n    B->>C: CAM0006R3\n    B->>I: CAM0055 - Decurso de prazo\n    I->>B: CAM0005 - Reativação\n    B->>I: CAM0005R1\n    B->>V: CAM0005R2\n    B->>C: CAM0005R3\n    V->>B: CAM0007 - Confirmação da IF vendedora\n    B->>I: CAM0007R2\n    B->>V: CAM0007R1\n    B->>C: CAM0007R3\n    C->>B: CAM0008 - Confirma ou rejeita\n    B->>C: CAM0008R1\n    B->>I: CAM0008R2\n    B->>V: CAM0008R2\n    C->>I: BMC0005 - Registro\n    C->>V: BMC0005 - Registro"
+  },
+  "50e2c0529ed4f683fb4390c3e23d128669c8b66b8c92416067c3d5a938bbdd96": {
+    "source": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e, p. 274",
+    "mermaid": "sequenceDiagram\n    participant I as IF compradora\n    participant B as Câmbio - Bacen\n    participant C as Câmara\n    participant V as IF vendedora\n    I->>B: CAM0006 - Registro\n    B->>I: CAM0006R1\n    B->>V: CAM0006R2\n    B->>C: CAM0006R3\n    V->>B: CAM0007 - Confirmação da IF vendedora\n    B->>I: CAM0007R2\n    B->>V: CAM0007R1\n    B->>C: CAM0007R3\n    B->>I: CAM0055 - Decurso de prazo\n    I->>B: CAM0005 - Reativação\n    B->>I: CAM0005R1\n    B->>V: CAM0005R2\n    B->>C: CAM0005R3\n    V->>B: CAM0007 - Confirmação da IF vendedora\n    B->>I: CAM0007R2\n    B->>V: CAM0007R1\n    B->>C: CAM0007R3\n    C->>B: CAM0008 - Confirma ou rejeita\n    B->>C: CAM0008R1\n    B->>I: CAM0008R2\n    B->>V: CAM0008R2\n    C->>I: BMC0005 - Registro\n    C->>V: BMC0005 - Registro"
+  },
+  "b49a4c63fe5c1e9e2d0e290e0682b0df3c2b2891f29d806fe829a53fa363985f": {
+    "source": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e, p. 289",
+    "mermaid": "flowchart TD\n    B[Beneficiário] -->|Solicita abertura de convênio| D[Instituição destinatária]\n    D -->|DAA ou ADA501| C[CIP]\n    C -->|Aceite ou erro| D\n    P[Pagador] -->|Adquire produto ou serviço| B\n    B -->|Solicita emissão de boleto| D\n    D -->|Registro do boleto| C"
+  },
+  "2bc27d476ac6b1c4d9865fb0fb8059ae0220f701aa0b1a0e5e312b058cce31f5": {
+    "source": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e, p. 290",
+    "mermaid": "flowchart TD\n    P[Pagador] -->|Solicita pagamento| R[Instituição recebedora]\n    R -->|Consulta boleto| C[CIP]\n    C -->|Resposta| R\n    R -->|Recibo| P\n    R -->|Baixa operacional| C\n    C -->|Baixa operacional| D[Instituição destinatária]"
+  },
+  "a5fe5545b516774f8bd5839bd3e6f3d0d41d14efba36ab5d66187ddfb6bd0331": {
+    "source": "catalogo-de-servicos-do-sfn-volume-iv-versao-513-22c30b5e, p. 291",
+    "mermaid": "flowchart TD\n    R[Instituição recebedora] -->|Baixa operacional| C[CIP]\n    C -->|Baixa operacional| D[Instituição destinatária]\n    D -->|Baixa efetiva| C\n    C -->|Baixa efetiva| R"
+  }
+}

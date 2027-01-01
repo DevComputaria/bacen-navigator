@@ -1,0 +1,816 @@
+{
+  "id": "catalogo-de-servicos-do-sfn-volume-v-versao-512-ebfcb837",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/Catalogo_de_Servicos_do_SFN_Volume_V_Versao_512.pdf",
+  "references": [
+    {
+      "group": "Catálogo SFN · 5.12",
+      "name": "Volume V"
+    }
+  ],
+  "sha256": "21749008404ab10769c2f8ed70383012d418bd01e8d35ee972970f603d5ff312",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 3,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 2,
+          "line": 13,
+          "assets": []
+        },
+        {
+          "page": 3,
+          "line": 40,
+          "assets": []
+        }
+      ],
+      "sha256": "9d7e049f7082f5e8c8c09f1b638842f2a3295ad18042442dd664533781172a5d"
+    },
+    {
+      "id": "ch-002",
+      "title": "INTRODUÇÃO",
+      "path": "chapters/ch-002.md",
+      "start": 4,
+      "end": 4,
+      "sections": [],
+      "pages": [
+        {
+          "page": 4,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "13390bd462e7c1d72361b239c25f9a29c27d08d4ea5f65f92d2c24c173118900"
+    },
+    {
+      "id": "ch-003",
+      "title": "Especificação Técnica de Mensagens e de Arquivos",
+      "path": "chapters/ch-003.md",
+      "start": 5,
+      "end": 5,
+      "sections": [],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "042b936d2b388d59803da074894316a84bc4ae327d5e7b73a5077186b0860b6f"
+    },
+    {
+      "id": "ch-004",
+      "title": "Utilização de Arquivos",
+      "path": "chapters/ch-004.md",
+      "start": 6,
+      "end": 6,
+      "sections": [],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "afcccb23c5107e42b33c706538663fd4b350a7b89e2dcd42a85061ba94b38fd3"
+    },
+    {
+      "id": "ch-005",
+      "title": "Mensagem de Estímulo com Opção de Resposta por Arquivo",
+      "path": "chapters/ch-005.md",
+      "start": 6,
+      "end": 6,
+      "sections": [],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "99872a05a40e98b86093f70dc14004028f917e874387924257e28a926097a7cb"
+    },
+    {
+      "id": "ch-006",
+      "title": "Mensagens de Solicitação e Aviso de Disponibilidade de Arquivo",
+      "path": "chapters/ch-006.md",
+      "start": 6,
+      "end": 7,
+      "sections": [],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 7,
+          "line": 34,
+          "assets": []
+        }
+      ],
+      "sha256": "0fc4723c445ec417bca0dc0e10a6efe9048f9087785d756a9afaa07b8824131a"
+    },
+    {
+      "id": "ch-007",
+      "title": "GRUPOS DE SERVIÇOS",
+      "path": "chapters/ch-007.md",
+      "start": 8,
+      "end": 8,
+      "sections": [],
+      "pages": [
+        {
+          "page": 8,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "a97d5a816898f99823ff893914f29b4d22c6440655841b80e7d59a0bd40cf51a"
+    },
+    {
+      "id": "ch-008",
+      "title": "Grupo de Serviços CCS",
+      "path": "chapters/ch-008.md",
+      "start": 9,
+      "end": 13,
+      "sections": [],
+      "pages": [
+        {
+          "page": 9,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 10,
+          "line": 19,
+          "assets": []
+        },
+        {
+          "page": 11,
+          "line": 46,
+          "assets": []
+        },
+        {
+          "page": 12,
+          "line": 107,
+          "assets": []
+        },
+        {
+          "page": 13,
+          "line": 165,
+          "assets": []
+        }
+      ],
+      "sha256": "5d408b4b74ea6e06f036c27e62cb80aca8ba573dc5feed861a8b8c737644ef95"
+    },
+    {
+      "id": "ch-009",
+      "title": "Grupo de Serviços CIR",
+      "path": "chapters/ch-009.md",
+      "start": 14,
+      "end": 16,
+      "sections": [],
+      "pages": [
+        {
+          "page": 14,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 15,
+          "line": 22,
+          "assets": []
+        },
+        {
+          "page": 16,
+          "line": 43,
+          "assets": []
+        }
+      ],
+      "sha256": "84da85d9fd48fba5d9683b9fd0e2fbfa66307b89decaf6e81f53a7b170fe15f3"
+    },
+    {
+      "id": "ch-010",
+      "title": "Grupo de Serviços CMP",
+      "path": "chapters/ch-010.md",
+      "start": 17,
+      "end": 19,
+      "sections": [],
+      "pages": [
+        {
+          "page": 17,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 18,
+          "line": 28,
+          "assets": []
+        },
+        {
+          "page": 19,
+          "line": 46,
+          "assets": []
+        }
+      ],
+      "sha256": "1c60963f9c0ca3881eefad46c66dc06bdd897c972b6f9148d1071241660277aa"
+    },
+    {
+      "id": "ch-011",
+      "title": "Grupo de Serviços CQL",
+      "path": "chapters/ch-011.md",
+      "start": 20,
+      "end": 22,
+      "sections": [],
+      "pages": [
+        {
+          "page": 20,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 21,
+          "line": 21,
+          "assets": []
+        },
+        {
+          "page": 22,
+          "line": 39,
+          "assets": []
+        }
+      ],
+      "sha256": "e7a54198ee19a30b036b66b3f9400bdb7b564288efe36ac75d025aead76f3d5d"
+    },
+    {
+      "id": "ch-012",
+      "title": "Grupo de Serviços CTP",
+      "path": "chapters/ch-012.md",
+      "start": 23,
+      "end": 27,
+      "sections": [],
+      "pages": [
+        {
+          "page": 23,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 24,
+          "line": 24,
+          "assets": []
+        },
+        {
+          "page": 25,
+          "line": 57,
+          "assets": []
+        },
+        {
+          "page": 26,
+          "line": 106,
+          "assets": []
+        },
+        {
+          "page": 27,
+          "line": 155,
+          "assets": []
+        }
+      ],
+      "sha256": "d0df44c4c5ea04c8dac5f28fe7d29dbf5042c20c783c2960056bf128c470f9e8"
+    },
+    {
+      "id": "ch-013",
+      "title": "Grupo de Serviços DDA",
+      "path": "chapters/ch-013.md",
+      "start": 28,
+      "end": 39,
+      "sections": [],
+      "pages": [
+        {
+          "page": 28,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 29,
+          "line": 42,
+          "assets": []
+        },
+        {
+          "page": 30,
+          "line": 107,
+          "assets": []
+        },
+        {
+          "page": 31,
+          "line": 161,
+          "assets": []
+        },
+        {
+          "page": 32,
+          "line": 214,
+          "assets": []
+        },
+        {
+          "page": 33,
+          "line": 271,
+          "assets": []
+        },
+        {
+          "page": 34,
+          "line": 326,
+          "assets": []
+        },
+        {
+          "page": 35,
+          "line": 378,
+          "assets": []
+        },
+        {
+          "page": 36,
+          "line": 430,
+          "assets": []
+        },
+        {
+          "page": 37,
+          "line": 483,
+          "assets": []
+        },
+        {
+          "page": 38,
+          "line": 545,
+          "assets": []
+        },
+        {
+          "page": 39,
+          "line": 610,
+          "assets": []
+        }
+      ],
+      "sha256": "3edf53c7e82d11996bfa34a6c4c3189a017aefef9c6a7fc9b124ad0299d5de5b"
+    },
+    {
+      "id": "ch-014",
+      "title": "Grupo de Serviços GEN",
+      "path": "chapters/ch-014.md",
+      "start": 40,
+      "end": 42,
+      "sections": [],
+      "pages": [
+        {
+          "page": 40,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 41,
+          "line": 27,
+          "assets": []
+        },
+        {
+          "page": 42,
+          "line": 46,
+          "assets": []
+        }
+      ],
+      "sha256": "1fcc53f6fd081e6fd719cab809e6d9c75fbd8c52aa948ebf7cf3e988aa81bd97"
+    },
+    {
+      "id": "ch-015",
+      "title": "Grupo de Serviços LFL",
+      "path": "chapters/ch-015.md",
+      "start": 43,
+      "end": 45,
+      "sections": [],
+      "pages": [
+        {
+          "page": 43,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 44,
+          "line": 21,
+          "assets": []
+        },
+        {
+          "page": 45,
+          "line": 41,
+          "assets": []
+        }
+      ],
+      "sha256": "50e2dcb224a487d90bc0601328db4cfd3f9d00087dea25f5254a2693c76d0e71"
+    },
+    {
+      "id": "ch-016",
+      "title": "Grupo de Serviços PAG",
+      "path": "chapters/ch-016.md",
+      "start": 46,
+      "end": 50,
+      "sections": [],
+      "pages": [
+        {
+          "page": 46,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 47,
+          "line": 32,
+          "assets": []
+        },
+        {
+          "page": 48,
+          "line": 67,
+          "assets": []
+        },
+        {
+          "page": 49,
+          "line": 120,
+          "assets": []
+        },
+        {
+          "page": 50,
+          "line": 169,
+          "assets": []
+        }
+      ],
+      "sha256": "f3177db1405bc36b469bb380135616150a2de09e727faf89b63a78d694317ddb"
+    },
+    {
+      "id": "ch-017",
+      "title": "Grupo de Serviços PTX",
+      "path": "chapters/ch-017.md",
+      "start": 51,
+      "end": 53,
+      "sections": [],
+      "pages": [
+        {
+          "page": 51,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 52,
+          "line": 23,
+          "assets": []
+        },
+        {
+          "page": 53,
+          "line": 41,
+          "assets": []
+        }
+      ],
+      "sha256": "a24c4fbda4d5d41cbffc6d77707ed08560dc04c31b5641677dacb5e32db84f1e"
+    },
+    {
+      "id": "ch-018",
+      "title": "Grupo de Serviços SEL",
+      "path": "chapters/ch-018.md",
+      "start": 54,
+      "end": 64,
+      "sections": [],
+      "pages": [
+        {
+          "page": 54,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 55,
+          "line": 23,
+          "assets": []
+        },
+        {
+          "page": 56,
+          "line": 76,
+          "assets": []
+        },
+        {
+          "page": 57,
+          "line": 133,
+          "assets": []
+        },
+        {
+          "page": 58,
+          "line": 187,
+          "assets": []
+        },
+        {
+          "page": 59,
+          "line": 238,
+          "assets": []
+        },
+        {
+          "page": 60,
+          "line": 287,
+          "assets": []
+        },
+        {
+          "page": 61,
+          "line": 344,
+          "assets": []
+        },
+        {
+          "page": 62,
+          "line": 393,
+          "assets": []
+        },
+        {
+          "page": 63,
+          "line": 446,
+          "assets": []
+        },
+        {
+          "page": 64,
+          "line": 497,
+          "assets": []
+        }
+      ],
+      "sha256": "91cac3fb79ca040e6375b005d27cd06319e5e46490454e51d24cdaa9f12ec578"
+    },
+    {
+      "id": "ch-019",
+      "title": "Grupo de Serviços SLC",
+      "path": "chapters/ch-019.md",
+      "start": 65,
+      "end": 72,
+      "sections": [],
+      "pages": [
+        {
+          "page": 65,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 66,
+          "line": 25,
+          "assets": []
+        },
+        {
+          "page": 67,
+          "line": 80,
+          "assets": []
+        },
+        {
+          "page": 68,
+          "line": 152,
+          "assets": []
+        },
+        {
+          "page": 69,
+          "line": 162,
+          "assets": []
+        },
+        {
+          "page": 70,
+          "line": 235,
+          "assets": []
+        },
+        {
+          "page": 71,
+          "line": 302,
+          "assets": []
+        },
+        {
+          "page": 72,
+          "line": 362,
+          "assets": []
+        }
+      ],
+      "sha256": "5aab307b56244053eb293146db5348691d74d6fa0ae32b4708c609c8d779a777"
+    },
+    {
+      "id": "ch-020",
+      "title": "Grupo de Serviços STR",
+      "path": "chapters/ch-020.md",
+      "start": 73,
+      "end": 76,
+      "sections": [],
+      "pages": [
+        {
+          "page": 73,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 74,
+          "line": 46,
+          "assets": []
+        },
+        {
+          "page": 75,
+          "line": 73,
+          "assets": []
+        },
+        {
+          "page": 76,
+          "line": 126,
+          "assets": []
+        }
+      ],
+      "sha256": "ad4918684f0ff8421df08df3ecae3d71b4940e14a6ffe60d0cfdc0be40a553c5"
+    },
+    {
+      "id": "ch-021",
+      "title": "Grupo de Serviços TES",
+      "path": "chapters/ch-021.md",
+      "start": 77,
+      "end": 79,
+      "sections": [],
+      "pages": [
+        {
+          "page": 77,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 78,
+          "line": 20,
+          "assets": []
+        },
+        {
+          "page": 79,
+          "line": 39,
+          "assets": []
+        }
+      ],
+      "sha256": "b2215dbadb8bb1645d215524873a611b6ed17830fb5a9ea961cfb9cf1d7d4682"
+    },
+    {
+      "id": "ch-022",
+      "title": "FLUXOS DE ARQUIVO",
+      "path": "chapters/ch-022.md",
+      "start": 80,
+      "end": 87,
+      "sections": [],
+      "pages": [
+        {
+          "page": 80,
+          "line": 3,
+          "assets": [
+            "assets/6e3d9a7b40dbe5f2e1ffabc3b1079ce50f3d7f26ae940b44424cdcc0e4095890.png"
+          ]
+        },
+        {
+          "page": 81,
+          "line": 23,
+          "assets": [
+            "assets/7dbe496c20e64c2b3653e7f294709c6db9a05821247059a5c2182d9ae7fca4fe.png"
+          ]
+        },
+        {
+          "page": 82,
+          "line": 41,
+          "assets": [
+            "assets/8f2c02c8af4d81a775b6f1d499403e34efe69cc695725494a132126a3eed6b7e.png"
+          ]
+        },
+        {
+          "page": 83,
+          "line": 60,
+          "assets": [
+            "assets/fe34aee81df3fd92187f21f3d8a904b6b9aa1243f37db57ef87da09b7c84fc53.png"
+          ]
+        },
+        {
+          "page": 84,
+          "line": 79,
+          "assets": [
+            "assets/148dba6d95dee7cff05dd05214240c01020cb4da175419f132bb5f098553b7b2.png"
+          ]
+        },
+        {
+          "page": 85,
+          "line": 100,
+          "assets": [
+            "assets/56ed6cd623941cfcbebfb872997b9fef10af6b2b88b013c6eafaaea78b9a62ba.png"
+          ]
+        },
+        {
+          "page": 86,
+          "line": 120,
+          "assets": [
+            "assets/58f8a37a4737fe4daceb1a2e9400ff000b1e098f8e6846be8e3d2ed5ff6cefec.png"
+          ]
+        },
+        {
+          "page": 87,
+          "line": 144,
+          "assets": [
+            "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+            "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png"
+          ]
+        }
+      ],
+      "sha256": "bb9e530811352f8469dc4aed4d780a3ff7cce8b717a30f409c7d7acbc1f6d7fb"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/6e3d9a7b40dbe5f2e1ffabc3b1079ce50f3d7f26ae940b44424cdcc0e4095890.png",
+      "width": 906,
+      "height": 351,
+      "pixel_sha256": "6e3d9a7b40dbe5f2e1ffabc3b1079ce50f3d7f26ae940b44424cdcc0e4095890",
+      "diagram": "diagrams/6e3d9a7b40dbe5f2e1ffabc3b1079ce50f3d7f26ae940b44424cdcc0e4095890.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        80
+      ]
+    },
+    {
+      "path": "assets/7dbe496c20e64c2b3653e7f294709c6db9a05821247059a5c2182d9ae7fca4fe.png",
+      "width": 906,
+      "height": 351,
+      "pixel_sha256": "7dbe496c20e64c2b3653e7f294709c6db9a05821247059a5c2182d9ae7fca4fe",
+      "diagram": "diagrams/7dbe496c20e64c2b3653e7f294709c6db9a05821247059a5c2182d9ae7fca4fe.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        81
+      ]
+    },
+    {
+      "path": "assets/8f2c02c8af4d81a775b6f1d499403e34efe69cc695725494a132126a3eed6b7e.png",
+      "width": 906,
+      "height": 351,
+      "pixel_sha256": "8f2c02c8af4d81a775b6f1d499403e34efe69cc695725494a132126a3eed6b7e",
+      "diagram": "diagrams/8f2c02c8af4d81a775b6f1d499403e34efe69cc695725494a132126a3eed6b7e.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        82
+      ]
+    },
+    {
+      "path": "assets/fe34aee81df3fd92187f21f3d8a904b6b9aa1243f37db57ef87da09b7c84fc53.png",
+      "width": 906,
+      "height": 351,
+      "pixel_sha256": "fe34aee81df3fd92187f21f3d8a904b6b9aa1243f37db57ef87da09b7c84fc53",
+      "diagram": "diagrams/fe34aee81df3fd92187f21f3d8a904b6b9aa1243f37db57ef87da09b7c84fc53.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        83
+      ]
+    },
+    {
+      "path": "assets/148dba6d95dee7cff05dd05214240c01020cb4da175419f132bb5f098553b7b2.png",
+      "width": 906,
+      "height": 561,
+      "pixel_sha256": "148dba6d95dee7cff05dd05214240c01020cb4da175419f132bb5f098553b7b2",
+      "diagram": "diagrams/148dba6d95dee7cff05dd05214240c01020cb4da175419f132bb5f098553b7b2.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        84
+      ]
+    },
+    {
+      "path": "assets/56ed6cd623941cfcbebfb872997b9fef10af6b2b88b013c6eafaaea78b9a62ba.png",
+      "width": 906,
+      "height": 351,
+      "pixel_sha256": "56ed6cd623941cfcbebfb872997b9fef10af6b2b88b013c6eafaaea78b9a62ba",
+      "diagram": "diagrams/56ed6cd623941cfcbebfb872997b9fef10af6b2b88b013c6eafaaea78b9a62ba.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        85
+      ]
+    },
+    {
+      "path": "assets/58f8a37a4737fe4daceb1a2e9400ff000b1e098f8e6846be8e3d2ed5ff6cefec.png",
+      "width": 906,
+      "height": 566,
+      "pixel_sha256": "58f8a37a4737fe4daceb1a2e9400ff000b1e098f8e6846be8e3d2ed5ff6cefec",
+      "diagram": "diagrams/58f8a37a4737fe4daceb1a2e9400ff000b1e098f8e6846be8e3d2ed5ff6cefec.md",
+      "diagram_status": "transcricao_resumida",
+      "pages": [
+        86
+      ]
+    },
+    {
+      "path": "assets/ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead.png",
+      "width": 236,
+      "height": 155,
+      "pixel_sha256": "ade1d3c7c062c35ec93b38df38671d8630e109bcd10d3c5db58d2cdb41911ead",
+      "pages": [
+        87
+      ]
+    },
+    {
+      "path": "assets/f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c.png",
+      "width": 263,
+      "height": 135,
+      "pixel_sha256": "f93e9c2b72ece301816565d2dc238111ad2750058e51a699996131a84b2fcf4c",
+      "pages": [
+        87
+      ]
+    }
+  ],
+  "pages": 87,
+  "review": []
+}
