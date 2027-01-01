@@ -6,6 +6,15 @@ os hashes SHA-256 do pacote e dos arquivos originais, os exemplos e as versões.
 O catálogo de 02/10/2026 reúne 27 mensagens e o cabeçalho compartilhado
 `head.001`, incorporado nos XSD. O esquema de assinatura está separado.
 
+## Planilhas em Markdown
+
+Cada XLSX de mensagem tem um Markdown em [mensagens](5.13.2/mensagens/).
+O manifesto lista o arquivo em `markdown` e os nomes das abas em `abas`.
+Cada seção segue a ordem do Excel e conserva a numeração das linhas.
+A tabela de domínios repete o elemento nas linhas de continuação.
+Veja [pacs.008](5.13.2/mensagens/pacs.008.md) e os três layouts CSV
+adicionais em [camt.052](5.13.2/mensagens/camt.052.md).
+
 ## Como rastrear uma regra
 
 Em [pacs.002](5.13.2/mensagens/pacs.002.yaml), a linha 14 da aba

@@ -1,5 +1,6 @@
 """Materializa o pacote SPI 5.13.2 a partir do ZIP oficial ou de uma cópia local."""
 import argparse
+import html
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
@@ -70,6 +71,53 @@ def parse(book, code, groups=()):
     return dict(campos=fields, dominios=domains, outras_abas=other)
 
 
+def cell(value):
+    """Escapa o conteúdo para tabelas Markdown sem interpretar tags XML."""
+    if value is None:
+        return ""
+    text = html.escape(str(value).strip(), quote=False)
+    for char in r"\|`*_[]~":
+        text = text.replace(char, f"&#{ord(char)};")
+    return "<br>".join(text.splitlines())
+
+
+def markdown(book, code, meta):
+    lines = [f"# {code} · Catálogo SPI {VERSION}", "",
+             f"[Planilha original](../{meta['planilha']}) · [YAML]({code}.yaml) · "
+             f"[Manifesto](../manifest.yaml)", "",
+             f"ISO 20022 `{meta['iso20022']}`", ""]
+    if "xsd" in meta:
+        lines.extend([f"[XSD SPI {meta['versao_spi']}](../{meta['xsd']})", ""])
+    for sheet in book:
+        lines.extend([f"## {sheet.title}", ""])
+        values = iter(sheet.values)
+        domains = sheet.title == "Tabela de Domínios"
+        if domains:
+            lines.extend([" · ".join(cell(v) for v in next(values) if v), ""])
+        headers = [cell(v) for v in next(values)]
+        if sheet.title == "Exemplos":
+            lines.extend([f"| Linha | {headers[0]} |", "| ---: | --- |"])
+        parent = None
+        for n, row in enumerate(values, 3 if domains else 2):
+            if sheet.title == "Exemplos":
+                lines.append(f"| {n} | {cell(row[0])} |")
+                continue
+            if domains:
+                parent = row[0] or parent
+                row = (parent, *row[1:])
+            title = row[1] if domains or sheet.title == code else row[0]
+            lines.extend([f"### Linha {n} · {cell(title) or cell(row[1]) or 'Sem identificação'}", "",
+                          "| Coluna | Valor |", "| --- | --- |"])
+            for label, value in zip(headers, row, strict=True):
+                lines.append(f"| {label} | {cell(value)} |")
+            lines.append("")
+        if domains and sheet.max_row == 2:
+            lines.extend(["Sem registros de domínio nesta aba.", ""])
+        if sheet.title == "Exemplos":
+            lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
+
+
 def extract(raw, root):
     manifest = dict(catalogo=VERSION, publicado="2026-10-02", origem=URL,
                     sha256=sha256(raw).hexdigest(), arquivos={}, mensagens={})
@@ -108,9 +156,12 @@ def extract(raw, root):
         parsed = parse(book, key, meta.get("grupos_xsd", []))
         out = f"mensagens/{key}.yaml"
         examples = [n for n in manifest["arquivos"] if n.startswith(f"exemplos/{slug}/")]
-        manifest["mensagens"][key] = dict(**meta, planilha=src, yaml=out, exemplos=examples,
+        manifest["mensagens"][key] = dict(**meta, planilha=src, yaml=out, markdown=f"mensagens/{key}.md",
+                                         abas=book.sheetnames, exemplos=examples,
                                          campos=len(parsed["campos"]), dominios=len(parsed["dominios"]))
         write(root / out, dict(id=f"spi:{VERSION}:{key}", planilha=src, **meta, **parsed))
+        entry = manifest["mensagens"][key]
+        (root / entry["markdown"]).write_text(markdown(book, key, entry), encoding="utf8")
     diff, = root.glob("notasVersaoDiff/*.xlsx")
     changes = openpyxl.load_workbook(diff)
     write(root / "alteracoes.yaml", {s.title: rows(s) for s in changes})

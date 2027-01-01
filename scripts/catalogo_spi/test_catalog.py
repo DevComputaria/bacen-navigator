@@ -5,7 +5,7 @@ from xml.etree import ElementTree as ET
 import openpyxl
 import yaml
 
-from scripts.catalogo_spi.extract import BASE, parse
+from scripts.catalogo_spi.extract import BASE, markdown, parse
 
 
 def read(name):
@@ -57,6 +57,16 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(len(self.entries), 28)
         for code, entry in self.entries.items():
             book = openpyxl.load_workbook(BASE / entry["planilha"])
+            self.assertEqual(entry["abas"], book.sheetnames)
+            md = (BASE / entry["markdown"]).read_text(encoding="utf8")
+            self.assertEqual(md, markdown(book, code, entry))
+            sections = md.split("\n## ")[1:]
+            self.assertEqual([part.splitlines()[0] for part in sections], book.sheetnames)
+            for sheet, section in zip(book, sections, strict=True):
+                first = 3 if sheet.title == "Tabela de Domínios" else 2
+                for n in range(first, sheet.max_row + 1):
+                    marker = f"| {n} |" if sheet.title == "Exemplos" else f"### Linha {n} ·"
+                    self.assertIn(marker, section)
             data = read(entry["yaml"])
             for key, value in parse(book, code, entry.get("grupos_xsd", [])).items():
                 self.assertEqual(data[key], value)
