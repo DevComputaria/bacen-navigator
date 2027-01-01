@@ -39,6 +39,7 @@ jobs:
         run: |
           args=()
           if [[ "$FORCE" == "true" ]]; then args+=(--force); fi
+          python3 scripts/update_pix.py
           python3 scripts/update_manuals.py "${args[@]}"
       - name: Exportar e conferir referências para o LexFlow
         run: |
@@ -49,7 +50,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add data/manuals
+          git add data/manuals data/pix
           if git diff --cached --quiet; then
             echo 'Nenhuma mudança no acervo.' >> "$GITHUB_STEP_SUMMARY"
             exit 0

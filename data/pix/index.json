@@ -1,0 +1,390 @@
+{
+  "source": "https://www.bcb.gov.br/estabilidadefinanceira/pix-normas",
+  "documents": [
+    {
+      "name": "Manual de Uso da Marca",
+      "group": "Pix · Regulamentos e Manuais",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/I_manual_uso_marca_pix.pdf"
+    },
+    {
+      "name": "Manual de Padrões para Iniciação do Pix",
+      "group": "Pix · Regulamentos e Manuais",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf"
+    },
+    {
+      "name": "Manual de Fluxos do Processo de Efetivação do Pix",
+      "group": "Pix · Regulamentos e Manuais",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/III_ManualdeFluxosdoProcessodeEfetivacaodoPix.pdf"
+    },
+    {
+      "name": "Requisitos Mínimos para a Experiência do Usuário",
+      "group": "Pix · Regulamentos e Manuais",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IV_RequisitosMinimosparaExperienciadoUsuario.pdf"
+    },
+    {
+      "name": "Manual de Tempos do Pix",
+      "group": "Pix · Regulamentos e Manuais",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IX_ManualdeTemposdoPix.pdf"
+    },
+    {
+      "name": "Manual Operacional do DICT",
+      "group": "Pix · Regulamentos e Manuais",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/X_ManualOperacionaldoDICT.pdf"
+    },
+    {
+      "name": "Manual de Resolução de Disputas",
+      "group": "Pix · Regulamentos e Manuais",
+      "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/XI_Manual_de_resolucao_de_disputa.pdf"
+    }
+  ],
+  "shared": [
+    {
+      "name": "Manual de Redes do SFN",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "name": "Manual de Segurança do SFN",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "name": "Catálogo de Serviços do SFN",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    },
+    {
+      "name": "Manual das Interfaces de Comunicação",
+      "url": "https://www.bcb.gov.br/estabilidadefinanceira/comunicacaodados"
+    }
+  ],
+  "acts": [
+    {
+      "id": "resolucao-bcb-1",
+      "nome": "Regulamento Pix",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=1",
+      "groups": [
+        "Regulamentos e Manuais"
+      ],
+      "year": 2020,
+      "version": 43.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/resolucao-bcb-1/normativa.md",
+      "json": "normas/resolucao-bcb-1/normativa.json",
+      "sha256": "0128851a5afb51194d51d1b9799f144636ba2667ace3b253dc66e32cfb90c7c9"
+    },
+    {
+      "id": "resolucao-bcb-507",
+      "nome": "Manual de Penalidades",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=507",
+      "groups": [
+        "Regulamentos e Manuais"
+      ],
+      "year": 2025,
+      "version": 2.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/resolucao-bcb-507/normativa.md",
+      "json": "normas/resolucao-bcb-507/normativa.json",
+      "sha256": "f510b9bd13544be703076ef0f97e30017de99cad5e7a5855332bde7eee43017a"
+    },
+    {
+      "id": "in-bcb-511",
+      "nome": "Instrução Normativa BCB nº 511, de 30/08/2024",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=511",
+      "groups": [
+        "Processo de Adesão e Testes"
+      ],
+      "year": 2024,
+      "version": 5.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-511/normativa.md",
+      "json": "normas/in-bcb-511/normativa.json",
+      "sha256": "964d22f33abba08683b30e12d7aeeb1391e0c92a506b457539721d801d8fed41"
+    },
+    {
+      "id": "in-bcb-508",
+      "nome": "Instrução Normativa BCB nº 508, de 30/8/2024",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=508",
+      "groups": [
+        "Processo de Adesão e Testes"
+      ],
+      "year": 2024,
+      "version": 3.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-508/normativa.md",
+      "json": "normas/in-bcb-508/normativa.json",
+      "sha256": "c9b0e8d574804e2cbc24ff97c2c6f9f09b655d306ee3bef8a48e7261cfaefb1f"
+    },
+    {
+      "id": "in-bcb-243",
+      "nome": "Instrução Normativa BCB nº 243, de 16/3/2022",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=243",
+      "groups": [
+        "Processo de Adesão e Testes"
+      ],
+      "year": 2022,
+      "version": 6.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-243/normativa.md",
+      "json": "normas/in-bcb-243/normativa.json",
+      "sha256": "0bc8e87f281c28ab21dd23c52f4d00827ba4d7c51eeb857244351f78a6e406cf"
+    },
+    {
+      "id": "in-bcb-748",
+      "nome": "Instrução Normativa BCB nº 748, de 18/06/2026",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=748",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2026,
+      "version": 1.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-748/normativa.md",
+      "json": "normas/in-bcb-748/normativa.json",
+      "sha256": "5a00bdc95dc2274fb6fbf04d0914a2cd1101c484bfa20943e2c0978e3267c5a8"
+    },
+    {
+      "id": "in-bcb-513",
+      "nome": "Instrução Normativa BCB nº 513, de 30/08/2024",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=513",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2024,
+      "version": 5.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-513/normativa.md",
+      "json": "normas/in-bcb-513/normativa.json",
+      "sha256": "429258dce754fc2406efa1615604ceda8485f4358be9de62ef5a97f14aa11043"
+    },
+    {
+      "id": "in-bcb-512",
+      "nome": "Instrução Normativa BCB nº 512, de 30/08/2024",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=512",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2024,
+      "version": 5.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-512/normativa.md",
+      "json": "normas/in-bcb-512/normativa.json",
+      "sha256": "8f95fdb337cbee7aa8fb3e0fcfe5460e9b67699c30532a356240ed754d3c373b"
+    },
+    {
+      "id": "in-bcb-491",
+      "nome": "Instrução Normativa BCB nº 491, de 23/7/2024",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=491",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2024,
+      "version": 3.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-491/normativa.md",
+      "json": "normas/in-bcb-491/normativa.json",
+      "sha256": "01f2e9282b24705e3da1c1c764023ff8e8b5c62b34e627ef5e0eaf0d8b937633"
+    },
+    {
+      "id": "in-bcb-412",
+      "nome": "Instrução Normativa BCB nº 412, de 26/09/2023",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=412",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2023,
+      "version": 1.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-412/normativa.md",
+      "json": "normas/in-bcb-412/normativa.json",
+      "sha256": "d5bc070c831eba6bd8879ab5bd6520975b50847ffa23bc4ca2f14401bd9ef953"
+    },
+    {
+      "id": "in-bcb-313",
+      "nome": "Instrução Normativa BCB nº 313, de 24/10/2022",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=313",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2022,
+      "version": 1.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-313/normativa.md",
+      "json": "normas/in-bcb-313/normativa.json",
+      "sha256": "2cf9f4a378bc1ccf2126eb0fe1335cde1fce5afa2f61247e8bb791bb9056d922"
+    },
+    {
+      "id": "in-bcb-200",
+      "nome": "Instrução Normativa BCB nº 200, de 9/12/2021",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=200",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2021,
+      "version": 2.0,
+      "revoked": true,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-200/normativa.md",
+      "json": "normas/in-bcb-200/normativa.json",
+      "sha256": "61d12cfd774607dd5ea10650f205915d738af86136ffeeaccd7f9182e96b31f9"
+    },
+    {
+      "id": "in-bcb-199",
+      "nome": "Instrução Normativa BCB nº 199, de 9/12/2021",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=199",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2021,
+      "version": 2.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-199/normativa.md",
+      "json": "normas/in-bcb-199/normativa.json",
+      "sha256": "1eb310d4b0032536ed0204890e784ffef7924354feef9505d006a78b6cc76790"
+    },
+    {
+      "id": "in-bcb-198",
+      "nome": "Instrução Normativa BCB nº 198, de 9/12/2021",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=198",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2021,
+      "version": 2.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-198/normativa.md",
+      "json": "normas/in-bcb-198/normativa.json",
+      "sha256": "c45a9a059cd01a5c8bd73cde5f427eb6c15338bdc8e61da527e782a982921ac0"
+    },
+    {
+      "id": "in-bcb-192",
+      "nome": "Instrução Normativa BCB nº 192, de 30/11/2021",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=192",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2021,
+      "version": 1.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-192/normativa.md",
+      "json": "normas/in-bcb-192/normativa.json",
+      "sha256": "9282646199976afa52fc37fc3106ebbf986b295bdfa78bfa9f5ae1b64ef3cfe2"
+    },
+    {
+      "id": "in-bcb-183",
+      "nome": "Instrução Normativa BCB nº 183, de 12/11/2021",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=183",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2021,
+      "version": 1.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-183/normativa.md",
+      "json": "normas/in-bcb-183/normativa.json",
+      "sha256": "8b55d2213a446de4a81b26ed40c9f139a470df85c60b5efb37d59232fe16d0b4"
+    },
+    {
+      "id": "in-bcb-76",
+      "nome": "Instrução Normativa BCB nº 76, de 4/02/2021",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=76",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2021,
+      "version": 1.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-76/normativa.md",
+      "json": "normas/in-bcb-76/normativa.json",
+      "sha256": "d3509ee2d4a29ebdc42f6bb9243faded06d364f28211ee33894d527674d0819b"
+    },
+    {
+      "id": "in-bcb-32",
+      "nome": "Instrução Normativa BCB nº 32, de 26/10/2020",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=32",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2020,
+      "version": 7.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-32/normativa.md",
+      "json": "normas/in-bcb-32/normativa.json",
+      "sha256": "6ab8458c5ec2fe2c38186d1645d11a513b04c2b7bfc6e9ff1625e8e928394d83"
+    },
+    {
+      "id": "in-bcb-16",
+      "nome": "Instrução Normativa BCB nº 16, de 18/09/2020",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o+Normativa+BCB&numero=16",
+      "groups": [
+        "Instruções Normativas"
+      ],
+      "year": 2020,
+      "version": 2.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/in-bcb-16/normativa.md",
+      "json": "normas/in-bcb-16/normativa.json",
+      "sha256": "2cc2d71972b6f14b36bff4b8cdfa904eda1249678a6faf2f76f2c044b6931c4e"
+    },
+    {
+      "id": "resolucao-bcb-195",
+      "nome": "Resolução BCB nº 195, de 3/3/2022",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=195",
+      "groups": [
+        "Outras Normas"
+      ],
+      "year": 2022,
+      "version": 6.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/resolucao-bcb-195/normativa.md",
+      "json": "normas/resolucao-bcb-195/normativa.json",
+      "sha256": "e321af58e6d3263f5d17a6f33a44cfd63330d5458a051c5d0c503aab1361ac72"
+    },
+    {
+      "id": "resolucao-bcb-175",
+      "nome": "Resolução BCB nº 175, de 15/12/2021",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=175",
+      "groups": [
+        "Outras Normas"
+      ],
+      "year": 2021,
+      "version": 1.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/resolucao-bcb-175/normativa.md",
+      "json": "normas/resolucao-bcb-175/normativa.json",
+      "sha256": "1983902c20b368e8580eb714593eba90829dcc64c09be125a33405d711225a4b"
+    },
+    {
+      "id": "resolucao-bcb-19",
+      "nome": "Resolução BCB nº 19, de 1/10/2020",
+      "link": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=19",
+      "groups": [
+        "Outras Normas"
+      ],
+      "year": 2020,
+      "version": 3.0,
+      "revoked": false,
+      "cancelled": false,
+      "markdown": "normas/resolucao-bcb-19/normativa.md",
+      "json": "normas/resolucao-bcb-19/normativa.json",
+      "sha256": "d694adcc3bd883b17e70bd24ab3016cf41003514b3afb4105ab25cd98a2c559c"
+    }
+  ]
+}

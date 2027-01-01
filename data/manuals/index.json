@@ -328,6 +328,168 @@
       "images": 0,
       "diagrams": 0,
       "review": []
+    },
+    {
+      "id": "i-manual-uso-marca-pix-eb27af0a",
+      "index": "i-manual-uso-marca-pix-eb27af0a/index.json",
+      "sha256": "3b78591861e4db6d34317d552fcc2f76de4feeae0c0b35e263df953631eec4d9",
+      "references": [
+        {
+          "group": "Pix · Regulamentos e Manuais",
+          "name": "Manual de Uso da Marca"
+        }
+      ],
+      "pages": 46,
+      "chapters": 25,
+      "images": 45,
+      "diagrams": 0,
+      "review": [
+        "Página 46 sem texto nativo"
+      ]
+    },
+    {
+      "id": "ii-manualdepadroesparainiciacaodopix-f4be47d1",
+      "index": "ii-manualdepadroesparainiciacaodopix-f4be47d1/index.json",
+      "sha256": "65c5e9beef7c6f2ea94ea2056cdaa7e4a327581948e02744d7e5c7e81b68709d",
+      "references": [
+        {
+          "group": "Pix · Regulamentos e Manuais",
+          "name": "Manual de Padrões para Iniciação do Pix"
+        }
+      ],
+      "pages": 133,
+      "chapters": 36,
+      "images": 17,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "iii-manualdefluxosdoprocessodeefetivacaodopix-9cbcfafc",
+      "index": "iii-manualdefluxosdoprocessodeefetivacaodopix-9cbcfafc/index.json",
+      "sha256": "0c312291c48ab12d973f5ef62bdd83a6ade75b178daa7852650877740fe7ebca",
+      "references": [
+        {
+          "group": "Pix · Regulamentos e Manuais",
+          "name": "Manual de Fluxos do Processo de Efetivação do Pix"
+        }
+      ],
+      "pages": 103,
+      "chapters": 6,
+      "images": 50,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "iv-requisitosminimosparaexperienciadousuario-7bd8cd13",
+      "index": "iv-requisitosminimosparaexperienciadousuario-7bd8cd13/index.json",
+      "sha256": "8521eb72c1eb4bd2ed141a9996b26acb9009f21186b77903f08e2cbeab1b1b0b",
+      "references": [
+        {
+          "group": "Pix · Regulamentos e Manuais",
+          "name": "Requisitos Mínimos para a Experiência do Usuário"
+        }
+      ],
+      "pages": 164,
+      "chapters": 23,
+      "images": 6,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "ix-manualdetemposdopix-71a1e2cc",
+      "index": "ix-manualdetemposdopix-71a1e2cc/index.json",
+      "sha256": "29a6ee1b2aa470f3499886b396a311ae2454ead31c865a2e2fb10434ab17edce",
+      "references": [
+        {
+          "group": "Pix · Regulamentos e Manuais",
+          "name": "Manual de Tempos do Pix"
+        }
+      ],
+      "pages": 35,
+      "chapters": 8,
+      "images": 6,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "x-manualoperacionaldodict-bf031245",
+      "index": "x-manualoperacionaldodict-bf031245/index.json",
+      "sha256": "b97a2ae8ec2086ccf74c6b23d7caac84c46913c3e153df2509629955983eb713",
+      "references": [
+        {
+          "group": "Pix · Regulamentos e Manuais",
+          "name": "Manual Operacional do DICT"
+        }
+      ],
+      "pages": 146,
+      "chapters": 23,
+      "images": 44,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "xi-manual-de-resolucao-de-disputa-245642a0",
+      "index": "xi-manual-de-resolucao-de-disputa-245642a0/index.json",
+      "sha256": "886badef635d1a0b3346065eeae04f5bbfc8c9f247d9d697aa70a554dcb6a27e",
+      "references": [
+        {
+          "group": "Pix · Regulamentos e Manuais",
+          "name": "Manual de Resolução de Disputas"
+        }
+      ],
+      "pages": 8,
+      "chapters": 4,
+      "images": 4,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "iii-manualdefluxosdoprocessodeefetivacaodopix-versao2-2-b23d81fc",
+      "index": "iii-manualdefluxosdoprocessodeefetivacaodopix-versao2-2-b23d81fc/index.json",
+      "sha256": "674ce803f1ca51d3dab701c75a3de89e0ea00c2d7cef1a0e7576ac1d8b7151dc",
+      "references": [
+        {
+          "group": "Pix · Versões futuras",
+          "name": "Manual de Fluxos do Processo de Efetivação do Pix · 2.2"
+        }
+      ],
+      "pages": 103,
+      "chapters": 6,
+      "images": 50,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "iv-requisitosminimosparaexperienciadousuario-versao7-4-35b851a6",
+      "index": "iv-requisitosminimosparaexperienciadousuario-versao7-4-35b851a6/index.json",
+      "sha256": "524f1fe978c8b776841b226024e9359ac13b949ffcf198ecabc29ff0a978a403",
+      "references": [
+        {
+          "group": "Pix · Versões futuras",
+          "name": "Requisitos Mínimos para a Experiência do Usuário · 7.4"
+        }
+      ],
+      "pages": 171,
+      "chapters": 23,
+      "images": 0,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "iv-requisitosminimosparaexperienciadousuario-versao8-0-e239c590",
+      "index": "iv-requisitosminimosparaexperienciadousuario-versao8-0-e239c590/index.json",
+      "sha256": "355fb46b71091e6cee120bf1dbfb2ea0ece65f88ea0da38c69871cb75800e7b1",
+      "references": [
+        {
+          "group": "Pix · Versões futuras",
+          "name": "Requisitos Mínimos para a Experiência do Usuário · 8.0"
+        }
+      ],
+      "pages": 182,
+      "chapters": 24,
+      "images": 6,
+      "diagrams": 0,
+      "review": []
     }
   ]
 }

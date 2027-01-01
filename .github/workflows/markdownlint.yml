@@ -27,5 +27,6 @@ jobs:
             **/*.md
             #docs/**
             #data/manuals/**
+            #data/pix/**
             #src/informes-spi/**
             #src/informes-str/**

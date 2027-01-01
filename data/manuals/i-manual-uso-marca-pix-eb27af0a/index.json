@@ -1,0 +1,992 @@
+{
+  "id": "i-manual-uso-marca-pix-eb27af0a",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/I_manual_uso_marca_pix.pdf",
+  "references": [
+    {
+      "group": "Pix · Regulamentos e Manuais",
+      "name": "Manual de Uso da Marca"
+    }
+  ],
+  "sha256": "3b78591861e4db6d34317d552fcc2f76de4feeae0c0b35e263df953631eec4d9",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 1,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "0907a1c6959bff7f05053f12a8f50d2c7b5460dedfc6ada959f695437b862e64"
+    },
+    {
+      "id": "ch-002",
+      "title": "Apresentação",
+      "path": "chapters/ch-002.md",
+      "start": 2,
+      "end": 2,
+      "sections": [],
+      "pages": [
+        {
+          "page": 2,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "ec2415528fee7847773cb74de2cdde9959cfe73e4727612c69cf5b57f70fc32b"
+    },
+    {
+      "id": "ch-003",
+      "title": "Proposta de valor",
+      "path": "chapters/ch-003.md",
+      "start": 3,
+      "end": 3,
+      "sections": [],
+      "pages": [
+        {
+          "page": 3,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "9fc37fe781e849b94904c6a37442667a2ac262e2dba45d9cef126f7a1c0c3978"
+    },
+    {
+      "id": "ch-004",
+      "title": "Atributos da marca",
+      "path": "chapters/ch-004.md",
+      "start": 4,
+      "end": 4,
+      "sections": [],
+      "pages": [
+        {
+          "page": 4,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "71e92042cd79c3118d9a5e30622fbf61219fe4850fdb11e4c693bd6183f484f8"
+    },
+    {
+      "id": "ch-005",
+      "title": "A marca Pix",
+      "path": "chapters/ch-005.md",
+      "start": 5,
+      "end": 6,
+      "sections": [],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 6,
+          "line": 92,
+          "assets": []
+        }
+      ],
+      "sha256": "fd879697914cec08884f3378ae0303b82f4826acf8ba8015e761be705566ecab"
+    },
+    {
+      "id": "ch-006",
+      "title": "Proporções",
+      "path": "chapters/ch-006.md",
+      "start": 7,
+      "end": 7,
+      "sections": [],
+      "pages": [
+        {
+          "page": 7,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "2a074ce1f0fc840a39b1ed30881b8b6d828263cc798fe463c728a33e5461ecae"
+    },
+    {
+      "id": "ch-007",
+      "title": "Área de proteção",
+      "path": "chapters/ch-007.md",
+      "start": 8,
+      "end": 8,
+      "sections": [],
+      "pages": [
+        {
+          "page": 8,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "3dd82e20e3028c63fbd03ee9ea97acd6961afbeb0b5486c692965cdc445a9a60"
+    },
+    {
+      "id": "ch-008",
+      "title": "Redução máxima",
+      "path": "chapters/ch-008.md",
+      "start": 9,
+      "end": 9,
+      "sections": [],
+      "pages": [
+        {
+          "page": 9,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "e52f18e0d157da1765418177043f6f2a9e3f063702a501ce71a241f3e1a309cf"
+    },
+    {
+      "id": "ch-009",
+      "title": "Cores",
+      "path": "chapters/ch-009.md",
+      "start": 10,
+      "end": 10,
+      "sections": [],
+      "pages": [
+        {
+          "page": 10,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "6e16705e45317ef2d5739557ea51a44daf58688885cd7e2693467fb273353c6b"
+    },
+    {
+      "id": "ch-010",
+      "title": "Assinatura",
+      "path": "chapters/ch-010.md",
+      "start": 11,
+      "end": 11,
+      "sections": [],
+      "pages": [
+        {
+          "page": 11,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "c3a34fa52af736850dff49c5af54efaf02c42049978c37feac0197374a30c3e9"
+    },
+    {
+      "id": "ch-011",
+      "title": "Fundos coloridos",
+      "path": "chapters/ch-011.md",
+      "start": 12,
+      "end": 12,
+      "sections": [],
+      "pages": [
+        {
+          "page": 12,
+          "line": 3,
+          "assets": [
+            "assets/01f20f24909c737b3c26d669477375767e18478b749185d0011615b4130f74cf.png",
+            "assets/c2a03cb0c935b0656a745b1fde44fc5e29391d3fa112bccb3bb838609056b7ee.png",
+            "assets/72720671f6e5ecdd9d7ba0cafac6fd907c4ab355abb03d9603c7249281b078c5.png",
+            "assets/0d26ca9bdc76e49d3599fa1c859a6c78c8a315f3902af99c53b998016a4829a4.png",
+            "assets/e5ec77421917fb5e33f754814b7b85e1f4387088deafc10e7ddf24a17a798e5c.png",
+            "assets/9095bfc54055bd4db81e9c3e76c1bf02c4c38994285b2e639d837109dd530759.png"
+          ]
+        }
+      ],
+      "sha256": "36bec9e42e484f1ae86aa6fc178f921a7989c70a9a78dee3a303ff89ef685101"
+    },
+    {
+      "id": "ch-012",
+      "title": "Símbolo Pix",
+      "path": "chapters/ch-012.md",
+      "start": 13,
+      "end": 17,
+      "sections": [],
+      "pages": [
+        {
+          "page": 13,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 14,
+          "line": 100,
+          "assets": []
+        },
+        {
+          "page": 15,
+          "line": 222,
+          "assets": [
+            "assets/d5bc602e328a8fe15adfb7485ccfe25fb84d7d2de19ca56c3dec209b08305bc9.png",
+            "assets/205f1812cef06b57b4dede934cc8547c737fe89faa32649b8004fd931d0364fb.png",
+            "assets/ed4dd423ddb4b22f3eb7adf356424e8fa06c1f60cee0d647decf67a5f504f420.png",
+            "assets/480d5d7c8811591bbd041e806e5ec7c684109dfd95542c503ab05236af8fd1c5.png",
+            "assets/dad5ed4494963b0742dba4cb440aab062a907c4c2a61dec1ab328e329a3e977c.png",
+            "assets/1e0d83ae13ce12cd773db4ec51c9ffdbf9a1d0d660e4f5c420ed1a2bd120801d.png",
+            "assets/9e6fb9889a199495b6b7d70cbcdc62d7ccaa39c2e3dffbfc62c56acacdf887e6.png",
+            "assets/eabeb6cedbf242e41cf8eda0766442956e2ff6214e2591508e98bf3110a403c6.png",
+            "assets/f0ebb31fccbd34d65a7b056fd6583750fb36185f844eb9170783f5c419fac7ce.png",
+            "assets/9888ef66a206b85ab9b47078282cc69839b522fe470ecaa28b90aa0e760c5cb8.png",
+            "assets/46cfae5228682ae87fadeeeac246dabeb343997a01a41d2058d8f9e9806fb578.png"
+          ]
+        },
+        {
+          "page": 16,
+          "line": 348,
+          "assets": [
+            "assets/f8e0a7b5d322f390acfa7672f300164f03fa7690db232de3d8cf566f3b874864.png",
+            "assets/87817de9ac0b1bf141b8c6b8d543991cba647b5c1ca4a8f154e7fabd63f7908c.png",
+            "assets/1872d51c4945251f9569e1a478f449ea8f7247b063a691d2313267811bc48414.png",
+            "assets/f69f6df9d34cc73c814c5565fc4d0815ae62aaacdea2b969dbc504fb11352922.png",
+            "assets/607199c2c0c2997d16c3c2db1f8e2e4b8bf407e6a742b49186164be3ed6349a5.png",
+            "assets/4d0e81e7cbafedd39cdbffef0619e356583ebb83b9982ab406c71118d1087491.png",
+            "assets/375002e49288a88540b96e8b47c8de4a07e2e4f90a335bbce0154606b40765f5.png",
+            "assets/75ce370c3d45555c5e90f700eb609ce0187cc1711e492ccdac8a19a2f62ef77f.png",
+            "assets/a253c0b17ad534e76823895d1a0e96a51c9108c38a8ce62844f69eb4b6016894.png",
+            "assets/2a0ba8f0701baea50c215827f5e7b7b4286edb9c891f452740c292b2667b3f97.png"
+          ]
+        },
+        {
+          "page": 17,
+          "line": 441,
+          "assets": [
+            "assets/5f0dac5b0fb2f6f344f14bbd77f81b717520f84637530f086acdb5c909a0f080.png",
+            "assets/cd168a1541af37837eeaabd8fea0ed7c02e14d01e6bdb95bc5d1811554f6fb34.png",
+            "assets/2d13bae1d3fa4482da3ea0f5ffbcd705282b7ad26d926e6576dc4674b21f9beb.png",
+            "assets/f23f155f7d904a089cad0baf47bbc46bcb91250a5476be67a1580143278475f0.png",
+            "assets/b8ad38840af19cb104c60a21924ab64768a92730098cd184b5e570ddd996f8c1.png"
+          ]
+        }
+      ],
+      "sha256": "9d3289fc29faa867c03593f71445cfaae63f049c782ec54276d2b25b91c5c86b"
+    },
+    {
+      "id": "ch-013",
+      "title": "Paridade",
+      "path": "chapters/ch-013.md",
+      "start": 18,
+      "end": 19,
+      "sections": [],
+      "pages": [
+        {
+          "page": 18,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 19,
+          "line": 89,
+          "assets": []
+        }
+      ],
+      "sha256": "f4c68305c006b0c93111eeef1950fb77fd13cda974a3854a3be2f90d5d4251c9"
+    },
+    {
+      "id": "ch-014",
+      "title": "Marcas derivadas",
+      "path": "chapters/ch-014.md",
+      "start": 20,
+      "end": 28,
+      "sections": [],
+      "pages": [
+        {
+          "page": 20,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 21,
+          "line": 87,
+          "assets": []
+        },
+        {
+          "page": 22,
+          "line": 177,
+          "assets": []
+        },
+        {
+          "page": 23,
+          "line": 285,
+          "assets": []
+        },
+        {
+          "page": 24,
+          "line": 371,
+          "assets": []
+        },
+        {
+          "page": 25,
+          "line": 471,
+          "assets": []
+        },
+        {
+          "page": 26,
+          "line": 567,
+          "assets": []
+        },
+        {
+          "page": 27,
+          "line": 635,
+          "assets": []
+        },
+        {
+          "page": 28,
+          "line": 726,
+          "assets": []
+        }
+      ],
+      "sha256": "3b1c63bd65e410557524e0254aa0171826bcd8756666026ce4eb292b9e756ff9"
+    },
+    {
+      "id": "ch-015",
+      "title": "Nome Pix",
+      "path": "chapters/ch-015.md",
+      "start": 29,
+      "end": 29,
+      "sections": [],
+      "pages": [
+        {
+          "page": 29,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "f79ec9ff0576afadb0ef99e47ca564061b0f2dffc18a626f69ce3a88877fd7a4"
+    },
+    {
+      "id": "ch-016",
+      "title": "Pix em textos",
+      "path": "chapters/ch-016.md",
+      "start": 30,
+      "end": 31,
+      "sections": [],
+      "pages": [
+        {
+          "page": 30,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 31,
+          "line": 163,
+          "assets": [
+            "assets/cca23dfcc410f15cb2ff80e6c36db96ef4d78a1fb8161de5d5f7e803c388a71c.png",
+            "assets/e1c9a96f9b1199b99695d691039eb54d024fde6ed124ac6eb77f61dd35507d28.png",
+            "assets/108c3ef31339b1ca266fd921ee2e0620d11001c95b2d9e38a3ba70ad595339f6.png",
+            "assets/718130d64b95f3acb0489f8e2d14bd5210113401a1a63636ffbbab1964a25314.png",
+            "assets/55c3126f7d60e77ed0235423cb4d45b49ccfc23a2b42ffe7baaf79936b816460.png",
+            "assets/e81c351791f8b2a5da78ac0f4f1e468f0d6212ef0cba771c71a3e18dc50d98c3.png",
+            "assets/d1415d8f13acc1fee13c3b23fdff759f5073d85ee2686d2b6b19b47ce2a44815.png",
+            "assets/b8f787ce8416a2f766a86023b9c3a8155fd3c8fe5ec3efe9bb1700aa8ead98c9.png",
+            "assets/ce784abe2480a06caf09e9fd53c8ab69e53f18ff2e0a58e3b6153f1ead43f225.png",
+            "assets/5c41feb447e99f1fa779b943cb5e6c12f8e28872202b81cf5ed4de163389ddf9.png"
+          ]
+        }
+      ],
+      "sha256": "76579592b6e1ed8dfbd9dfcbc16794f53ba1033e43b6daef0f50c27d754d2a02"
+    },
+    {
+      "id": "ch-017",
+      "title": "Powered by Pix",
+      "path": "chapters/ch-017.md",
+      "start": 32,
+      "end": 32,
+      "sections": [],
+      "pages": [
+        {
+          "page": 32,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "f1e850fe370066bc6b2973dc37a3524cc0819c963a26bf2eaa7e30b07c504e47"
+    },
+    {
+      "id": "ch-018",
+      "title": "Uso incorreto",
+      "path": "chapters/ch-018.md",
+      "start": 33,
+      "end": 34,
+      "sections": [],
+      "pages": [
+        {
+          "page": 33,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 34,
+          "line": 77,
+          "assets": [
+            "assets/68999e138702cff3d0f3c3f372dbcbc9d5b92f0010b0847413151c98828ab1a5.png",
+            "assets/50f3a71a4110918c0a3753abdd0d3e97952d06c8f3693079b7d45802effbace6.png"
+          ]
+        }
+      ],
+      "sha256": "bfb38f86963681acbf3bfb27c0b48240ce0e2f9822a7741d2ba29f83a44e7a2b"
+    },
+    {
+      "id": "ch-019",
+      "title": "Convivência",
+      "path": "chapters/ch-019.md",
+      "start": 35,
+      "end": 35,
+      "sections": [],
+      "pages": [
+        {
+          "page": 35,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "7b408ffacfccf714f05d949b8054cd5ed58fba26e1599fab4d810bfc50b20a7c"
+    },
+    {
+      "id": "ch-020",
+      "title": "Preserve a marca",
+      "path": "chapters/ch-020.md",
+      "start": 36,
+      "end": 36,
+      "sections": [],
+      "pages": [
+        {
+          "page": 36,
+          "line": 3,
+          "assets": [
+            "assets/8ea18c335386be828dde32b6f8b286a7d3079e5c2db69da7e88db6c75c6fbd7f.png"
+          ]
+        }
+      ],
+      "sha256": "4b029fbe1cd56fd658e7afb005681ba1fcd66f1bf4545d875fd2993c4965ddea"
+    },
+    {
+      "id": "ch-021",
+      "title": "Key messages",
+      "path": "chapters/ch-021.md",
+      "start": 37,
+      "end": 37,
+      "sections": [],
+      "pages": [
+        {
+          "page": 37,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "7974c3bc3e973338c7703b4e2d59a81d31d22ae98d93aa8fedb77aa5e5a88fa8"
+    },
+    {
+      "id": "ch-022",
+      "title": "Como falar do Pix",
+      "path": "chapters/ch-022.md",
+      "start": 38,
+      "end": 38,
+      "sections": [],
+      "pages": [
+        {
+          "page": 38,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "35837b93dc021c6c32e33e2be9045949bb9eb52b146dff6853030a5990b9ab50"
+    },
+    {
+      "id": "ch-023",
+      "title": "E da Chave Pix",
+      "path": "chapters/ch-023.md",
+      "start": 39,
+      "end": 39,
+      "sections": [],
+      "pages": [
+        {
+          "page": 39,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "cd6c27682ee5ba5c4a84a7b055a3af524f51bea0bcce1c4044f2444bd3abb3fd"
+    },
+    {
+      "id": "ch-024",
+      "title": "Glossário",
+      "path": "chapters/ch-024.md",
+      "start": 40,
+      "end": 40,
+      "sections": [],
+      "pages": [
+        {
+          "page": 40,
+          "line": 3,
+          "assets": []
+        }
+      ],
+      "sha256": "c1550097d80227aed3f398d4db2465c54c5936f8d816083a7162a5535d247c4f"
+    },
+    {
+      "id": "ch-025",
+      "title": "Controle de versões",
+      "path": "chapters/ch-025.md",
+      "start": 41,
+      "end": 46,
+      "sections": [],
+      "pages": [
+        {
+          "page": 41,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 42,
+          "line": 102,
+          "assets": []
+        },
+        {
+          "page": 43,
+          "line": 194,
+          "assets": []
+        },
+        {
+          "page": 44,
+          "line": 289,
+          "assets": []
+        },
+        {
+          "page": 45,
+          "line": 360,
+          "assets": []
+        },
+        {
+          "page": 46,
+          "line": 384,
+          "assets": []
+        }
+      ],
+      "sha256": "0ac1e6612a010480160affdea87f6fb6f8d06eea70059ebabb52929056308066"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/01f20f24909c737b3c26d669477375767e18478b749185d0011615b4130f74cf.png",
+      "width": 409,
+      "height": 216,
+      "pixel_sha256": "01f20f24909c737b3c26d669477375767e18478b749185d0011615b4130f74cf",
+      "diagram_status": "revisar",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "path": "assets/c2a03cb0c935b0656a745b1fde44fc5e29391d3fa112bccb3bb838609056b7ee.png",
+      "width": 409,
+      "height": 216,
+      "pixel_sha256": "c2a03cb0c935b0656a745b1fde44fc5e29391d3fa112bccb3bb838609056b7ee",
+      "diagram_status": "revisar",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "path": "assets/72720671f6e5ecdd9d7ba0cafac6fd907c4ab355abb03d9603c7249281b078c5.png",
+      "width": 409,
+      "height": 216,
+      "pixel_sha256": "72720671f6e5ecdd9d7ba0cafac6fd907c4ab355abb03d9603c7249281b078c5",
+      "diagram_status": "revisar",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "path": "assets/e5ec77421917fb5e33f754814b7b85e1f4387088deafc10e7ddf24a17a798e5c.png",
+      "width": 409,
+      "height": 216,
+      "pixel_sha256": "e5ec77421917fb5e33f754814b7b85e1f4387088deafc10e7ddf24a17a798e5c",
+      "diagram_status": "revisar",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "path": "assets/0d26ca9bdc76e49d3599fa1c859a6c78c8a315f3902af99c53b998016a4829a4.png",
+      "width": 409,
+      "height": 216,
+      "pixel_sha256": "0d26ca9bdc76e49d3599fa1c859a6c78c8a315f3902af99c53b998016a4829a4",
+      "diagram_status": "revisar",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "path": "assets/9095bfc54055bd4db81e9c3e76c1bf02c4c38994285b2e639d837109dd530759.png",
+      "width": 409,
+      "height": 216,
+      "pixel_sha256": "9095bfc54055bd4db81e9c3e76c1bf02c4c38994285b2e639d837109dd530759",
+      "diagram_status": "revisar",
+      "pages": [
+        12
+      ]
+    },
+    {
+      "path": "assets/9888ef66a206b85ab9b47078282cc69839b522fe470ecaa28b90aa0e760c5cb8.png",
+      "width": 372,
+      "height": 24,
+      "pixel_sha256": "9888ef66a206b85ab9b47078282cc69839b522fe470ecaa28b90aa0e760c5cb8",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/46cfae5228682ae87fadeeeac246dabeb343997a01a41d2058d8f9e9806fb578.png",
+      "width": 284,
+      "height": 7,
+      "pixel_sha256": "46cfae5228682ae87fadeeeac246dabeb343997a01a41d2058d8f9e9806fb578",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/205f1812cef06b57b4dede934cc8547c737fe89faa32649b8004fd931d0364fb.png",
+      "width": 71,
+      "height": 10,
+      "pixel_sha256": "205f1812cef06b57b4dede934cc8547c737fe89faa32649b8004fd931d0364fb",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/d5bc602e328a8fe15adfb7485ccfe25fb84d7d2de19ca56c3dec209b08305bc9.png",
+      "width": 16,
+      "height": 15,
+      "pixel_sha256": "d5bc602e328a8fe15adfb7485ccfe25fb84d7d2de19ca56c3dec209b08305bc9",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/ed4dd423ddb4b22f3eb7adf356424e8fa06c1f60cee0d647decf67a5f504f420.png",
+      "width": 8,
+      "height": 7,
+      "pixel_sha256": "ed4dd423ddb4b22f3eb7adf356424e8fa06c1f60cee0d647decf67a5f504f420",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/480d5d7c8811591bbd041e806e5ec7c684109dfd95542c503ab05236af8fd1c5.png",
+      "width": 590,
+      "height": 426,
+      "pixel_sha256": "480d5d7c8811591bbd041e806e5ec7c684109dfd95542c503ab05236af8fd1c5",
+      "diagram_status": "revisar",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/dad5ed4494963b0742dba4cb440aab062a907c4c2a61dec1ab328e329a3e977c.png",
+      "width": 1040,
+      "height": 518,
+      "pixel_sha256": "dad5ed4494963b0742dba4cb440aab062a907c4c2a61dec1ab328e329a3e977c",
+      "diagram_status": "revisar",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/1e0d83ae13ce12cd773db4ec51c9ffdbf9a1d0d660e4f5c420ed1a2bd120801d.png",
+      "width": 225,
+      "height": 157,
+      "pixel_sha256": "1e0d83ae13ce12cd773db4ec51c9ffdbf9a1d0d660e4f5c420ed1a2bd120801d",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/9e6fb9889a199495b6b7d70cbcdc62d7ccaa39c2e3dffbfc62c56acacdf887e6.png",
+      "width": 225,
+      "height": 157,
+      "pixel_sha256": "9e6fb9889a199495b6b7d70cbcdc62d7ccaa39c2e3dffbfc62c56acacdf887e6",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/eabeb6cedbf242e41cf8eda0766442956e2ff6214e2591508e98bf3110a403c6.png",
+      "width": 227,
+      "height": 145,
+      "pixel_sha256": "eabeb6cedbf242e41cf8eda0766442956e2ff6214e2591508e98bf3110a403c6",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/f0ebb31fccbd34d65a7b056fd6583750fb36185f844eb9170783f5c419fac7ce.png",
+      "width": 114,
+      "height": 145,
+      "pixel_sha256": "f0ebb31fccbd34d65a7b056fd6583750fb36185f844eb9170783f5c419fac7ce",
+      "pages": [
+        15
+      ]
+    },
+    {
+      "path": "assets/375002e49288a88540b96e8b47c8de4a07e2e4f90a335bbce0154606b40765f5.png",
+      "width": 372,
+      "height": 25,
+      "pixel_sha256": "375002e49288a88540b96e8b47c8de4a07e2e4f90a335bbce0154606b40765f5",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "path": "assets/75ce370c3d45555c5e90f700eb609ce0187cc1711e492ccdac8a19a2f62ef77f.png",
+      "width": 283,
+      "height": 7,
+      "pixel_sha256": "75ce370c3d45555c5e90f700eb609ce0187cc1711e492ccdac8a19a2f62ef77f",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "path": "assets/f69f6df9d34cc73c814c5565fc4d0815ae62aaacdea2b969dbc504fb11352922.png",
+      "width": 71,
+      "height": 10,
+      "pixel_sha256": "f69f6df9d34cc73c814c5565fc4d0815ae62aaacdea2b969dbc504fb11352922",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "path": "assets/f8e0a7b5d322f390acfa7672f300164f03fa7690db232de3d8cf566f3b874864.png",
+      "width": 15,
+      "height": 16,
+      "pixel_sha256": "f8e0a7b5d322f390acfa7672f300164f03fa7690db232de3d8cf566f3b874864",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "path": "assets/607199c2c0c2997d16c3c2db1f8e2e4b8bf407e6a742b49186164be3ed6349a5.png",
+      "width": 7,
+      "height": 8,
+      "pixel_sha256": "607199c2c0c2997d16c3c2db1f8e2e4b8bf407e6a742b49186164be3ed6349a5",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "path": "assets/2a0ba8f0701baea50c215827f5e7b7b4286edb9c891f452740c292b2667b3f97.png",
+      "width": 372,
+      "height": 24,
+      "pixel_sha256": "2a0ba8f0701baea50c215827f5e7b7b4286edb9c891f452740c292b2667b3f97",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "path": "assets/a253c0b17ad534e76823895d1a0e96a51c9108c38a8ce62844f69eb4b6016894.png",
+      "width": 284,
+      "height": 7,
+      "pixel_sha256": "a253c0b17ad534e76823895d1a0e96a51c9108c38a8ce62844f69eb4b6016894",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "path": "assets/1872d51c4945251f9569e1a478f449ea8f7247b063a691d2313267811bc48414.png",
+      "width": 70,
+      "height": 11,
+      "pixel_sha256": "1872d51c4945251f9569e1a478f449ea8f7247b063a691d2313267811bc48414",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "path": "assets/87817de9ac0b1bf141b8c6b8d543991cba647b5c1ca4a8f154e7fabd63f7908c.png",
+      "width": 15,
+      "height": 15,
+      "pixel_sha256": "87817de9ac0b1bf141b8c6b8d543991cba647b5c1ca4a8f154e7fabd63f7908c",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "path": "assets/4d0e81e7cbafedd39cdbffef0619e356583ebb83b9982ab406c71118d1087491.png",
+      "width": 7,
+      "height": 7,
+      "pixel_sha256": "4d0e81e7cbafedd39cdbffef0619e356583ebb83b9982ab406c71118d1087491",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "path": "assets/b8ad38840af19cb104c60a21924ab64768a92730098cd184b5e570ddd996f8c1.png",
+      "width": 372,
+      "height": 24,
+      "pixel_sha256": "b8ad38840af19cb104c60a21924ab64768a92730098cd184b5e570ddd996f8c1",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "path": "assets/f23f155f7d904a089cad0baf47bbc46bcb91250a5476be67a1580143278475f0.png",
+      "width": 283,
+      "height": 7,
+      "pixel_sha256": "f23f155f7d904a089cad0baf47bbc46bcb91250a5476be67a1580143278475f0",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "path": "assets/cd168a1541af37837eeaabd8fea0ed7c02e14d01e6bdb95bc5d1811554f6fb34.png",
+      "width": 71,
+      "height": 10,
+      "pixel_sha256": "cd168a1541af37837eeaabd8fea0ed7c02e14d01e6bdb95bc5d1811554f6fb34",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "path": "assets/5f0dac5b0fb2f6f344f14bbd77f81b717520f84637530f086acdb5c909a0f080.png",
+      "width": 15,
+      "height": 15,
+      "pixel_sha256": "5f0dac5b0fb2f6f344f14bbd77f81b717520f84637530f086acdb5c909a0f080",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "path": "assets/2d13bae1d3fa4482da3ea0f5ffbcd705282b7ad26d926e6576dc4674b21f9beb.png",
+      "width": 7,
+      "height": 7,
+      "pixel_sha256": "2d13bae1d3fa4482da3ea0f5ffbcd705282b7ad26d926e6576dc4674b21f9beb",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "path": "assets/ce784abe2480a06caf09e9fd53c8ab69e53f18ff2e0a58e3b6153f1ead43f225.png",
+      "width": 373,
+      "height": 24,
+      "pixel_sha256": "ce784abe2480a06caf09e9fd53c8ab69e53f18ff2e0a58e3b6153f1ead43f225",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/cca23dfcc410f15cb2ff80e6c36db96ef4d78a1fb8161de5d5f7e803c388a71c.png",
+      "width": 20,
+      "height": 12,
+      "pixel_sha256": "cca23dfcc410f15cb2ff80e6c36db96ef4d78a1fb8161de5d5f7e803c388a71c",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/55c3126f7d60e77ed0235423cb4d45b49ccfc23a2b42ffe7baaf79936b816460.png",
+      "width": 71,
+      "height": 10,
+      "pixel_sha256": "55c3126f7d60e77ed0235423cb4d45b49ccfc23a2b42ffe7baaf79936b816460",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/108c3ef31339b1ca266fd921ee2e0620d11001c95b2d9e38a3ba70ad595339f6.png",
+      "width": 16,
+      "height": 16,
+      "pixel_sha256": "108c3ef31339b1ca266fd921ee2e0620d11001c95b2d9e38a3ba70ad595339f6",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/d1415d8f13acc1fee13c3b23fdff759f5073d85ee2686d2b6b19b47ce2a44815.png",
+      "width": 8,
+      "height": 8,
+      "pixel_sha256": "d1415d8f13acc1fee13c3b23fdff759f5073d85ee2686d2b6b19b47ce2a44815",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/5c41feb447e99f1fa779b943cb5e6c12f8e28872202b81cf5ed4de163389ddf9.png",
+      "width": 372,
+      "height": 25,
+      "pixel_sha256": "5c41feb447e99f1fa779b943cb5e6c12f8e28872202b81cf5ed4de163389ddf9",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/e1c9a96f9b1199b99695d691039eb54d024fde6ed124ac6eb77f61dd35507d28.png",
+      "width": 13,
+      "height": 5,
+      "pixel_sha256": "e1c9a96f9b1199b99695d691039eb54d024fde6ed124ac6eb77f61dd35507d28",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/e81c351791f8b2a5da78ac0f4f1e468f0d6212ef0cba771c71a3e18dc50d98c3.png",
+      "width": 71,
+      "height": 10,
+      "pixel_sha256": "e81c351791f8b2a5da78ac0f4f1e468f0d6212ef0cba771c71a3e18dc50d98c3",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/718130d64b95f3acb0489f8e2d14bd5210113401a1a63636ffbbab1964a25314.png",
+      "width": 15,
+      "height": 15,
+      "pixel_sha256": "718130d64b95f3acb0489f8e2d14bd5210113401a1a63636ffbbab1964a25314",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/b8f787ce8416a2f766a86023b9c3a8155fd3c8fe5ec3efe9bb1700aa8ead98c9.png",
+      "width": 7,
+      "height": 7,
+      "pixel_sha256": "b8f787ce8416a2f766a86023b9c3a8155fd3c8fe5ec3efe9bb1700aa8ead98c9",
+      "pages": [
+        31
+      ]
+    },
+    {
+      "path": "assets/68999e138702cff3d0f3c3f372dbcbc9d5b92f0010b0847413151c98828ab1a5.png",
+      "width": 471,
+      "height": 248,
+      "pixel_sha256": "68999e138702cff3d0f3c3f372dbcbc9d5b92f0010b0847413151c98828ab1a5",
+      "diagram_status": "revisar",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "path": "assets/50f3a71a4110918c0a3753abdd0d3e97952d06c8f3693079b7d45802effbace6.png",
+      "width": 470,
+      "height": 248,
+      "pixel_sha256": "50f3a71a4110918c0a3753abdd0d3e97952d06c8f3693079b7d45802effbace6",
+      "diagram_status": "revisar",
+      "pages": [
+        34
+      ]
+    },
+    {
+      "path": "assets/8ea18c335386be828dde32b6f8b286a7d3079e5c2db69da7e88db6c75c6fbd7f.png",
+      "width": 1590,
+      "height": 1099,
+      "pixel_sha256": "8ea18c335386be828dde32b6f8b286a7d3079e5c2db69da7e88db6c75c6fbd7f",
+      "diagram_status": "revisar",
+      "pages": [
+        36
+      ]
+    }
+  ],
+  "pages": 46,
+  "review": [
+    "Página 46 sem texto nativo"
+  ]
+}

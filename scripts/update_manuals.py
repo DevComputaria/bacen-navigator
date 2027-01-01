@@ -50,6 +50,36 @@ def clean(s):
     return " ".join(s.replace("\u200b", "").split())
 
 
+def pix_sections(doc, key):
+    if key.startswith("i-manual-uso-marca-pix-"):
+        links = {a["page"] + 1: clean(doc[1].get_textbox(a["from"]))
+                 for a in doc[1].get_links() if 0 < a.get("page", 0) < len(doc)}
+        return [dict(page=n, level=1, title=t, y=0) for n, t in sorted(links.items()) if t]
+    if key.startswith("iv-requisitosminimosparaexperienciadousuario-"):
+        # O índice é um mosaico sem links. As faixas estão fora da ordem de leitura.
+        text = clean(doc[2].get_text())
+        titles = [
+            "Introdução", "Obrigações e Recomendações Gerais", "Pix com chave Pix",
+            "Pix com inserção manual dos dados de conta transacional", "Geração de QR Code estático",
+            "Pagamento através de QR Code estático",
+            "Pagamento imediato ou com vencimento através de QR Code dinâmico", "Extrato",
+            "Devolução", "Minhas Chaves", "Meus Limites Pix", "Pix Agendado", "Pix Copia e Cola",
+            "Pix Saque e Pix Troco", "Pix Automático", "Autoatendimento MED",
+            "Oferta de crédito durante a iniciação de transações Pix",
+            "Serviços de iniciação de transação de pagamento no Pix", "Integração com Lista de Contatos",
+            "Pix em Internet Banking", "Acessibilidade no Pix", "Anexo I", "Histórico de revisão",
+        ]
+        titles = [t for t in titles if t in text]
+        ranges = sorted((int(a), int(b)) for a, b in re.findall(r"(\d+) - (\d+)", text))
+        pages = [4] + [a for a, b in ranges]
+        if (len(titles) < 22 or len(pages) != len(titles) or pages[1] != 5
+                or ranges[-1][1] > len(doc) or "Introdução 04" not in text
+                or any(b + 1 != n for (_, b), n in zip(ranges, pages[2:]))):
+            raise ValueError("Revisar índice de experiência do usuário Pix")
+        return [dict(page=n, level=1, title=t, y=0) for n, t in zip(pages, titles)]
+    return []
+
+
 def contents(doc):
     """Usa os destinos internos e a posição vertical, inclusive em páginas compartilhadas."""
     entries = {}
@@ -58,14 +88,14 @@ def contents(doc):
         if re.search(r"ÍNDICE DE (FIGURAS|TABELAS)", text[:250]):
             continue
         links = [a for a in page.get_links() if a["kind"] == pdf.LINK_GOTO and 0 <= a["page"] < len(doc)]
-        if not links or not re.search(r"\.{4,}", text):
+        if not links or not re.search(r"\.{4,}|-{8,}", text):
             continue
         words = page.get_text("words")
         margin = min(a["from"].x0 for a in links)
         for link in links:
             rect = link["from"]
             title = clean(" ".join(w[4] for w in words if rect.y0 <= (w[1]+w[3])/2 < rect.y1))
-            title = re.sub(r"\.{2,}.*$", "", title).strip()
+            title = re.sub(r"(?:\.{2,}|-{8,}).*$", "", title).strip()
             if not title or title.startswith("•"):
                 continue
             point = (link["page"] + 1, round(link["to"].y))
@@ -157,7 +187,7 @@ def process(folder, source, diagrams):
     cache = {}
     with pdf.open(source_pdf) as doc:
         index["pages"] = len(doc)
-        sections = contents(doc)
+        sections = pix_sections(doc, source.get("id", "")) or contents(doc)
         index["review"] = [] if sections else ["Sem sumário reconhecido. Revisar segmentação."]
         if not sections or sections[0]["page"] != 1:
             sections.insert(0, dict(page=1, y=0, level=1, title="Elementos iniciais" if sections else "Documento"))
@@ -186,7 +216,7 @@ def process(folder, source, diagrams):
             for i, section in enumerate(boundaries):
                 y = section["y"]
                 if i == 0 and (not chapters or (section["level"] == 1 and y < 220)):
-                    y = -1
+                    y = float("-inf")
                 events.append((y - 4, "heading", section))
             for _, kind, value in sorted(events, key=lambda e: e[0]):
                 if kind == "heading" and (value["level"] == 1 or not chapters):
@@ -344,6 +374,40 @@ def summary(info):
                 review=info["review"])
 
 
+PIX = ROOT / "data/pix"
+
+
+def future_versions(info):
+    with pdf.open(ARCHIVE / info["id"] / "original.pdf") as doc:
+        for link in doc[0].get_links():
+            url = link.get("uri", "")
+            if "/versoes_futuras/" in url and url.lower().endswith(".pdf"):
+                version = re.search(r"versao([0-9-]+).pdf$", url, re.I)
+                label = version[1].replace("-", ".") if version else Path(url).stem
+                yield dict(url=url, group="Pix · Versões futuras",
+                           name=info["references"][0]["name"] + " · " + label)
+
+
+def pix_index(results, pix, future):
+    shared = {"Manual de Redes do SFN": "manual-de-redes-do-sfn-",
+              "Manual de Segurança do SFN": "manual-de-seguranca-do-sfn-",
+              "Catálogo de Serviços do SFN": "catalogo-de-servicos-do-sfn-volume-",
+              "Manual das Interfaces de Comunicação": "manual-das-interfaces-de-comunicacao-"}
+    refs = {}
+    for row in pix["shared"]:
+        prefix = shared[row["name"]]
+        refs[row["name"]] = ["../manuals/" + r["index"] for r in results if r["id"].startswith(prefix)]
+    if set(refs) != set(shared) or not all(refs.values()):
+        raise ValueError("Verificar referências compartilhadas do Pix")
+    for row in sources(pix).values():
+        refs[row["references"][0]["name"]] = ["../manuals/" + row["id"] + "/index.json"]
+    penalties = next(a for a in pix["acts"] if a["id"] == "resolucao-bcb-507")
+    refs["Manual de Penalidades"] = [penalties["markdown"]]
+    versions = [dict(**r, index="../manuals/" + r["id"] + "/index.json")
+                for r in sources(dict(documents=future)).values()] if future else []
+    dump(PIX / "manuals.json", dict(manuals=refs, future=versions))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--offline", action="store_true", help="Usa os PDFs locais")
@@ -353,10 +417,21 @@ def main():
     diagrams = load(TOOLS / "diagrams.json")
     results = []
     failures = []
-    for source in sources(load(CATALOG)).values():
+    pix = load(PIX / "index.json")
+    direct = {r["url"] for r in pix["documents"]}
+    queue = list(sources(dict(documents=load(CATALOG)["documents"] + pix["documents"])).values())
+    seen = {r["url"] for r in queue}
+    future = []
+    for source in queue:
         try:
             info = update(source, diagrams, args.offline, args.force)
             print(source["id"], info["pages"], flush=True)
+            if source["url"] in direct:
+                for row in future_versions(info):
+                    if row["url"] not in seen:
+                        queue.extend(sources(dict(documents=[row])).values())
+                        seen.add(row["url"])
+                        future.append(row)
         except Exception as error:
             failures.append(f"{source['id']}: {error}")
             print(failures[-1], flush=True)
@@ -366,6 +441,7 @@ def main():
         results.append(summary(info))
     if failures:
         raise SystemExit("\n".join(failures))
+    pix_index(results, pix, future)
     dump(ARCHIVE / "index.json", {"documents": results})
     pending = []
     for entry in results:

@@ -1,0 +1,175 @@
+{
+  "id": "xi-manual-de-resolucao-de-disputa-245642a0",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/XI_Manual_de_resolucao_de_disputa.pdf",
+  "references": [
+    {
+      "group": "Pix · Regulamentos e Manuais",
+      "name": "Manual de Resolução de Disputas"
+    }
+  ],
+  "sha256": "886badef635d1a0b3346065eeae04f5bbfc8c9f247d9d697aa70a554dcb6a27e",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 3,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": [
+            "assets/132c4a21abf6b82fcdc7eeb0752d409b012301bcd0f85d775156e9ee2489e3c7.png"
+          ]
+        },
+        {
+          "page": 2,
+          "line": 15,
+          "assets": [
+            "assets/8face2a4bd8855b04f3506ab9889d8cff2cb6816e3401c76c2791886b46f1abf.png"
+          ]
+        },
+        {
+          "page": 3,
+          "line": 60,
+          "assets": [
+            "assets/8face2a4bd8855b04f3506ab9889d8cff2cb6816e3401c76c2791886b46f1abf.png"
+          ]
+        }
+      ],
+      "sha256": "630d86f0d98135f7ec357baee84fc16d2ee65a4c96af1313311c9832e66bbbd6"
+    },
+    {
+      "id": "ch-002",
+      "title": "1. ESCOPO",
+      "path": "chapters/ch-002.md",
+      "start": 4,
+      "end": 4,
+      "sections": [],
+      "pages": [
+        {
+          "page": 4,
+          "line": 3,
+          "assets": [
+            "assets/8face2a4bd8855b04f3506ab9889d8cff2cb6816e3401c76c2791886b46f1abf.png"
+          ]
+        }
+      ],
+      "sha256": "e76f02f7fb3121343fc52c907811c31ebb9e713415e67dcf43a9bc8ecd195be3"
+    },
+    {
+      "id": "ch-003",
+      "title": "2. RESOLUÇÃO DE DISPUTAS ENTRE PARTICIPANTES DO PIX",
+      "path": "chapters/ch-003.md",
+      "start": 4,
+      "end": 6,
+      "sections": [],
+      "pages": [
+        {
+          "page": 4,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 5,
+          "line": 7,
+          "assets": [
+            "assets/8face2a4bd8855b04f3506ab9889d8cff2cb6816e3401c76c2791886b46f1abf.png"
+          ]
+        },
+        {
+          "page": 6,
+          "line": 37,
+          "assets": [
+            "assets/8face2a4bd8855b04f3506ab9889d8cff2cb6816e3401c76c2791886b46f1abf.png",
+            "assets/91ee76104ffc4ebc55dff65e55344119a9e49826a5a0f2ef39da9f047f655d25.png"
+          ]
+        }
+      ],
+      "sha256": "6907f0bf475cf94802036cf66500ceb8950392af94e537b76830b62acbdc5666"
+    },
+    {
+      "id": "ch-004",
+      "title": "3. RESOLUÇÃO DE DISPUTAS ENTRE PARTICIPANTES E USUÁRIOS FINAIS DO PIX",
+      "path": "chapters/ch-004.md",
+      "start": 6,
+      "end": 8,
+      "sections": [],
+      "pages": [
+        {
+          "page": 6,
+          "line": 3,
+          "assets": []
+        },
+        {
+          "page": 7,
+          "line": 7,
+          "assets": [
+            "assets/8face2a4bd8855b04f3506ab9889d8cff2cb6816e3401c76c2791886b46f1abf.png"
+          ]
+        },
+        {
+          "page": 8,
+          "line": 52,
+          "assets": [
+            "assets/8face2a4bd8855b04f3506ab9889d8cff2cb6816e3401c76c2791886b46f1abf.png",
+            "assets/6b0ce50d1f28a6ed0fe364f5d58dd0bd4eed9915301966efe9c26b6bc68e26f2.png"
+          ]
+        }
+      ],
+      "sha256": "a4105d7ac116ca0020dd2c102b02815ba29f5b3d33207ff0e95ded2d130e1273"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/132c4a21abf6b82fcdc7eeb0752d409b012301bcd0f85d775156e9ee2489e3c7.png",
+      "width": 1767,
+      "height": 2500,
+      "pixel_sha256": "132c4a21abf6b82fcdc7eeb0752d409b012301bcd0f85d775156e9ee2489e3c7",
+      "diagram_status": "revisar",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "path": "assets/8face2a4bd8855b04f3506ab9889d8cff2cb6816e3401c76c2791886b46f1abf.png",
+      "width": 1767,
+      "height": 292,
+      "pixel_sha256": "8face2a4bd8855b04f3506ab9889d8cff2cb6816e3401c76c2791886b46f1abf",
+      "diagram_status": "recorrente",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "path": "assets/91ee76104ffc4ebc55dff65e55344119a9e49826a5a0f2ef39da9f047f655d25.png",
+      "width": 942,
+      "height": 698,
+      "pixel_sha256": "91ee76104ffc4ebc55dff65e55344119a9e49826a5a0f2ef39da9f047f655d25",
+      "diagram_status": "revisar",
+      "pages": [
+        6
+      ]
+    },
+    {
+      "path": "assets/6b0ce50d1f28a6ed0fe364f5d58dd0bd4eed9915301966efe9c26b6bc68e26f2.png",
+      "width": 783,
+      "height": 590,
+      "pixel_sha256": "6b0ce50d1f28a6ed0fe364f5d58dd0bd4eed9915301966efe9c26b6bc68e26f2",
+      "diagram_status": "revisar",
+      "pages": [
+        8
+      ]
+    }
+  ],
+  "pages": 8,
+  "review": []
+}
