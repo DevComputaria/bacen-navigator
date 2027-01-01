@@ -236,6 +236,24 @@
       "count": 26
     },
     {
+      "documentId": "bcb:manual:pix-automatico-guia",
+      "documentKey": "guia-pix-automatico-5e45be84",
+      "revision": "d0ae5528a45c420a49f46022ad71c285c08630d810761de835f2e08fc0aa45fd",
+      "index": "../../guia-pix-automatico-5e45be84/index.json",
+      "fragments": "guia-pix-automatico-5e45be84.jsonl",
+      "fragmentsSha256": "41e6be86eabbed81bc405a5ed503a672f7091cec4c2c4d5cd64376cd0e69b0eb",
+      "count": 408
+    },
+    {
+      "documentId": "bcb:manual:pix-automatico-faq",
+      "documentKey": "pix-automatico-faq-participantes-bce060eb",
+      "revision": "e43451517b19580a15b863f1974640d45996dc0817080c33b6c695ec4c0e3471",
+      "index": "../../pix-automatico-faq-participantes-bce060eb/index.json",
+      "fragments": "pix-automatico-faq-participantes-bce060eb.jsonl",
+      "fragmentsSha256": "4f710cf11b2675b4cdbdbe5bbbb2d6bf91c5d900cee7ea68c1eb0789f4153e56",
+      "count": 353
+    },
+    {
       "documentId": "bcb:manual:pix-fluxos",
       "documentKey": "iii-manualdefluxosdoprocessodeefetivacaodopix-versao2-2-b23d81fc",
       "revision": "674ce803f1ca51d3dab701c75a3de89e0ea00c2d7cef1a0e7576ac1d8b7151dc",

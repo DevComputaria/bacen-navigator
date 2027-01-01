@@ -27,6 +27,8 @@ def sha(text):
 
 
 PIX_FAMILIES = {
+    "guia-pix-automatico": "pix-automatico-guia",
+    "pix-automatico-faq-participantes": "pix-automatico-faq",
     "i-manual-uso-marca-pix": "pix-marca",
     "ii-manualdepadroesparainiciacaodopix": "pix-iniciacao",
     "iii-manualdefluxosdoprocessodeefetivacaodopix": "pix-fluxos",

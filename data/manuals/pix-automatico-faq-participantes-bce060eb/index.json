@@ -1,0 +1,336 @@
+{
+  "id": "pix-automatico-faq-participantes-bce060eb",
+  "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/pix-automatico-FAQ-participantes.pdf",
+  "references": [
+    {
+      "group": "Pix Automático",
+      "name": "FAQ Pix Automático para participantes"
+    }
+  ],
+  "sha256": "e43451517b19580a15b863f1974640d45996dc0817080c33b6c695ec4c0e3471",
+  "chapters": [
+    {
+      "id": "ch-001",
+      "title": "Elementos iniciais",
+      "path": "chapters/ch-001.md",
+      "start": 1,
+      "end": 2,
+      "sections": [],
+      "pages": [
+        {
+          "page": 1,
+          "line": 3,
+          "assets": [
+            "assets/aa62a9f59d8e6f0746e858c0a4f836491ed07246d91229cd8fed7ba484f719e1.png"
+          ]
+        },
+        {
+          "page": 2,
+          "line": 13,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        }
+      ],
+      "sha256": "c1d183c5ed81d652d56d67cdb48304b48b9619755b19cd8d6eb92d26920b6c84"
+    },
+    {
+      "id": "ch-002",
+      "title": "1. Visão geral",
+      "path": "chapters/ch-002.md",
+      "start": 3,
+      "end": 4,
+      "sections": [],
+      "pages": [
+        {
+          "page": 3,
+          "line": 3,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 4,
+          "line": 67,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        }
+      ],
+      "sha256": "1463bfde7dc24e9c9720207b702b5fb2c806d0e434b8a759f3a1f7ace1f633c6"
+    },
+    {
+      "id": "ch-003",
+      "title": "2. Dúvidas gerais sobre Recorrência e Autorização",
+      "path": "chapters/ch-003.md",
+      "start": 5,
+      "end": 6,
+      "sections": [],
+      "pages": [
+        {
+          "page": 5,
+          "line": 3,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 6,
+          "line": 68,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        }
+      ],
+      "sha256": "7fd84084fb0c2ee79a1f57a71c684fe125e4517f51299ee95ff72c5d55c9a83b"
+    },
+    {
+      "id": "ch-004",
+      "title": "3. Jornadas de Autorização",
+      "path": "chapters/ch-004.md",
+      "start": 7,
+      "end": 10,
+      "sections": [],
+      "pages": [
+        {
+          "page": 7,
+          "line": 3,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 8,
+          "line": 64,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 9,
+          "line": 119,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 10,
+          "line": 180,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        }
+      ],
+      "sha256": "01cbe44177d0b6007a7a4c1196d460039b49f0a1397031238ec5adc22a81e625"
+    },
+    {
+      "id": "ch-005",
+      "title": "4. Agendamento e Liquidação",
+      "path": "chapters/ch-005.md",
+      "start": 11,
+      "end": 15,
+      "sections": [],
+      "pages": [
+        {
+          "page": 11,
+          "line": 3,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 12,
+          "line": 63,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 13,
+          "line": 125,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 14,
+          "line": 178,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 15,
+          "line": 241,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        }
+      ],
+      "sha256": "f2af6a6b18ef188ace5d616d40f8ba1cc9e04c4fbb2e589932caefb3e6994c2a"
+    },
+    {
+      "id": "ch-006",
+      "title": "5. Cancelamentos – Autorização e Agendamento",
+      "path": "chapters/ch-006.md",
+      "start": 16,
+      "end": 17,
+      "sections": [],
+      "pages": [
+        {
+          "page": 16,
+          "line": 3,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 17,
+          "line": 66,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        }
+      ],
+      "sha256": "43b27c9bd7d0700606c952a0849a0caa57c4b9eee923f40cfce41f74cf8d664f"
+    },
+    {
+      "id": "ch-007",
+      "title": "6. Experiência do usuário pagador",
+      "path": "chapters/ch-007.md",
+      "start": 18,
+      "end": 20,
+      "sections": [],
+      "pages": [
+        {
+          "page": 18,
+          "line": 3,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 19,
+          "line": 71,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 20,
+          "line": 133,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        }
+      ],
+      "sha256": "3cd3a6c09ba23997c3e84c4cdca1cf896ac1bb5cc8b8b290cd8bf38dfc6f792a"
+    },
+    {
+      "id": "ch-008",
+      "title": "7. Experiência do usuário recebedor",
+      "path": "chapters/ch-008.md",
+      "start": 21,
+      "end": 22,
+      "sections": [],
+      "pages": [
+        {
+          "page": 21,
+          "line": 3,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        },
+        {
+          "page": 22,
+          "line": 66,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        }
+      ],
+      "sha256": "0cdc319a4187b6d7caddb3784b834e0e880ff3bf5c163f49623e221313122509"
+    },
+    {
+      "id": "ch-009",
+      "title": "8. ANS, Tempos no Pix Automático e Adesão",
+      "path": "chapters/ch-009.md",
+      "start": 23,
+      "end": 23,
+      "sections": [],
+      "pages": [
+        {
+          "page": 23,
+          "line": 3,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        }
+      ],
+      "sha256": "ef6a9782e04a2a61a157063f159c3a32bf0e2a94ad56a81ad2ea68070358f03c"
+    },
+    {
+      "id": "ch-010",
+      "title": "9. API Pix e Arquivo padronizado do Pix Automático",
+      "path": "chapters/ch-010.md",
+      "start": 24,
+      "end": 24,
+      "sections": [],
+      "pages": [
+        {
+          "page": 24,
+          "line": 3,
+          "assets": [
+            "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png"
+          ]
+        }
+      ],
+      "sha256": "595d41a340cce67366ad90211c364e856c938b23137dafd814847132cf0ae035"
+    }
+  ],
+  "images": [
+    {
+      "path": "assets/aa62a9f59d8e6f0746e858c0a4f836491ed07246d91229cd8fed7ba484f719e1.png",
+      "width": 884,
+      "height": 1248,
+      "pixel_sha256": "aa62a9f59d8e6f0746e858c0a4f836491ed07246d91229cd8fed7ba484f719e1",
+      "diagram_status": "revisar",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "path": "assets/abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61.png",
+      "width": 893,
+      "height": 149,
+      "pixel_sha256": "abd3f732701646accac38f662fa226cdc9b55a69ff39a747217cd6164f89af61",
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    }
+  ],
+  "pages": 24,
+  "review": []
+}

@@ -444,6 +444,38 @@
       "review": []
     },
     {
+      "id": "guia-pix-automatico-5e45be84",
+      "index": "guia-pix-automatico-5e45be84/index.json",
+      "sha256": "d0ae5528a45c420a49f46022ad71c285c08630d810761de835f2e08fc0aa45fd",
+      "references": [
+        {
+          "group": "Pix Automático",
+          "name": "Guia de implementação do Pix Automático"
+        }
+      ],
+      "pages": 51,
+      "chapters": 15,
+      "images": 25,
+      "diagrams": 0,
+      "review": []
+    },
+    {
+      "id": "pix-automatico-faq-participantes-bce060eb",
+      "index": "pix-automatico-faq-participantes-bce060eb/index.json",
+      "sha256": "e43451517b19580a15b863f1974640d45996dc0817080c33b6c695ec4c0e3471",
+      "references": [
+        {
+          "group": "Pix Automático",
+          "name": "FAQ Pix Automático para participantes"
+        }
+      ],
+      "pages": 24,
+      "chapters": 10,
+      "images": 2,
+      "diagrams": 0,
+      "review": []
+    },
+    {
       "id": "iii-manualdefluxosdoprocessodeefetivacaodopix-versao2-2-b23d81fc",
       "index": "iii-manualdefluxosdoprocessodeefetivacaodopix-versao2-2-b23d81fc/index.json",
       "sha256": "674ce803f1ca51d3dab701c75a3de89e0ea00c2d7cef1a0e7576ac1d8b7151dc",
