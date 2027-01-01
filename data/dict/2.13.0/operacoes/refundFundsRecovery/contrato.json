@@ -1,0 +1,189 @@
+{
+  "id": "refundFundsRecovery",
+  "metodo": "POST",
+  "caminho": "/funds-recoveries/{FundsRecoveryId}/refund",
+  "grupo": "FundsRecovery",
+  "obsoleto": false,
+  "politicas": [],
+  "markdown": "operacoes/refundFundsRecovery/README.md",
+  "contrato": "operacoes/refundFundsRecovery/contrato.json",
+  "servidores": [
+    {
+      "url": "https://dict-h.pi.rsfn.net.br:16522/api/v2",
+      "description": "Homologação"
+    },
+    {
+      "url": "https://dict.pi.rsfn.net.br:16422/api/v2",
+      "description": "Produção"
+    }
+  ],
+  "parametros": [
+    {
+      "schema": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "name": "FundsRecoveryId",
+      "in": "path",
+      "required": true
+    }
+  ],
+  "corpos": {
+    "request": {
+      "metadados": {},
+      "formatos": {
+        "application/xml": {
+          "modelo": "RefundFundsRecoveryRequest",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "request-1.xml",
+              "raiz": "RefundFundsRecoveryRequest",
+              "caminhos": [
+                "/RefundFundsRecoveryRequest",
+                "/RefundFundsRecoveryRequest/FundsRecoveryId",
+                "/RefundFundsRecoveryRequest/Participant",
+                "/RefundFundsRecoveryRequest/Signature"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "200": {
+      "metadados": {
+        "description": "OK"
+      },
+      "formatos": {
+        "application/xml": {
+          "modelo": "RefundFundsRecoveryResponse",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "200-1.xml",
+              "raiz": "RefundFundsRecoveryResponse",
+              "caminhos": [
+                "/RefundFundsRecoveryResponse",
+                "/RefundFundsRecoveryResponse/CorrelationId",
+                "/RefundFundsRecoveryResponse/FundsRecovery",
+                "/RefundFundsRecoveryResponse/FundsRecovery/CreationTime",
+                "/RefundFundsRecoveryResponse/FundsRecovery/Id",
+                "/RefundFundsRecoveryResponse/FundsRecovery/LastModified",
+                "/RefundFundsRecoveryResponse/FundsRecovery/ReporterParticipant",
+                "/RefundFundsRecoveryResponse/FundsRecovery/RootTransactionId",
+                "/RefundFundsRecoveryResponse/FundsRecovery/SituationType",
+                "/RefundFundsRecoveryResponse/FundsRecovery/Status",
+                "/RefundFundsRecoveryResponse/ResponseTime",
+                "/RefundFundsRecoveryResponse/Signature"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "403": {
+      "metadados": {
+        "description": "Forbidden"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "403-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "404": {
+      "metadados": {
+        "description": "Not found"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "404-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "409": {
+      "metadados": {
+        "description": "Conflict"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "409-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "503": {
+      "metadados": {
+        "description": "Service Unavailable",
+        "headers": {
+          "Retry-After": {
+            "schema": {
+              "type": "integer"
+            },
+            "description": "Tempo de espera em segundos sugerido para nova requisição. Ver [rfc7231#section-7.1.3](https://tools.ietf.org/html/rfc7231#section-7.1.3)"
+          }
+        }
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "503-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

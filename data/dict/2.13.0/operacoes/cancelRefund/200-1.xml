@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CancelRefundResponse>
+    <Signature></Signature>
+    <ResponseTime>2020-01-10T10:00:00.000Z</ResponseTime>
+    <CorrelationId>a9f13566e19f5ca51329479a5bae60c5</CorrelationId>
+    <Refund>
+        <TransactionId>E9999901012341234123412345678900</TransactionId>
+        <RefundReason>FRAUD</RefundReason>
+        <RefundAmount>200.00</RefundAmount>
+        <RefundDetails>Transação feita através de QR Code falso em boleto</RefundDetails>
+        <Id>91d65e98-97c0-4b0f-b577-73625da1f9fc</Id>
+        <FundsRecoveryId>ca1b9c01-ff9e-4a58-90ab-d31512e15ce0</FundsRecoveryId>
+        <Status>CANCELLED</Status>
+        <ContestedParticipant>99999010</ContestedParticipant>
+        <RequestingParticipant>99999011</RequestingParticipant>
+        <MonitorAccount>false</MonitorAccount>
+        <RefundAccount>
+            <TaxId>12345678909</TaxId>
+            <Participant>99999011</Participant>
+            <Branch>0001</Branch>
+            <AccountNumber>123456</AccountNumber>
+            <AccountType>CACC</AccountType>
+        </RefundAccount>
+        <CreationTime>2020-01-17T10:00:00.000Z</CreationTime>
+        <LastModified>2020-01-17T10:00:00.000Z</LastModified>
+    </Refund>
+</CancelRefundResponse>

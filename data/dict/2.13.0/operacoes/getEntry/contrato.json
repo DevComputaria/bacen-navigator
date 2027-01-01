@@ -1,0 +1,315 @@
+{
+  "id": "getEntry",
+  "metodo": "GET",
+  "caminho": "/entries/{Key}",
+  "grupo": "Entry",
+  "obsoleto": false,
+  "politicas": [
+    "ENTRIES_READ_USER_ANTISCAN",
+    "ENTRIES_READ_PARTICIPANT_ANTISCAN"
+  ],
+  "markdown": "operacoes/getEntry/README.md",
+  "contrato": "operacoes/getEntry/contrato.json",
+  "servidores": [
+    {
+      "url": "https://dict-h.pi.rsfn.net.br:16522/api/v2",
+      "description": "Homologação"
+    },
+    {
+      "url": "https://dict.pi.rsfn.net.br:16422/api/v2",
+      "description": "Produção"
+    }
+  ],
+  "parametros": [
+    {
+      "schema": {
+        "$ref": "#/components/schemas/Key"
+      },
+      "name": "Key",
+      "in": "path",
+      "required": true
+    },
+    {
+      "schema": {
+        "type": "boolean",
+        "default": false
+      },
+      "name": "IncludeStatistics",
+      "in": "query",
+      "required": false,
+      "description": "Incluir dados antifraude na resposta."
+    },
+    {
+      "schema": {
+        "type": "string",
+        "pattern": "^[A-Z0-9]{8}$",
+        "example": "12345678"
+      },
+      "in": "header",
+      "name": "PI-RequestingParticipant",
+      "description": "Identificador único do requisitante, podendo ser:\n  - ISPB do participante (direto ou indireto) que faz a requisição **OU**\n  - 8 primeiros dígitos do CNPJ para Iniciadores de Pagamento",
+      "required": true
+    },
+    {
+      "schema": {
+        "type": "string",
+        "pattern": "^([0-9]{11}|[A-Z0-9]{12}[0-9]{2})$"
+      },
+      "in": "header",
+      "name": "PI-PayerId",
+      "description": "Identificador do pagador que originou a requisição. Usado para _rate-limiting_.",
+      "required": true
+    },
+    {
+      "schema": {
+        "type": "string"
+      },
+      "in": "header",
+      "name": "PI-EndToEndId",
+      "description": "Identificador fim-a-fim do pagamento associado a essa requisição. Corresponde ao campo `EndToEndId` na mensagem pacs.008. Usado para _rate-limiting_.",
+      "required": true
+    }
+  ],
+  "corpos": {
+    "request": {
+      "metadados": {},
+      "formatos": {}
+    },
+    "200": {
+      "metadados": {
+        "description": "OK"
+      },
+      "formatos": {
+        "application/xml": {
+          "modelo": "GetEntryResponse",
+          "exemplos": [
+            {
+              "nome": "entry-include-statistics",
+              "arquivo": "200-1.xml",
+              "raiz": "GetEntryResponse",
+              "caminhos": [
+                "/GetEntryResponse",
+                "/GetEntryResponse/CorrelationId",
+                "/GetEntryResponse/Entry",
+                "/GetEntryResponse/Entry/Account",
+                "/GetEntryResponse/Entry/Account/AccountNumber",
+                "/GetEntryResponse/Entry/Account/AccountType",
+                "/GetEntryResponse/Entry/Account/Branch",
+                "/GetEntryResponse/Entry/Account/OpeningDate",
+                "/GetEntryResponse/Entry/Account/Participant",
+                "/GetEntryResponse/Entry/CreationDate",
+                "/GetEntryResponse/Entry/Key",
+                "/GetEntryResponse/Entry/KeyOwnershipDate",
+                "/GetEntryResponse/Entry/KeyType",
+                "/GetEntryResponse/Entry/OpenClaimCreationDate",
+                "/GetEntryResponse/Entry/Owner",
+                "/GetEntryResponse/Entry/Owner/Name",
+                "/GetEntryResponse/Entry/Owner/TaxIdNumber",
+                "/GetEntryResponse/Entry/Owner/Type",
+                "/GetEntryResponse/KeyStatistics",
+                "/GetEntryResponse/KeyStatistics/Entries",
+                "/GetEntryResponse/KeyStatistics/Entries/DistinctAccounts",
+                "/GetEntryResponse/KeyStatistics/Entries/DistinctAccounts/@d90",
+                "/GetEntryResponse/KeyStatistics/Entries/DistinctAccounts/@m12",
+                "/GetEntryResponse/KeyStatistics/Entries/DistinctAccounts/@m60",
+                "/GetEntryResponse/KeyStatistics/Entries/Watermark",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/ApplicationFrauds",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/ApplicationFrauds/@d90",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/ApplicationFrauds/@m12",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/ApplicationFrauds/@m60",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/DistinctFraudReporters",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/DistinctFraudReporters/@d90",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/DistinctFraudReporters/@m12",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/DistinctFraudReporters/@m60",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/MuleAccounts",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/MuleAccounts/@d90",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/MuleAccounts/@m12",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/MuleAccounts/@m60",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/OtherFrauds",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/OtherFrauds/@d90",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/OtherFrauds/@m12",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/OtherFrauds/@m60",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/ScammerAccounts",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/ScammerAccounts/@d90",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/ScammerAccounts/@m12",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/ScammerAccounts/@m60",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/TotalFraudTransactionAmount",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/TotalFraudTransactionAmount/@d90",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/TotalFraudTransactionAmount/@m12",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/TotalFraudTransactionAmount/@m60",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/UnknownFrauds",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/UnknownFrauds/@d90",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/UnknownFrauds/@m12",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/UnknownFrauds/@m60",
+                "/GetEntryResponse/KeyStatistics/FraudMarkers/Watermark",
+                "/GetEntryResponse/KeyStatistics/InfractionReports",
+                "/GetEntryResponse/KeyStatistics/InfractionReports/OpenReports",
+                "/GetEntryResponse/KeyStatistics/InfractionReports/OpenReportsDistinctReporters",
+                "/GetEntryResponse/KeyStatistics/InfractionReports/RejectedReports",
+                "/GetEntryResponse/KeyStatistics/InfractionReports/RejectedReports/@d90",
+                "/GetEntryResponse/KeyStatistics/InfractionReports/RejectedReports/@m12",
+                "/GetEntryResponse/KeyStatistics/InfractionReports/RejectedReports/@m60",
+                "/GetEntryResponse/KeyStatistics/InfractionReports/Watermark",
+                "/GetEntryResponse/KeyStatistics/Spi",
+                "/GetEntryResponse/KeyStatistics/Spi/Settlements",
+                "/GetEntryResponse/KeyStatistics/Spi/Settlements/@d90",
+                "/GetEntryResponse/KeyStatistics/Spi/Settlements/@m12",
+                "/GetEntryResponse/KeyStatistics/Spi/Settlements/@m60",
+                "/GetEntryResponse/KeyStatistics/Spi/Watermark",
+                "/GetEntryResponse/OwnerStatistics",
+                "/GetEntryResponse/OwnerStatistics/Entries",
+                "/GetEntryResponse/OwnerStatistics/Entries/RegisteredAccounts",
+                "/GetEntryResponse/OwnerStatistics/Entries/Watermark",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/ApplicationFrauds",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/ApplicationFrauds/@d90",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/ApplicationFrauds/@m12",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/ApplicationFrauds/@m60",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/DistinctFraudReporters",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/DistinctFraudReporters/@d90",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/DistinctFraudReporters/@m12",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/DistinctFraudReporters/@m60",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/MuleAccounts",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/MuleAccounts/@d90",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/MuleAccounts/@m12",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/MuleAccounts/@m60",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/OtherFrauds",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/OtherFrauds/@d90",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/OtherFrauds/@m12",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/OtherFrauds/@m60",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/ScammerAccounts",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/ScammerAccounts/@d90",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/ScammerAccounts/@m12",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/ScammerAccounts/@m60",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/TotalFraudTransactionAmount",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/TotalFraudTransactionAmount/@d90",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/TotalFraudTransactionAmount/@m12",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/TotalFraudTransactionAmount/@m60",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/UnknownFrauds",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/UnknownFrauds/@d90",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/UnknownFrauds/@m12",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/UnknownFrauds/@m60",
+                "/GetEntryResponse/OwnerStatistics/FraudMarkers/Watermark",
+                "/GetEntryResponse/OwnerStatistics/InfractionReports",
+                "/GetEntryResponse/OwnerStatistics/InfractionReports/OpenReports",
+                "/GetEntryResponse/OwnerStatistics/InfractionReports/OpenReportsDistinctReporters",
+                "/GetEntryResponse/OwnerStatistics/InfractionReports/RejectedReports",
+                "/GetEntryResponse/OwnerStatistics/InfractionReports/RejectedReports/@d90",
+                "/GetEntryResponse/OwnerStatistics/InfractionReports/RejectedReports/@m12",
+                "/GetEntryResponse/OwnerStatistics/InfractionReports/RejectedReports/@m60",
+                "/GetEntryResponse/OwnerStatistics/InfractionReports/Watermark",
+                "/GetEntryResponse/OwnerStatistics/Spi",
+                "/GetEntryResponse/OwnerStatistics/Spi/Settlements",
+                "/GetEntryResponse/OwnerStatistics/Spi/Settlements/@d90",
+                "/GetEntryResponse/OwnerStatistics/Spi/Settlements/@m12",
+                "/GetEntryResponse/OwnerStatistics/Spi/Settlements/@m60",
+                "/GetEntryResponse/OwnerStatistics/Spi/Watermark",
+                "/GetEntryResponse/ResponseTime",
+                "/GetEntryResponse/Signature"
+              ]
+            },
+            {
+              "nome": "entry",
+              "arquivo": "200-2.xml",
+              "raiz": "GetEntryResponse",
+              "caminhos": [
+                "/GetEntryResponse",
+                "/GetEntryResponse/CorrelationId",
+                "/GetEntryResponse/Entry",
+                "/GetEntryResponse/Entry/Account",
+                "/GetEntryResponse/Entry/Account/AccountNumber",
+                "/GetEntryResponse/Entry/Account/AccountType",
+                "/GetEntryResponse/Entry/Account/Branch",
+                "/GetEntryResponse/Entry/Account/OpeningDate",
+                "/GetEntryResponse/Entry/Account/Participant",
+                "/GetEntryResponse/Entry/CreationDate",
+                "/GetEntryResponse/Entry/Key",
+                "/GetEntryResponse/Entry/KeyOwnershipDate",
+                "/GetEntryResponse/Entry/KeyType",
+                "/GetEntryResponse/Entry/OpenClaimCreationDate",
+                "/GetEntryResponse/Entry/Owner",
+                "/GetEntryResponse/Entry/Owner/Name",
+                "/GetEntryResponse/Entry/Owner/TaxIdNumber",
+                "/GetEntryResponse/Entry/Owner/Type",
+                "/GetEntryResponse/ResponseTime",
+                "/GetEntryResponse/Signature"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "400": {
+      "metadados": {
+        "description": "Bad Request"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "400-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "404": {
+      "metadados": {
+        "description": "Not found"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "404-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "429": {
+      "metadados": {
+        "description": "Rate-Limited"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "429-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

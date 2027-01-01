@@ -1,0 +1,215 @@
+{
+  "id": "listRefund",
+  "metodo": "GET",
+  "caminho": "/refunds",
+  "grupo": "Refund",
+  "obsoleto": false,
+  "politicas": [],
+  "markdown": "operacoes/listRefund/README.md",
+  "contrato": "operacoes/listRefund/contrato.json",
+  "servidores": [
+    {
+      "url": "https://dict-h.pi.rsfn.net.br:16522/api/v2",
+      "description": "Homologação"
+    },
+    {
+      "url": "https://dict.pi.rsfn.net.br:16422/api/v2",
+      "description": "Produção"
+    }
+  ],
+  "parametros": [
+    {
+      "description": "ISPB do partipante direto ou indireto responsável",
+      "schema": {
+        "type": "string",
+        "pattern": "^[A-Z0-9]{8}$"
+      },
+      "name": "Participant",
+      "in": "query",
+      "required": true
+    },
+    {
+      "description": "Inclui adicionalmente as devoluções de participantes indiretos",
+      "schema": {
+        "type": "boolean",
+        "default": false
+      },
+      "name": "IncludeIndirectParticipants",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Papel do participante na devolução",
+      "schema": {
+        "$ref": "#/components/schemas/RefundRequestRole"
+      },
+      "name": "ParticipantRole",
+      "in": "query",
+      "required": true
+    },
+    {
+      "description": "Lista de Status a serem pesquisados",
+      "schema": {
+        "type": "array",
+        "items": {
+          "$ref": "#/components/schemas/RefundStatus"
+        }
+      },
+      "name": "Status",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Inclui os detalhes da devolução (campos Details)",
+      "schema": {
+        "type": "boolean",
+        "default": false
+      },
+      "name": "IncludeDetails",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Filtra devoluções com data-hora de modificação maior ou igual a `modifiedAfter`",
+      "schema": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "name": "ModifiedAfter",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Filtra devoluções com data-hora de modificação menor ou igual a `modifiedBefore`",
+      "schema": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "name": "ModifiedBefore",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Número limite de devoluções a retornar",
+      "schema": {
+        "type": "integer",
+        "default": 20,
+        "maximum": 200
+      },
+      "name": "Limit",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Cursor",
+      "schema": {
+        "type": "string"
+      },
+      "name": "Cursor",
+      "in": "query",
+      "required": false
+    }
+  ],
+  "corpos": {
+    "request": {
+      "metadados": {},
+      "formatos": {}
+    },
+    "200": {
+      "metadados": {
+        "description": "OK"
+      },
+      "formatos": {
+        "application/xml": {
+          "modelo": "ListRefundsResponse",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "200-1.xml",
+              "raiz": "ListRefundsResponse",
+              "caminhos": [
+                "/ListRefundsResponse",
+                "/ListRefundsResponse/CorrelationId",
+                "/ListRefundsResponse/HasMoreElements",
+                "/ListRefundsResponse/NextCursor",
+                "/ListRefundsResponse/Refunds",
+                "/ListRefundsResponse/Refunds/Refund",
+                "/ListRefundsResponse/Refunds/Refund/AnalysisDetails",
+                "/ListRefundsResponse/Refunds/Refund/AnalysisResult",
+                "/ListRefundsResponse/Refunds/Refund/ContestedParticipant",
+                "/ListRefundsResponse/Refunds/Refund/CreationTime",
+                "/ListRefundsResponse/Refunds/Refund/FundsRecoveryId",
+                "/ListRefundsResponse/Refunds/Refund/Id",
+                "/ListRefundsResponse/Refunds/Refund/LastModified",
+                "/ListRefundsResponse/Refunds/Refund/MonitorAccount",
+                "/ListRefundsResponse/Refunds/Refund/RefundAccount",
+                "/ListRefundsResponse/Refunds/Refund/RefundAccount/AccountNumber",
+                "/ListRefundsResponse/Refunds/Refund/RefundAccount/AccountType",
+                "/ListRefundsResponse/Refunds/Refund/RefundAccount/Branch",
+                "/ListRefundsResponse/Refunds/Refund/RefundAccount/Participant",
+                "/ListRefundsResponse/Refunds/Refund/RefundAccount/TaxId",
+                "/ListRefundsResponse/Refunds/Refund/RefundAmount",
+                "/ListRefundsResponse/Refunds/Refund/RefundDetails",
+                "/ListRefundsResponse/Refunds/Refund/RefundReason",
+                "/ListRefundsResponse/Refunds/Refund/RefundTransactionId",
+                "/ListRefundsResponse/Refunds/Refund/RequestingParticipant",
+                "/ListRefundsResponse/Refunds/Refund/Status",
+                "/ListRefundsResponse/Refunds/Refund/TransactionId",
+                "/ListRefundsResponse/ResponseTime",
+                "/ListRefundsResponse/Signature"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "400": {
+      "metadados": {
+        "description": "Bad Request"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "400-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "403": {
+      "metadados": {
+        "description": "Forbidden"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "403-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

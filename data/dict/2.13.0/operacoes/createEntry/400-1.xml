@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<problem xmlns="urn:ietf:rfc:7807">
+    <type>https://dict.pi.rsfn.net.br/api/v2/error/EntryInvalid</type>
+    <title>Entry is invalid</title>
+    <status>400</status>
+    <detail>Entry has invalid fields</detail>
+    <violations>
+        <violation>
+            <reason>Value does not match regex '^\+[1-9]\d{1,14}$'</reason>
+            <value>61988887777</value>
+            <property>entry.key</property>
+        </violation>
+    </violations>                    
+</problem>

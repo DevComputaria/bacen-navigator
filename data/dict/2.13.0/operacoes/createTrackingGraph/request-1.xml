@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CreateTrackingGraphRequest>
+    <Signature></Signature>
+    <Participant>99999010</Participant>
+    <FundsRecoveryId>ca1b9c01-ff9e-4a58-90ab-d31512e15ce0</FundsRecoveryId>
+    <TrackingGraphParameters>
+        <MinTransactionAmount>200.00</MinTransactionAmount>
+        <MaxTransactions>500</MaxTransactions>
+        <HopWindow>PT24H</HopWindow>
+        <MaxHops>5</MaxHops>
+    </TrackingGraphParameters>
+</CreateTrackingGraphRequest>

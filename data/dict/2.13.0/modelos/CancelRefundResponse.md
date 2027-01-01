@@ -1,0 +1,68 @@
+# CancelRefundResponse
+
+
+
+Caminhos lógicos do OpenAPI. A obrigatoriedade se aplica ao objeto pai dentro de cada variante.
+
+| Campo | Obrigatório | Variante | Tipo e restrições | Descrição |
+| --- | --- | --- | --- | --- |
+| /Signature | Não |  | {"type": "object", "xml": {"prefix": "ds", "namespace": "http://www.w3.org/2000/09/xmldsig#"}} |  |
+| /ResponseTime | Sim |  | {"type": "string", "format": "date-time"} |  |
+| /CorrelationId | Sim |  | {"type": "string", "pattern": "^[0-9a-fA-F]{32}$"} | Identificador de correlação para suporte operacional |
+| /Refund | Sim |  | {} |  |
+| /Refund/TransactionId | Sim |  | {"type": "string", "pattern": "\\w{32}"} | Transação sendo contestada. |
+| /Refund/RefundReason | Sim |  | {"type": "string", "enum": ["FRAUD", "OPERATIONAL_FLAW", "REFUND_CANCELLED (DEPRECATED)", "PIX_AUTOMATICO"], "x-enumDescriptions": {"FRAUD": "Em caso de fraude (apenas para Notificações de Infração remanescentes do MED 1)", "OPERATIONAL_FLAW": "Por falha operacional", "REFUND_CANCELLED (DEPRECATED)": "Descontinuado", "PIX_AUTOMATICO": "Por falha operacional em Pix Automático"}} | Razão da solicitação de devolução. |
+| /Refund/RefundAmount | Sim |  | {"type": "number", "format": "currency"} | Valor solicitado para devolução. |
+| /Refund/RefundDetails | Não |  | {"maxLength": 2000} | Breve descrição do motivo da solicitação de devolução. Obrigatório se RefundReason for `OPERATIONAL_FLAW`. |
+| /Refund/Id | Sim |  | {"type": "string", "format": "uuid"} |  |
+| /Refund/Status | Sim |  | {"type": "string", "enum": ["OPEN", "CLOSED", "CANCELLED"]} |  |
+| /Refund/RequestingParticipant | Sim |  | {} |  |
+| /Refund/ContestedParticipant | Sim |  | {} |  |
+| /Refund/CreationTime | Sim |  | {"type": "string", "format": "date-time"} | Data-hora da criação da requisição de devolução. |
+| /Refund/LastModified | Sim |  | {"type": "string", "format": "date-time"} | Data-hora da última atualização de status. |
+| /Refund/InfractionReportId | Não |  | {"type": "string", "format": "uuid"} | Identificador da notificação de infração no caso de devolução por fraude. |
+| /Refund/FundsRecoveryId | Não |  | {"type": "string", "format": "uuid"} | Identificador da recuperação de valores. Presente caso a solicitação de devolução tenha sido gerada em uma recuperação de valores. |
+| /Refund/AnalysisResult | Não |  | {"type": "string", "enum": ["TOTALLY_ACCEPTED", "PARTIALLY_ACCEPTED", "REJECTED"]} | Resultado da análise da requisição de devolução pelo constestado. |
+| /Refund/AnalysisDetails | Não |  | {"maxLength": 2000} | Detalhes da análise da requisição de devolução indicando a motivação do resultado. |
+| /Refund/RefundRejectionReason | Não |  | {} |  |
+| /Refund/RefundTransactionId | Não |  | {"type": "string", "pattern": "\\w{32}"} | Transação de devolução (completa ou parcial) |
+| /Refund/RefundAccount | Não |  | {"type": "object"} | Dados de conta para devolução. &lt;br&gt;<br>&lt;span style="color:red"&gt;Obs.: Utilizado apenas no contexto de Recuperação de Valores.&lt;/span&gt; |
+| /Refund/RefundAccount/TaxIdNumber | Sim |  | {} |  |
+| /Refund/RefundAccount/Participant | Sim |  | {} |  |
+| /Refund/RefundAccount/Branch | Não |  | {"type": "string", "pattern": "^[0-9]{1,4}$"} | Agência, sem dígito verificador. |
+| /Refund/RefundAccount/AccountNumber | Sim |  | {"type": "string", "pattern": "^[A-Z0-9]{1,20}$"} | Número de conta, incluindo verificador. Se verificador for letra, substituir por 0. |
+| /Refund/RefundAccount/AccountType | Sim |  | {"enum": ["CACC", "TRAN", "SLRY", "SVGS", "OTHR"], "type": "string", "pattern": "^[A-Z]{4}$"} | Tipo de conta, conforme dicionário de domínio para a mensagem pacs.008 do SPI. |
+| /Refund/MonitorAccount | Não |  | {"type": "boolean", "default": false} | Indica se a conta deve ser monitorada para bloqueios, seguindo o procedimento descrito na <br>seção 17 do Manual Operacional do Dict. |
+| /Refund/EffectiveRefundedAmount | Não |  | {"type": "number", "format": "currency"} | Valor efetivamente devolvido. |
+
+## Esquema original
+
+```json
+{
+  "type": "object",
+  "properties": {
+    "Signature": {
+      "type": "object",
+      "xml": {
+        "prefix": "ds",
+        "namespace": "http://www.w3.org/2000/09/xmldsig#"
+      }
+    },
+    "ResponseTime": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "CorrelationId": {
+      "$ref": "#/components/schemas/CorrelationId"
+    },
+    "Refund": {
+      "$ref": "#/components/schemas/ExtendedRefund"
+    }
+  },
+  "required": [
+    "ResponseTime",
+    "CorrelationId",
+    "Refund"
+  ]
+}
+```

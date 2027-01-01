@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<GetPersonStatisticsResponse>
+    <Signature></Signature>
+    <ResponseTime>2023-01-01T10:00:00.000Z</ResponseTime>
+    <CorrelationId>a9f13566e19f5ca51329479a5bae60c5</CorrelationId>
+    <TaxIdNumber>12345678901</TaxIdNumber>
+    <PersonStatistics>
+        <Spi>
+            <Watermark>2023-01-01T10:00:00.000Z</Watermark>
+            <Settlements d90="0" m12="0" m60="0"/>
+        </Spi>
+        <FraudMarkers>
+            <Watermark>2023-01-01T10:00:00.000Z</Watermark>
+            <ApplicationFrauds d90="0" m12="0" m60="0"/>
+            <MuleAccounts d90="0" m12="0" m60="0"/>
+            <ScammerAccounts d90="0" m12="0" m60="0"/>
+            <OtherFrauds d90="0" m12="0" m60="0"/>
+            <UnknownFrauds d90="0" m12="0" m60="0"/>
+            <TotalFraudTransactionAmount d90="0" m12="0" m60="0"/>
+            <DistinctFraudReporters d90="0" m12="0" m60="0"/>
+        </FraudMarkers>
+        <InfractionReports>
+            <Watermark>2023-01-01T10:00:00.000Z</Watermark>
+            <OpenReports>0</OpenReports>
+            <OpenReportsDistinctReporters>0</OpenReportsDistinctReporters>
+            <RejectedReports d90="0" m12="0" m60="0"/>
+        </InfractionReports>
+        <Entries>
+            <Watermark>2023-01-01T10:00:00.000Z</Watermark>
+            <RegisteredAccounts>0</RegisteredAccounts>
+        </Entries>
+    </PersonStatistics>
+</GetPersonStatisticsResponse>

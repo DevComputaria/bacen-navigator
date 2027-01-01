@@ -1,0 +1,3 @@
+# Preservar espaços dos exemplos XML e do histórico fornecidos pelo BCB.
+*.xml -text -whitespace
+changelog.html -text -whitespace

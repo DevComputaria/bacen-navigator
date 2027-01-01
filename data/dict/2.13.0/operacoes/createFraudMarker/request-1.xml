@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CreateFraudMarkerRequest>
+    <Signature></Signature>
+    <Participant>99999010</Participant>
+    <FraudMarker>
+        <TaxIdNumber>01234567890</TaxIdNumber>
+        <FraudType>MULE_ACCOUNT</FraudType>
+        <Key>abc@pix.br</Key>
+    </FraudMarker>
+    <RequestId>a946d533-7f22-42a5-9a9b-e87cd55c0f4d</RequestId>
+</CreateFraudMarkerRequest>

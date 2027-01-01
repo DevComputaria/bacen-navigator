@@ -1,0 +1,628 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+</head>
+<body>
+<h1 id="changelog">Changelog</h1>
+<p>Mudanças relevantes na API do DICT serão documentadas aqui. </p>
+<h2 id="213020261026">[2.13.0] - 2026-10-26</h2>
+<h3 id="alterado">Alterado</h3>
+<ul>
+<li>Alterado valor default de <em>MonitorAccount</em> de <em>Refund</em> para false</li>
+</ul>
+<h2 id="2130_rc220260928">[2.13.0_rc2] - 2026-09-28</h2>
+<h3 id="adicionado">Adicionado</h3>
+<ul>
+<li>Adiciona type em algumas propriedades: <em>AccountType</em>, <em>AnalysisDetails</em>, <em>ReportDetails</em>, <em>SummarizedInfractionReport</em>, <em>SummarizedFraudMarker</em>, <em>RefundDetails</em> e <em>PolicyCategory</em>.</li>
+<li>Lista “FundsRecoveryId“ como Path Parameter nos <em>Endpoints</em> “Listar Notificações de Infração“ e “Listar Solicitações de Devolução“ em Recuperação de Valores.</li>
+<li>Adiciona parâmetros opcionais <em>minParameterValue</em> e <em>maxParameterValue</em> em <em>violation</em>.</li>
+</ul>
+<h3 id="alterado-1">Alterado</h3>
+<ul>
+<li>Corrige path parameter do <em>Endoint</em> “Consultar Política“ para <em>Policy</em>.</li>
+<li>Ajusta descrição do erro <em>FundsRecoveryTrackingGraphParameterInvalid</em> para deixar mais claro que retorna uma lista de <em>violation</em>.</li>
+<li>Ajusta descrição do erro <em>FundsRecoveryTrackingGraphParameterInvalid</em> no <em>Endpoint</em> “Criar Recuperação de Valores“.</li>
+<li>Alterado regex do TaxIdNumber de LEGAL_PERSON para permitir apenas números, letras maiúsculas e últimos 2 dígitos apenas numéricos (^[A-Z0-9]{12}[0-9]{2}$).</li>
+<li>Alterada descrição de “Notificação de Infração“ para deixar mais claro o fluxo atual, considerando o Mecanismo de Recuperação de Valores (MED).</li>
+<li>Alterada descrição de "Solicitação de Devolução" restringindo os casos em que pode ser criada.</li>
+</ul>
+<h2 id="2130_rc120260831">[2.13.0_rc1 ] - 2026-08-31</h2>
+<h3 id="adicionado-1">Adicionado</h3>
+<ul>
+<li>Inclusão do valor “COURT&#95;ORDER“ no domínio <em>ClaimOperationReason</em>.</li>
+<li>Criação do erro <em>AccountTypeInvalid</em>, aplicável quando o tipo de conta utilizada na criação de um vínculo ou na reivindicação for SLRY.</li>
+<li>Detalhamento dos valores do enum <em>ClaimOperationReason</em>.</li>
+<li>Detalhamento dos valores do enum <em>RefundReason</em>.</li>
+<li>Campo <em>TransactionDepth</em> em <em>InfractionReport</em> para indicar a profundidade da transação no grafo de rastreamento.</li>
+<li>Campo <em>TransactionDepth</em> em <em>TrackingGraphTransaction</em> para indicar a profundidade da transação no grafo de rastreamento.</li>
+<li>Novos campos <em>minParameterValue</em> e <em>maxParameterValue</em> no erro <em>FundsRecoveryTrackingGraphParameterInvalid</em> para 
+indicar o intervalo de valores aceitos em caso de violação.</li>
+</ul>
+<h3 id="alterado-2">Alterado</h3>
+<ul>
+<li>Incluídos detalhes da razão COURT&#95;ORDER na descrição do <em>Endpoint</em> “Cancelar Reivindicação”.</li>
+<li>Ajustada descrição dos domínios <em>ClaimOperationReason</em>.</li>
+<li>Incluídos detalhes do tipo de conta SLRY na descrição dos <em>Endpoints</em> “Criar Vínculo” e “Criar Reivindicação”.</li>
+<li>Regex para número de conta passou apenas a permitir letras maísculas e números (^[A-Z0-9]{1,20}$).</li>
+<li>Alterado regex do CNPJ para permitir apenas números, letras maiúsculas e últimos 2 dígitos apenas numéricos (^[A-Z0-9]{12}[0-9]{2}$).</li>
+<li>Alterado regex de Participant e PI-RequestingParticipant para permitir apenas números e letras maiúsculas (^[A-Z0-9]{8}$).</li>
+<li>Alterado regex de PI-PayerId e TaxIdNumber na parte do CNPJ para permitir apenas números, letras maiúsculas e últimos 2 dígitos apenas numéricos (^([0-9]{11}|[A-Z0-9]{12}[0-9]{2})$).</li>
+<li>Melhoria na descrição de regras de contagem das políticas para deixar mais claro erro HTTP 400 e 5XX.</li>
+<li>Omitidos intervalos de valores válidos nas descrições dos parâmetros de geração do Grafo de Rastreamento do MED.</li>
+</ul>
+<h2 id="212120260714">[2.12.1] - 2026-07-14</h2>
+<h3 id="alterado-3">Alterado</h3>
+<ul>
+<li>Alterado valor limite do parâmetro MaxHops em <em>TrackingGraphParameters</em>.</li>
+<li>Incluídos detalhes da razão PARTICIPANT&#95;EXCLUSION na descrição do <em>Endpoint</em> “Cancelar Reivindicação”.</li>
+<li>Ajustada descrição dos domínios <em>ClaimOperationReason</em> e <em>RefundRejectionReason</em>.</li>
+<li>Alterado um dos motivos possíveis para o erro FundsRecoveryTransactionNotEligible quando a transação raiz for uma transação de reembolso.</li>
+</ul>
+<h2 id="212020260629">[2.12.0] - 2026-06-29</h2>
+<h3 id="adicionado-2">Adicionado</h3>
+<ul>
+<li>Inclusão do valor “PARTICIPANT&#95;EXCLUSION“ no domínio <em>ClaimOperationReason</em>.</li>
+<li>Inclusão do valor “PARTICIPANT&#95;EXCLUSION“ no domínio <em>RefundRejectionReason</em>.</li>
+<li>Inclusão do valor “PARTICIPANT&#95;EXCLUSION“ no domínio <em>EntryOperationReason</em>.</li>
+</ul>
+<h3 id="alterado-4">Alterado</h3>
+<ul>
+<li>Alterada expressão regular para formato de chaves CNPJ (passa a aceitar alfanuméricos).</li>
+<li>Alterada expressão regular para formato de números de conta (passa a aceitar alfanuméricos).</li>
+<li>Alterada expressão regular para formato de nome fantasia (restringe para não aceitar somente *).</li>
+<li>Alterada descrição dos campos ReporterParticipant e CounterpartyParticipant do objeto InfractionReport.</li>
+</ul>
+<h2 id="211020260511">[2.11.0] - 2026-05-11</h2>
+<h3 id="adicionado-3">Adicionado</h3>
+<ul>
+<li>Inclusão do parâmetro opcional <em>Cursor</em> no <em>Endpoint</em> “Listar Solicitações de Devolução”.</li>
+<li>Criação do erro <em>DeprecatedResourceException</em>, aplicável quando um <em>Endpoint</em> descontinuado (<em>deprecated</em>) é acessado.</li>
+<li>Criação do erro <em>ResourceConflict</em>, aplicável quando um recurso já está sendo processado naquele momento.</li>
+</ul>
+<h2 id="2110_rc120260504">[2.11.0_RC1] - 2026-05-04</h2>
+<h3 id="adicionado-4">Adicionado</h3>
+<ul>
+<li>Inclusão do parâmetro <em>IncludeIndirectParticipants</em> no <em>request</em> da operação <em>listEventNotifications</em>.</li>
+<li>Inclusão do campo <em>Participant</em> no <em>response</em> da operação <em>listEventNotifications</em>.</li>
+<li>Criação do erro <em>RefundTransactionInvalid</em>, aplicável quando a transação de devolução informada é igual à transação de pagamento original.</li>
+<li>Inclusão de descrição adicional na seção “Notificação de Eventos”.</li>
+<li>Inclusão do parâmetro opcional <em>Status</em> no <em>Endpoint</em> “Listar Marcações de Fraude”.</li>
+<li>Criação do erro <em>TransactionTypeInvalid</em>, aplicável quando é informada uma transação do tipo pacs.004 em contexto no qual se espera uma pacs.008.</li>
+</ul>
+<h3 id="alterado-5">Alterado</h3>
+<ul>
+<li>Atualização da descrição do erro <em>RefundOperationInvalid</em>.</li>
+<li>Marcação do <em>Endpoint</em> “Criar Notificação de Infração” como <em>deprecated</em>.</li>
+<li>Marcação do <em>Endpoint</em> “Atualizar Notificação de Infração” como <em>deprecated</em>.</li>
+<li>Alteração dos valores padrão dos parâmetros <em>TrackingGraphParameters</em> do <em>Endpoint</em> “Criar Recuperação de Valores”.</li>
+</ul>
+<h3 id="removido">Removido</h3>
+<ul>
+<li>Exclusão do domínio <em>REFUND</em>CANCELLED_ do campo <em>RefundReason</em> do <em>Endpoint</em> "Criar Solicitação de Devolução".</li>
+</ul>
+<h2 id="210120260225">[2.10.1] - 2026-02-25</h2>
+<h3 id="adicionado-5">Adicionado</h3>
+<ul>
+<li>Incluído valor 'OTHR' no domínio <em>AccountType</em>.</li>
+</ul>
+<h3 id="alterado-6">Alterado</h3>
+<ul>
+<li>Alteração da descrição do erro <em>UserOrAccountWithFraudRelatedRestriction</em>.</li>
+<li>Parâmetros <em>page.pageNumber</em> e <em>page.itemsPerPage</em> do Endpoint "Listar Marcações de Fraude" deprecados.</li>
+<li>Ajustes na descrição da seção "Recuperação de Valores".</li>
+<li>Ajustes na descrição da seção “Cancelar Notificação de Infração”.</li>
+<li>Ajustes na descrição do erro <em>FundsRecoveryForTransactionAlreadyExists</em>.</li>
+<li>Ajustes na descrição do erro <em>InfractionReportOperationInvalid</em>.</li>
+<li>Melhoria na descrição de erros no endpoint <em>Endpoint</em> "Criar Recuperação de Valores".</li>
+<li>Ajustes na descrição do campo <em>RefundAccount/TaxIdNumber</em> do objeto <em>Refund</em>.</li>
+</ul>
+<h2 id="210020260122">[2.10.0] - 2026-01-22</h2>
+<h3 id="alterado-7">Alterado</h3>
+<ul>
+<li><em>Endpoint</em> "Criar Notificação de Infração" reativado.</li>
+<li><em>Endpoint</em> "Atualizar Notificação de Infração" reativado.</li>
+<li>Ajuste na descrição do campo <em>EffectiveRefundedAmount</em> no <em>Endpoint</em> "Fechar Solicitação de Devolução" para deixar claro seu escopo de obrigatoriedade.</li>
+</ul>
+<h3 id="removido-1">Removido</h3>
+<ul>
+<li>Exclusão do domínio "FUNDS&#95;RECOVERY&#95;CANCELLED" para o campo <em>RefundReason</em> do <em>Endpoint</em> "Criar Solicitação de Devolução".</li>
+</ul>
+<h2 id="29020251226">[2.9.0] - 2025-12-26</h2>
+<h3 id="alterado-8">Alterado</h3>
+<ul>
+<li><em>Endpoint</em> "Criar Notificação de Infração" deprecado.</li>
+<li><em>Endpoint</em> "Atualizar Notificação de Infração" deprecado.</li>
+<li>Inclusão do informativo do padrão ISO 8601 no parâmetro <em>HopWindow</em> do <em>TrackingGraph</em>.</li>
+<li>Removida a duplicação do item 'Atualizar Notificação de Infração' no menu Notificação de Infração.</li>
+<li><em>Endpoint</em> "Criar Grafo de Rastreamento" deprecado.</li>
+<li><em>Endpoint</em> "Solicitar Bloqueio em Recuperação de Valores" deprecado.</li>
+<li>Erro <em>FundsRecoveryPrioritizationInvalid</em> deprecado.</li>
+<li>Erro <em>FundsRecoveryTransactionNotSettled</em> criado.</li>
+<li>Texto "Vide contatos informados na Recuperação de Valores" adicionado ao campo <em>ContactInformation</em> da notificação de infração.</li>
+<li>Remoção do campo <em>FlowType</em> do <em>endpoint</em> "Criar Recuperação de Valores".</li>
+<li>Remoção do campo <em>FlowType</em> nos exemplos de <em>FundsRecovery</em>.</li>
+<li>Inclusão dos tipos de evento "FUNDS&#95;RECOVERY&#95;INFORMATION&#95;UPDATED" e "FUNDS&#95;RECOVERY&#95;CANCELLED" no campo <em>EventType</em> do endpoint <em>listEventNotifications</em></li>
+<li>Atualização da descrição do item “Cancelar Recuperação de Valores”</li>
+<li>Inclusão do domínio "FUNDS&#95;RECOVERY&#95;ANCELLED" no campo <em>RefundReason</em> do <em>Endpoint</em> "Criar Solicitação de Devolução"</li>
+<li>Alteração da descrição do erro <em>FundsRecoveryTransactionNotIndexed</em></li>
+<li>Inclusão do erro <em>UserOrAccountWithFraudRelatedRestriction</em></li>
+</ul>
+<h2 id="28020251123">[2.8.0] - 2025-11-23</h2>
+<h3 id="adicionado-6">Adicionado</h3>
+<ul>
+<li>Inclusão dos <em>Endpoints</em> da Recuperação de Valores (MED 2.0).</li>
+<li>Inclusão do <em>Endpoint</em> listEventNotifications para obter notificações de eventos de interesse do participante no DICT.</li>
+<li>Campo <em>FundsRecoveryId</em> incluído na notificação de infração e na solicitação de devolução.</li>
+<li>Campo <em>ContactInformation</em> incluído na <em>FundsRecovery</em> para informar telefone e email de contato do participante demandante.</li>
+<li>Campo opcional <em>TrackingGraph</em> incluído na resposta da criação de Recuperação de Valores, caso exista.</li>
+<li>Nova política de limitação EVENT&#95;LIST para o endpoint <em>listEventNotifications</em>.</li>
+<li>Campo <em>MonitorAccount</em> incluído em <em>Refund</em> para indicar se a conta deve ser monitorada após a devolução.</li>
+<li>Campo <em>InfractionAmount</em> incluído em <em>InfractionReport</em> para indicar o valor a ser bloqueado na conta.</li>
+<li>Campo <em>RefundAccount</em> incluído em <em>Refund</em> para indicar os dados da conta de devolução.</li>
+<li>Campo <em>EffectiveRefundedAmount</em> incluído na <em>Refund</em> para indicar o valor efetivamente devolvido.</li>
+</ul>
+<h3 id="alterado-9">Alterado</h3>
+<ul>
+<li>Reorganização do agregador de seções da API, agrupando por Diretório, MED, Antifraude e Operação.</li>
+<li>Tipo do campo <em>MinTransactionAmount</em> do <em>Endpoint</em> createFundsRecovery alterado de 'integer' para 'number &lt;currency&gt;'.</li>
+<li>Generalizada a descrição do campo <em>ContactInformation</em>.</li>
+<li>Ajustes em vários exemplos de requests XML para refletir os novos campos.</li>
+<li><em>Endpoint</em> de criação da Recuperação de Valores permite apenas o uso do fluxo 'AUTOMATED'.</li>
+</ul>
+<h2 id="27020251031">[2.7.0] - 2025-10-31</h2>
+<h3 id="adicionado-7">Adicionado</h3>
+<ul>
+<li>Novos parâmetros de consulta no endpoint <em>listFraudMarkers</em>: <em>Participant</em>, <em>ModifiedAfter</em>, <em>ModifiedBefore</em> e <em>Limit</em>.</li>
+<li>Incluída seção <em>Path Parameters</em> no endpoint <em>updateInfractionReport</em>.</li>
+<li>Novos motivos para alteração de chaves EVP: 'BRANCH&#95;TRANSFER' e 'RECONCILIATION'.</li>
+</ul>
+<h3 id="alterado-10">Alterado</h3>
+<ul>
+<li>Definida política de limitação para o endpoint <em>updateInfractionReport</em>.</li>
+<li>Corrigida nomenclatura do <em>request</em> e <em>response</em> do endpoint <em>updateInfractionReport</em>.</li>
+</ul>
+<h2 id="26120251004">[2.6.1] - 2025-10-04</h2>
+<h3 id="adicionado-8">Adicionado</h3>
+<ul>
+<li>Novo tipo de erro <em>EntryWithFraudRelatedRestriction</em>, para casos em que a chave está vinculada a uma conta ou usuário com restrição.</li>
+</ul>
+<h2 id="26020250927">[2.6.0] - 2025-09-27</h2>
+<h3 id="adicionado-9">Adicionado</h3>
+<ul>
+<li>Incluído novo endpoint <em>updateInfractionReport</em> para atualização de notificação de infração.</li>
+<li>Incluído novo endpoint <em>listFraudMarkers</em> para consulta de marcações de fraudes realizadas pelo próprio participante a um usuário ou a uma chave específica.</li>
+</ul>
+<h3 id="alterado-11">Alterado</h3>
+<ul>
+<li><em>Endpoints</em> <em>getBucketState</em> e <em>listBucketStates</em> passam a responder na URL comum <ins>dict.pi.rsfn.net.br</ins> e não mais na <ins>dict-ratelimit.pi.rsfn.net.br</ins>. A URL antiga passa a responder HTTP 410.</li>
+<li>Ajustes corretivos no texto descritivo do endpoint <em>updateEntry</em> para esclarecer o motivo 'RFB&#95;VALIDATION'.</li>
+<li>Ajustes no texto descritivo do endpoint <em>cancelClaim</em> para adicionar os motivos 'RFB&#95;VALIDATION' e 'RECONCILIATION'.</li>
+<li>Enumeração ClaimOperationReason passa a incluir o valor 'RFB&#95;VALIDATION' para cancelamentos de Claim.</li>
+<li>Removido '&amp;' do conjunto de caracteres permitidos para chaves do tipo EMAIL.</li>
+</ul>
+<h3 id="alterado-12">Alterado</h3>
+<ul>
+<li>Corrigida sintaxe do campo de domínio 'AWAITING&#95;ANALYSIS'.</li>
+</ul>
+<h3 id="removido-2">Removido</h3>
+<ul>
+<li>Campo <em>Segment</em> removido na <em>TrackingGraphAccount</em>.</li>
+</ul>
+<h3 id="alterado-13">Alterado</h3>
+<ul>
+<li>Detalhamento do texto descritivo do endpoint <em>listEventNotifications</em>.</li>
+<li>Ajuste no texto descritivo de <em>FundsRecovery</em>.</li>
+</ul>
+<h2 id="25020250508">[2.5.0] - 2025-05-08</h2>
+<h3 id="alterado-14">Alterado</h3>
+<ul>
+<li>Atualização de Chaves EVP (aleatórias) volta a ser permitida com motivo 'RFB&#95;VALIDATION'.</li>
+</ul>
+<h2 id="24320250408">[2.4.3] - 2025-04-08</h2>
+<h3 id="alterado-15">Alterado</h3>
+<ul>
+<li>O campo <em>name</em> do Schema LegalPerson e NaturalPerson passa a aceitar 150 caracteres.</li>
+<li>EntryOperationReason 'RFB&#95;VALIDATION' passa a ser aceita no cenário de alteração de chaves por validação da Receita Federal.</li>
+</ul>
+<h2 id="24220250310">[2.4.2] - 2025-03-10</h2>
+<h3 id="alterado-16">Alterado</h3>
+<ul>
+<li><em>Endpoint</em> <em>getFraudMarker</em> passa a incluir informação da Notificação de Infração associada.</li>
+<li><em>Endpoints</em> <em>listPersonFraudMarkers</em> e <em>listEntryFraudMarkers</em> removidos.</li>
+</ul>
+<h2 id="24120241206">[2.4.1] - 2024-12-06</h2>
+<h3 id="alterado-17">Alterado</h3>
+<ul>
+<li>Correção do texto da reivindicação de posse. Deixa de ser possível fazer reivindicação de posse de chave e-mail.</li>
+<li>Ajuste na descrição do campo <em>AnalysisDetails</em> para indicar obrigatoriedade quando FraudType=OTHER.</li>
+</ul>
+<h2 id="24020241129">[2.4.0] - 2024-11-29</h2>
+<h3 id="adicionado-10">Adicionado</h3>
+<ul>
+<li><em>Endpoints</em> <em>listPersonFraudMarkers</em> e <em>listEntryFraudMarkers</em>, para consultar as marcações de fraude associadas a um CPF/CNPJ ou chave.</li>
+<li>Nova política de limitação: 'FRAUD&#95;MARKERS&#95;LIST'</li>
+</ul>
+<h3 id="alterado-18">Alterado</h3>
+<ul>
+<li>Campo <em>ContactInformation</em> passa a ser obrigatório.</li>
+<li>Campo <em>RefundDetails</em> passa a ser obrigatório na criação de solicitação de devolução quando <em>RefundReason</em> for OPERATIONAL&#95;FLAW.</li>
+<li>Campo <em>RefundAnalysisDetails</em> torna-se obrigatório no fechamento de solicitação de devolução quando RefundAnalysisResult=REJECT e RefundRejectionReason=INVALID_REQUEST.</li>
+<li>Deixa de ser possível criar reivindicação de posse de chave do tipo EMAIL.</li>
+<li>Deixa de ser possível atualizar chaves do tipo EVP.</li>
+</ul>
+<h2 id="23020241129">[2.3.0] - 2024-11-29</h2>
+<h3 id="adicionado-11">Adicionado</h3>
+<ul>
+<li>Campo opcional <em>ContactInformation</em>, na notificação de infração, para informar telefone e email de contato do participante.</li>
+</ul>
+<h3 id="alterado-19">Alterado</h3>
+<ul>
+<li>Nova EntryOperationReason: 'RFB&#95;VALIDATION', para cenário de exclusão de chaves por validação da Receita Federal.</li>
+<li>Nova RefundRejectionReason: 'INVALID&#95;REQUEST', para rejeição de solicitação de devolução por falha operacional.</li>
+<li>Descrição dos erros TaxIdNumberBlocked e TransactionRefundable</li>
+</ul>
+<h2 id="22020240830">[2.2.0] - 2024-08-30</h2>
+<h3 id="adicionado-12">Adicionado</h3>
+<ul>
+<li>Enumeração RefundReason passa a incluir o valor 'PIX&#95;AUTOMATICO' para os casos de Pix Automático</li>
+</ul>
+<h3 id="alterado-20">Alterado</h3>
+<ul>
+<li>Nome da seção 'Devolução' passa a ser 'Solicitação de Devolução'</li>
+<li>Adendo no texto descritivo de cancelamento de solicitação de devolução</li>
+</ul>
+<h2 id="21020240209">[2.1.0] - 2024-02-09</h2>
+<h3 id="alterado-21">Alterado</h3>
+<ul>
+<li>Reposição temporal do balde de pessoa jurídica ampliada de 2/min para 20/min</li>
+<li>Reposição por envio de ordem de pessoa jurídica ampliada de 1/ordem para 2/ordem</li>
+<li>Permitido o cancelamento de Claim no status 'OPEN'</li>
+</ul>
+<h2 id="20120231126">[2.0.1] - 2023-11-26</h2>
+<h3 id="alterado-22">Alterado</h3>
+<ul>
+<li>Enumeração ClaimOperationReason teve tipo 'PSP_INACTIVATED' subtituído por 'RECONCILIATION' </li>
+<li>Esclarecimento sobre o tipo de fraude 'UNKNOWN' na operação de fechamento de notificação de infração</li>
+<li>Melhoria na descrição de contadores na seção 'Estatísticas'</li>
+<li>Informação do tipo de truncamento para o contador 'TotalFraudTransactionAmount'</li>
+</ul>
+<h2 id="20020230921">[2.0.0] - 2023-09-21</h2>
+<h3 id="adicionado-13">Adicionado</h3>
+<ul>
+<li>Redimensionamento e novas categorias para os baldes da política ENTRIES&#95;READ&#95;PARTICIPANT&#95;ANTISCAN</li>
+<li>Campo 'UnknownFrauds' aos schemas de PersonStatistics e KeyStatistics</li>
+</ul>
+<h3 id="alterado-23">Alterado</h3>
+<ul>
+<li>Operação cancelInfractionReport pode ser feita a qualquer momento pelo PSP que a abriu, inclusive após notificação de infração ter sido fechada.</li>
+<li>Operação cancelFraudMarker, quando marcador de fraude é resultado do fechamento de uma notificação de infração, pode ser feita apenas pelo PSP contraparte da notificação.</li>
+<li>Campo 'SituationType' na operação createInfractionReport, quando Reason=REFUND_CANCELLED, deve ser preenchido com OTHER</li>
+</ul>
+<h3 id="removido-3">Removido</h3>
+<ul>
+<li>Campo 'TotalFrauds' dos schemas de PersonStatistics e KeyStatistics</li>
+<li>Campo 'Details' do objeto FraudMarker</li>
+</ul>
+<h2 id="200rc220230619">[2.0.0-RC2] - 2023-06-19</h2>
+<h3 id="adicionado-14">Adicionado</h3>
+<ul>
+<li>Campo 'RequestId' na requisição de criação de marcador de fraude</li>
+<li>Erros 'FraudMarkerInvalid' e 'Gone'</li>
+<li>Políticas de limitação ENTRIES&#95;STATISTICS&#95;READ, PERSONS&#95;STATISTICS&#95;READ, FRAUD&#95;MARKERS&#95;READ, FRAUD&#95;MARKERS&#95;WRITE</li>
+<li>Parâmetros 'isReporter' e 'IsCounterparty' na operação listInfractionReports</li>
+<li>Campos 'ReporterParticipant', 'CounterpartyParticipant' e 'FraudMarkerId' nas respostas de InfractionReport</li>
+</ul>
+<h3 id="alterado-24">Alterado</h3>
+<ul>
+<li>Tabela de erros passa a incluir HTTP status code correspondente</li>
+<li>Operação getOwnerStatistics (/statistics/owner/{TaxIdNumber}) renomeada para getPersonStatistics (/persons/{TaxIdNumber}/statistics)</li>
+<li>Operação getKeyStatistics (/statistics/entry/{key}) renomeada para getEntryStatistics (/entries/{Key}/statistics)</li>
+<li>Schema dos dados estatísticos retornados nas operações getEntry, getEntryStatistics e getPersonStatistics</li>
+</ul>
+<h3 id="removido-4">Removido</h3>
+<ul>
+<li>Parâmetros 'isDebited' e 'isCredited' da operação listInfractionReports</li>
+<li>Campos 'DebitedParticipant', 'CreditedParticipant' e 'ReportedBy' nas respostas de InfractionReport</li>
+</ul>
+<h2 id="200rc120230428">[2.0.0-RC1] - 2023-04-28</h2>
+<h3 id="adicionado-15">Adicionado</h3>
+<ul>
+<li>Endpoints para "Marcação de Fraude Transacional"</li>
+<li>Campo obrigatório 'SituationType' no objeto InfractionReport</li>
+<li>Campo obrigatório 'FraudType' na requisição de fechamento de notificação de infração, operação closeInfractionReport</li>
+<li>Contadores de fraude segregados por tipo de fraude</li>
+<li>Parâmetro opcional 'IncludeStatistics' na operação getEntry</li>
+</ul>
+<h3 id="alterado-25">Alterado</h3>
+<ul>
+<li>Seção "Relato de Infração" passou a ser "Notificação de Infração"</li>
+<li>Campo 'InfractionType' renomeado para 'Reason' no objeto InfractionReport</li>
+<li>'FRAUD' deixou de ser válido para motivo de notificação de infração. Foi criado fluxo de marcação de fraude transacional para isso.</li>
+<li>Tamanho das janelas temporais dos contadores foram aumentados</li>
+</ul>
+<h3 id="removido-5">Removido</h3>
+<ul>
+<li>Contadores de fraude agregados por conta bancária</li>
+<li>Campos 'TransactionType', 'TransactionResult', 'InfractionData' do objeto InfractionReport</li>
+<li>Política de limitação STATISTICS_READ</li>
+</ul>
+<h2 id="19120230216">[1.9.1] - 2023-02-16</h2>
+<h3 id="adicionado-16">Adicionado</h3>
+<ul>
+<li>Esclarecimento sobre erro <code>EntryBlocked</code> para chaves bloqueadas</li>
+<li>Inclusão de erro <code>ParticipantInvalid</code> para casos como o do Tesouro Nacional</li>
+<li>Referência para a versão beta da API 2.0.0</li>
+</ul>
+<h3 id="alterado-26">Alterado</h3>
+<ul>
+<li>Expansão da tabela de guia para o fluxo de cancelamento de reivindicações</li>
+</ul>
+<h2 id="19020221129">[1.9.0] - 2022-11-29</h2>
+<h3 id="removido-6">Removido</h3>
+<ul>
+<li>Removida a razão de rejeição 'CANNOT<em>REFUND' para solicitação de devolução. Deve-se utilizar apenas 'NO</em>BALANCE', 'ACCOUNT_CLOSURE' ou 'OTHER'</li>
+</ul>
+<h2 id="18020220925">[1.8.0] - 2022-09-25</h2>
+<h3 id="adicionado-17">Adicionado</h3>
+<ul>
+<li>Novas políticas de limitação REFUND&#95;LIST&#95;WITH&#95;ROLE e REFUND&#95;LIST&#95;WITHOUT&#95;ROLE para listagem de pedidos de devolução</li>
+<li>Novas políticas de limitação POLICIES<em>READ e POLICIES</em>LIST para o serviço de consulta de baldes</li>
+<li>Endpoints para consulta de baldes na seção “Política de Limitação"</li>
+</ul>
+<h3 id="alterado-27">Alterado</h3>
+<ul>
+<li>Política de limitação KEYS<em>READ renomeada para KEYS</em>CHECK</li>
+<li>Taxa de reposição e tamanho do balde da política de limitação STATISTICS_READ alterados de 100 para 500</li>
+<li>Texto de descrição do campo PI-RequestingParticipant do grupo HEADER PARAMETERS da seção “Consultar Vínculo”. Passa a considerar Iniciadores de pagamento</li>
+<li>Endpoint “Consultar Vínculo(PSP iniciador)” deprecado</li>
+<li>Inclusão de 3 casas decimais na precisão dos campos de data nos XML’s de exemplo de respostas na API</li>
+<li>Melhoria nos textos descritivos das seções “Receber Relato de Infração” e “Fechar Relato de Infração”</li>
+<li>Políticas de usuário final passam a descontar 20 fichas para consultas inválidas</li>
+<li>Baldes de consultas para participantes das categorias A e B passam a ter reposição de fichas de 12.000/min e 8.000/min</li>
+<li>Baldes de usuários PF passam a ter 100 fichas para cada tipo de balde e usuários PJ 1.000 fichas para cada tipo de balde</li>
+</ul>
+<h3 id="removido-7">Removido</h3>
+<ul>
+<li>Removidas políticas de limitação ENTRIES&#95;READ&#95;PARTICIPANT&#95;INITIATOR e ENTRIES&#95;READ&#95;USER&#95;INITIATOR;</li>
+</ul>
+<h2 id="17220220203">[1.7.2] - 2022-02-03</h2>
+<h3 id="alterado-28">Alterado</h3>
+<ul>
+<li>Ajuste no texto das regras de contagem das políticas de baldes para considerar ordens de pagamento </li>
+<li>Inclusão do tamanho máximo da lista de chaves no CheckKeysRequest</li>
+<li>Restrição no formato de chave EMAIL para não permitir caractere '%'</li>
+<li>Eliminação do erro 404 do endpoint de consulta de estatísticas</li>
+</ul>
+<h2 id="17120211116">[1.7.1] - 2021-11-16</h2>
+<h3 id="adicionado-18">Adicionado</h3>
+<ul>
+<li>Novo tipo de contador em estatísticas para transações rejeitadas: REJECTED</li>
+<li>Política para controle de limites de acesso no endpoint de estatísticas: STATISTICS_READ</li>
+</ul>
+<h3 id="alterado-29">Alterado</h3>
+<ul>
+<li>Correções pontuais de nomenclatura</li>
+</ul>
+<h3 id="removido-8">Removido</h3>
+<ul>
+<li>Eliminação do motivo ENTRY_INACTIVITY para operações de deleção de chaves</li>
+</ul>
+<h2 id="17020211029">[1.7.0] - 2021-10-29</h2>
+<h3 id="adicionado-19">Adicionado</h3>
+<ul>
+<li>Novo fluxo de reporte de infração</li>
+<li>Consulta de estatísticas por CPF/CNPJ</li>
+</ul>
+<h3 id="alterado-30">Alterado</h3>
+<ul>
+<li>Novo formato do PayerID</li>
+</ul>
+<h2 id="16120211013">[1.6.1] - 2021-10-13</h2>
+<h3 id="adicionado-20">Adicionado</h3>
+<ul>
+<li>Campo refundAmount no XML de exemplo de listagem de devoluções</li>
+<li>Campo InfractionReportId em devoluções</li>
+<li>Criada estrutura Person para unificar os tipos Owner e Claimer</li>
+<li>Ajuste do campo Name para 120 caracteres</li>
+</ul>
+<h3 id="alterado-31">Alterado</h3>
+<ul>
+<li>Aumento do nome em PF e PJ para 120 caracteres</li>
+</ul>
+<h2 id="16020210920">[1.6.0] - 2021-09-20</h2>
+<h3 id="adicionado-21">Adicionado</h3>
+<ul>
+<li>Categorias de baldes de A a F</li>
+<li>Tratamento diferenciado para controle de limites de PF e PJ</li>
+</ul>
+<h3 id="removido-9">Removido</h3>
+<ul>
+<li>Política ENTRIES_READ</li>
+</ul>
+<h3 id="alterado-32">Alterado</h3>
+<ul>
+<li>Tamanho do balde na ENTRIES_UPDATE</li>
+</ul>
+<h2 id="15020210719">[1.5.0] - 2021-07-19</h2>
+<h3 id="adicionado-22">Adicionado</h3>
+<ul>
+<li>ID da PACS.004 na consulta de devolução</li>
+<li>Parâmetro de indicação para inclusão de indiretos nas consultas de devolução e relatos de infração</li>
+<li>Políticas de limites para iniciadores</li>
+<li>Balde para controle de atualização de chaves</li>
+</ul>
+<h3 id="alterado-33">Alterado</h3>
+<ul>
+<li>Novo formato do PayerID (aberto e não mais psedonimizado)</li>
+</ul>
+<h2 id="14020210626">[1.4.0] - 2021-06-26</h2>
+<h3 id="adicionado-23">Adicionado</h3>
+<ul>
+<li>Novo tipo de conta TRAN</li>
+<li>Definição de políticas de limitação para Devolução, listagens de infração e checkKeys</li>
+</ul>
+<h2 id="13020210611">[1.3.0] - 2021-06-11</h2>
+<h3 id="adicionado-24">Adicionado</h3>
+<ul>
+<li>Fluxo de devolução</li>
+</ul>
+<h2 id="12020210401">[1.2.0] - 2021-04-01</h2>
+<h3 id="adicionado-25">Adicionado</h3>
+<ul>
+<li>Alteração de nome de cliente na Entry</li>
+<li>Consulta de existência de chaves (CheckKeys)</li>
+</ul>
+<h2 id="11020201202">[1.1.0] - 2020-12-02</h2>
+<h3 id="removido-10">Removido</h3>
+<ul>
+<li>Tipo de infração AML_CTF</li>
+<li>Contadores de infração para os tipos REPORTED&#95;AML&#95;CFT e CONFIRMED&#95;AML&#95;CFT</li>
+</ul>
+<h3 id="adicionado-26">Adicionado</h3>
+<ul>
+<li>UNAVAILABLE em FileStatus</li>
+<li>Novas políticas de limitação de requisições</li>
+<li>Seção sobre versionamento da API</li>
+<li>Parâmetro IncludeIndirectParticipants na operação de listClaims</li>
+</ul>
+<h3 id="alterado-34">Alterado</h3>
+<ul>
+<li>Simplificação das expressões regulares de nomes de NaturalPerson e LegalPerson</li>
+</ul>
+<h2 id="10120201020">[1.0.1] - 2020-10-20</h2>
+<h3 id="adicionado-27">Adicionado</h3>
+<ul>
+<li>campos CorrelationId e ResponseTime em todos Responses</li>
+</ul>
+<h3 id="alterado-35">Alterado</h3>
+<ul>
+<li>Regex para nomes de pessoas físicas passou a permitir apóstrofo (U+0027)</li>
+<li>Definição de SyncVerifierStart, para refletir como está implementado</li>
+</ul>
+<h2 id="10020200916">[1.0.0] - 2020-09-16</h2>
+<h3 id="adicionado-28">Adicionado</h3>
+<ul>
+<li>Seção com recomendações de desempenho</li>
+<li>URL de produção</li>
+<li>Possibilidade de cancelar reivindicação de posse pelo reivindicador com razão DEFAULT_OPERATION</li>
+<li>Tipo de erro InfractionReportTransactionNotSettled</li>
+</ul>
+<h3 id="alterado-36">Alterado</h3>
+<ul>
+<li>Atualizadas referências para manual de segurança</li>
+</ul>
+<h3 id="removido-11">Removido</h3>
+<ul>
+<li>Tipo de erro RequestOnBehalfUnauthorized</li>
+</ul>
+<h2 id="100rc620200824">[1.0.0-RC6] - 2020-08-24</h2>
+<h3 id="adicionado-29">Adicionado</h3>
+<ul>
+<li><em>Endpoints</em> de InfractionReport</li>
+<li>Campo OpeningDate em Entry.Account e Claim.ClaimerAccount</li>
+<li>Campo OpenClaimCreationDate em ExtendedEntry</li>
+<li>Campos CancelReason, CancelledBy, ConfirmReason em Claim</li>
+<li>Campos EntryCreationDate e KeyOwnershipDate em CompleteClaimResponse</li>
+<li>Campo RequestId em GetEntryByCidResponse</li>
+</ul>
+<h3 id="alterado-37">Alterado</h3>
+<ul>
+<li>Parâmetro ClaimStatus no <em>Endpoint</em> listClaims passou a ser multi-valor (array)</li>
+<li>A fórmula que calcula o erro de EntryLimitExceeded considerava Participant+Branch+AccountNumber,
+passou a considerar Participant+Branch+AccountNumber+<em>AccountType</em>.</li>
+</ul>
+<h3 id="removido-12">Removido</h3>
+<ul>
+<li><em>Endpoints</em> de Disputas (substituído por InfractionReport)</li>
+</ul>
+<h2 id="100rc520200722">[1.0.0-RC5] - 2020-07-22</h2>
+<h3 id="adicionado-30">Adicionado</h3>
+<ul>
+<li>Contadores para avaliação de risco de fraude em GetEntryResponse</li>
+<li>Campo obrigatório OpeningDate em BrazilianAccount</li>
+<li>Campo HasMoreElements em ListClaimsResponse, ListCidSetEventsResponse</li>
+<li>Header obrigatório PI-RequestingParticipant para operações getEntry, getClaim e getCidSetFile</li>
+<li>Possibilidade de remover vínculo com razão FRAUD (correção da spec)</li>
+<li><em>Endpoints</em> de disputas</li>
+</ul>
+<h3 id="alterado-38">Alterado</h3>
+<ul>
+<li>Campos CreationDate e KeyOwnershipDate de ExtendedEntry passaram do formato date para date-time</li>
+<li>Colocada restrição de caracteres para nomes de NaturalPerson e LegalPerson</li>
+</ul>
+<h3 id="removido-13">Removido</h3>
+<ul>
+<li>Header PI-PayerAccountServicer para operação getEntry</li>
+</ul>
+<h2 id="100rc420200624">[1.0.0-RC4] - 2020-06-24</h2>
+<h3 id="adicionado-31">Adicionado</h3>
+<ul>
+<li>Campo Reason em ConfirmClaimRequest (correção da spec)</li>
+<li>Campo Participant em AcknowledgeClaimRequest, CancelClaimRequest, ConfirmClaimRequest, CompleteClaimRequest e DeleteEntryRequest</li>
+<li>Erro InternalServerError (spec omitia)</li>
+<li>Definições de idempotência para operações de acknowledgeClaim, confirmClaim e cancelClaim</li>
+</ul>
+<h3 id="alterado-39">Alterado</h3>
+<ul>
+<li>Campo SyncVerifier tornou-se ParticipantSyncVerifier em SyncVerification</li>
+</ul>
+<h3 id="removido-14">Removido</h3>
+<ul>
+<li>Campo Reason de CompleteClaimRequest (correção da spec)</li>
+<li>Campo SyncVerifierLastModified de ExtendedSyncVerification</li>
+</ul>
+<h2 id="100rc320200529">[1.0.0-RC3] - 2020-05-29</h2>
+<h3 id="adicionado-32">Adicionado</h3>
+<ul>
+<li>Campo opcional correlationId a Problem</li>
+<li>Erro InvalidReason</li>
+<li>Possibilidade de confirmar reivindicação com razão USER_REQUESTED</li>
+<li>Parâmetro Id na operação getCidSetFile (correção da spec)</li>
+</ul>
+<h3 id="alterado-40">Alterado</h3>
+<ul>
+<li>Campo CompletionPeriodEnd deixou de ser preenchido para portabilidade</li>
+</ul>
+<h3 id="removido-15">Removido</h3>
+<ul>
+<li>Campo SyncVerifierLastModified de CreateSyncVerificationRequest</li>
+</ul>
+<h2 id="100rc220200508">[1.0.0-RC2] - 2020-05-08</h2>
+<h3 id="adicionado-33">Adicionado</h3>
+<ul>
+<li><em>Endpoints</em> para reconciliação</li>
+<li>Campo obrigatório <em>RequestId</em> em CreateEntryRequest e CompleteClaimResponse</li>
+<li>Erro RequestIdAlreadyUsed</li>
+</ul>
+<h3 id="alterado-41">Alterado</h3>
+<ul>
+<li>Tamanho válido do campo <em>AccountNumber</em>, de 4 a 10 para 1 a 20</li>
+<li>Tamanho válido do campo <em>Branch</em>, de 4 para 1 a 4</li>
+<li>Campo <em>Branch</em> tornou-se opcional</li>
+<li>Erro EntryLimitExceededForOwner substituído por EntryLimitExceeded</li>
+</ul>
+<h3 id="removido-16">Removido</h3>
+<ul>
+<li>Campos <em>CreatedEntryCid</em> e <em>DeleteEntryCid</em></li>
+<li>Dos componentes CreateEntryResponse, DeleteEntryResponse, UpdateEntryResponse, ConfirmClaimResponse e CompleteClaimResponse</li>
+</ul>
+<h2 id="1rc120200401">[1.RC1] - 2020-04-01</h2>
+<h3 id="adicionado-34">Adicionado</h3>
+<ul>
+<li><em>Endpoints</em> para reivindicação de posse e portabilidade</li>
+<li>Novo tipo de chave EVP - Endereço Virtual de Pagamento</li>
+<li>Campo obrigatório <em>Reason</em> em CreateEntryRequest e DeleteEntryRequest</li>
+<li>Campo <em>CreatedEntryCid</em> em CreateEntryResponse</li>
+<li><em>Endpoint</em> updateEntry</li>
+</ul>
+<h3 id="alterado-42">Alterado</h3>
+<ul>
+<li>Tamanho máximo de chave alterado de 72 para 77 caracteres</li>
+<li>Código de sucesso da remoção de vínculo mudou para 200, inclui agora DeleteEntryResponse no corpo</li>
+<li>Atualizada referência para versão 2.0 do Manual de Segurança PIX</li>
+</ul>
+<h2 id="1rc020200218">[1.RC0] - 2020-02-18</h2>
+<p>Primeiro <em>release candidate</em> da versão 1 da API.</p>
+</body>
+</html>

@@ -1,0 +1,206 @@
+{
+  "id": "createEntry",
+  "metodo": "POST",
+  "caminho": "/entries",
+  "grupo": "Entry",
+  "obsoleto": false,
+  "politicas": [
+    "ENTRIES_WRITE"
+  ],
+  "markdown": "operacoes/createEntry/README.md",
+  "contrato": "operacoes/createEntry/contrato.json",
+  "servidores": [
+    {
+      "url": "https://dict-h.pi.rsfn.net.br:16522/api/v2",
+      "description": "Homologação"
+    },
+    {
+      "url": "https://dict.pi.rsfn.net.br:16422/api/v2",
+      "description": "Produção"
+    }
+  ],
+  "parametros": [],
+  "corpos": {
+    "request": {
+      "metadados": {},
+      "formatos": {
+        "application/xml": {
+          "modelo": "CreateEntryRequest",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "request-1.xml",
+              "raiz": "CreateEntryRequest",
+              "caminhos": [
+                "/CreateEntryRequest",
+                "/CreateEntryRequest/Entry",
+                "/CreateEntryRequest/Entry/Account",
+                "/CreateEntryRequest/Entry/Account/AccountNumber",
+                "/CreateEntryRequest/Entry/Account/AccountType",
+                "/CreateEntryRequest/Entry/Account/Branch",
+                "/CreateEntryRequest/Entry/Account/OpeningDate",
+                "/CreateEntryRequest/Entry/Account/Participant",
+                "/CreateEntryRequest/Entry/Key",
+                "/CreateEntryRequest/Entry/KeyType",
+                "/CreateEntryRequest/Entry/Owner",
+                "/CreateEntryRequest/Entry/Owner/Name",
+                "/CreateEntryRequest/Entry/Owner/TaxIdNumber",
+                "/CreateEntryRequest/Entry/Owner/Type",
+                "/CreateEntryRequest/Reason",
+                "/CreateEntryRequest/RequestId",
+                "/CreateEntryRequest/Signature"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "201": {
+      "metadados": {
+        "description": "Created"
+      },
+      "formatos": {
+        "application/xml": {
+          "modelo": "CreateEntryResponse",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "201-1.xml",
+              "raiz": "CreateEntryResponse",
+              "caminhos": [
+                "/CreateEntryResponse",
+                "/CreateEntryResponse/CorrelationId",
+                "/CreateEntryResponse/Entry",
+                "/CreateEntryResponse/Entry/Account",
+                "/CreateEntryResponse/Entry/Account/AccountNumber",
+                "/CreateEntryResponse/Entry/Account/AccountType",
+                "/CreateEntryResponse/Entry/Account/Branch",
+                "/CreateEntryResponse/Entry/Account/OpeningDate",
+                "/CreateEntryResponse/Entry/Account/Participant",
+                "/CreateEntryResponse/Entry/CreationDate",
+                "/CreateEntryResponse/Entry/Key",
+                "/CreateEntryResponse/Entry/KeyOwnershipDate",
+                "/CreateEntryResponse/Entry/KeyType",
+                "/CreateEntryResponse/Entry/Owner",
+                "/CreateEntryResponse/Entry/Owner/Name",
+                "/CreateEntryResponse/Entry/Owner/TaxIdNumber",
+                "/CreateEntryResponse/Entry/Owner/Type",
+                "/CreateEntryResponse/ResponseTime",
+                "/CreateEntryResponse/Signature"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "400": {
+      "metadados": {
+        "description": "Entry Invalid"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "400-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type",
+                "/problem/violations",
+                "/problem/violations/violation",
+                "/problem/violations/violation/property",
+                "/problem/violations/violation/reason",
+                "/problem/violations/violation/value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "403": {
+      "metadados": {
+        "description": "Forbidden"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "403-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "409": {
+      "metadados": {
+        "description": "Conflict"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "409-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "503": {
+      "metadados": {
+        "description": "Service Unavailable",
+        "headers": {
+          "Retry-After": {
+            "schema": {
+              "type": "integer"
+            },
+            "description": "Tempo de espera em segundos sugerido para nova requisição. Ver [rfc7231#section-7.1.3](https://tools.ietf.org/html/rfc7231#section-7.1.3)"
+          }
+        }
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "503-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

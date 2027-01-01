@@ -1,0 +1,574 @@
+{
+  "versao": "2.13.0",
+  "fonte": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/API-DICT.html",
+  "historico": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/changelog.html",
+  "sha256_openapi": "eea4da2bfbe4fca0064052378de24bf33e1948ef5f0d2fd201a887c0393044b0",
+  "servidores": [
+    {
+      "url": "https://dict-h.pi.rsfn.net.br:16522/api/v2",
+      "description": "Homologação"
+    },
+    {
+      "url": "https://dict.pi.rsfn.net.br:16422/api/v2",
+      "description": "Produção"
+    }
+  ],
+  "operacoes": [
+    {
+      "id": "createEntry",
+      "metodo": "POST",
+      "caminho": "/entries",
+      "grupo": "Entry",
+      "obsoleto": false,
+      "politicas": [
+        "ENTRIES_WRITE"
+      ],
+      "markdown": "operacoes/createEntry/README.md",
+      "contrato": "operacoes/createEntry/contrato.json"
+    },
+    {
+      "id": "getEntry",
+      "metodo": "GET",
+      "caminho": "/entries/{Key}",
+      "grupo": "Entry",
+      "obsoleto": false,
+      "politicas": [
+        "ENTRIES_READ_USER_ANTISCAN",
+        "ENTRIES_READ_PARTICIPANT_ANTISCAN"
+      ],
+      "markdown": "operacoes/getEntry/README.md",
+      "contrato": "operacoes/getEntry/contrato.json"
+    },
+    {
+      "id": "updateEntry",
+      "metodo": "PUT",
+      "caminho": "/entries/{Key}",
+      "grupo": "Entry",
+      "obsoleto": false,
+      "politicas": [
+        "ENTRIES_UPDATE"
+      ],
+      "markdown": "operacoes/updateEntry/README.md",
+      "contrato": "operacoes/updateEntry/contrato.json"
+    },
+    {
+      "id": "deleteEntry",
+      "metodo": "POST",
+      "caminho": "/entries/{Key}/delete",
+      "grupo": "Entry",
+      "obsoleto": false,
+      "politicas": [
+        "ENTRIES_WRITE"
+      ],
+      "markdown": "operacoes/deleteEntry/README.md",
+      "contrato": "operacoes/deleteEntry/contrato.json"
+    },
+    {
+      "id": "checkKeys",
+      "metodo": "POST",
+      "caminho": "/keys/check",
+      "grupo": "Entry",
+      "obsoleto": false,
+      "politicas": [
+        "KEYS_CHECK"
+      ],
+      "markdown": "operacoes/checkKeys/README.md",
+      "contrato": "operacoes/checkKeys/contrato.json"
+    },
+    {
+      "id": "createClaim",
+      "metodo": "POST",
+      "caminho": "/claims",
+      "grupo": "Claim",
+      "obsoleto": false,
+      "politicas": [
+        "CLAIMS_WRITE"
+      ],
+      "markdown": "operacoes/createClaim/README.md",
+      "contrato": "operacoes/createClaim/contrato.json"
+    },
+    {
+      "id": "listClaims",
+      "metodo": "GET",
+      "caminho": "/claims",
+      "grupo": "Claim",
+      "obsoleto": false,
+      "politicas": [
+        "CLAIMS_LIST_WITH_ROLE",
+        "CLAIMS_LIST_WITHOUT_ROLE"
+      ],
+      "markdown": "operacoes/listClaims/README.md",
+      "contrato": "operacoes/listClaims/contrato.json"
+    },
+    {
+      "id": "getClaim",
+      "metodo": "GET",
+      "caminho": "/claims/{ClaimId}",
+      "grupo": "Claim",
+      "obsoleto": false,
+      "politicas": [
+        "CLAIMS_READ"
+      ],
+      "markdown": "operacoes/getClaim/README.md",
+      "contrato": "operacoes/getClaim/contrato.json"
+    },
+    {
+      "id": "acknowledgeClaim",
+      "metodo": "POST",
+      "caminho": "/claims/{ClaimId}/acknowledge",
+      "grupo": "Claim",
+      "obsoleto": false,
+      "politicas": [
+        "CLAIMS_WRITE"
+      ],
+      "markdown": "operacoes/acknowledgeClaim/README.md",
+      "contrato": "operacoes/acknowledgeClaim/contrato.json"
+    },
+    {
+      "id": "confirmClaim",
+      "metodo": "POST",
+      "caminho": "/claims/{ClaimId}/confirm",
+      "grupo": "Claim",
+      "obsoleto": false,
+      "politicas": [
+        "CLAIMS_WRITE"
+      ],
+      "markdown": "operacoes/confirmClaim/README.md",
+      "contrato": "operacoes/confirmClaim/contrato.json"
+    },
+    {
+      "id": "cancelClaim",
+      "metodo": "POST",
+      "caminho": "/claims/{ClaimId}/cancel",
+      "grupo": "Claim",
+      "obsoleto": false,
+      "politicas": [
+        "CLAIMS_WRITE"
+      ],
+      "markdown": "operacoes/cancelClaim/README.md",
+      "contrato": "operacoes/cancelClaim/contrato.json"
+    },
+    {
+      "id": "completeClaim",
+      "metodo": "POST",
+      "caminho": "/claims/{ClaimId}/complete",
+      "grupo": "Claim",
+      "obsoleto": false,
+      "politicas": [
+        "CLAIMS_WRITE"
+      ],
+      "markdown": "operacoes/completeClaim/README.md",
+      "contrato": "operacoes/completeClaim/contrato.json"
+    },
+    {
+      "id": "createFundsRecovery",
+      "metodo": "POST",
+      "caminho": "/funds-recoveries",
+      "grupo": "FundsRecovery",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/createFundsRecovery/README.md",
+      "contrato": "operacoes/createFundsRecovery/contrato.json"
+    },
+    {
+      "id": "getFundsRecovery",
+      "metodo": "GET",
+      "caminho": "/funds-recoveries/{FundsRecoveryId}",
+      "grupo": "FundsRecovery",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/getFundsRecovery/README.md",
+      "contrato": "operacoes/getFundsRecovery/contrato.json"
+    },
+    {
+      "id": "updateFundsRecovery",
+      "metodo": "PUT",
+      "caminho": "/funds-recoveries/{FundsRecoveryId}",
+      "grupo": "FundsRecovery",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/updateFundsRecovery/README.md",
+      "contrato": "operacoes/updateFundsRecovery/contrato.json"
+    },
+    {
+      "id": "createTrackingGraph",
+      "metodo": "POST",
+      "caminho": "/funds-recoveries/{FundsRecoveryId}/tracking-graph",
+      "grupo": "FundsRecovery",
+      "obsoleto": true,
+      "politicas": [],
+      "markdown": "operacoes/createTrackingGraph/README.md",
+      "contrato": "operacoes/createTrackingGraph/contrato.json"
+    },
+    {
+      "id": "getTrackingGraph",
+      "metodo": "GET",
+      "caminho": "/funds-recoveries/{FundsRecoveryId}/tracking-graph",
+      "grupo": "FundsRecovery",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/getTrackingGraph/README.md",
+      "contrato": "operacoes/getTrackingGraph/contrato.json"
+    },
+    {
+      "id": "blockFundsRecovery",
+      "metodo": "POST",
+      "caminho": "/funds-recoveries/{FundsRecoveryId}/block",
+      "grupo": "FundsRecovery",
+      "obsoleto": true,
+      "politicas": [],
+      "markdown": "operacoes/blockFundsRecovery/README.md",
+      "contrato": "operacoes/blockFundsRecovery/contrato.json"
+    },
+    {
+      "id": "listFundsRecoveryInfractionReports",
+      "metodo": "GET",
+      "caminho": "/funds-recoveries/{FundsRecoveryId}/infraction-reports",
+      "grupo": "FundsRecovery",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/listFundsRecoveryInfractionReports/README.md",
+      "contrato": "operacoes/listFundsRecoveryInfractionReports/contrato.json"
+    },
+    {
+      "id": "refundFundsRecovery",
+      "metodo": "POST",
+      "caminho": "/funds-recoveries/{FundsRecoveryId}/refund",
+      "grupo": "FundsRecovery",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/refundFundsRecovery/README.md",
+      "contrato": "operacoes/refundFundsRecovery/contrato.json"
+    },
+    {
+      "id": "listFundsRecoveryRefunds",
+      "metodo": "GET",
+      "caminho": "/funds-recoveries/{FundsRecoveryId}/refunds",
+      "grupo": "FundsRecovery",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/listFundsRecoveryRefunds/README.md",
+      "contrato": "operacoes/listFundsRecoveryRefunds/contrato.json"
+    },
+    {
+      "id": "cancelFundsRecovery",
+      "metodo": "POST",
+      "caminho": "/funds-recoveries/{FundsRecoveryId}/cancel",
+      "grupo": "FundsRecovery",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/cancelFundsRecovery/README.md",
+      "contrato": "operacoes/cancelFundsRecovery/contrato.json"
+    },
+    {
+      "id": "createInfractionReport",
+      "metodo": "POST",
+      "caminho": "/infraction-reports",
+      "grupo": "InfractionReport",
+      "obsoleto": true,
+      "politicas": [
+        "INFRACTION_REPORTS_WRITE"
+      ],
+      "markdown": "operacoes/createInfractionReport/README.md",
+      "contrato": "operacoes/createInfractionReport/contrato.json"
+    },
+    {
+      "id": "listInfractionReport",
+      "metodo": "GET",
+      "caminho": "/infraction-reports",
+      "grupo": "InfractionReport",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/listInfractionReport/README.md",
+      "contrato": "operacoes/listInfractionReport/contrato.json"
+    },
+    {
+      "id": "getInfractionReport",
+      "metodo": "GET",
+      "caminho": "/infraction-reports/{InfractionReportId}",
+      "grupo": "InfractionReport",
+      "obsoleto": false,
+      "politicas": [
+        "INFRACTION_REPORTS_READ"
+      ],
+      "markdown": "operacoes/getInfractionReport/README.md",
+      "contrato": "operacoes/getInfractionReport/contrato.json"
+    },
+    {
+      "id": "updateInfractionReport",
+      "metodo": "PUT",
+      "caminho": "/infraction-reports/{InfractionReportId}",
+      "grupo": "InfractionReport",
+      "obsoleto": true,
+      "politicas": [
+        "INFRACTION_REPORTS_WRITE"
+      ],
+      "markdown": "operacoes/updateInfractionReport/README.md",
+      "contrato": "operacoes/updateInfractionReport/contrato.json"
+    },
+    {
+      "id": "acknowledgeInfractionReport",
+      "metodo": "POST",
+      "caminho": "/infraction-reports/{InfractionReportId}/acknowledge",
+      "grupo": "InfractionReport",
+      "obsoleto": false,
+      "politicas": [
+        "INFRACTION_REPORTS_WRITE"
+      ],
+      "markdown": "operacoes/acknowledgeInfractionReport/README.md",
+      "contrato": "operacoes/acknowledgeInfractionReport/contrato.json"
+    },
+    {
+      "id": "cancelInfractionReport",
+      "metodo": "POST",
+      "caminho": "/infraction-reports/{InfractionReportId}/cancel",
+      "grupo": "InfractionReport",
+      "obsoleto": false,
+      "politicas": [
+        "INFRACTION_REPORTS_WRITE"
+      ],
+      "markdown": "operacoes/cancelInfractionReport/README.md",
+      "contrato": "operacoes/cancelInfractionReport/contrato.json"
+    },
+    {
+      "id": "closeInfractionReport",
+      "metodo": "POST",
+      "caminho": "/infraction-reports/{InfractionReportId}/close",
+      "grupo": "InfractionReport",
+      "obsoleto": false,
+      "politicas": [
+        "INFRACTION_REPORTS_WRITE"
+      ],
+      "markdown": "operacoes/closeInfractionReport/README.md",
+      "contrato": "operacoes/closeInfractionReport/contrato.json"
+    },
+    {
+      "id": "createRefund",
+      "metodo": "POST",
+      "caminho": "/refunds",
+      "grupo": "Refund",
+      "obsoleto": false,
+      "politicas": [
+        "REFUNDS_WRITE"
+      ],
+      "markdown": "operacoes/createRefund/README.md",
+      "contrato": "operacoes/createRefund/contrato.json"
+    },
+    {
+      "id": "listRefund",
+      "metodo": "GET",
+      "caminho": "/refunds",
+      "grupo": "Refund",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/listRefund/README.md",
+      "contrato": "operacoes/listRefund/contrato.json"
+    },
+    {
+      "id": "getRefund",
+      "metodo": "GET",
+      "caminho": "/refunds/{RefundId}",
+      "grupo": "Refund",
+      "obsoleto": false,
+      "politicas": [
+        "REFUNDS_READ"
+      ],
+      "markdown": "operacoes/getRefund/README.md",
+      "contrato": "operacoes/getRefund/contrato.json"
+    },
+    {
+      "id": "cancelRefund",
+      "metodo": "POST",
+      "caminho": "/refunds/{RefundId}/cancel",
+      "grupo": "Refund",
+      "obsoleto": false,
+      "politicas": [
+        "REFUNDS_WRITE"
+      ],
+      "markdown": "operacoes/cancelRefund/README.md",
+      "contrato": "operacoes/cancelRefund/contrato.json"
+    },
+    {
+      "id": "closeRefund",
+      "metodo": "POST",
+      "caminho": "/refunds/{RefundId}/close",
+      "grupo": "Refund",
+      "obsoleto": false,
+      "politicas": [
+        "REFUNDS_WRITE"
+      ],
+      "markdown": "operacoes/closeRefund/README.md",
+      "contrato": "operacoes/closeRefund/contrato.json"
+    },
+    {
+      "id": "createFraudMarker",
+      "metodo": "POST",
+      "caminho": "/fraud-markers",
+      "grupo": "FraudMarker",
+      "obsoleto": false,
+      "politicas": [
+        "FRAUD_MARKERS_WRITE"
+      ],
+      "markdown": "operacoes/createFraudMarker/README.md",
+      "contrato": "operacoes/createFraudMarker/contrato.json"
+    },
+    {
+      "id": "listFraudMarkers",
+      "metodo": "GET",
+      "caminho": "/fraud-markers",
+      "grupo": "FraudMarker",
+      "obsoleto": false,
+      "politicas": [
+        "FRAUD_MARKERS_LIST"
+      ],
+      "markdown": "operacoes/listFraudMarkers/README.md",
+      "contrato": "operacoes/listFraudMarkers/contrato.json"
+    },
+    {
+      "id": "getFraudMarker",
+      "metodo": "GET",
+      "caminho": "/fraud-markers/{FraudMarkerId}",
+      "grupo": "FraudMarker",
+      "obsoleto": false,
+      "politicas": [
+        "FRAUD_MARKERS_READ"
+      ],
+      "markdown": "operacoes/getFraudMarker/README.md",
+      "contrato": "operacoes/getFraudMarker/contrato.json"
+    },
+    {
+      "id": "cancelFraudMarker",
+      "metodo": "POST",
+      "caminho": "/fraud-markers/{FraudMarkerId}/cancel",
+      "grupo": "FraudMarker",
+      "obsoleto": false,
+      "politicas": [
+        "FRAUD_MARKERS_WRITE"
+      ],
+      "markdown": "operacoes/cancelFraudMarker/README.md",
+      "contrato": "operacoes/cancelFraudMarker/contrato.json"
+    },
+    {
+      "id": "getPersonStatistics",
+      "metodo": "GET",
+      "caminho": "/persons/{TaxIdNumber}/statistics",
+      "grupo": "Statistics",
+      "obsoleto": false,
+      "politicas": [
+        "PERSONS_STATISTICS_READ"
+      ],
+      "markdown": "operacoes/getPersonStatistics/README.md",
+      "contrato": "operacoes/getPersonStatistics/contrato.json"
+    },
+    {
+      "id": "getEntryStatistics",
+      "metodo": "GET",
+      "caminho": "/entries/{Key}/statistics",
+      "grupo": "Statistics",
+      "obsoleto": false,
+      "politicas": [
+        "ENTRIES_STATISTICS_READ"
+      ],
+      "markdown": "operacoes/getEntryStatistics/README.md",
+      "contrato": "operacoes/getEntryStatistics/contrato.json"
+    },
+    {
+      "id": "listEventNotifications",
+      "metodo": "GET",
+      "caminho": "/event-notifications",
+      "grupo": "EventNotification",
+      "obsoleto": false,
+      "politicas": [
+        "EVENT_LIST"
+      ],
+      "markdown": "operacoes/listEventNotifications/README.md",
+      "contrato": "operacoes/listEventNotifications/contrato.json"
+    },
+    {
+      "id": "bucketStates",
+      "metodo": "GET",
+      "caminho": "/policies",
+      "grupo": "Policies",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/bucketStates/README.md",
+      "contrato": "operacoes/bucketStates/contrato.json"
+    },
+    {
+      "id": "getPolicy",
+      "metodo": "GET",
+      "caminho": "/policies/{Policy}",
+      "grupo": "Policies",
+      "obsoleto": false,
+      "politicas": [],
+      "markdown": "operacoes/getPolicy/README.md",
+      "contrato": "operacoes/getPolicy/contrato.json"
+    },
+    {
+      "id": "createSyncVerification",
+      "metodo": "POST",
+      "caminho": "/sync-verifications",
+      "grupo": "Reconciliation",
+      "obsoleto": false,
+      "politicas": [
+        "SYNC_VERIFICATIONS_WRITE"
+      ],
+      "markdown": "operacoes/createSyncVerification/README.md",
+      "contrato": "operacoes/createSyncVerification/contrato.json"
+    },
+    {
+      "id": "createCidSetFile",
+      "metodo": "POST",
+      "caminho": "/cids/files",
+      "grupo": "Reconciliation",
+      "obsoleto": false,
+      "politicas": [
+        "CIDS_FILES_WRITE"
+      ],
+      "markdown": "operacoes/createCidSetFile/README.md",
+      "contrato": "operacoes/createCidSetFile/contrato.json"
+    },
+    {
+      "id": "getCidSetFile",
+      "metodo": "GET",
+      "caminho": "/cids/files/{Id}",
+      "grupo": "Reconciliation",
+      "obsoleto": false,
+      "politicas": [
+        "CIDS_FILES_READ"
+      ],
+      "markdown": "operacoes/getCidSetFile/README.md",
+      "contrato": "operacoes/getCidSetFile/contrato.json"
+    },
+    {
+      "id": "listCidSetEvents",
+      "metodo": "GET",
+      "caminho": "/cids/events",
+      "grupo": "Reconciliation",
+      "obsoleto": false,
+      "politicas": [
+        "CIDS_EVENTS_LIST"
+      ],
+      "markdown": "operacoes/listCidSetEvents/README.md",
+      "contrato": "operacoes/listCidSetEvents/contrato.json"
+    },
+    {
+      "id": "getEntryByCid",
+      "metodo": "GET",
+      "caminho": "/cids/entries/{Cid}",
+      "grupo": "Reconciliation",
+      "obsoleto": false,
+      "politicas": [
+        "CIDS_ENTRIES_READ"
+      ],
+      "markdown": "operacoes/getEntryByCid/README.md",
+      "contrato": "operacoes/getEntryByCid/contrato.json"
+    }
+  ],
+  "politicas_sem_operacao": [
+    "getBucketState",
+    "listBucketStates",
+    "listInfractionReports",
+    "listRefunds"
+  ]
+}

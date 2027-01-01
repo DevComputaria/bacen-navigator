@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<UpdateFundsRecoveryRequest>
+    <Signature></Signature>
+    <FundsRecoveryId>91d65e98-97c0-4b0f-b577-73625da1f9fc</FundsRecoveryId>
+    <Participant>99999010</Participant>
+    <SituationType>SCAM</SituationType>
+    <ReportDetails>Transação feita através de QR Code falso em boleto</ReportDetails>
+    <ContactInformation>
+      <Email>abc@pix.br</Email>
+      <Phone>+5561988887777</Phone>
+    </ContactInformation>
+</UpdateFundsRecoveryRequest>

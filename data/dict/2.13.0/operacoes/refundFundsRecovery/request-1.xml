@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<RefundFundsRecoveryRequest>
+    <Signature></Signature>
+    <Participant>99999010</Participant>
+    <FundsRecoveryId>91d65e98-97c0-4b0f-b577-73625da1f9fc</FundsRecoveryId>
+</RefundFundsRecoveryRequest>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<problem xmlns="urn:ietf:rfc:7807">
+  <type>https://dict.pi.rsfn.net.br/api/v2/error/RateLimited</type>
+  <title>Rate limited</title>
+  <status>429</status>
+</problem>

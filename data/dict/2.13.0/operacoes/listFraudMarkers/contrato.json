@@ -1,0 +1,210 @@
+{
+  "id": "listFraudMarkers",
+  "metodo": "GET",
+  "caminho": "/fraud-markers",
+  "grupo": "FraudMarker",
+  "obsoleto": false,
+  "politicas": [
+    "FRAUD_MARKERS_LIST"
+  ],
+  "markdown": "operacoes/listFraudMarkers/README.md",
+  "contrato": "operacoes/listFraudMarkers/contrato.json",
+  "servidores": [
+    {
+      "url": "https://dict-h.pi.rsfn.net.br:16522/api/v2",
+      "description": "Homologação"
+    },
+    {
+      "url": "https://dict.pi.rsfn.net.br:16422/api/v2",
+      "description": "Produção"
+    }
+  ],
+  "parametros": [
+    {
+      "description": "ISPB do partipante direto ou indireto interessado.",
+      "schema": {
+        "type": "string",
+        "pattern": "^[A-Z0-9]{8}$"
+      },
+      "name": "Participant",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "CPF ou CNPJ do usuário ao qual será associada a marcação de fraude.",
+      "schema": {
+        "type": "string",
+        "pattern": "^([0-9]{11}|[A-Z0-9]{12}[0-9]{2})$",
+        "example": "12345678901"
+      },
+      "name": "TaxIdNumber",
+      "in": "query",
+      "required": true
+    },
+    {
+      "description": "Chave à qual está associada a marcação de fraude.",
+      "schema": {
+        "type": "string",
+        "maxLength": 77,
+        "example": "12345678901"
+      },
+      "name": "Key",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Filtra marcações de fraude com data-hora de modificação maior ou igual a `modifiedAfter`",
+      "schema": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "name": "ModifiedAfter",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Filtra marcações de fraude com data-hora de modificação menor ou igual a `modifiedBefore`",
+      "schema": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "name": "ModifiedBefore",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Número limite de marcações de fraude a retornar",
+      "schema": {
+        "type": "integer",
+        "default": 20,
+        "maximum": 200
+      },
+      "name": "Limit",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Pagina de elementos a serem retornados na paginação. Valor padrão é 0.",
+      "deprecated": true,
+      "schema": {
+        "type": "integer",
+        "maximum": 200,
+        "default": 0
+      },
+      "name": "page.pageNumber",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Items por pagina a ser exibido na paginação. Valor padrão é 10.",
+      "deprecated": true,
+      "schema": {
+        "type": "integer",
+        "maximum": 200,
+        "default": 10
+      },
+      "name": "page.itemsPerPage",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Filtra marcações de fraude com status `REGISTERED` ou `CANCELLED`.",
+      "schema": {
+        "$ref": "#/components/schemas/FraudMarkerStatus"
+      },
+      "name": "Status",
+      "in": "query",
+      "required": false
+    }
+  ],
+  "corpos": {
+    "request": {
+      "metadados": {},
+      "formatos": {}
+    },
+    "200": {
+      "metadados": {
+        "description": "OK"
+      },
+      "formatos": {
+        "application/xml": {
+          "modelo": "ListFraudMarkersResponse",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "200-1.xml",
+              "raiz": "ListFraudMarkersResponse",
+              "caminhos": [
+                "/ListFraudMarkersResponse",
+                "/ListFraudMarkersResponse/CorrelationId",
+                "/ListFraudMarkersResponse/FraudMarkers",
+                "/ListFraudMarkersResponse/FraudMarkers/FraudMarker",
+                "/ListFraudMarkersResponse/FraudMarkers/FraudMarker/CreationTime",
+                "/ListFraudMarkersResponse/FraudMarkers/FraudMarker/FraudType",
+                "/ListFraudMarkersResponse/FraudMarkers/FraudMarker/Id",
+                "/ListFraudMarkersResponse/FraudMarkers/FraudMarker/InfractionReport",
+                "/ListFraudMarkersResponse/FraudMarkers/FraudMarker/InfractionReport/Id",
+                "/ListFraudMarkersResponse/FraudMarkers/FraudMarker/Key",
+                "/ListFraudMarkersResponse/FraudMarkers/FraudMarker/LastModified",
+                "/ListFraudMarkersResponse/FraudMarkers/FraudMarker/Status",
+                "/ListFraudMarkersResponse/FraudMarkers/FraudMarker/TaxIdNumber",
+                "/ListFraudMarkersResponse/HasMoreElements",
+                "/ListFraudMarkersResponse/ResponseTime",
+                "/ListFraudMarkersResponse/Signature",
+                "/ListFraudMarkersResponse/Total"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "400": {
+      "metadados": {
+        "description": "Bad Request"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "400-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "403": {
+      "metadados": {
+        "description": "Forbidden"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "403-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

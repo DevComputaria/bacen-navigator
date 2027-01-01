@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CancelInfractionReportResponse>
+    <Signature></Signature>
+    <ResponseTime>2020-01-10T10:00:00.000Z</ResponseTime>
+    <CorrelationId>a9f13566e19f5ca51329479a5bae60c5</CorrelationId>
+    <InfractionReport>
+        <TransactionId>E9999901012341234123412345678900</TransactionId>
+        <Reason>REFUND_REQUEST</Reason>
+        <SituationType>SCAM</SituationType>
+        <ReportDetails>Transação feita através de QR Code falso em boleto</ReportDetails>
+        <Id>91d65e98-97c0-4b0f-b577-73625da1f9fc</Id>
+        <FundsRecoveryId>ca1b9c01-ff9e-4a58-90ab-d31512e15ce0</FundsRecoveryId>
+        <Status>CANCELLED</Status>
+        <ReporterParticipant>99999010</ReporterParticipant>
+        <CounterpartyParticipant>99999011</CounterpartyParticipant>
+        <ContactInformation>
+            <Email>abc@pix.br</Email>
+            <Phone>+5561988887777</Phone>
+        </ContactInformation>
+        <CreationTime>2020-01-17T10:00:00.000Z</CreationTime>
+        <LastModified>2020-01-17T10:00:00.000Z</LastModified>
+    </InfractionReport>
+</CancelInfractionReportResponse>

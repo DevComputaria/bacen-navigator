@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<problem xmlns="urn:ietf:rfc:7807">
+    <type>https://dict.pi.rsfn.net.br/api/v2/error/BadRequest</type>
+    <title>Bad Request</title>
+    <status>400</status>
+    <detail>Could not parse request body</detail>
+</problem>
