@@ -1,0 +1,60 @@
+versao: 1
+estado: proposta
+vigencia: pendente_de_revisao
+fontes:
+  IN513: data/pix/normas/in-bcb-513/normativa.md
+  GUIA: data/manuals/guia-pix-automatico-5e45be84/chapters/ch-006.md
+  SPI13: data/spi/5.13.2/mensagens/pain.013.yaml
+  SPI14: data/spi/5.13.2/mensagens/pain.014.yaml
+  DICT: data/dict/2.13.0/operacoes/createEntry/README.md
+  MODELO: data/dict/2.13.0/modelos/CreateEntryRequest.md
+fatos:
+  - O usuário pagador concede uma autorização.
+  - A instrução de pagamento referencia uma recorrência.
+  - O participante solicita a criação de um vínculo entre chave e conta.
+regras_candidatas:
+  PIX-AUT-001:
+    fonte: IN513
+    dispositivo: art. 6º, § 1º, I
+    texto: É obrigatório que o PSP pagador rejeite a instrução e não agende a ordem se a autorização for variável e o valor instruído exceder o máximo autorizado.
+  PIX-AUT-002:
+    fonte: IN513
+    dispositivo: art. 6º, § 1º, II
+    texto: É obrigatório que o PSP pagador rejeite a instrução e não agende a ordem se a autorização for fixa e o valor instruído diferir do autorizado.
+  PIX-AUT-003:
+    fonte: IN513
+    dispositivo: art. 6º, caput e § 1º
+    texto: É obrigatório que o PSP pagador agende a ordem elegível em até duas horas do recebimento da instrução.
+    pendencia: Validar todos os impedimentos, remissões e exceções antes de definir elegibilidade.
+  PIX-DICT-001:
+    fonte: DICT
+    dispositivo: createEntry / Tipo de conta
+    texto: É proibido criar no DICT um vínculo de chave para conta salário.
+    pendencia: Confirmar o fundamento no Manual Operacional e no Regulamento do Pix.
+requisitos_propostos:
+  PRD-AUT-001:
+    regras: [PIX-AUT-001, PIX-AUT-002]
+    fontes: [SPI13, SPI14, GUIA]
+    entrada: pain.013, InstdAmt na linha 44 e MndtId na linha 47
+    comportamento: Recuperar a autorização da recorrência e comparar valores em centavos. Em rejeição por valor, impedir o agendamento e responder pain.014 com TxSts RJCT.
+    aceite:
+      - {tipo: variavel, autorizado: 10000, instruido: 10001, esperado: rejeitar_por_valor}
+      - {tipo: variavel, autorizado: 10000, instruido: 10000, esperado: seguir_demais_validacoes}
+      - {tipo: fixo, autorizado: 10000, instruido: 9999, esperado: rejeitar_por_valor}
+      - {tipo: fixo, autorizado: 10000, instruido: 10001, esperado: rejeitar_por_valor}
+      - {tipo: fixo, autorizado: 10000, instruido: 10000, esperado: seguir_demais_validacoes}
+  PRD-AUT-002:
+    regras: [PIX-AUT-003]
+    fontes: [GUIA, SPI13, SPI14]
+    tag: "bcb:manual:pix-automatico-guia#agendamento"
+    comportamento: Registrar separadamente recebimento, agendamento e envio da resposta. O guia trata também do prazo da resposta. O reenvio é recomendação ao PSP recebedor.
+    aceite:
+      - {elegivel: true, tempo_ate_agendamento: PT2H, esperado: dentro_do_prazo}
+      - {elegivel: true, tempo_ate_agendamento: PT2H1S, esperado: registrar_atraso}
+  PRD-DICT-001:
+    regras: [PIX-DICT-001]
+    fontes: [DICT, MODELO]
+    comportamento: Verificar Entry/Account/AccountType no contexto de POST /entries e tratar AccountTypeInvalid sem registrar sucesso local.
+    aceite:
+      - {AccountType: SLRY, esperado: AccountTypeInvalid}
+      - {AccountType: CACC, esperado: seguir_demais_validacoes}
