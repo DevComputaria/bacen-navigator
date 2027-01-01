@@ -1,0 +1,163 @@
+{
+  "id": "listCidSetEvents",
+  "metodo": "GET",
+  "caminho": "/cids/events",
+  "grupo": "Reconciliation",
+  "obsoleto": false,
+  "politicas": [
+    "CIDS_EVENTS_LIST"
+  ],
+  "markdown": "operacoes/listCidSetEvents/README.md",
+  "contrato": "operacoes/listCidSetEvents/contrato.json",
+  "servidores": [
+    {
+      "url": "https://dict-h.pi.rsfn.net.br:16522/api/v2",
+      "description": "Homologação"
+    },
+    {
+      "url": "https://dict.pi.rsfn.net.br:16422/api/v2",
+      "description": "Produção"
+    }
+  ],
+  "parametros": [
+    {
+      "description": "ISPB do partipante direto ou indireto interessado",
+      "schema": {
+        "type": "string",
+        "pattern": "^[A-Z0-9]{8}$"
+      },
+      "name": "Participant",
+      "in": "query",
+      "required": true
+    },
+    {
+      "description": "Tipo de chave",
+      "schema": {
+        "$ref": "#/components/schemas/KeyType"
+      },
+      "name": "KeyType",
+      "in": "query",
+      "required": true
+    },
+    {
+      "description": "Filtra eventos com data-hora maior ou igual a `StartTime`",
+      "schema": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "name": "StartTime",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Filtra eventos com data-hora menor ou igual a `EndTime`",
+      "schema": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "name": "EndTime",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Número limite de eventos a retornar",
+      "schema": {
+        "type": "integer",
+        "default": 100,
+        "maximum": 200
+      },
+      "name": "Limit",
+      "in": "query",
+      "required": false
+    }
+  ],
+  "corpos": {
+    "request": {
+      "metadados": {},
+      "formatos": {}
+    },
+    "200": {
+      "metadados": {
+        "description": "OK"
+      },
+      "formatos": {
+        "application/xml": {
+          "modelo": "ListCidSetEventsResponse",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "200-1.xml",
+              "raiz": "ListCidSetEventsResponse",
+              "caminhos": [
+                "/ListCidSetEventsResponse",
+                "/ListCidSetEventsResponse/CidSetEvents",
+                "/ListCidSetEventsResponse/CidSetEvents/CidSetEvent",
+                "/ListCidSetEventsResponse/CidSetEvents/CidSetEvent/Cid",
+                "/ListCidSetEventsResponse/CidSetEvents/CidSetEvent/Timestamp",
+                "/ListCidSetEventsResponse/CidSetEvents/CidSetEvent/Type",
+                "/ListCidSetEventsResponse/CorrelationId",
+                "/ListCidSetEventsResponse/EndTime",
+                "/ListCidSetEventsResponse/HasMoreElements",
+                "/ListCidSetEventsResponse/KeyType",
+                "/ListCidSetEventsResponse/Participant",
+                "/ListCidSetEventsResponse/ResponseTime",
+                "/ListCidSetEventsResponse/Signature",
+                "/ListCidSetEventsResponse/StartTime",
+                "/ListCidSetEventsResponse/SyncVerifierEnd",
+                "/ListCidSetEventsResponse/SyncVerifierStart"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "400": {
+      "metadados": {
+        "description": "Bad Request"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "400-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "403": {
+      "metadados": {
+        "description": "Forbidden"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "403-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<UpdateInfractionReportRequest>
+    <Signature></Signature>
+    <InfractionReportId>91d65e98-97c0-4b0f-b577-73625da1f9fc</InfractionReportId>
+    <Participant>12345678</Participant>
+    <SituationType>SCAM</SituationType>
+    <ContactInformation>
+        <Email>abc@pix.br</Email>
+        <Phone>+5561988887777</Phone>
+    </ContactInformation>
+    <ReportDetails>
+        Transação feita através de QR Code falso em boleto.
+    </ReportDetails>
+</UpdateInfractionReportRequest>

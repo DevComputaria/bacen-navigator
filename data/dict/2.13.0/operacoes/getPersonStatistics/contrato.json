@@ -1,0 +1,179 @@
+{
+  "id": "getPersonStatistics",
+  "metodo": "GET",
+  "caminho": "/persons/{TaxIdNumber}/statistics",
+  "grupo": "Statistics",
+  "obsoleto": false,
+  "politicas": [
+    "PERSONS_STATISTICS_READ"
+  ],
+  "markdown": "operacoes/getPersonStatistics/README.md",
+  "contrato": "operacoes/getPersonStatistics/contrato.json",
+  "servidores": [
+    {
+      "url": "https://dict-h.pi.rsfn.net.br:16522/api/v2",
+      "description": "Homologação"
+    },
+    {
+      "url": "https://dict.pi.rsfn.net.br:16422/api/v2",
+      "description": "Produção"
+    }
+  ],
+  "parametros": [
+    {
+      "schema": {
+        "type": "string",
+        "pattern": "^([0-9]{11}|[A-Z0-9]{12}[0-9]{2})$",
+        "example": "12345678901"
+      },
+      "name": "TaxIdNumber",
+      "in": "path",
+      "required": true
+    },
+    {
+      "schema": {
+        "type": "string",
+        "pattern": "^[A-Z0-9]{8}$",
+        "example": "12345678"
+      },
+      "in": "header",
+      "name": "PI-RequestingParticipant",
+      "description": "Identificador ISPB do participante (direto ou indireto) que faz a requisição.",
+      "required": true
+    }
+  ],
+  "corpos": {
+    "request": {
+      "metadados": {},
+      "formatos": {}
+    },
+    "200": {
+      "metadados": {
+        "description": "OK"
+      },
+      "formatos": {
+        "application/xml": {
+          "modelo": "GetPersonStatisticsResponse",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "200-1.xml",
+              "raiz": "GetPersonStatisticsResponse",
+              "caminhos": [
+                "/GetPersonStatisticsResponse",
+                "/GetPersonStatisticsResponse/CorrelationId",
+                "/GetPersonStatisticsResponse/PersonStatistics",
+                "/GetPersonStatisticsResponse/PersonStatistics/Entries",
+                "/GetPersonStatisticsResponse/PersonStatistics/Entries/RegisteredAccounts",
+                "/GetPersonStatisticsResponse/PersonStatistics/Entries/Watermark",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/ApplicationFrauds",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/ApplicationFrauds/@d90",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/ApplicationFrauds/@m12",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/ApplicationFrauds/@m60",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/DistinctFraudReporters",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/DistinctFraudReporters/@d90",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/DistinctFraudReporters/@m12",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/DistinctFraudReporters/@m60",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/MuleAccounts",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/MuleAccounts/@d90",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/MuleAccounts/@m12",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/MuleAccounts/@m60",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/OtherFrauds",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/OtherFrauds/@d90",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/OtherFrauds/@m12",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/OtherFrauds/@m60",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/ScammerAccounts",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/ScammerAccounts/@d90",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/ScammerAccounts/@m12",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/ScammerAccounts/@m60",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/TotalFraudTransactionAmount",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/TotalFraudTransactionAmount/@d90",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/TotalFraudTransactionAmount/@m12",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/TotalFraudTransactionAmount/@m60",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/UnknownFrauds",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/UnknownFrauds/@d90",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/UnknownFrauds/@m12",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/UnknownFrauds/@m60",
+                "/GetPersonStatisticsResponse/PersonStatistics/FraudMarkers/Watermark",
+                "/GetPersonStatisticsResponse/PersonStatistics/InfractionReports",
+                "/GetPersonStatisticsResponse/PersonStatistics/InfractionReports/OpenReports",
+                "/GetPersonStatisticsResponse/PersonStatistics/InfractionReports/OpenReportsDistinctReporters",
+                "/GetPersonStatisticsResponse/PersonStatistics/InfractionReports/RejectedReports",
+                "/GetPersonStatisticsResponse/PersonStatistics/InfractionReports/RejectedReports/@d90",
+                "/GetPersonStatisticsResponse/PersonStatistics/InfractionReports/RejectedReports/@m12",
+                "/GetPersonStatisticsResponse/PersonStatistics/InfractionReports/RejectedReports/@m60",
+                "/GetPersonStatisticsResponse/PersonStatistics/InfractionReports/Watermark",
+                "/GetPersonStatisticsResponse/PersonStatistics/Spi",
+                "/GetPersonStatisticsResponse/PersonStatistics/Spi/Settlements",
+                "/GetPersonStatisticsResponse/PersonStatistics/Spi/Settlements/@d90",
+                "/GetPersonStatisticsResponse/PersonStatistics/Spi/Settlements/@m12",
+                "/GetPersonStatisticsResponse/PersonStatistics/Spi/Settlements/@m60",
+                "/GetPersonStatisticsResponse/PersonStatistics/Spi/Watermark",
+                "/GetPersonStatisticsResponse/ResponseTime",
+                "/GetPersonStatisticsResponse/Signature",
+                "/GetPersonStatisticsResponse/TaxIdNumber"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "403": {
+      "metadados": {
+        "description": "Forbidden"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "403-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "503": {
+      "metadados": {
+        "description": "Service Unavailable",
+        "headers": {
+          "Retry-After": {
+            "schema": {
+              "type": "integer"
+            },
+            "description": "Tempo de espera em segundos sugerido para nova requisição. Ver [rfc7231#section-7.1.3](https://tools.ietf.org/html/rfc7231#section-7.1.3)"
+          }
+        }
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "503-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

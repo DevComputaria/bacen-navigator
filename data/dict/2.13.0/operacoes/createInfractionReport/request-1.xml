@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CreateInfractionReportRequest>
+    <Signature></Signature>
+    <Participant>99999010</Participant>
+    <InfractionReport>
+        <TransactionId>E9999901012341234123412345678900</TransactionId>
+        <Reason>REFUND_REQUEST</Reason>
+        <SituationType>SCAM</SituationType>
+        <ReportDetails>Transação feita através de QR Code falso em boleto</ReportDetails>
+        <ContactInformation>
+            <Email>abc@pix.br</Email>
+            <Phone>+5561988887777</Phone>
+        </ContactInformation>
+    </InfractionReport>
+</CreateInfractionReportRequest>

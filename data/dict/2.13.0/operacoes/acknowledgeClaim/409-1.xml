@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<problem xmlns="urn:ietf:rfc:7807">
+  <type>https://dict.pi.rsfn.net.br/api/v2/error/ResourceConflict</type>
+  <title>Conflict</title>
+  <status>409</status>
+  <detail>This resource is currently being processed by another operation. Please try again in a moment.</detail>
+</problem>

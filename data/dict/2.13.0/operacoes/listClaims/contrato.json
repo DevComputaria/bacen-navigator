@@ -1,0 +1,217 @@
+{
+  "id": "listClaims",
+  "metodo": "GET",
+  "caminho": "/claims",
+  "grupo": "Claim",
+  "obsoleto": false,
+  "politicas": [
+    "CLAIMS_LIST_WITH_ROLE",
+    "CLAIMS_LIST_WITHOUT_ROLE"
+  ],
+  "markdown": "operacoes/listClaims/README.md",
+  "contrato": "operacoes/listClaims/contrato.json",
+  "servidores": [
+    {
+      "url": "https://dict-h.pi.rsfn.net.br:16522/api/v2",
+      "description": "Homologação"
+    },
+    {
+      "url": "https://dict.pi.rsfn.net.br:16422/api/v2",
+      "description": "Produção"
+    }
+  ],
+  "parametros": [
+    {
+      "description": "ISPB do partipante direto ou indireto interessado",
+      "schema": {
+        "type": "string",
+        "pattern": "^[A-Z0-9]{8}$"
+      },
+      "name": "Participant",
+      "in": "query",
+      "required": true
+    },
+    {
+      "description": "Inclui adicionalmente as reivindicações de participantes indiretos",
+      "schema": {
+        "type": "boolean",
+        "default": false
+      },
+      "name": "IncludeIndirectParticipants",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Restringe a reivindicações em que o participante é doador",
+      "schema": {
+        "type": "boolean"
+      },
+      "name": "IsDonor",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Restringe a reivindicações em que o participante é reivindicador",
+      "schema": {
+        "type": "boolean"
+      },
+      "name": "IsClaimer",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Lista de ClaimStatus a serem pesquisados",
+      "schema": {
+        "type": "array",
+        "items": {
+          "$ref": "#/components/schemas/ClaimStatus"
+        }
+      },
+      "name": "Status",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Tipo de reivindicação",
+      "schema": {
+        "$ref": "#/components/schemas/ClaimType"
+      },
+      "name": "Type",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Filtra reivindicações com data-hora de modificação maior ou igual a `modifiedAfter`",
+      "schema": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "name": "ModifiedAfter",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Filtra reivindicações com data-hora de modificação menor ou igual a `modifiedBefore`",
+      "schema": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "name": "ModifiedBefore",
+      "in": "query",
+      "required": false
+    },
+    {
+      "description": "Número limite de reivindicações a retornar",
+      "schema": {
+        "type": "integer",
+        "default": 20,
+        "maximum": 200
+      },
+      "name": "Limit",
+      "in": "query",
+      "required": false
+    }
+  ],
+  "corpos": {
+    "request": {
+      "metadados": {},
+      "formatos": {}
+    },
+    "200": {
+      "metadados": {
+        "description": "OK"
+      },
+      "formatos": {
+        "application/xml": {
+          "modelo": "ListClaimsResponse",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "200-1.xml",
+              "raiz": "ListClaimsResponse",
+              "caminhos": [
+                "/ListClaimsResponse",
+                "/ListClaimsResponse/Claims",
+                "/ListClaimsResponse/Claims/Claim",
+                "/ListClaimsResponse/Claims/Claim/CancelReason",
+                "/ListClaimsResponse/Claims/Claim/CancelledBy",
+                "/ListClaimsResponse/Claims/Claim/Claimer",
+                "/ListClaimsResponse/Claims/Claim/Claimer/Name",
+                "/ListClaimsResponse/Claims/Claim/Claimer/TaxIdNumber",
+                "/ListClaimsResponse/Claims/Claim/Claimer/Type",
+                "/ListClaimsResponse/Claims/Claim/ClaimerAccount",
+                "/ListClaimsResponse/Claims/Claim/ClaimerAccount/AccountNumber",
+                "/ListClaimsResponse/Claims/Claim/ClaimerAccount/AccountType",
+                "/ListClaimsResponse/Claims/Claim/ClaimerAccount/Branch",
+                "/ListClaimsResponse/Claims/Claim/ClaimerAccount/OpeningDate",
+                "/ListClaimsResponse/Claims/Claim/ClaimerAccount/Participant",
+                "/ListClaimsResponse/Claims/Claim/CompletionPeriodEnd",
+                "/ListClaimsResponse/Claims/Claim/ConfirmReason",
+                "/ListClaimsResponse/Claims/Claim/DonorParticipant",
+                "/ListClaimsResponse/Claims/Claim/Id",
+                "/ListClaimsResponse/Claims/Claim/Key",
+                "/ListClaimsResponse/Claims/Claim/KeyType",
+                "/ListClaimsResponse/Claims/Claim/LastModified",
+                "/ListClaimsResponse/Claims/Claim/ResolutionPeriodEnd",
+                "/ListClaimsResponse/Claims/Claim/Status",
+                "/ListClaimsResponse/Claims/Claim/Type",
+                "/ListClaimsResponse/CorrelationId",
+                "/ListClaimsResponse/HasMoreElements",
+                "/ListClaimsResponse/ResponseTime",
+                "/ListClaimsResponse/Signature"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "400": {
+      "metadados": {
+        "description": "Bad Request"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "400-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "403": {
+      "metadados": {
+        "description": "Forbidden"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "403-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

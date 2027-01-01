@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ListFraudMarkersResponse>
+    <Signature></Signature>
+    <ResponseTime>2020-01-10T10:00:00.000Z</ResponseTime>
+    <CorrelationId>a9f13566e19f5ca51329479a5bae60c5</CorrelationId>
+    <HasMoreElements>true</HasMoreElements>
+    <Total>1</Total>
+    <FraudMarkers>
+        <FraudMarker>
+            <Id>91d65e98-97c0-4b0f-b577-73625da1f9fc</Id>
+            <Status>REGISTERED</Status>
+            <TaxIdNumber>01234567890</TaxIdNumber>
+            <FraudType>MULE_ACCOUNT</FraudType>
+            <Key>abc@pix.br</Key>
+            <CreationTime>2020-01-17T10:00:00.000Z</CreationTime>
+            <LastModified>2020-01-17T10:00:00.000Z</LastModified>
+            <InfractionReport>
+                <Id>91d65e98-97c0-4b0f-b577-73625da1f9fc</Id>
+            </InfractionReport>
+        </FraudMarker>
+    </FraudMarkers>
+</ListFraudMarkersResponse>

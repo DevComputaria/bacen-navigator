@@ -1,0 +1,254 @@
+{
+  "ENTRIES_READ_USER_ANTISCAN": {
+    "escopo": "USER",
+    "operacoes": [
+      "getEntry"
+    ],
+    "reposicao": "(*)",
+    "capacidade": "(*)"
+  },
+  "ENTRIES_READ_PARTICIPANT_ANTISCAN": {
+    "escopo": "PSP",
+    "operacoes": [
+      "getEntry"
+    ],
+    "reposicao": "(**)",
+    "capacidade": "(**)"
+  },
+  "ENTRIES_STATISTICS_READ": {
+    "escopo": "PSP",
+    "operacoes": [
+      "getEntryStatistics"
+    ],
+    "reposicao": "(**)",
+    "capacidade": "(**)"
+  },
+  "ENTRIES_WRITE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "createEntry",
+      "deleteEntry"
+    ],
+    "reposicao": "1200/min",
+    "capacidade": "36000"
+  },
+  "ENTRIES_UPDATE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "updateEntry"
+    ],
+    "reposicao": "600/min",
+    "capacidade": "600"
+  },
+  "CLAIMS_READ": {
+    "escopo": "PSP",
+    "operacoes": [
+      "getClaim"
+    ],
+    "reposicao": "600/min",
+    "capacidade": "18000"
+  },
+  "CLAIMS_WRITE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "createClaim",
+      "acknowledgeClaim",
+      "cancelClaim",
+      "confirmClaim",
+      "completeClaim"
+    ],
+    "reposicao": "1200/min",
+    "capacidade": "36000"
+  },
+  "CLAIMS_LIST_WITH_ROLE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "listClaims"
+    ],
+    "reposicao": "40/min",
+    "capacidade": "200"
+  },
+  "CLAIMS_LIST_WITHOUT_ROLE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "listClaims"
+    ],
+    "reposicao": "10/min",
+    "capacidade": "50"
+  },
+  "SYNC_VERIFICATIONS_WRITE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "createSyncVerification"
+    ],
+    "reposicao": "10/min",
+    "capacidade": "50"
+  },
+  "CIDS_FILES_WRITE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "createCidSetFile"
+    ],
+    "reposicao": "40/dia",
+    "capacidade": "200"
+  },
+  "CIDS_FILES_READ": {
+    "escopo": "PSP",
+    "operacoes": [
+      "getCidSetFile"
+    ],
+    "reposicao": "10/min",
+    "capacidade": "50"
+  },
+  "CIDS_EVENTS_LIST": {
+    "escopo": "PSP",
+    "operacoes": [
+      "listCidSetEvents"
+    ],
+    "reposicao": "20/min",
+    "capacidade": "100"
+  },
+  "CIDS_ENTRIES_READ": {
+    "escopo": "PSP",
+    "operacoes": [
+      "getEntryByCid"
+    ],
+    "reposicao": "1200/min",
+    "capacidade": "36000"
+  },
+  "INFRACTION_REPORTS_READ": {
+    "escopo": "PSP",
+    "operacoes": [
+      "getInfractionReport"
+    ],
+    "reposicao": "600/min",
+    "capacidade": "18000"
+  },
+  "INFRACTION_REPORTS_WRITE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "createInfractionReport",
+      "acknowledgeInfractionReport",
+      "cancelInfractionReport",
+      "closeInfractionReport",
+      "updateInfractionReport"
+    ],
+    "reposicao": "1200/min",
+    "capacidade": "36000"
+  },
+  "INFRACTION_REPORTS_LIST_WITH_ROLE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "listInfractionReports"
+    ],
+    "reposicao": "40/min",
+    "capacidade": "200"
+  },
+  "INFRACTION_REPORTS_LIST_WITHOUT_ROLE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "listInfractionReports"
+    ],
+    "reposicao": "10/min",
+    "capacidade": "50"
+  },
+  "KEYS_CHECK": {
+    "escopo": "PSP",
+    "operacoes": [
+      "checkKeys"
+    ],
+    "reposicao": "70/min",
+    "capacidade": "70"
+  },
+  "REFUNDS_READ": {
+    "escopo": "PSP",
+    "operacoes": [
+      "getRefund"
+    ],
+    "reposicao": "1200/min",
+    "capacidade": "36000"
+  },
+  "REFUNDS_WRITE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "createRefund",
+      "cancelRefund",
+      "closeRefund"
+    ],
+    "reposicao": "2400/min",
+    "capacidade": "72000"
+  },
+  "REFUND_LIST_WITH_ROLE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "listRefunds"
+    ],
+    "reposicao": "40/min",
+    "capacidade": "200"
+  },
+  "REFUND_LIST_WITHOUT_ROLE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "listRefunds"
+    ],
+    "reposicao": "10/min",
+    "capacidade": "50"
+  },
+  "FRAUD_MARKERS_READ": {
+    "escopo": "PSP",
+    "operacoes": [
+      "getFraudMarker"
+    ],
+    "reposicao": "600/min",
+    "capacidade": "18000"
+  },
+  "FRAUD_MARKERS_WRITE": {
+    "escopo": "PSP",
+    "operacoes": [
+      "createFraudMarker",
+      "cancelFraudMarker"
+    ],
+    "reposicao": "1200/min",
+    "capacidade": "36000"
+  },
+  "FRAUD_MARKERS_LIST": {
+    "escopo": "PSP",
+    "operacoes": [
+      "listFraudMarkers"
+    ],
+    "reposicao": "600/min",
+    "capacidade": "18000"
+  },
+  "PERSONS_STATISTICS_READ": {
+    "escopo": "PSP",
+    "operacoes": [
+      "getPersonStatistics"
+    ],
+    "reposicao": "12000/min",
+    "capacidade": "36000"
+  },
+  "POLICIES_READ": {
+    "escopo": "PSP",
+    "operacoes": [
+      "getBucketState"
+    ],
+    "reposicao": "60/min",
+    "capacidade": "200"
+  },
+  "POLICIES_LIST": {
+    "escopo": "PSP",
+    "operacoes": [
+      "listBucketStates"
+    ],
+    "reposicao": "6/min",
+    "capacidade": "20"
+  },
+  "EVENT_LIST": {
+    "escopo": "PSP",
+    "operacoes": [
+      "listEventNotifications"
+    ],
+    "reposicao": "40/min",
+    "capacidade": "200"
+  }
+}

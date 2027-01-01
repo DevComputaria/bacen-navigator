@@ -1,0 +1,210 @@
+{
+  "id": "createClaim",
+  "metodo": "POST",
+  "caminho": "/claims",
+  "grupo": "Claim",
+  "obsoleto": false,
+  "politicas": [
+    "CLAIMS_WRITE"
+  ],
+  "markdown": "operacoes/createClaim/README.md",
+  "contrato": "operacoes/createClaim/contrato.json",
+  "servidores": [
+    {
+      "url": "https://dict-h.pi.rsfn.net.br:16522/api/v2",
+      "description": "Homologação"
+    },
+    {
+      "url": "https://dict.pi.rsfn.net.br:16422/api/v2",
+      "description": "Produção"
+    }
+  ],
+  "parametros": [],
+  "corpos": {
+    "request": {
+      "metadados": {},
+      "formatos": {
+        "application/xml": {
+          "modelo": "CreateClaimRequest",
+          "exemplos": [
+            {
+              "nome": "phone-claim",
+              "arquivo": "request-1.xml",
+              "raiz": "CreateClaimRequest",
+              "caminhos": [
+                "/CreateClaimRequest",
+                "/CreateClaimRequest/Claim",
+                "/CreateClaimRequest/Claim/Claimer",
+                "/CreateClaimRequest/Claim/Claimer/Name",
+                "/CreateClaimRequest/Claim/Claimer/TaxIdNumber",
+                "/CreateClaimRequest/Claim/Claimer/Type",
+                "/CreateClaimRequest/Claim/ClaimerAccount",
+                "/CreateClaimRequest/Claim/ClaimerAccount/AccountNumber",
+                "/CreateClaimRequest/Claim/ClaimerAccount/AccountType",
+                "/CreateClaimRequest/Claim/ClaimerAccount/Branch",
+                "/CreateClaimRequest/Claim/ClaimerAccount/OpeningDate",
+                "/CreateClaimRequest/Claim/ClaimerAccount/Participant",
+                "/CreateClaimRequest/Claim/Key",
+                "/CreateClaimRequest/Claim/KeyType",
+                "/CreateClaimRequest/Claim/Type",
+                "/CreateClaimRequest/Signature"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "201": {
+      "metadados": {
+        "description": "Created"
+      },
+      "formatos": {
+        "application/xml": {
+          "modelo": "CreateClaimResponse",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "201-1.xml",
+              "raiz": "CreateClaimResponse",
+              "caminhos": [
+                "/CreateClaimResponse",
+                "/CreateClaimResponse/Claim",
+                "/CreateClaimResponse/Claim/Claimer",
+                "/CreateClaimResponse/Claim/Claimer/Name",
+                "/CreateClaimResponse/Claim/Claimer/TaxIdNumber",
+                "/CreateClaimResponse/Claim/Claimer/Type",
+                "/CreateClaimResponse/Claim/ClaimerAccount",
+                "/CreateClaimResponse/Claim/ClaimerAccount/AccountNumber",
+                "/CreateClaimResponse/Claim/ClaimerAccount/AccountType",
+                "/CreateClaimResponse/Claim/ClaimerAccount/Branch",
+                "/CreateClaimResponse/Claim/ClaimerAccount/OpeningDate",
+                "/CreateClaimResponse/Claim/ClaimerAccount/Participant",
+                "/CreateClaimResponse/Claim/CompletionPeriodEnd",
+                "/CreateClaimResponse/Claim/DonorParticipant",
+                "/CreateClaimResponse/Claim/Id",
+                "/CreateClaimResponse/Claim/Key",
+                "/CreateClaimResponse/Claim/KeyType",
+                "/CreateClaimResponse/Claim/LastModified",
+                "/CreateClaimResponse/Claim/ResolutionPeriodEnd",
+                "/CreateClaimResponse/Claim/Status",
+                "/CreateClaimResponse/Claim/Type",
+                "/CreateClaimResponse/CorrelationId",
+                "/CreateClaimResponse/ResponseTime",
+                "/CreateClaimResponse/Signature"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "400": {
+      "metadados": {
+        "description": "Claim Invalid"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "400-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type",
+                "/problem/violations",
+                "/problem/violations/violation",
+                "/problem/violations/violation/property",
+                "/problem/violations/violation/reason",
+                "/problem/violations/violation/value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "403": {
+      "metadados": {
+        "description": "Forbidden"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "403-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "409": {
+      "metadados": {
+        "description": "Conflict"
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "409-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "503": {
+      "metadados": {
+        "description": "Service Unavailable",
+        "headers": {
+          "Retry-After": {
+            "schema": {
+              "type": "integer"
+            },
+            "description": "Tempo de espera em segundos sugerido para nova requisição. Ver [rfc7231#section-7.1.3](https://tools.ietf.org/html/rfc7231#section-7.1.3)"
+          }
+        }
+      },
+      "formatos": {
+        "application/problem+xml": {
+          "modelo": "Problem",
+          "exemplos": [
+            {
+              "nome": "example",
+              "arquivo": "503-1.xml",
+              "raiz": "{urn:ietf:rfc:7807}problem",
+              "caminhos": [
+                "/problem",
+                "/problem/detail",
+                "/problem/status",
+                "/problem/title",
+                "/problem/type"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

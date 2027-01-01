@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<CreateFundsRecoveryRequest>
+    <Signature></Signature>
+    <Participant>99999010</Participant>
+    <FundsRecovery>
+        <RootTransactionId>E9999901012341234123412345678900</RootTransactionId>
+        <SituationType>SCAM</SituationType>
+        <ReportDetails>Transação feita através de QR Code falso em boleto</ReportDetails>
+        <ContactInformation>
+            <Email>abc@pix.br</Email>
+            <Phone>+5561988887777</Phone>
+        </ContactInformation>
+    </FundsRecovery>
+    <TrackingGraphParameters>
+        <MinTransactionAmount>200.00</MinTransactionAmount>
+        <MaxTransactions>500</MaxTransactions>
+        <HopWindow>PT24H</HopWindow>
+        <MaxHops>5</MaxHops>
+    </TrackingGraphParameters>
+</CreateFundsRecoveryRequest>
