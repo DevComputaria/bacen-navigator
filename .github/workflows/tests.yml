@@ -33,3 +33,4 @@ jobs:
           python-version: '3.12'
       - run: python3 -m pip install -r scripts/catalogo_spi/requirements.txt
       - run: python3 -m unittest scripts.catalogo_spi.test_catalog -v
+      - run: python3 -m unittest scripts.pix_automatico.test_produto -v

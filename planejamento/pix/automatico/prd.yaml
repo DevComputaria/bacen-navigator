@@ -1,0 +1,75 @@
+estado: proposta
+herdar_de: ../piloto.yaml
+campos:
+  iniciacao: [pacs.008, 24, FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry]
+  valor: [pain.013, 44, CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Amt/InstdAmt]
+  recorrencia: [pain.013, 47, CdtrPmtActvtnReq/PmtInf/CdtTrfTx/MndtRltdInf/MndtId]
+  situacao: [pain.014, 18, CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/TxSts]
+requisitos:
+  PRD-AUT-003:
+    regras: [PIX-AUT-004, PIX-AUT-005]
+    fontes: [FLUXOS, FAQ, pain.009, pain.012, pain.011]
+    comportamento: Correlacionar solicitação pain.009, resposta pain.012 e cancelamento pain.011. Verificar concessão prévia e periodicidade. A solicitação isolada não comprova autorização. A FAQ 2.1 admite pagador distinto do devedor.
+    aceite:
+      - {previa: true, periodo: mensal, esperado: seguir}
+      - {previa: false, periodo: mensal, esperado: impedir_inicio}
+      - {previa: true, periodo: quinzenal, esperado: periodo_invalido}
+  PRD-AUT-004:
+    regras: [PIX-AUT-006, PIX-AUT-007, PIX-AUT-008, PIX-AUT-009, PIX-AUT-010]
+    fontes: [GUIA, pain.013, pain.014]
+    comportamento: Rejeitar sem agendar se algum impedimento estiver confirmado. Registrar o fundamento e responder RJCT. A ausência de impedimento neste recorte permite continuar as validações.
+    aceite:
+      - {impedimento: data_incompativel, ressalva: false, esperado: RJCT}
+      - {impedimento: data_incompativel, ressalva: true, esperado: seguir}
+      - {impedimento: recebedor_divergente, esperado: RJCT}
+      - {impedimento: descumprimento_art5, redacao_validada: true, esperado: RJCT}
+      - {impedimento: descumprimento_art5, redacao_validada: false, esperado: revisar}
+      - {impedimento: sem_autorizacao_vigente, esperado: RJCT}
+      - {impedimento: outra_divergencia_impeditiva, esperado: RJCT}
+  PRD-AUT-005:
+    regras: [PIX-AUT-011, PIX-AUT-012]
+    fontes: [FLUXOS, pacs.008, pacs.002]
+    comportamento: Separar envio pacs.008 e retorno pacs.002. Verificar janela inicial no dia previsto. Na falha prevista, notificar e tentar novamente das 18h às 21h. Notificar a não liquidação após a última tentativa. Nova instrução pelo recebedor segue outro fluxo condicionado aos §§ 5º e seguintes.
+    aceite:
+      - {evento: envio_inicial, hora: '07:59', esperado: na_janela}
+      - {evento: envio_inicial, hora: '08:01', esperado: fora_da_janela}
+      - {evento: saldo_insuficiente, esperado: notificar_e_retentar}
+      - {evento: limite_insuficiente, esperado: notificar_e_retentar}
+      - {evento: falha_operacional, esperado: notificar_e_retentar}
+      - {evento: tentativa_adicional_obrigatoria, hora: '17:59', esperado: fora_da_janela}
+      - {evento: tentativa_adicional_obrigatoria, hora: '18:00', esperado: na_janela}
+      - {evento: tentativa_adicional_obrigatoria, hora: '21:01', esperado: fora_da_janela}
+      - {evento: ultima_sem_liquidacao, esperado: notificar}
+  PRD-AUT-006:
+    regras: [PIX-AUT-013]
+    fontes: [FLUXOS, camt.055, camt.029]
+    comportamento: Distinguir pedido de cancelamento de ordem e retorno. Avaliar o minuto da solicitação do cliente ou do recebimento do pedido do PSP recebedor no dia anterior à liquidação.
+    aceite:
+      - {origem: cliente, hora: '23:59', esperado: cancelar}
+      - {origem: psp_recebedor, hora: '22:00', esperado: cancelar}
+      - {origem: psp_recebedor, hora: '22:01', esperado: fora_do_prazo}
+  PRD-AUT-007:
+    regras: [PIX-AUT-014]
+    fontes: [FLUXOS, pain.011]
+    comportamento: Selecionar exclusivamente ordens da autorização cancelada. D é a data do cancelamento pelo cliente ou da comunicação recebida. Aplicar a exceção da permissão comunicada à noite.
+    aceite:
+      - {origem: cliente, hora: '22:30', dias_apos_D: 1, esperado: cancelar}
+      - {origem: psp_recebedor, hora: '21:59', dias_apos_D: 1, esperado: cancelar}
+      - {origem: psp_recebedor, hora: '22:30', dias_apos_D: 1, esperado: fora_do_recorte}
+      - {origem: psp_recebedor, hora: '22:30', dias_apos_D: 2, esperado: cancelar}
+  PRD-AUT-008:
+    regras: [PIX-AUT-015, PIX-AUT-016]
+    fontes: [IN513]
+    comportamento: Expor meios de gestão de acordo com o papel exercido. Conferir jornadas nos manuais II e IV antes do desenho de interface.
+    aceite:
+      - {papel: pagador, esperado: [autorizacoes, agendamentos]}
+      - {papel: recebedor, detem_conta: true, esperado: [permissoes, instrucoes]}
+      - {papel: recebedor, detem_conta: false, esperado: revisar_aplicabilidade}
+  PRD-AUT-009:
+    regras: [PIX-AUT-017]
+    fontes: [pacs.008]
+    comportamento: Validar formaDeIniciacao no contexto Pix Automático antes de enviar a ordem.
+    aceite:
+      - {forma: AUTO, esperado: seguir}
+      - {forma: null, esperado: impedir_envio}
+      - {forma: MANU, esperado: impedir_envio}

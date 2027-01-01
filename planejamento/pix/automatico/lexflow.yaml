@@ -1,0 +1,79 @@
+estado: candidato
+vigencia: pendente_de_revisao
+vocabulario:
+  usuário pagador: titular da conta de débito que concede a autorização, inclusive quando o devedor é terceiro
+  usuário recebedor: destinatário dos pagamentos recorrentes
+  PSP pagador: prestador que recebe a autorização e inicia pagamentos na conta do pagador
+  PSP recebedor: prestador que encaminha instruções de pagamento ao PSP pagador
+  recorrência: arranjo de cobranças periódicas identificado no fluxo por idRecorrencia
+  autorização: consentimento prévio e específico do pagador para uma recorrência
+  instrução: informação enviada ao PSP pagador para solicitar um pagamento
+  ordem: pagamento individual que pode ser agendado, cancelado ou enviado para liquidação
+  liquidação: efetivação da transferência de recursos associada à ordem
+fatos:
+  - [usuário pagador, concede, autorização]
+  - [autorização, refere-se a, recorrência]
+  - [PSP recebedor, envia, instrução]
+  - [PSP pagador, recebe, instrução]
+  - [instrução, identifica, recorrência]
+  - [PSP pagador, agenda, ordem]
+  - [ordem, destina-se a, usuário recebedor]
+  - [ordem, pode resultar em, liquidação]
+regras:
+  PIX-AUT-004:
+    fonte: REG
+    dispositivo: art. 11-Q, caput e § 1º, I
+    texto: É obrigatório que o pagador conceda autorização prévia e específica ao seu PSP antes da primeira instrução.
+  PIX-AUT-005:
+    fonte: IN513
+    dispositivo: art. 2º
+    texto: É necessário que a periodicidade seja semanal, mensal, trimestral, semestral ou anual.
+  PIX-AUT-006:
+    fonte: IN513
+    dispositivo: art. 6º, § 1º, III
+    texto: É obrigatório o PSP pagador rejeitar sem agendar se a data for incompatível com a autorização, ressalvado o art. 5º, § 2º.
+  PIX-AUT-007:
+    fonte: IN513
+    dispositivo: art. 6º, § 1º, IV
+    texto: É obrigatório o PSP pagador rejeitar sem agendar se o recebedor divergir do autorizado.
+  PIX-AUT-008:
+    fonte: IN513
+    dispositivo: art. 6º, § 1º, V
+    texto: É obrigatório o PSP pagador rejeitar sem agendar se forem descumpridos os parágrafos aplicáveis do art. 5º referenciados no inciso V.
+    pendencia: A redação anterior remete aos §§ 1º, 2º, 4º e 6º. A IN 743 inclui o § 5º. Resolver a vigência na data do evento.
+  PIX-AUT-009:
+    fonte: IN513
+    dispositivo: art. 6º, § 1º, VI
+    texto: É obrigatório o PSP pagador rejeitar sem agendar quando não houver autorização vigente do usuário pagador.
+  PIX-AUT-010:
+    fonte: IN513
+    dispositivo: art. 6º, § 1º, VII
+    texto: É obrigatório o PSP pagador rejeitar sem agendar se houver outra divergência impeditiva entre a instrução e a autorização.
+  PIX-AUT-011:
+    fonte: IN513
+    dispositivo: art. 7º, caput
+    texto: É obrigatório o PSP pagador enviar a ordem para liquidação na data indicada entre zero e oito horas se houver recursos e limite disponíveis.
+  PIX-AUT-012:
+    fonte: IN513
+    dispositivo: art. 7º, §§ 1º a 4º
+    texto: É obrigatório o PSP pagador notificar o cliente e fazer pelo menos uma tentativa adicional entre 18 e 21 horas no mesmo dia se não enviou a ordem na janela inicial por insuficiência de recursos, limite ou falha operacional.
+  PIX-AUT-013:
+    fonte: IN513
+    dispositivo: art. 8º, I e II
+    texto: É obrigatório o PSP pagador cancelar a ordem agendada a pedido do cliente até 23h59 ou por solicitação do PSP recebedor até 22h do dia anterior à liquidação.
+  PIX-AUT-014:
+    fonte: IN513
+    dispositivo: art. 9º, §§ 1º a 3º
+    texto: É obrigatório o PSP pagador cancelar os agendamentos vinculados com liquidação após o dia do cancelamento pelo pagador ou da comunicação pelo PSP recebedor. Para comunicação de cancelamento da permissão entre 22h e 23h59, o corte passa ao dia seguinte.
+  PIX-AUT-015:
+    fonte: IN513
+    dispositivo: art. 10, I e II
+    texto: É obrigatório o PSP pagador oferecer ao cliente gestão das autorizações e agendamentos de Pix Automático.
+  PIX-AUT-016:
+    fonte: IN513
+    dispositivo: art. 11
+    texto: É obrigatório o PSP recebedor que detém a conta do recebedor oferecer gestão das permissões recebidas e instruções de pagamento.
+  PIX-AUT-017:
+    fonte: IN513
+    dispositivo: art. 7º, § 17
+    texto: É obrigatório que a ordem de Pix Automático enviada para liquidação em pacs.008 informe AUTO como forma de iniciação, inclusive na iniciação por terceiro.
