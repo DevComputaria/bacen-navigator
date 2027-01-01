@@ -1,0 +1,492 @@
+id: spi:5.13.2:camt.060
+planilha: xlsx/CAMT060.xlsx
+versao_spi: '1.9'
+xsd: xsd/camt.060.spi.1.9.xsd
+namespace: https://www.bcb.gov.br/pi/camt.060/1.9
+iso20022: camt.060.001.05
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: AcctRptgReq
+  xml: AcctRptgReq
+  nivel: 0
+  elemento: ' <AcctRptgReq>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: Código da mensagem
+  regra_br: null
+- linha: 3
+  caminho: AcctRptgReq/GrpHdr
+  xml: AcctRptgReq/GrpHdr
+  nivel: 1
+  elemento: GroupHeader <GrpHdr>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: Cabeçalho
+  regra_br: null
+- linha: 4
+  caminho: AcctRptgReq/GrpHdr/MsgId
+  xml: AcctRptgReq/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition: Point to point reference, as assigned by the instructing party, and sent to the next party
+    in the chain to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party
+
+    for a pre-agreed period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n- M: fixo (1 caractere); \n- xxxxxxxx:  ISPB\
+    \ do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9{23}];\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: AcctRptgReq/GrpHdr/CreDtTm
+  xml: AcctRptgReq/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao sistema de liquidação,
+    ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: AcctRptgReq/RptgReq
+  xml: AcctRptgReq/RptgReq
+  nivel: 1
+  elemento: ReportingRequest <RptgReq>
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements used to provide further details on the reporting request.
+  comentarios: Conjunto de elementos utilizado para fornecer detalhes sobre a consulta solicitada.
+  regra_br: null
+- linha: 7
+  caminho: AcctRptgReq/RptgReq/Id
+  xml: AcctRptgReq/RptgReq/Id
+  nivel: 2
+  elemento: '    Identification <Id>'
+  nome_br: idOriginal
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the account owner, to unambiguously identify the account reporting
+    request
+  comentarios: Identificação única do evento a ser consultado.
+  regra_br: 'Campo opcional. Deve ser preenchido somente nos casos de solicitação de detalhes de lançamento específico
+    (camt.054) com uma das seguintes opções:                                                                                                                                                               -
+    idFimAFim (<EndToEndId>), quando a transação a ser consultada envolver um pagamento (32 caracteres alfanuméricos);                                                                                                                                                                                                                                                                     -
+    idOperacao (<RtrId>), quando a transação a ser consultada for uma devolução (32 caracteres alfanuméricos); ou                                                                                                                                                    -
+    numeroControleSTR (<NumCtrlSTR>), quando a transação a ser consultada for um aporte/retirada e linha de redesconto
+    no SPI (20 caracteres alfanuméricos).'
+- linha: 8
+  caminho: AcctRptgReq/RptgReq/ReqdMsgNmId
+  xml: AcctRptgReq/RptgReq/ReqdMsgNmId
+  nivel: 2
+  elemento: '    RequestedMessageNameIdentification <ReqdMsgNmId>'
+  nome_br: tipoConsulta
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Specifies the type of the requested reporting message.
+  comentarios: Tipo de mensagem de consulta
+  regra_br: O campo deve ser preenchido com as opções estabelecidas na tabela de domínios.
+- linha: 9
+  caminho: AcctRptgReq/RptgReq/AcctOwnr
+  xml: AcctRptgReq/RptgReq/AcctOwnr
+  nivel: 2
+  elemento: '    AccountOwner <AcctOwnr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party that legally owns the account.
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: AcctRptgReq/RptgReq/AcctOwnr/Agt
+  xml: AcctRptgReq/RptgReq/AcctOwnr/Agt
+  nivel: 3
+  elemento: '        Agent <Agt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identification of a financial institution.
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: AcctRptgReq/RptgReq/AcctOwnr/Agt/FinInstnId
+  xml: AcctRptgReq/RptgReq/AcctOwnr/Agt/FinInstnId
+  nivel: 4
+  elemento: '            FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under na internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: AcctRptgReq/RptgReq/AcctOwnr/Agt/FinInstnId/ClrSysMmbId
+  xml: AcctRptgReq/RptgReq/AcctOwnr/Agt/FinInstnId/ClrSysMmbId
+  nivel: 5
+  elemento: '                ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 13
+  caminho: AcctRptgReq/RptgReq/AcctOwnr/Agt/FinInstnId/ClrSysMmbId/MmbId
+  xml: AcctRptgReq/RptgReq/AcctOwnr/Agt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 6
+  elemento: '                    MemberIdentification <MmbId>'
+  nome_br: participanteDireto
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Conjunto de elementos usados para identificar o participante direto do SPI, titular da conta PI.
+  regra_br: O campo deve ser preenchido com ISPB do participante direto do SPI, titular da conta PI.
+- linha: 14
+  caminho: AcctRptgReq/RptgReq/RptgPrd
+  xml: AcctRptgReq/RptgReq/RptgPrd
+  nivel: 2
+  elemento: '    ReportingPeriod <RptgPrd>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the requested reporting period.
+  comentarios: Conjunto de elementos usado para especificar o período da consulta.
+  regra_br: Bloco de elementos opcional. Não deve ser  preenchido para consulta de saldo referente ao momento da última
+    atualização de saldo da instituição pelo SPI. Preenchimento obrigatório para solicitações de saldo de fechamento
+    de um dia, de informações sobre a remuneração da Conta PI, ou de arquivos do tipo 'REL', 'TRD' e 'TRT'.
+- linha: 15
+  caminho: AcctRptgReq/RptgReq/RptgPrd/FrToDt
+  xml: AcctRptgReq/RptgReq/RptgPrd/FrToDt
+  nivel: 3
+  elemento: '        FromToDate <FrToDt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies a date range.
+  comentarios: null
+  regra_br: Data no formato padrão YYYY-MM-DD.
+- linha: 16
+  caminho: AcctRptgReq/RptgReq/RptgPrd/FrToDt/FrDt
+  xml: AcctRptgReq/RptgReq/RptgPrd/FrToDt/FrDt
+  nivel: 4
+  elemento: '            FromDate <FrDt>'
+  nome_br: dataInicialResultado
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Date
+  tamanho_br: YYYY-MM-DD
+  definicao: Start date of the range.
+  comentarios: Data início da consulta.
+  regra_br: 'Este campo é usado para:
+
+    - indicar a data do saldo de fechamento de um dia anterior (saldo calculado conforme o calendário do horário de Brasília);
+
+    - indicar a data em que ocorreu o crédito da remuneração da Conta PI, calculada nos termos da regulamentação em vigor;
+
+    - indicar a data inicial do período de uma relação de lançamentos (conforme calendário do horário UTC informado nos
+    lançamentos); ou
+
+    - indicar o mês/ano de referência para os arquivos ''TRD'' e ''TRT''. Nesses casos, deve ser informado sempre o primeiro
+    dia do mês a ser consultado.
+
+
+    Data no formato padrão YYYY-MM-DD.'
+- linha: 17
+  caminho: AcctRptgReq/RptgReq/RptgPrd/FrToDt/ToDt
+  xml: AcctRptgReq/RptgReq/RptgPrd/FrToDt/ToDt
+  nivel: 4
+  elemento: '            ToDate <ToDt>'
+  nome_br: dataFinalResultado
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Date
+  tamanho_br: YYYY-MM-DD
+  definicao: End date of the range.
+  comentarios: Data fim da consulta.
+  regra_br: 'Este campo deve ser preenchido nas solicitações de relação de lançamentos para indicar a data final do período
+    consultado, mesmo que seja igual à data inicial. O período máximo da relação de lançamentos é de 24 horas. Data no
+    formato padrão YYYY-MM-DD (conforme calendário do horário UTC informado nos lançamentos).
+
+
+    O campo não deve ser preenchido para consultas de saldos e consultas de arquivo do tipo ''TRD'' ou ''TRT''.'
+- linha: 18
+  caminho: AcctRptgReq/RptgReq/RptgPrd/FrToTm
+  xml: AcctRptgReq/RptgReq/RptgPrd/FrToTm
+  nivel: 3
+  elemento: '        FromToTime <FrToTm>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies a time range.
+  comentarios: null
+  regra_br: Horário no formato padrão UTC (hh:mm:ss.sssZ)
+- linha: 19
+  caminho: AcctRptgReq/RptgReq/RptgPrd/FrToTm/FrTm
+  xml: AcctRptgReq/RptgReq/RptgPrd/FrToTm/FrTm
+  nivel: 4
+  elemento: '            FromTime <FrTm>'
+  nome_br: horarioInicialResultado
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Time
+  tamanho_br: hh:mm:ss.sssZ
+  definicao: Time at which the time span starts.
+  comentarios: Hora início da consulta.
+  regra_br: Este campo é usado para indicar o horário inicial do periodo da relação de lançamentos. O período máximo
+    a ser consultado será de 24 horas. Horário no formato padrão UTC (hh:mm:ss.sssZ)
+- linha: 20
+  caminho: AcctRptgReq/RptgReq/RptgPrd/FrToTm/ToTm
+  xml: AcctRptgReq/RptgReq/RptgPrd/FrToTm/ToTm
+  nivel: 4
+  elemento: '            ToTime <ToTm>'
+  nome_br: horarioFinalResultado
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Time
+  tamanho_br: hh:mm:ss.sssZ
+  definicao: Time at which the time span ends.
+  comentarios: Hora fim da consulta.
+  regra_br: Este campo é usado para indicar o horário final do periodo da relação de lançamentos. O período máximo a
+    ser consultado será de 24 horas. Horário no formato padrão UTC (hh:mm:ss.sssZ)
+- linha: 21
+  caminho: AcctRptgReq/RptgReq/RptgPrd/Tp
+  xml: AcctRptgReq/RptgReq/RptgPrd/Tp
+  nivel: 3
+  elemento: '        Type <Tp>'
+  nome_br: tipoResultado
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies whether all matching items need to be reported or only those items that are new or have changed
+    since the last similar request was made.
+  comentarios: Especifica se todos os itens correspondentes precisam ser relatados ou somente aqueles que são novos ou
+    foram alterados desde a última solicitação semelhante.
+  regra_br: O campo deve ser preenchido com as opções estabelecidas na tabela de domínios.
+- linha: 22
+  caminho: AcctRptgReq/RptgReq/ReqdBalTp
+  xml: AcctRptgReq/RptgReq/ReqdBalTp
+  nivel: 2
+  elemento: '    RequestedBalanceType <ReqdBalTp>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 23
+  caminho: AcctRptgReq/RptgReq/ReqdBalTp/CdOrPrtry
+  xml: AcctRptgReq/RptgReq/ReqdBalTp/CdOrPrtry
+  nivel: 3
+  elemento: '        CodeOrProprietary <CdOrPrtry>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 24
+  caminho: AcctRptgReq/RptgReq/ReqdBalTp/CdOrPrtry/Prtry
+  xml: AcctRptgReq/RptgReq/ReqdBalTp/CdOrPrtry/Prtry
+  nivel: 4
+  elemento: '            Proprietary <Prtry>'
+  nome_br: tipoArquivoOuSolicitacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Provides details on the requested balance reporting.
+  comentarios: Especifica o tipo de arquivo ou de solicitação requisitada.
+  regra_br: 'Deve ser preenchido com uma das opções estabelecidas na tabela de domínios, quando o tipo de mensagem de
+    consulta <ReqdMsgNmId> for igual a camt.052 ou camt.053.
+
+
+    Os arquivos do tipo ''REL'' devem ser buscados no caminho ''/extrato'' e os tipos ''TRD'' e ''TRT'' em ''/rco''.'
+dominios:
+- linha: 3
+  elemento: "\n<RptgReq> ReportingRequest\n        <ReqdMsgNmId> RequestedMessageNameIdentification\n\n"
+  caminhos:
+  - AcctRptgReq/RptgReq/ReqdMsgNmId
+  codigo: camt.052
+  nome: null
+  descricao: Participante Direto solicita a relação de lançamentos em Conta PI (REL) ou um dos arquivos referentes às
+    transações com finalidade de saque ou de troco liquidadas no SPI (TRD e TRT) de um determinado período.
+  comentarios: null
+  fonte: ReqdMsgNmIdType
+- linha: 4
+  elemento: "\n<RptgReq> ReportingRequest\n        <ReqdMsgNmId> RequestedMessageNameIdentification\n\n"
+  caminhos:
+  - AcctRptgReq/RptgReq/ReqdMsgNmId
+  codigo: camt.053
+  nome: null
+  descricao: Participante Direto solicita saldo em conta PI ou demonstrativo da remuneração da Conta PI de que trata
+    a regulamentação em vigor.
+  comentarios: null
+  fonte: null
+- linha: 5
+  elemento: "\n<RptgReq> ReportingRequest\n        <ReqdMsgNmId> RequestedMessageNameIdentification\n\n"
+  caminhos:
+  - AcctRptgReq/RptgReq/ReqdMsgNmId
+  codigo: camt.054
+  nome: null
+  descricao: Participante Direto solicita detalhamento de um lançamento específico.
+  comentarios: null
+  fonte: null
+- linha: 6
+  elemento: "\n<RptgReq> ReportingRequest\n        <RptgPrd> ReportingPeriod\n                <Tp> Type\n\n"
+  caminhos:
+  - AcctRptgReq/RptgReq/RptgPrd/Tp
+  codigo: ALLL
+  nome: All
+  descricao: Specifies that the query requests that all matching items be returned.
+  comentarios: Todos os itens que contemplarem a solicitação serão retornados.
+  fonte: QueryType3Code
+- linha: 7
+  elemento: "\n<RptgReq> ReportingRequest\n        <ReqdBalTp> RequestedBalanceType\n                <CdOrPrtry> CodeOrProprietary\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - AcctRptgReq/RptgReq/ReqdBalTp/CdOrPrtry/Prtry
+  codigo: CRE
+  nome: null
+  descricao: Consulta do demonstrativo da remuneração da Conta PI.
+  comentarios: null
+  fonte: TipoArquivoOuSolicitacaoCode
+- linha: 8
+  elemento: "\n<RptgReq> ReportingRequest\n        <ReqdBalTp> RequestedBalanceType\n                <CdOrPrtry> CodeOrProprietary\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - AcctRptgReq/RptgReq/ReqdBalTp/CdOrPrtry/Prtry
+  codigo: CSA
+  nome: null
+  descricao: Consulta saldos em Conta PI.
+  comentarios: null
+  fonte: null
+- linha: 9
+  elemento: "\n<RptgReq> ReportingRequest\n        <ReqdBalTp> RequestedBalanceType\n                <CdOrPrtry> CodeOrProprietary\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - AcctRptgReq/RptgReq/ReqdBalTp/CdOrPrtry/Prtry
+  codigo: REL
+  nome: null
+  descricao: Arquivo de relação de lançamentos em Conta PI.
+  comentarios: null
+  fonte: null
+- linha: 10
+  elemento: "\n<RptgReq> ReportingRequest\n        <ReqdBalTp> RequestedBalanceType\n                <CdOrPrtry> CodeOrProprietary\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - AcctRptgReq/RptgReq/ReqdBalTp/CdOrPrtry/Prtry
+  codigo: TRD
+  nome: null
+  descricao: Arquivo Demonstrativo RCO, contendo as transações Pix com finalidade de saque ou de troco liquidadas no
+    SPI, agrupadas por modalidade de agente de saque e participantes envolvidos.
+  comentarios: null
+  fonte: null
+- linha: 11
+  elemento: "\n<RptgReq> ReportingRequest\n        <ReqdBalTp> RequestedBalanceType\n                <CdOrPrtry> CodeOrProprietary\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - AcctRptgReq/RptgReq/ReqdBalTp/CdOrPrtry/Prtry
+  codigo: TRT
+  nome: null
+  descricao: Arquivo Total RCO com a posição líquida devedora ou credora de ressarcimento de custos operacionais do participante
+    direto do SPI em relação a cada um dos demais participantes diretos do SPI.
+  comentarios: null
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - camt.060_SALDO_DATA_ANTERIOR_msg.xml
+  - linha: 3
+    valores:
+    - camt.060_SALDO_MOMENTO_msg.xml
+  - linha: 4
+    valores:
+    - camt.060_SOLIC_ARQUIVO_TRD_msg.xml
+  - linha: 5
+    valores:
+    - camt.060_SOLIC_LANCAMENTO_msg.xml
+  - linha: 6
+    valores:
+    - camt.060_SOLIC_LANCAMENTO_STR_msg.xml
+  - linha: 7
+    valores:
+    - camt.060_SOLIC_REL_LANCAMENTO_msg.xml
+  - linha: 8
+    valores:
+    - camt.060_SOLIC_REMUNERACAO_CONTA_PI_msg.xml

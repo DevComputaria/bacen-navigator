@@ -1,0 +1,984 @@
+id: spi:5.13.2:pain.009
+planilha: xlsx/PAIN009.xlsx
+versao_spi: '1.1'
+xsd: xsd/pain.009.spi.1.1.xsd
+namespace: https://www.bcb.gov.br/pi/pain.009/1.1
+iso20022: pain.009.001.07
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: MndtInitnReq
+  xml: MndtInitnReq
+  nivel: 0
+  elemento: ' <MndtInitnReq>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: MndtInitnReq/GrpHdr
+  xml: MndtInitnReq/GrpHdr
+  nivel: 1
+  elemento: ' <GrpHdr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of characteristics to identify the message and parties playing a role in the mandate initiation, but
+    which are not part of the mandate.
+  comentarios: null
+  regra_br: null
+- linha: 4
+  caminho: MndtInitnReq/GrpHdr/MsgId
+  xml: MndtInitnReq/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Point to point reference, as assigned by the instructing party, and sent to the instructed party, to unambiguously
+    identify the message. The instructing party has to make sure that MessageIdentification is unique per instructed
+    party for a pre-agreed period.
+  comentarios: Identificação única de cada mensagem enviada.
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n-  \"M\":  fixo (1 caractere); \n-  \"xxxxxxxx\"\
+    :  ISPB do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n-  \"kkkkkkkkkkkkkkkkkkkkkkk\":  23 caracteres\
+    \ alfanuméricos [a-z|A-Z|0-9]{23};\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja\
+    \ único, não se repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: MndtInitnReq/GrpHdr/CreDtTm
+  xml: MndtInitnReq/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao SPI, ou data e hora
+    de criação da mensagem pelo SPI durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: MndtInitnReq/Mndt
+  xml: MndtInitnReq/Mndt
+  nivel: 1
+  elemento: ' <Mndt>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements used to provide the details of the mandate signed between the (ultimate) creditor and the
+    (ultimate) debtor.
+  comentarios: null
+  regra_br: O número máximo de repetições para o Mandate <Mndt> será igual a 10.
+- linha: 7
+  caminho: MndtInitnReq/Mndt/MndtId
+  xml: MndtInitnReq/Mndt/MndtId
+  nivel: 2
+  elemento: '    MandateIdentification <MndtId>'
+  nome_br: idRecorrencia
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 29 caracteres
+  definicao: Unique identification, as assigned by the responsible party (such as the creditor) or agent (such as the
+    debtor agent), to unambiguously identify the mandate.
+  comentarios: Identificação única da recorrência para os pagamentos periódicos.
+  regra_br: "ID da recorrência: RRxxxxxxxxyyyyMMddkkkkkkkkkkk (29 caracteres; \"case sensitive\", isso é, diferencia\
+    \ letras maiúsculas e minúsculas), sendo:\n- \"R\" ou \"C\":  fixo (1 caractere). \"R\" caso a recorrência tenha\
+    \ sido criada dentro do Pix, ou \"C\" caso tenha sido criada pela trilha do Open Finance;\n- \"R\" ou \"N\":  fixo\
+    \ (1 caractere). \"R\" caso a recorrência permita novas tentativas de pagamento pós vencimento, ou \"N\" caso não\
+    \ permita novas tentativas.\n- \"xxxxxxxx\":  identificação do agente que presta serviço para o usuário recebedor\
+    \ que gerou o <Id>, podendo ser: o ISPB do participante direto, o ISPB do participante indireto ou os 8 primeiros\
+    \ caracteres do CNPJ do prestador de serviço de iniciação (8 caracteres alfanuméricos [0-9A-Z]{8});\n- \"yyyyMMdd\"\
+    :  data (8 caracteres) de criação da recorrência. Para a definição da respectiva data deve ser considerado o Horário\
+    \ de Brasília (BRT);\n- \"kkkkkkkkkkk\": sequencial criado pelo agente que gerou o <Id> (11 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9]). Deve ser único dentro de cada \"yyyyMMdd\".\n\nDessa forma, o ID da recorrência deve ser formado\
+    \ de acordo com um dos tipos a seguir:\n - \"RRxxxxxxxxyyyyMMddkkkkkkkkkkk\"; para recorrência criada dentro do Pix\
+    \ e que permite novas tentativas de pagamento pós vencimento; ou\n - \"RNxxxxxxxxyyyyMMddkkkkkkkkkkk\"; para recorrência\
+    \ criada dentro do Pix e que não permite novas tentativas de pagamento pós vencimento; ou\n - \"CRxxxxxxxxyyyyMMddkkkkkkkkkkk\"\
+    ; para recorrência criada pela trilha do Open Finance e que permite novas tentativas de pagamento pós vencimento;\
+    \ ou\n - \"CNxxxxxxxxyyyyMMddkkkkkkkkkkk\"; para recorrência criada pela trilha do Open Finance e que não permite\
+    \ novas tentativas de pagamento pós vencimento."
+- linha: 8
+  caminho: MndtInitnReq/Mndt/MndtReqId
+  xml: MndtInitnReq/Mndt/MndtReqId
+  nivel: 2
+  elemento: '    MandateRequestIdentification <MndtReqId>'
+  nome_br: idSolicitacaoRecorrencia
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 29 caracteres
+  definicao: Identification for the mandate request, as assigned by the initiating party.
+  comentarios: Identificação única da solicitação de confirmação de autorização dos pagamentos periódicos. Esse campo
+    deverá ser utilizado para controle de idempotência.
+  regra_br: "ID da solicitação de confirmação da recorrência: \"SCxxxxxxxxyyyyMMddkkkkkkkkkkk\" (29 caracteres; case\
+    \ sensitive, isso é, diferencia letras maiúsculas e minúsculas), sendo:\n - \"SC\":  fixo (2 caracteres);\n - \"\
+    xxxxxxxx\":  ISPB do agente que envia a mensagem pain.009 de solicitação de confirmação da recorrência;\n - \"yyyyMMdd\"\
+    : data (8 caracteres) de criação da mensagem pain.009 de solicitação de confirmação da recorrência. Para a definição\
+    \ da respectiva data deve ser considerado o Horário de Brasília (BRT);\n- \"kkkkkkkkkkk\":  sequencial criado pelo\
+    \ agente que gerou a mensagem de solicitação de confirmação da recorrência (11 caracteres alfanuméricos [a-z|A-Z|0-9]).\
+    \ Deve ser único dentro de cada \"yyyyMMdd\"."
+- linha: 9
+  caminho: MndtInitnReq/Mndt/Ocrncs
+  xml: MndtInitnReq/Mndt/Ocrncs
+  nivel: 2
+  elemento: '    Occurrences <Ocrncs>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides details of the duration of the mandate and occurrence of the underlying transactions.
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: MndtInitnReq/Mndt/Ocrncs/SeqTp
+  xml: MndtInitnReq/Mndt/Ocrncs/SeqTp
+  nivel: 3
+  elemento: '        SequenceType <SeqTp>'
+  nome_br: tipoRecorrencia
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Identifies the underlying transaction sequence as either recurring or one-off.
+  comentarios: Campo obrigatório usado para indicar que se trata de recorrência para pagamentos periódicos.
+  regra_br: Campo obrigatório. Preenchido com o domínio 'RCUR'.
+- linha: 11
+  caminho: MndtInitnReq/Mndt/Ocrncs/Frqcy
+  xml: MndtInitnReq/Mndt/Ocrncs/Frqcy
+  nivel: 3
+  elemento: '        Frequency <Frqcy>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Regularity with which instructions are to be created and processed.
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: MndtInitnReq/Mndt/Ocrncs/Frqcy/Tp
+  xml: MndtInitnReq/Mndt/Ocrncs/Frqcy/Tp
+  nivel: 4
+  elemento: '            Type <Tp>'
+  nome_br: tipoFrequencia
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies a frequency in terms of a specified period type.
+  comentarios: Determina se a periodicidade é mensal, anual etc. A combinação desse campo com as datas finais e iniciais
+    da recorrência indica a quantidade de parcelas e as datas de débito periódico.
+  regra_br: Campo obrigatório. Preenchido com uma das opções da Tabela de Domínios.
+- linha: 13
+  caminho: MndtInitnReq/Mndt/Ocrncs/FrstColltnDt
+  xml: MndtInitnReq/Mndt/Ocrncs/FrstColltnDt
+  nivel: 3
+  elemento: '        FirstCollectionDate <FrstColltnDt>'
+  nome_br: dataInicialRecorrencia
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Date
+  tamanho_br: YYYY-MM-DD
+  definicao: Date of the first collection of a direct debit as per the mandate.
+  comentarios: Data prevista do primeiro pagamento.
+  regra_br: Campo obrigatório. Para a definição da respectiva data deve ser considerado o Horário de Brasília (BRT).
+- linha: 14
+  caminho: MndtInitnReq/Mndt/Ocrncs/FnlColltnDt
+  xml: MndtInitnReq/Mndt/Ocrncs/FnlColltnDt
+  nivel: 3
+  elemento: '        FinalCollectionDate <FnlColltnDt>'
+  nome_br: dataFinalRecorrencia
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Date
+  tamanho_br: YYYY-MM-DD
+  definicao: Date of the final collection of a direct debit as per the mandate.
+  comentarios: Data prevista do último pagamento.
+  regra_br: 'Campo opcional. Deve ser preenchido para autorizações com vigência pré-definida, devendo ser compatível
+    com os valores informados em tipoFrequencia e a dataInicialRecorrencia. Não deve ser preenchido para autorizações
+    por tempo indeterminado.
+
+
+    Para a definição da respectiva data deve ser considerado o Horário de Brasília (BRT).'
+- linha: 15
+  caminho: MndtInitnReq/Mndt/TrckgInd
+  xml: MndtInitnReq/Mndt/TrckgInd
+  nivel: 2
+  elemento: '    TrackingIndicator <TrckgInd>'
+  nome_br: indicadorObrigatorio
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Boolean
+  tamanho_br: 5 caracteres
+  definicao: Specifies whether the direct debit instructions should be automatically re-submitted periodically when bilaterally
+    agreed.
+  comentarios: Campo obrigatório. Sempre será preenchido com 'false', indicando que não será necessário confirmar a autorização
+    novamente antes de cada agendamento.
+  regra_br: Campo obrigatório. Preenchido com 'false'.
+- linha: 16
+  caminho: MndtInitnReq/Mndt/ColltnAmt
+  xml: MndtInitnReq/Mndt/ColltnAmt
+  nivel: 2
+  elemento: '    CollectionAmount <ColltnAmt>'
+  nome_br: valor
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e; · Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados
+    por ponto)'
+  definicao: Fixed amount to be collected from the debtor's account.
+  comentarios: Campo opcional para informar o valor dos pagamentos.
+  regra_br: Campo opcional, deve ser preenchido apenas quando o valor dos pagamentos for fixo ou não for sujeito a alteração
+    durante a vigência da autorização. O atributo Ccy é obrigatório e preenchido com "BRL". Deve ser preenchido com valores
+    positivos diferentes de zero.
+- linha: 17
+  caminho: MndtInitnReq/Mndt/Adjstmnt
+  xml: MndtInitnReq/Mndt/Adjstmnt
+  nivel: 2
+  elemento: '    Adjustment <Adjstmnt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the characteristics of the adjustment applied to the collection amount of a direct debit instruction.
+  comentarios: null
+  regra_br: null
+- linha: 18
+  caminho: MndtInitnReq/Mndt/Adjstmnt/DtAdjstmntRuleInd
+  xml: MndtInitnReq/Mndt/Adjstmnt/DtAdjstmntRuleInd
+  nivel: 3
+  elemento: '        DateAdjustmentRuleIndicator <DtAdjstmntRuleInd>'
+  nome_br: IndicadorPisoValorMaximo
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Boolean
+  tamanho_br: 5 caracteres
+  definicao: Specifies whether an adjustment is to be applied on pre-agreed collection date or not.
+  comentarios: Campo opcional.
+  regra_br: Deve ser preenchido apenas caso o usuário recebedor defina um valor de piso para o valor máximo. Nesse caso,
+    deve ser preenchido com 'true'.
+- linha: 19
+  caminho: MndtInitnReq/Mndt/Adjstmnt/Amt
+  xml: MndtInitnReq/Mndt/Adjstmnt/Amt
+  nivel: 3
+  elemento: '        Amount <Amt>'
+  nome_br: pisoValorMaximo
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e; · Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados
+    por ponto)'
+  definicao: Pre-agreed amount to increase or decrease the mandate amount as justified per information in the category.
+  comentarios: Valor definido pelo usuário recebedor. Se o usuário pagador atribuir um valor máximo àquela autorização,
+    ele não poderá ser inferior ao piso definido pelo usuário recebedor.
+  regra_br: Campo opcional. Valor definido pelo usuário recebedor. Se o usuário pagador atribuir um valor máximo para
+    os pagamentos daquela autorização, ele não poderá ser inferior ao piso definido pelo usuário recebedor. Não pode
+    ser preenchido nas autorizações de valor fixo, ou seja, com campo valor preenchido. O atributo Ccy é obrigatório
+    e preenchido com "BRL".
+- linha: 20
+  caminho: MndtInitnReq/Mndt/Cdtr
+  xml: MndtInitnReq/Mndt/Cdtr
+  nivel: 2
+  elemento: '    Creditor <Cdtr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party that signs the mandate and to whom an amount of money is due.
+  comentarios: null
+  regra_br: null
+- linha: 21
+  caminho: MndtInitnReq/Mndt/Cdtr/Nm
+  xml: MndtInitnReq/Mndt/Cdtr/Nm
+  nivel: 3
+  elemento: '        Name <Nm>'
+  nome_br: nomeUsuarioRecebedor
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 140 caracteres
+  definicao: Name by which a party is known and which is usually used to identify that party.
+  comentarios: Razão social ou nome fantasia do usuário recebedor, registrados na forma da legislação em vigor - pessoa
+    jurídica que está sendo autorizada a enviar as cobranças relacionadas à recorrência.
+  regra_br: Campo obrigatório.
+- linha: 22
+  caminho: MndtInitnReq/Mndt/Cdtr/Id
+  xml: MndtInitnReq/Mndt/Cdtr/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 23
+  caminho: MndtInitnReq/Mndt/Cdtr/Id/PrvtId
+  xml: MndtInitnReq/Mndt/Cdtr/Id/PrvtId
+  nivel: 4
+  elemento: '            PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 24
+  caminho: MndtInitnReq/Mndt/Cdtr/Id/PrvtId/Othr
+  xml: MndtInitnReq/Mndt/Cdtr/Id/PrvtId/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 25
+  caminho: MndtInitnReq/Mndt/Cdtr/Id/PrvtId/Othr/Id
+  xml: MndtInitnReq/Mndt/Cdtr/Id/PrvtId/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: cpfCnpjUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 14 caracteres alfanuméricos
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do usuário recebedor.
+  regra_br: Deve ser preenchido com o CNPJ do usuário recebedor. CNPJ com 14 caracteres (com dígitos verificadores).
+    Deve ser informado sem pontos ou traços.
+- linha: 26
+  caminho: MndtInitnReq/Mndt/CdtrAgt
+  xml: MndtInitnReq/Mndt/CdtrAgt
+  nivel: 2
+  elemento: '    CreditorAgent <CdtrAgt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Financial institution servicing an account for the creditor.
+  comentarios: null
+  regra_br: null
+- linha: 27
+  caminho: MndtInitnReq/Mndt/CdtrAgt/FinInstnId
+  xml: MndtInitnReq/Mndt/CdtrAgt/FinInstnId
+  nivel: 3
+  elemento: '        FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under na internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 28
+  caminho: MndtInitnReq/Mndt/CdtrAgt/FinInstnId/ClrSysMmbId
+  xml: MndtInitnReq/Mndt/CdtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 4
+  elemento: '            ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 29
+  caminho: MndtInitnReq/Mndt/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: MndtInitnReq/Mndt/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 5
+  elemento: '                MemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário recebedor - participante no qual
+    o usuário recebedor detém a conta transacional. Caso o participante do usuário recebedor seja participante indireto
+    do SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário
+    recebedor detém a conta transacional.
+- linha: 30
+  caminho: MndtInitnReq/Mndt/Dbtr
+  xml: MndtInitnReq/Mndt/Dbtr
+  nivel: 2
+  elemento: '    Debtor <Dbtr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party that signs the mandate and owes an amount of money to the (ultimate) creditor.
+  comentarios: null
+  regra_br: null
+- linha: 31
+  caminho: MndtInitnReq/Mndt/Dbtr/Id
+  xml: MndtInitnReq/Mndt/Dbtr/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 32
+  caminho: MndtInitnReq/Mndt/Dbtr/Id/PrvtId
+  xml: MndtInitnReq/Mndt/Dbtr/Id/PrvtId
+  nivel: 4
+  elemento: '            PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 33
+  caminho: MndtInitnReq/Mndt/Dbtr/Id/PrvtId/Othr
+  xml: MndtInitnReq/Mndt/Dbtr/Id/PrvtId/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: 'Unique identification of a person, as assigned by an institution, using an identification
+
+    scheme.'
+  comentarios: null
+  regra_br: null
+- linha: 34
+  caminho: MndtInitnReq/Mndt/Dbtr/Id/PrvtId/Othr/Id
+  xml: MndtInitnReq/Mndt/Dbtr/Id/PrvtId/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: cpfCnpjUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do usuário pagador.
+  regra_br: Deve ser preenchido com CPF ou CNPJ do usuário pagador. O CPF será utilizado com 11 dígitos e o CNPJ com
+    14 caracteres (ambos com dígitos verificadores). Deve ser informado sem pontos ou traços.
+- linha: 35
+  caminho: MndtInitnReq/Mndt/DbtrAcct
+  xml: MndtInitnReq/Mndt/DbtrAcct
+  nivel: 2
+  elemento: '    DebtorAccount <DbtrAcct>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unambiguous identification of the account of the debtor to which a debit entry will be made as a result
+    of the transaction.
+  comentarios: null
+  regra_br: null
+- linha: 36
+  caminho: MndtInitnReq/Mndt/DbtrAcct/Id
+  xml: MndtInitnReq/Mndt/DbtrAcct/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification for the account between the account owner and the account servicer.
+  comentarios: null
+  regra_br: null
+- linha: 37
+  caminho: MndtInitnReq/Mndt/DbtrAcct/Id/Othr
+  xml: MndtInitnReq/Mndt/DbtrAcct/Id/Othr
+  nivel: 4
+  elemento: '            Other <Othr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of an account, as assigned by the account servicer, using na identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 38
+  caminho: MndtInitnReq/Mndt/DbtrAcct/Id/Othr/Id
+  xml: MndtInitnReq/Mndt/DbtrAcct/Id/Othr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: contaUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 20 caracteres numéricos
+  definicao: Identification assigned by an institution.
+  comentarios: Número da conta transacional do usuário pagador.
+  regra_br: Campo obrigatório. Deve ser preenchido com o número da conta transacional do usuário pagador, com dígito
+    verificador (se este existir), se houver valor alfanumérico, este deve ser convertido para 0.
+- linha: 39
+  caminho: MndtInitnReq/Mndt/DbtrAcct/Id/Othr/Issr
+  xml: MndtInitnReq/Mndt/DbtrAcct/Id/Othr/Issr
+  nivel: 5
+  elemento: '                Issuer <Issr>'
+  nome_br: agenciaUsuarioPagador
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 4 caracteres numéricos
+  definicao: Entity that assigns the identification.
+  comentarios: Agência do usuário pagador.
+  regra_br: Campo opcional. Preenchido caso a conta transacional esteja associada a uma agência. Número da agência deve
+    ser informado sem dígito verificador.
+- linha: 40
+  caminho: MndtInitnReq/Mndt/DbtrAgt
+  xml: MndtInitnReq/Mndt/DbtrAgt
+  nivel: 2
+  elemento: '    DebtorAgent <DbtrAgt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Financial institution servicing an account for the debtor. Specifies the details to identify a financial
+    institution.
+  comentarios: null
+  regra_br: null
+- linha: 41
+  caminho: MndtInitnReq/Mndt/DbtrAgt/FinInstnId
+  xml: MndtInitnReq/Mndt/DbtrAgt/FinInstnId
+  nivel: 3
+  elemento: '        FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under na internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 42
+  caminho: MndtInitnReq/Mndt/DbtrAgt/FinInstnId/ClrSysMmbId
+  xml: MndtInitnReq/Mndt/DbtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 4
+  elemento: '            ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 43
+  caminho: MndtInitnReq/Mndt/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: MndtInitnReq/Mndt/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 5
+  elemento: '                MemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário pagador - participante no qual
+    o usuário pagador detém a conta transacional. Caso o participante do usuário pagador seja participante indireto do
+    SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário
+    pagador detém a conta transacional.
+- linha: 44
+  caminho: MndtInitnReq/Mndt/UltmtDbtr
+  xml: MndtInitnReq/Mndt/UltmtDbtr
+  nivel: 2
+  elemento: '    UltimateDebtor <UltmtDbtr>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party that signs the mandate and to whom an amount of money is due.
+  comentarios: null
+  regra_br: null
+- linha: 45
+  caminho: MndtInitnReq/Mndt/UltmtDbtr/Nm
+  xml: MndtInitnReq/Mndt/UltmtDbtr/Nm
+  nivel: 3
+  elemento: '        Name <Nm>'
+  nome_br: nomeDevedor
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 140 caracteres
+  definicao: Name by which a party is known and which is usually used to identify that party.
+  comentarios: Nome/razão social ou nome fantasia do usuário devedor, registrados na forma da legislação em vigor.
+  regra_br: Campo opcional. Caso o devedor seja diferente do usuário pagador, seu preenchimento é obrigatório. Caso contrário,
+    não deve ser preenchido.
+- linha: 46
+  caminho: MndtInitnReq/Mndt/UltmtDbtr/Id
+  xml: MndtInitnReq/Mndt/UltmtDbtr/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 47
+  caminho: MndtInitnReq/Mndt/UltmtDbtr/Id/PrvtId
+  xml: MndtInitnReq/Mndt/UltmtDbtr/Id/PrvtId
+  nivel: 4
+  elemento: '            PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 48
+  caminho: MndtInitnReq/Mndt/UltmtDbtr/Id/PrvtId/Othr
+  xml: MndtInitnReq/Mndt/UltmtDbtr/Id/PrvtId/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 49
+  caminho: MndtInitnReq/Mndt/UltmtDbtr/Id/PrvtId/Othr/Id
+  xml: MndtInitnReq/Mndt/UltmtDbtr/Id/PrvtId/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: cpfCnpjDevedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do devedor.
+  regra_br: Campo opcional. Caso o devedor seja diferente do usuário pagador, seu preenchimento é obrigatório. Caso contrário,
+    não deve ser preenchido. Deve ser preenchido com CPF ou CNPJ do usuário devedor. O CPF será utilizado com 11 dígitos
+    e o CNPJ com 14 caracteres (ambos com dígitos verificadores).
+- linha: 50
+  caminho: MndtInitnReq/Mndt/RfrdDoc
+  xml: MndtInitnReq/Mndt/RfrdDoc
+  nivel: 2
+  elemento: '    ReferredDocument <RfrdDoc>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides information to identify the underlying documents associated with the mandate.
+  comentarios: null
+  regra_br: null
+- linha: 51
+  caminho: MndtInitnReq/Mndt/RfrdDoc/Nb
+  xml: MndtInitnReq/Mndt/RfrdDoc/Nb
+  nivel: 3
+  elemento: '        Number <Nb>'
+  nome_br: numeroContrato
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 35 caracteres
+  definicao: Unique and unambiguous identification of the referred document.
+  comentarios: Número, identificador, ou código que representa o objeto da autorização (contrato, pedido etc.).
+  regra_br: Campo obrigatório.
+- linha: 52
+  caminho: MndtInitnReq/Mndt/RfrdDoc/CdtrRef
+  xml: MndtInitnReq/Mndt/RfrdDoc/CdtrRef
+  nivel: 3
+  elemento: '        CreditorReference <CdtrRef>'
+  nome_br: descricao
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 35 caracteres
+  definicao: Unique and unambiguous identification as assigned by the creditor to the referred document shared with the
+    debtor for its own reference.
+  comentarios: 'Campo de texto livre para informações referentes ao contrato que permitam ao usuário pagador reconhecer
+    o objeto dos pagamentos periódicos por meio do Pix Automático. Exemplos de uso: "conta de energia Av. Paulista, 1804";
+    "serviço de internet banda larga"; "assinatura anual".'
+  regra_br: Campo opcional.
+- linha: 53
+  caminho: MndtInitnReq/Mndt/SplmtryData
+  xml: MndtInitnReq/Mndt/SplmtryData
+  nivel: 2
+  elemento: '     <SplmtryData>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 54
+  caminho: MndtInitnReq/Mndt/SplmtryData/Envlp
+  xml: MndtInitnReq/Mndt/SplmtryData/Envlp
+  nivel: 3
+  elemento: '         <Envlp>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 55
+  caminho: MndtInitnReq/Mndt/SplmtryData/Envlp/MndtPrcgDtls
+  xml: MndtInitnReq/Mndt/SplmtryData/Envlp/MndtPrcgDtls
+  nivel: 4
+  elemento: '            MandateProcessingDetails <MndtPrcgDtls>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[3..3]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: 'Supplementary Data. Additional information that cannot be captured in the structured elements and/or any
+    other specific
+
+    block.'
+  comentarios: Campo de repetição, do tipo lista de domínios, que traz informações referentes à  à situação da recorrência.
+  regra_br: A primeira repetição deve ser preenchida com o domínio 'CRTN' + data/hora associada à criação da recorrência.
+    A segunda repetição deve ser preenchida com o domínio  'CRAT' + data/hora correspondente à criação da solicitação
+    de confirmação da  recorrência . A terceira repetição deve ser preenchida com o domínio 'EXPR' + data/hora associada
+    à expiração da solicitação de confirmação da recorrência.
+- linha: 56
+  caminho: MndtInitnReq/Mndt/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  xml: MndtInitnReq/Mndt/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  nivel: 5
+  elemento: '                MandateProcessingType <MndtPrcgTp>'
+  nome_br: tipoSituacaoDaRecorrencia
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres
+  definicao: null
+  comentarios: null
+  regra_br: Preenchido com uma das opções da Tabela de Domínios.
+- linha: 57
+  caminho: MndtInitnReq/Mndt/SplmtryData/Envlp/MndtPrcgDtls/PrcgDtTm
+  xml: MndtInitnReq/Mndt/SplmtryData/Envlp/MndtPrcgDtls/PrcgDtTm
+  nivel: 5
+  elemento: '                ProcessingDateTime <PrcgDtTm>'
+  nome_br: dataHoraTipoSituacaoDaRecorrencia
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: null
+  comentarios: null
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+dominios:
+- linha: 3
+  elemento: "\n<Mndt> \n        <Ocrncs> Occurrences\n                <SeqTp> SequenceType\n\n"
+  caminhos:
+  - MndtInitnReq/Mndt/Ocrncs/SeqTp
+  codigo: RCUR
+  nome: Recurring
+  descricao: Instrução de Pix Automático onde a autorização do pagador é usada para realizar uma série de pagamentos
+    recorrentes.
+  comentarios: null
+  fonte: SequenceType2Code
+- linha: 4
+  elemento: "\n<Mndt> \n        <Ocrncs> Occurrences\n                <Frqcy> Frequency\n                           \
+    \     <Tp> Type\n\n"
+  caminhos:
+  - MndtInitnReq/Mndt/Ocrncs/Frqcy/Tp
+  codigo: MIAN
+  nome: SemiAnnual
+  descricao: Periodicidade Semestral
+  comentarios: null
+  fonte: Frequency6Code
+- linha: 5
+  elemento: "\n<Mndt> \n        <Ocrncs> Occurrences\n                <Frqcy> Frequency\n                           \
+    \     <Tp> Type\n\n"
+  caminhos:
+  - MndtInitnReq/Mndt/Ocrncs/Frqcy/Tp
+  codigo: MNTH
+  nome: Monthly
+  descricao: Periodicidade Mensal
+  comentarios: null
+  fonte: null
+- linha: 6
+  elemento: "\n<Mndt> \n        <Ocrncs> Occurrences\n                <Frqcy> Frequency\n                           \
+    \     <Tp> Type\n\n"
+  caminhos:
+  - MndtInitnReq/Mndt/Ocrncs/Frqcy/Tp
+  codigo: QURT
+  nome: Quarterly
+  descricao: Periodicidade Trimestral
+  comentarios: null
+  fonte: null
+- linha: 7
+  elemento: "\n<Mndt> \n        <Ocrncs> Occurrences\n                <Frqcy> Frequency\n                           \
+    \     <Tp> Type\n\n"
+  caminhos:
+  - MndtInitnReq/Mndt/Ocrncs/Frqcy/Tp
+  codigo: WEEK
+  nome: Weekly
+  descricao: Periodicidade Semanal
+  comentarios: null
+  fonte: null
+- linha: 8
+  elemento: "\n<Mndt> \n        <Ocrncs> Occurrences\n                <Frqcy> Frequency\n                           \
+    \     <Tp> Type\n\n"
+  caminhos:
+  - MndtInitnReq/Mndt/Ocrncs/Frqcy/Tp
+  codigo: YEAR
+  nome: Annual
+  descricao: Periodicidade Anual
+  comentarios: null
+  fonte: null
+- linha: 9
+  elemento: "\n<Mndt> \n        <ColltnAmt> CollectionAmount\n                <Ccy> \n\n"
+  caminhos:
+  - MndtInitnReq/Mndt/ColltnAmt/@Ccy
+  codigo: BRL
+  nome: Brazilian Real
+  descricao: Real (R$)
+  comentarios: ''
+  fonte: ActiveCurrencyCode
+- linha: 10
+  elemento: "\n<Mndt> \n        <SplmtryData> \n                <Envlp> \n                                <MndtPrcgDtls>\
+    \ MandateProcessingDetails\n                                                                <MndtPrcgTp> MandateProcessingType\n\
+    \n"
+  caminhos:
+  - MndtInitnReq/Mndt/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  codigo: CRAT
+  nome: Criação da solicitação de confirmação
+  descricao: Data e hora de criação da solicitação de confirmação da recorrência para os pagamentos periódicos
+  comentarios: Deve ser obrigatoriamente utilizado, apenas uma vez, na segunda das 3 repetições do conjunto  MandateProcessingDetails
+    <MndtPrcgDtls> / MandateProcessingType <MndtPrcgTp>.
+  fonte: MndtPrcgTpPain009Code
+- linha: 11
+  elemento: "\n<Mndt> \n        <SplmtryData> \n                <Envlp> \n                                <MndtPrcgDtls>\
+    \ MandateProcessingDetails\n                                                                <MndtPrcgTp> MandateProcessingType\n\
+    \n"
+  caminhos:
+  - MndtInitnReq/Mndt/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  codigo: CRTN
+  nome: Criação da recorrência para os pagamentos periódicos
+  descricao: Data e hora da criação da recorrência para os pagamentos periódicos
+  comentarios: Deve ser obrigatoriamente utilizado, apenas uma vez, na primeira das 3 repetições do conjunto  MandateProcessingDetails
+    <MndtPrcgDtls> / MandateProcessingType <MndtPrcgTp>.
+  fonte: null
+- linha: 12
+  elemento: "\n<Mndt> \n        <SplmtryData> \n                <Envlp> \n                                <MndtPrcgDtls>\
+    \ MandateProcessingDetails\n                                                                <MndtPrcgTp> MandateProcessingType\n\
+    \n"
+  caminhos:
+  - MndtInitnReq/Mndt/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  codigo: EXPR
+  nome: Expiração da solicitação de confirmação
+  descricao: Data e hora de expiração da solicitação de confirmação da recorrência para os pagamentos periódicos
+  comentarios: Deve ser obrigatoriamente utilizado, apenas uma vez, na terceira das 3 repetições do conjunto  MandateProcessingDetails
+    <MndtPrcgDtls> / MandateProcessingType <MndtPrcgTp>.
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - pain.009 - solicitação confirmação (1).xml

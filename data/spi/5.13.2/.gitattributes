@@ -1,0 +1,4 @@
+# Preservar os bytes e hashes dos exemplos e esquemas distribuídos pelo BCB.
+*.xml -text -whitespace
+*.xsd -text -whitespace
+*.csv -text -whitespace

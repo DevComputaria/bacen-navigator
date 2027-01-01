@@ -1,0 +1,457 @@
+Versão 5.13.2:
+- linha: 2
+  valores:
+  - null
+  - Planilha de alterações entre versões 5.13.2 e 5.13.1 do
+- linha: 3
+  valores:
+  - null
+  - Catálogo de Serviços
+- linha: 4
+  valores:
+  - null
+  - Volume VI - Pagamentos Instantâneos
+pacs.002:
+- linha: 3
+  valores:
+  - Alteração de Mensagem
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 5
+  valores:
+  - Campo Alterado
+  - Descrição
+  - Antes
+  - Depois
+  - Diferença
+  - null
+- linha: 6
+  valores:
+  - Versão SPI
+  - Mensagem Alterada - Versão SPI
+  - '1.17'
+  - '1.18'
+  - '1.178'
+  - null
+- linha: 10
+  valores:
+  - Alterações de Domínios
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 12
+  valores:
+  - Código
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 13
+  valores:
+  - AG01
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 15
+  valores:
+  - Campo
+  - Domínio
+  - Descrição
+  - Antes
+  - Depois
+  - Diferença
+- linha: 16
+  valores:
+  - Domínio Incluído
+  - AG01
+  - Domínio incluído no caso de rejeição de ingresso de novos recursos em conta transacional destinados a exploração
+    de loteria de apostas de quota fixa ilegais.
+  - ''
+  - ''
+  - null
+- linha: 21
+  valores:
+  - Alterações de Exemplos
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 23
+  valores:
+  - Exemplo
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 24
+  valores:
+  - pacs.002_ERRO_1_msg
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 26
+  valores:
+  - Campo Alterado
+  - Descrição
+  - Antes
+  - Depois
+  - null
+  - null
+- linha: 27
+  valores:
+  - Alteração do Exemplo
+  - Alteração de Exemplo
+  - "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<Envelope xmlns=\"https://www.bcb.gov.br/pi/pacs.002/1.17\"\
+    >\n    <AppHdr>\n        <Fr>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n   \
+    \                     <Id>00038166</Id>\n                    </Othr>\n                </FinInstnId>\n           \
+    \ </FIId>\n        </Fr>\n        <To>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n\
+    \                        <Id>99999010</Id>\n                    </Othr>\n                </FinInstnId>\n        \
+    \    </FIId>\n        </To>\n        <BizMsgIdr>M0003816612345678901234567890123</BizMsgIdr>\n        <MsgDefIdr>pacs.002.spi.1.17</MsgDefIdr>\n\
+    \        <CreDt>2020-01-01T08:30:12.000Z</CreDt>\n        <Sgntr/>\n    </AppHdr>\n    <Document>\n        <FIToFIPmtStsRpt>\n\
+    \            <GrpHdr>\n                <MsgId>M0003816612345678901234567890123</MsgId>\n                <CreDtTm>2020-01-01T08:30:12.000Z</CreDtTm>\n\
+    \            </GrpHdr>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678900</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678900</OrgnlEndToEndId>\n                <TxSts>RJCT</TxSts>\n\
+    \                <StsRsnInf>\n                    <Rsn>\n                        <Cd>AB03</Cd>\n                \
+    \    </Rsn>\n                    <AddtlInf>Informações complementares sobre o motivo do status</AddtlInf>\n     \
+    \           </StsRsnInf>\n            </TxInfAndSts>\n        </FIToFIPmtStsRpt>\n    </Document>\n</Envelope>"
+  - "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<Envelope xmlns=\"https://www.bcb.gov.br/pi/pacs.002/1.18\"\
+    >\n    <AppHdr>\n        <Fr>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n   \
+    \                     <Id>00038166</Id>\n                    </Othr>\n                </FinInstnId>\n           \
+    \ </FIId>\n        </Fr>\n        <To>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n\
+    \                        <Id>99999010</Id>\n                    </Othr>\n                </FinInstnId>\n        \
+    \    </FIId>\n        </To>\n        <BizMsgIdr>M0003816612345678901234567890123</BizMsgIdr>\n        <MsgDefIdr>pacs.002.spi.1.18</MsgDefIdr>\n\
+    \        <CreDt>2020-01-01T08:30:12.000Z</CreDt>\n        <Sgntr/>\n    </AppHdr>\n    <Document>\n        <FIToFIPmtStsRpt>\n\
+    \            <GrpHdr>\n                <MsgId>M0003816612345678901234567890123</MsgId>\n                <CreDtTm>2020-01-01T08:30:12.000Z</CreDtTm>\n\
+    \            </GrpHdr>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678900</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678900</OrgnlEndToEndId>\n                <TxSts>RJCT</TxSts>\n\
+    \                <StsRsnInf>\n                    <Rsn>\n                        <Cd>AB03</Cd>\n                \
+    \    </Rsn>\n                    <AddtlInf>Informações complementares sobre o motivo do status</AddtlInf>\n     \
+    \           </StsRsnInf>\n            </TxInfAndSts>\n        </FIToFIPmtStsRpt>\n    </Document>\n</Envelope>"
+  - null
+  - null
+- linha: 30
+  valores:
+  - Exemplo
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 31
+  valores:
+  - pacs.002_PSP_1_msg
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 33
+  valores:
+  - Campo Alterado
+  - Descrição
+  - Antes
+  - Depois
+  - null
+  - null
+- linha: 34
+  valores:
+  - Alteração do Exemplo
+  - Alteração de Exemplo
+  - "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<Envelope xmlns=\"https://www.bcb.gov.br/pi/pacs.002/1.17\"\
+    >\n    <AppHdr>\n        <Fr>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n   \
+    \                     <Id>99999010</Id>\n                    </Othr>\n                </FinInstnId>\n           \
+    \ </FIId>\n        </Fr>\n        <To>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n\
+    \                        <Id>00038166</Id>\n                    </Othr>\n                </FinInstnId>\n        \
+    \    </FIId>\n        </To>\n        <BizMsgIdr>M9999901012345678901234567890123</BizMsgIdr>\n        <MsgDefIdr>pacs.002.spi.1.17</MsgDefIdr>\n\
+    \        <CreDt>2020-01-01T08:30:12.000Z</CreDt>\n        <Sgntr/>\n    </AppHdr>\n    <Document>\n        <FIToFIPmtStsRpt>\n\
+    \            <GrpHdr>\n                <MsgId>M9999901012345678901234567890123</MsgId>\n                <CreDtTm>2020-01-01T08:30:12.000Z</CreDtTm>\n\
+    \            </GrpHdr>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678900</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678900</OrgnlEndToEndId>\n                <TxSts>ACSP</TxSts>\n\
+    \            </TxInfAndSts>\n        </FIToFIPmtStsRpt>\n    </Document>\n</Envelope>"
+  - "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<Envelope xmlns=\"https://www.bcb.gov.br/pi/pacs.002/1.18\"\
+    >\n    <AppHdr>\n        <Fr>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n   \
+    \                     <Id>99999010</Id>\n                    </Othr>\n                </FinInstnId>\n           \
+    \ </FIId>\n        </Fr>\n        <To>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n\
+    \                        <Id>00038166</Id>\n                    </Othr>\n                </FinInstnId>\n        \
+    \    </FIId>\n        </To>\n        <BizMsgIdr>M9999901012345678901234567890123</BizMsgIdr>\n        <MsgDefIdr>pacs.002.spi.1.18</MsgDefIdr>\n\
+    \        <CreDt>2020-01-01T08:30:12.000Z</CreDt>\n        <Sgntr/>\n    </AppHdr>\n    <Document>\n        <FIToFIPmtStsRpt>\n\
+    \            <GrpHdr>\n                <MsgId>M9999901012345678901234567890123</MsgId>\n                <CreDtTm>2020-01-01T08:30:12.000Z</CreDtTm>\n\
+    \            </GrpHdr>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678900</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678900</OrgnlEndToEndId>\n                <TxSts>ACSP</TxSts>\n\
+    \            </TxInfAndSts>\n        </FIToFIPmtStsRpt>\n    </Document>\n</Envelope>"
+  - null
+  - null
+- linha: 37
+  valores:
+  - Exemplo
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 38
+  valores:
+  - pacs.002_PSP_10_msg
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 40
+  valores:
+  - Campo Alterado
+  - Descrição
+  - Antes
+  - Depois
+  - null
+  - null
+- linha: 41
+  valores:
+  - Alteração do Exemplo
+  - Alteração de Exemplo
+  - "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<Envelope xmlns=\"https://www.bcb.gov.br/pi/pacs.002/1.17\"\
+    >\n  <AppHdr>\n    <Fr>\n      <FIId>\n        <FinInstnId>\n          <Othr>\n            <Id>99999010</Id>\n  \
+    \        </Othr>\n        </FinInstnId>\n      </FIId>\n    </Fr>\n    <To>\n      <FIId>\n        <FinInstnId>\n\
+    \          <Othr>\n            <Id>00038166</Id>\n          </Othr>\n        </FinInstnId>\n      </FIId>\n    </To>\n\
+    \    <BizMsgIdr>M9999901012345678901234567890123</BizMsgIdr>\n    <MsgDefIdr>pacs.002.spi.1.17</MsgDefIdr>\n    <CreDt>2020-01-01T08:30:12.000Z</CreDt>\n\
+    \    <Sgntr/>\n  </AppHdr>\n  <Document>\n    <FIToFIPmtStsRpt>\n      <GrpHdr>\n        <MsgId>M9999901012345678901234567890123</MsgId>\n\
+    \        <CreDtTm>2020-01-01T08:30:12.000Z</CreDtTm>\n      </GrpHdr>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678900</OrgnlInstrId>\n\
+    \        <OrgnlEndToEndId>E9999901012341234123412345678900</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n     \
+    \ </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678901</OrgnlInstrId>\n  \
+    \      <OrgnlEndToEndId>E9999901012341234123412345678901</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n\
+    \      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678902</OrgnlInstrId>\n        <OrgnlEndToEndId>E9999901012341234123412345678902</OrgnlEndToEndId>\n\
+    \        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678903</OrgnlInstrId>\n\
+    \        <OrgnlEndToEndId>E9999901012341234123412345678903</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n     \
+    \ </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678904</OrgnlInstrId>\n  \
+    \      <OrgnlEndToEndId>E9999901012341234123412345678904</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n\
+    \      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678905</OrgnlInstrId>\n        <OrgnlEndToEndId>E9999901012341234123412345678905</OrgnlEndToEndId>\n\
+    \        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678906</OrgnlInstrId>\n\
+    \        <OrgnlEndToEndId>E9999901012341234123412345678906</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n     \
+    \ </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678907</OrgnlInstrId>\n  \
+    \      <OrgnlEndToEndId>E9999901012341234123412345678907</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n\
+    \      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678908</OrgnlInstrId>\n        <OrgnlEndToEndId>E9999901012341234123412345678908</OrgnlEndToEndId>\n\
+    \        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678909</OrgnlInstrId>\n\
+    \        <OrgnlEndToEndId>E9999901012341234123412345678909</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n     \
+    \ </TxInfAndSts>\n    </FIToFIPmtStsRpt>\n  </Document>\n</Envelope>"
+  - "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<Envelope xmlns=\"https://www.bcb.gov.br/pi/pacs.002/1.18\"\
+    >\n  <AppHdr>\n    <Fr>\n      <FIId>\n        <FinInstnId>\n          <Othr>\n            <Id>99999010</Id>\n  \
+    \        </Othr>\n        </FinInstnId>\n      </FIId>\n    </Fr>\n    <To>\n      <FIId>\n        <FinInstnId>\n\
+    \          <Othr>\n            <Id>00038166</Id>\n          </Othr>\n        </FinInstnId>\n      </FIId>\n    </To>\n\
+    \    <BizMsgIdr>M9999901012345678901234567890123</BizMsgIdr>\n    <MsgDefIdr>pacs.002.spi.1.18</MsgDefIdr>\n    <CreDt>2020-01-01T08:30:12.000Z</CreDt>\n\
+    \    <Sgntr/>\n  </AppHdr>\n  <Document>\n    <FIToFIPmtStsRpt>\n      <GrpHdr>\n        <MsgId>M9999901012345678901234567890123</MsgId>\n\
+    \        <CreDtTm>2020-01-01T08:30:12.000Z</CreDtTm>\n      </GrpHdr>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678900</OrgnlInstrId>\n\
+    \        <OrgnlEndToEndId>E9999901012341234123412345678900</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n     \
+    \ </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678901</OrgnlInstrId>\n  \
+    \      <OrgnlEndToEndId>E9999901012341234123412345678901</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n\
+    \      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678902</OrgnlInstrId>\n        <OrgnlEndToEndId>E9999901012341234123412345678902</OrgnlEndToEndId>\n\
+    \        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678903</OrgnlInstrId>\n\
+    \        <OrgnlEndToEndId>E9999901012341234123412345678903</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n     \
+    \ </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678904</OrgnlInstrId>\n  \
+    \      <OrgnlEndToEndId>E9999901012341234123412345678904</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n\
+    \      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678905</OrgnlInstrId>\n        <OrgnlEndToEndId>E9999901012341234123412345678905</OrgnlEndToEndId>\n\
+    \        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678906</OrgnlInstrId>\n\
+    \        <OrgnlEndToEndId>E9999901012341234123412345678906</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n     \
+    \ </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678907</OrgnlInstrId>\n  \
+    \      <OrgnlEndToEndId>E9999901012341234123412345678907</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n\
+    \      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678908</OrgnlInstrId>\n        <OrgnlEndToEndId>E9999901012341234123412345678908</OrgnlEndToEndId>\n\
+    \        <TxSts>ACSP</TxSts>\n      </TxInfAndSts>\n      <TxInfAndSts>\n        <OrgnlInstrId>E9999901012341234123412345678909</OrgnlInstrId>\n\
+    \        <OrgnlEndToEndId>E9999901012341234123412345678909</OrgnlEndToEndId>\n        <TxSts>ACSP</TxSts>\n     \
+    \ </TxInfAndSts>\n    </FIToFIPmtStsRpt>\n  </Document>\n</Envelope>"
+  - null
+  - null
+- linha: 44
+  valores:
+  - Exemplo
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 45
+  valores:
+  - pacs.002_SPI_1_msg
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 47
+  valores:
+  - Campo Alterado
+  - Descrição
+  - Antes
+  - Depois
+  - null
+  - null
+- linha: 48
+  valores:
+  - Alteração do Exemplo
+  - Alteração de Exemplo
+  - "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<Envelope xmlns=\"https://www.bcb.gov.br/pi/pacs.002/1.17\"\
+    >\n    <AppHdr>\n        <Fr>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n   \
+    \                     <Id>00038166</Id>\n                    </Othr>\n                </FinInstnId>\n           \
+    \ </FIId>\n        </Fr>\n        <To>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n\
+    \                        <Id>99999010</Id>\n                    </Othr>\n                </FinInstnId>\n        \
+    \    </FIId>\n        </To>\n        <BizMsgIdr>M0003816612345678901234567890123</BizMsgIdr>\n        <MsgDefIdr>pacs.002.spi.1.17</MsgDefIdr>\n\
+    \        <CreDt>2020-01-01T08:30:12.000Z</CreDt>\n        <Sgntr/>\n    </AppHdr>\n    <Document>\n        <FIToFIPmtStsRpt>\n\
+    \            <GrpHdr>\n                <MsgId>M0003816612345678901234567890123</MsgId>\n                <CreDtTm>2020-01-01T08:30:12.000Z</CreDtTm>\n\
+    \            </GrpHdr>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678900</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678900</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n        </FIToFIPmtStsRpt>\n    </Document>\n</Envelope>"
+  - "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<Envelope xmlns=\"https://www.bcb.gov.br/pi/pacs.002/1.18\"\
+    >\n    <AppHdr>\n        <Fr>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n   \
+    \                     <Id>00038166</Id>\n                    </Othr>\n                </FinInstnId>\n           \
+    \ </FIId>\n        </Fr>\n        <To>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n\
+    \                        <Id>99999010</Id>\n                    </Othr>\n                </FinInstnId>\n        \
+    \    </FIId>\n        </To>\n        <BizMsgIdr>M0003816612345678901234567890123</BizMsgIdr>\n        <MsgDefIdr>pacs.002.spi.1.18</MsgDefIdr>\n\
+    \        <CreDt>2020-01-01T08:30:12.000Z</CreDt>\n        <Sgntr/>\n    </AppHdr>\n    <Document>\n        <FIToFIPmtStsRpt>\n\
+    \            <GrpHdr>\n                <MsgId>M0003816612345678901234567890123</MsgId>\n                <CreDtTm>2020-01-01T08:30:12.000Z</CreDtTm>\n\
+    \            </GrpHdr>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678900</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678900</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n        </FIToFIPmtStsRpt>\n    </Document>\n</Envelope>"
+  - null
+  - null
+- linha: 51
+  valores:
+  - Exemplo
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 52
+  valores:
+  - pacs.002_SPI_10_msg
+  - null
+  - null
+  - null
+  - null
+  - null
+- linha: 54
+  valores:
+  - Campo Alterado
+  - Descrição
+  - Antes
+  - Depois
+  - null
+  - null
+- linha: 55
+  valores:
+  - Alteração do Exemplo
+  - Alteração de Exemplo
+  - "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<Envelope xmlns=\"https://www.bcb.gov.br/pi/pacs.002/1.17\"\
+    >\n    <AppHdr>\n        <Fr>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n   \
+    \                     <Id>00038166</Id>\n                    </Othr>\n                </FinInstnId>\n           \
+    \ </FIId>\n        </Fr>\n        <To>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n\
+    \                        <Id>99999010</Id>\n                    </Othr>\n                </FinInstnId>\n        \
+    \    </FIId>\n        </To>\n        <BizMsgIdr>M0003816612345678901234567890123</BizMsgIdr>\n        <MsgDefIdr>pacs.002.spi.1.17</MsgDefIdr>\n\
+    \        <CreDt>2020-01-01T08:30:12.000Z</CreDt>\n        <Sgntr/>\n    </AppHdr>\n    <Document>\n        <FIToFIPmtStsRpt>\n\
+    \            <GrpHdr>\n                <MsgId>M0003816612345678901234567890123</MsgId>\n                <CreDtTm>2020-01-01T08:30:12.000Z</CreDtTm>\n\
+    \            </GrpHdr>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678900</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678900</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678901</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678901</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678902</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678902</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678903</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678903</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678904</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678904</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678905</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678905</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678906</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678906</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678907</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678907</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678908</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678908</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678909</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678909</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n        </FIToFIPmtStsRpt>\n    </Document>\n</Envelope>"
+  - "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?>\n<Envelope xmlns=\"https://www.bcb.gov.br/pi/pacs.002/1.18\"\
+    >\n    <AppHdr>\n        <Fr>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n   \
+    \                     <Id>00038166</Id>\n                    </Othr>\n                </FinInstnId>\n           \
+    \ </FIId>\n        </Fr>\n        <To>\n            <FIId>\n                <FinInstnId>\n                    <Othr>\n\
+    \                        <Id>99999010</Id>\n                    </Othr>\n                </FinInstnId>\n        \
+    \    </FIId>\n        </To>\n        <BizMsgIdr>M0003816612345678901234567890123</BizMsgIdr>\n        <MsgDefIdr>pacs.002.spi.1.18</MsgDefIdr>\n\
+    \        <CreDt>2020-01-01T08:30:12.000Z</CreDt>\n        <Sgntr/>\n    </AppHdr>\n    <Document>\n        <FIToFIPmtStsRpt>\n\
+    \            <GrpHdr>\n                <MsgId>M0003816612345678901234567890123</MsgId>\n                <CreDtTm>2020-01-01T08:30:12.000Z</CreDtTm>\n\
+    \            </GrpHdr>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678900</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678900</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678901</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678901</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678902</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678902</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678903</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678903</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678904</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678904</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678905</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678905</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678906</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678906</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678907</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678907</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678908</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678908</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n            <TxInfAndSts>\n                <OrgnlInstrId>E9999901012341234123412345678909</OrgnlInstrId>\n\
+    \                <OrgnlEndToEndId>E9999901012341234123412345678909</OrgnlEndToEndId>\n                <TxSts>ACCC</TxSts>\n\
+    \                <FctvIntrBkSttlmDt>\n                    <DtTm>2020-01-01T08:30:12.000Z</DtTm>\n               \
+    \ </FctvIntrBkSttlmDt>\n                <OrgnlTxRef>\n                    <IntrBkSttlmDt>2020-01-01</IntrBkSttlmDt>\n\
+    \                </OrgnlTxRef>\n            </TxInfAndSts>\n        </FIToFIPmtStsRpt>\n    </Document>\n</Envelope>"
+  - null
+  - null

@@ -1,0 +1,370 @@
+id: spi:5.13.2:camt.025
+planilha: xlsx/CAMT025.xlsx
+versao_spi: '1.0'
+xsd: xsd/camt.025.spi.1.0.xsd
+namespace: https://www.bcb.gov.br/pi/camt.025/1.0
+iso20022: camt.025.001.09
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: Rct
+  xml: Rct
+  nivel: 0
+  elemento: ' <Rct>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: Rct/MsgHdr
+  xml: Rct/MsgHdr
+  nivel: 1
+  elemento: ' <MsgHdr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Common business identification for the message.
+  comentarios: null
+  regra_br: null
+- linha: 4
+  caminho: Rct/MsgHdr/MsgId
+  xml: Rct/MsgHdr/MsgId
+  nivel: 2
+  elemento: '     <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Point to point reference, as assigned by the sender, to unambiguously identify the message.
+  comentarios: Identificação única de cada mensagem enviada.
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n- M: fixo (1 caractere); \n- xxxxxxxx: ISPB do\
+    \ emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9]{23}.\n\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: Rct/MsgHdr/CreDtTm
+  xml: Rct/MsgHdr/CreDtTm
+  nivel: 2
+  elemento: '     <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 6
+  caminho: Rct/RctDtls
+  xml: Rct/RctDtls
+  nivel: 1
+  elemento: ' <RctDtls>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Details of the receipt.
+  comentarios: Bloco do detalhamento da resposta.
+  regra_br: 'Quantidade máxima de respostas a trck.002 por mensagem: [1..500].'
+- linha: 7
+  caminho: Rct/RctDtls/OrgnlMsgId
+  xml: Rct/RctDtls/OrgnlMsgId
+  nivel: 2
+  elemento: '     <OrgnlMsgId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identification of the original request message.
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: Rct/RctDtls/OrgnlMsgId/MsgId
+  xml: Rct/RctDtls/OrgnlMsgId/MsgId
+  nivel: 3
+  elemento: '         <MsgId>'
+  nome_br: idMensagemOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unambiguous identification of the original message to which the message refers.
+  comentarios: Identificação da mensagem de reporte original.
+  regra_br: Preenchido com o idMensagem (<MsgId>) da mensagem trck.002 original.
+- linha: 9
+  caminho: Rct/RctDtls/OrgnlPmtId
+  xml: Rct/RctDtls/OrgnlPmtId
+  nivel: 2
+  elemento: '     <OrgnlPmtId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identification of the original transaction identification, when the request for which the receipt is generated
+    is a payment transaction.
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: Rct/RctDtls/OrgnlPmtId/PrtryId
+  xml: Rct/RctDtls/OrgnlPmtId/PrtryId
+  nivel: 3
+  elemento: '         <PrtryId>'
+  nome_br: idInstrucaoOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique proprietary reference of the underlying payment instruction assigned by the system.
+  comentarios: Identificação única da instrução original. Esse número é usado em toda a cadeia de mensagens de uma ordem
+    de pagamento ou de sua devolução.
+  regra_br: 'Preenchido com uma das seguintes opções:
+
+    - o idFimAFim (<EndToEndId>) da mensagem  trck.002 original, caso a transação reportada for uma ordem de pagamento,
+    ou;
+
+    - o idInstrucaoDevolucao (<InstrId>) da mensagem  trck.002 original,  caso a transação reportada for uma devolução
+    de uma ordem de pagamento.'
+- linha: 11
+  caminho: Rct/RctDtls/ReqHdlg
+  xml: Rct/RctDtls/ReqHdlg
+  nivel: 2
+  elemento: '     <ReqHdlg>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Gives the status of the request.
+  comentarios: Bloco de elementos do status da resposta da transação reportada.
+  regra_br: null
+- linha: 12
+  caminho: Rct/RctDtls/ReqHdlg/Sts
+  xml: Rct/RctDtls/ReqHdlg/Sts
+  nivel: 3
+  elemento: '         <Sts>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the status of the request, for example the result of the schema validation or a business processing
+    result/error.
+  comentarios: null
+  regra_br: null
+- linha: 13
+  caminho: Rct/RctDtls/ReqHdlg/Sts/Cd
+  xml: Rct/RctDtls/ReqHdlg/Sts/Cd
+  nivel: 4
+  elemento: '             <Cd>'
+  nome_br: situacaoDaTransacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Request status, as published in an external request status code set.
+  comentarios: Especifica o status de uma transação, em um formato codificado.
+  regra_br: Preenchido com uma das opções estabelecidas na tabela de domínios.
+- linha: 14
+  caminho: Rct/RctDtls/ReqHdlg/StsRsn
+  xml: Rct/RctDtls/ReqHdlg/StsRsn
+  nivel: 3
+  elemento: '         <StsRsn>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides detailed information on the status reason.
+  comentarios: Bloco de elementos que fornece informações detalhadas sobre o motivo do status, caso o status não seja
+    positivo.
+  regra_br: "Bloco opcional. \nPreenchido, quando a situacaoDaTransacao (<Sts><Cd>) for igual a 'RJCT'."
+- linha: 15
+  caminho: Rct/RctDtls/ReqHdlg/StsRsn/Rsn
+  xml: Rct/RctDtls/ReqHdlg/StsRsn/Rsn
+  nivel: 4
+  elemento: '             <Rsn>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the reason for the status report.
+  comentarios: null
+  regra_br: null
+- linha: 16
+  caminho: Rct/RctDtls/ReqHdlg/StsRsn/Rsn/Prtry
+  xml: Rct/RctDtls/ReqHdlg/StsRsn/Rsn/Prtry
+  nivel: 5
+  elemento: '                 <Prtry>'
+  nome_br: codigoDeErro
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Reason for the status, in a proprietary form.
+  comentarios: Motivo de erro em um formato codificado.
+  regra_br: Preenchido com os códigos de erros estabelecidas na tabela de domínios.
+- linha: 17
+  caminho: Rct/RctDtls/ReqHdlg/StsRsn/AddtlInf
+  xml: Rct/RctDtls/ReqHdlg/StsRsn/AddtlInf
+  nivel: 4
+  elemento: '             <AddtlInf>'
+  nome_br: detalhamentoDoErro
+  mult_iso: '[0..*]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 105 caracteres alfanuméricos
+  definicao: Further details on the status reason.
+  comentarios: Informações complementares sobre o motivo de erro.
+  regra_br: "Campo opcional. \nPreenchido com informações adicionais sobre o erro ocorrido."
+dominios:
+- linha: 3
+  elemento: "\n<RctDtls> \n        <ReqHdlg> \n                <Sts> \n                                <Cd> \n\n"
+  caminhos:
+  - Rct/RctDtls/ReqHdlg/Sts/Cd
+  codigo: ACPT
+  nome: Accepted
+  descricao: Message has been accepted.
+  comentarios: Mensagem foi Aceita.
+  fonte: ExternalRequestStatus1Code
+- linha: 4
+  elemento: "\n<RctDtls> \n        <ReqHdlg> \n                <Sts> \n                                <Cd> \n\n"
+  caminhos:
+  - Rct/RctDtls/ReqHdlg/Sts/Cd
+  codigo: RJCT
+  nome: Rejected
+  descricao: Message has been rejected.
+  comentarios: Mensagem foi Rejeitada.
+  fonte: null
+- linha: 5
+  elemento: "\n<RctDtls> \n        <ReqHdlg> \n                <StsRsn> \n                                <Rsn> \n  \
+    \                                                              <Prtry> \n\n"
+  caminhos:
+  - Rct/RctDtls/ReqHdlg/StsRsn/Rsn/Prtry
+  codigo: AG01
+  nome: TransactionForbidden
+  descricao: Transaction forbidden on this type of account (formerly NoAgreement)
+  comentarios: 'Não é permitido o reporte de ordem de pagamento ou devolução que envolva a transferência de recursos
+    entre contas transacionais de participantes vinculados a diferentes participantes liquidantes no SPI (external transfer).
+
+    Participante que gera o Erro: GRAF'
+  fonte: ProprietaryStatusReason1Code_Camt025
+- linha: 6
+  elemento: "\n<RctDtls> \n        <ReqHdlg> \n                <StsRsn> \n                                <Rsn> \n  \
+    \                                                              <Prtry> \n\n"
+  caminhos:
+  - Rct/RctDtls/ReqHdlg/StsRsn/Rsn/Prtry
+  codigo: AM01
+  nome: ZeroAmount
+  descricao: Specified message amount is equal to zero
+  comentarios: 'Ordem de pagamento ou devolução com valor zero.
+
+    Participante que gera o Erro: GRAF'
+  fonte: null
+- linha: 7
+  elemento: "\n<RctDtls> \n        <ReqHdlg> \n                <StsRsn> \n                                <Rsn> \n  \
+    \                                                              <Prtry> \n\n"
+  caminhos:
+  - Rct/RctDtls/ReqHdlg/StsRsn/Rsn/Prtry
+  codigo: AM18
+  nome: InvalidNumberOfTransactions
+  descricao: Number of transactions is invalid or missing. Generic usage if cannot specify between group and payment
+    information levels.
+  comentarios: 'Quantidade de transações inválida.
+
+    Participante que gera o Erro: GRAF'
+  fonte: null
+- linha: 8
+  elemento: "\n<RctDtls> \n        <ReqHdlg> \n                <StsRsn> \n                                <Rsn> \n  \
+    \                                                              <Prtry> \n\n"
+  caminhos:
+  - Rct/RctDtls/ReqHdlg/StsRsn/Rsn/Prtry
+  codigo: DT02
+  nome: InvalidCreationDate
+  descricao: Invalid creation date and time in Group Header (eg, historic date)
+  comentarios: "Data e Hora do envio da mensagem inválida. \nParticipante que gera o Erro: GRAF"
+  fonte: null
+- linha: 9
+  elemento: "\n<RctDtls> \n        <ReqHdlg> \n                <StsRsn> \n                                <Rsn> \n  \
+    \                                                              <Prtry> \n\n"
+  caminhos:
+  - Rct/RctDtls/ReqHdlg/StsRsn/Rsn/Prtry
+  codigo: ED05
+  nome: SettlementFailed
+  descricao: Settlement of the transaction has failed
+  comentarios: 'Erro no processamento do pagamento instantâneo  (erro genérico).
+
+    Participante que gera o Erro: GRAF'
+  fonte: null
+- linha: 10
+  elemento: "\n<RctDtls> \n        <ReqHdlg> \n                <StsRsn> \n                                <Rsn> \n  \
+    \                                                              <Prtry> \n\n"
+  caminhos:
+  - Rct/RctDtls/ReqHdlg/StsRsn/Rsn/Prtry
+  codigo: FF08
+  nome: InvalidEndToEndId
+  descricao: End to End Id missing or invalid
+  comentarios: 'Identificador da operação mal formatado ou limite temporal para envio extrapolado.
+
+    Participante que gera o Erro: GRAF'
+  fonte: null
+- linha: 11
+  elemento: "\n<RctDtls> \n        <ReqHdlg> \n                <StsRsn> \n                                <Rsn> \n  \
+    \                                                              <Prtry> \n\n"
+  caminhos:
+  - Rct/RctDtls/ReqHdlg/StsRsn/Rsn/Prtry
+  codigo: RC09
+  nome: InvalidDebtorClearingSystemMemberIdentifier
+  descricao: Debtor ClearingSystemMember identifier is invalid or missing
+  comentarios: 'ISPB do participante do usuário pagador inválido ou inexistente.
+
+    Participante que gera o Erro: GRAF'
+  fonte: null
+- linha: 12
+  elemento: "\n<RctDtls> \n        <ReqHdlg> \n                <StsRsn> \n                                <Rsn> \n  \
+    \                                                              <Prtry> \n\n"
+  caminhos:
+  - Rct/RctDtls/ReqHdlg/StsRsn/Rsn/Prtry
+  codigo: RC10
+  nome: InvalidCreditorClearingSystemMemberIdentifier
+  descricao: Creditor ClearingSystemMember identifier is invalid or missing
+  comentarios: "ISPB do participante do usuário recebedor inválido ou inexistente. \nParticipante que gera o Erro: GRAF"
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - camt.025_ERRO_msg.xml
+  - linha: 3
+    valores:
+    - camt.025_SPI_msg.xml

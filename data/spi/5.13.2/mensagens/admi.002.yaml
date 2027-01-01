@@ -1,0 +1,161 @@
+id: spi:5.13.2:admi.002
+planilha: xlsx/ADMI002.xlsx
+versao_spi: '1.5'
+xsd: xsd/admi.002.spi.1.5.xsd
+namespace: https://www.bcb.gov.br/pi/admi.002/1.5
+iso20022: admi.002.001.01
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: admi.002.001.01
+  xml: admi.002.001.01
+  nivel: 0
+  elemento: ' <admi.002.001.01>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: Código da mensagem
+  regra_br: null
+- linha: 3
+  caminho: admi.002.001.01/RltdRef
+  xml: admi.002.001.01/RltdRef
+  nivel: 1
+  elemento: RelatedReference <RltdRef>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Refers to the identification of the message previously received and for which the rejection is notified
+  comentarios: Refere-se à identificação da mensagem recebida anteriormente e para o qual o erro é notificado
+  regra_br: null
+- linha: 4
+  caminho: admi.002.001.01/RltdRef/Ref
+  xml: admi.002.001.01/RltdRef/Ref
+  nivel: 2
+  elemento: '    Reference <Ref>'
+  nome_br: Referencia
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 33 caracteres alfanuméricos
+  definicao: Business reference of the present message assigned by the party issuing the message. This reference must
+    be unique amongst all messages of the same name sent by the same party.
+  comentarios: Referência da presente mensagem atribuída pela parte que emite a mensagem. Esta referência deve ser única
+    entre todas as mensagens com o mesmo nome enviada pela mesma parte.
+  regra_br: "Pode conter:\n(1) PI-ResourceId (Número do protocolo de envio ou recepção de mensagem, informado ao participante\
+    \ no momento da interação com o SPI, com 33 caracteres iniciado por R), quando ocorrer um erro na mensagem e não\
+    \ for possível obter o MsgId, por exemplo, no caso de  uma mensagem que não está no formato ISO 20022; ou, \n(2)\
+    \ MsgId (com 32 caracteres iniciado por M), quando há erros na validação do XSD em que é possível obter o MsgId,\
+    \ por exemplo, algum campo no formato errado. Além disso, pode ser retornado o MsgId quando o problema não for na\
+    \ mensagem e sim em uma operação específica dentro dessa mensagem, nesse caso necessariamente deverá ser preenchido\
+    \ o campo AdditionalData informando qual é a operação com problema."
+- linha: 5
+  caminho: admi.002.001.01/Rsn
+  xml: admi.002.001.01/Rsn
+  nivel: 1
+  elemento: Reason <Rsn>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: General information about the reason of the message rejection
+  comentarios: Informações gerais sobre os motivos do erro da mensagem
+  regra_br: null
+- linha: 6
+  caminho: admi.002.001.01/Rsn/RjctgPtyRsn
+  xml: admi.002.001.01/Rsn/RjctgPtyRsn
+  nivel: 2
+  elemento: '    RejectingPartyReason <RjctgPtyRsn>'
+  nome_br: MotivoDoErro
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 35 caracteres alfanuméricos
+  definicao: Reason of the rejection provided by the rejecting party
+  comentarios: Motivo do erro
+  regra_br: "Pode conter: \n(1) Descrição suscinta do motivo do erro, quando forem identificados pela ICOM no processo\
+    \ de comunicação; ou \n(2) O texto 'Erro no processamento do SPI', quando os erros forem levantados pelo próprio\
+    \ SPI."
+- linha: 7
+  caminho: admi.002.001.01/Rsn/RjctnDtTm
+  xml: admi.002.001.01/Rsn/RjctnDtTm
+  nivel: 2
+  elemento: '    RejectionDateTime <RjctnDtTm>'
+  nome_br: DataHoraDoErro
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the rejection was generated
+  comentarios: Data e hora em que o erro foi gerado
+  regra_br: Data e hora em que o erro foi gerado, no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 8
+  caminho: admi.002.001.01/Rsn/ErrLctn
+  xml: admi.002.001.01/Rsn/ErrLctn
+  nivel: 2
+  elemento: '    ErrorLocation <ErrLctn>'
+  nome_br: LocalizacaoDoErro
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 350 caracteres alfanuméricos
+  definicao: Description of the precise location of the potential error in a message
+  comentarios: Descrição da localização precisa do erro potencial em uma mensagem
+  regra_br: Opcional, pode conter o elemento XML em que há erro de formatação ou, nos casos onde os problema de formação
+    do XML impedirem a indicação do elemento, a posição onde o erro ocorre.
+- linha: 9
+  caminho: admi.002.001.01/Rsn/RsnDesc
+  xml: admi.002.001.01/Rsn/RsnDesc
+  nivel: 2
+  elemento: '    ReasonDescription <RsnDesc>'
+  nome_br: DescricaoDoErro
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 350 caracteres alfanuméricos
+  definicao: Detailed description of the rejection reason
+  comentarios: Descrição detalhada do motivo do erro
+  regra_br: Opcional, pode conter a descrição detalhada do erro ocorrido.
+- linha: 10
+  caminho: admi.002.001.01/Rsn/AddtlData
+  xml: admi.002.001.01/Rsn/AddtlData
+  nivel: 2
+  elemento: '    AdditionalData <AddtlData>'
+  nome_br: DadosAdicionaisDoErro
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 1.000 caracteres alfanuméricos
+  definicao: Additional information related to the rejection and meant to allow for the precise identification of the
+    rejection reason. This could include a copy of the rejected message in part or in full.
+  comentarios: Informações adicionais relacionadas ao erro e destinadas a permitir a identificação precisa do motivo
+    do erro. Isso pode incluir uma cópia da mensagem parcial ou totalmente errada
+  regra_br: "Opcional, podendo conter:\n(1) EndToEndId=<Preenchido com o EndToEndId da operação, obrigatório quando o\
+    \ erro reportado estiver associado a uma operação;ou \n(2) ReturnId=<Preenchido com o ReturnId da operação de devolução,\
+    \ deve ser preenchido apenas no caso do erro reportado estar associado a uma devolução>"
+dominios: []
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - admi.002_SPI_M_msg.xml
+  - linha: 3
+    valores:
+    - admi.002_SPI_R_msg.xml

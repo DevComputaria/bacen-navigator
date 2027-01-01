@@ -1,0 +1,642 @@
+id: spi:5.13.2:camt.055
+planilha: xlsx/CAMT055.xlsx
+versao_spi: '1.1'
+xsd: xsd/camt.055.spi.1.1.xsd
+namespace: https://www.bcb.gov.br/pi/camt.055/1.1
+iso20022: camt.055.001.11
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: CstmrPmtCxlReq
+  xml: CstmrPmtCxlReq
+  nivel: 0
+  elemento: ' <CstmrPmtCxlReq>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: CstmrPmtCxlReq/Assgnmt
+  xml: CstmrPmtCxlReq/Assgnmt
+  nivel: 1
+  elemento: Assignment <Assgnmt>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identifies the assignment of an investigation case from an assigner to an assignee.
+  comentarios: null
+  regra_br: null
+- linha: 4
+  caminho: CstmrPmtCxlReq/Assgnmt/Id
+  xml: CstmrPmtCxlReq/Assgnmt/Id
+  nivel: 2
+  elemento: '    Identification <Id>'
+  nome_br: idMensagemDoCancelamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Uniquely identifies the case assignment.
+  comentarios: Identificação única da mensagem de solicitação do cancelamento.
+  regra_br: "Deve ser preenchido no formato padrão \"Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk\" (32 caracteres; \"case sensitive\"\
+    , isso é, diferencia letras maiúsculas e minúsculas). Considerando que:\n -  \"M\":  fixo (1 caractere); \n - \"\
+    xxxxxxxx\":  ISPB do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n - \"kkkkkkkkkkkkkkkkkkkkkkk\"\
+    :  23 caracteres alfanuméricos [a-z|A-Z|0-9{23}];\n\nO participante direto do SPI deve garantir que o <Id> gerado\
+    \ por ele seja único, não se repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: CstmrPmtCxlReq/Assgnmt/Assgnr
+  xml: CstmrPmtCxlReq/Assgnmt/Assgnr
+  nivel: 2
+  elemento: '    Assigner <Assgnr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party who assigns the case. This is also the sender of the message.
+  comentarios: null
+  regra_br: null
+- linha: 6
+  caminho: CstmrPmtCxlReq/Assgnmt/Assgnr/Agt
+  xml: CstmrPmtCxlReq/Assgnmt/Assgnr/Agt
+  nivel: 3
+  elemento: '        Agent <Agt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identification of a financial institution.
+  comentarios: null
+  regra_br: null
+- linha: 7
+  caminho: CstmrPmtCxlReq/Assgnmt/Assgnr/Agt/FinInstnId
+  xml: CstmrPmtCxlReq/Assgnmt/Assgnr/Agt/FinInstnId
+  nivel: 4
+  elemento: '            FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.Unique and unambiguous identification of a financial institution,
+    as assigned under na internationally recognised or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: CstmrPmtCxlReq/Assgnmt/Assgnr/Agt/FinInstnId/ClrSysMmbId
+  xml: CstmrPmtCxlReq/Assgnmt/Assgnr/Agt/FinInstnId/ClrSysMmbId
+  nivel: 5
+  elemento: '                ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: CstmrPmtCxlReq/Assgnmt/Assgnr/Agt/FinInstnId/ClrSysMmbId/MmbId
+  xml: CstmrPmtCxlReq/Assgnmt/Assgnr/Agt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 6
+  elemento: '                    MemberIdentification <MmbId>'
+  nome_br: participanteSolicitanteDoCancelamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Identificação do participante que solicita o cancelamento.
+  regra_br: "Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário\
+    \ detém a conta transacional. Caso a iniciativa do cancelamento seja do usuário pagador ou do participante do usuário\
+    \ pagador, o campo deve ser preenchido com o ISPB do participante do usuário pagador, e caso a iniciativa do cancelamento\
+    \ seja do usuário recebedor ou do participante do usuário recebedor, o campo deve ser preenchido com o ISPB do participante\
+    \ de usuário recebedor. \n\nCaso o participante que solicita o cancelamento seja participante indireto do SPI, a\
+    \ busca da identificação do seu liquidante será realizada por procedimento interno do SPI."
+- linha: 10
+  caminho: CstmrPmtCxlReq/Assgnmt/Assgne
+  xml: CstmrPmtCxlReq/Assgnmt/Assgne
+  nivel: 2
+  elemento: '    Assignee <Assgne>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party to which the case is assigned. This is also the receiver of the message.
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: CstmrPmtCxlReq/Assgnmt/Assgne/Agt
+  xml: CstmrPmtCxlReq/Assgnmt/Assgne/Agt
+  nivel: 3
+  elemento: '        Agent <Agt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identification of a financial institution.
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: CstmrPmtCxlReq/Assgnmt/Assgne/Agt/FinInstnId
+  xml: CstmrPmtCxlReq/Assgnmt/Assgne/Agt/FinInstnId
+  nivel: 4
+  elemento: '            FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.Unique and unambiguous identification of a financial institution,
+    as assigned under na internationally recognised or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 13
+  caminho: CstmrPmtCxlReq/Assgnmt/Assgne/Agt/FinInstnId/ClrSysMmbId
+  xml: CstmrPmtCxlReq/Assgnmt/Assgne/Agt/FinInstnId/ClrSysMmbId
+  nivel: 5
+  elemento: '                ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 14
+  caminho: CstmrPmtCxlReq/Assgnmt/Assgne/Agt/FinInstnId/ClrSysMmbId/MmbId
+  xml: CstmrPmtCxlReq/Assgnmt/Assgne/Agt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 6
+  elemento: '                    MemberIdentification <MmbId>'
+  nome_br: participanteDestinatarioDoCancelamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Identificação do participante que recebe a solicitação de cancelamento.
+  regra_br: 'Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário
+    detém a conta transacional. Se o participanteSolicitanteDoCancelamento for o participante do usuário pagador, o campo
+    participanteDestinatarioDoCancelamento deve ser preenchido com o ISPB do participante do usuário recebedor, e de
+    forma análoga, se o participanteSolicitanteDoCancelamento for o participante do usuário recebedor, o campo  participanteDestinatarioDoCancelamento
+    deve ser preenchido com o ISPB do participante do usuário pagador.
+
+
+    Caso o participante que recebe a solicitação de cancelamento seja participante indireto do SPI, a busca da identificação
+    do seu liquidante será realizado por procedimento interno do SPI.'
+- linha: 15
+  caminho: CstmrPmtCxlReq/Assgnmt/CreDtTm
+  xml: CstmrPmtCxlReq/Assgnmt/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the assignment was created.
+  comentarios: Data e hora de criação da mensagem de solicitação de cancelamento pelo participante durante o processo
+    de emissão ao sistema de liquidação, ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo
+    de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 16
+  caminho: CstmrPmtCxlReq/Undrlyg
+  xml: CstmrPmtCxlReq/Undrlyg
+  nivel: 1
+  elemento: Underlying <Undrlyg>
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identifies the payment instruction to be cancelled.
+  comentarios: null
+  regra_br: null
+- linha: 17
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl
+  nivel: 2
+  elemento: '    OriginalPaymentInformationAndCancellation <OrgnlPmtInfAndCxl>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides information on the original (group of) transactions, to which the cancellation request refers.
+  comentarios: null
+  regra_br: null
+- linha: 18
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/PmtCxlId
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/PmtCxlId
+  nivel: 3
+  elemento: '        PaymentCancellationIdentification <PmtCxlId>'
+  nome_br: idCancelamentoAgendamento
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 29 caracteres alfanuméricos
+  definicao: 'Unique identification, as assigned by the assigner, to unambiguously identify the cancellation request.
+    Usage: The cancellation request identification can be used for reconciliation or to link tasks relating to the cancellation
+    request.'
+  comentarios: Identificação único do cancelamento. Este campo será utilizado para controle de idempotência.
+  regra_br: "CAxxxxxxxxyyyyMMddkkkkkkkkkkk (29 caracteres; \"case sensitive\", isso é, diferencia letras maiúsculas e\
+    \ minúsculas), sendo:\n - 'CA':  fixo (2 caracteres);\n - 'xxxxxxxx':  ISPB do agente que envia a mensagem camt.055\
+    \ (8 caracteres alfanuméricos [0-9A-Z]{8});\n- 'yyyyMMdd':  data de criação da mensagem camt.055 (8 caracteres numéricos\
+    \ [0-9]). Para a definição da respectiva data deve ser considerado o Horário de Brasília (BRT);\n - 'kkkkkkkkkkk':\
+    \  sequencial criado pelo agente que gerou a mensagem camt.055 (11 caracteres alfanuméricos [a-z|A-Z|0-9]{11}). Deve\
+    \ ser único dentro de cada yyyyMMdd."
+- linha: 19
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/OrgnlPmtInfId
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/OrgnlPmtInfId
+  nivel: 3
+  elemento: '        OriginalPaymentInformationIdentification <OrgnlPmtInfId>'
+  nome_br: idConciliacaoRecebedorOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 35 caracteres alfanuméricos
+  definicao: Unique and unambiguous identifier of the original payment information block, as assigned by the original
+    sending party.
+  comentarios: Identificação única da transação.
+  regra_br: Deve ser preenchido com o identificador idConciliacaoRecebedor da pain.013 original.
+- linha: 20
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf
+  nivel: 3
+  elemento: '        CancellationReasonInformation <CxlRsnInf>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Detailed information on the cancellation reason.
+  comentarios: null
+  regra_br: null
+- linha: 21
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Orgtr
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Orgtr
+  nivel: 4
+  elemento: '            Originator <Orgtr>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party that issues the cancellation request.
+  comentarios: null
+  regra_br: null
+- linha: 22
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Orgtr/Id
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Orgtr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 23
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Orgtr/Id/PrvtId
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Orgtr/Id/PrvtId
+  nivel: 6
+  elemento: '                    PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 24
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Orgtr/Id/PrvtId/Othr
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Orgtr/Id/PrvtId/Othr
+  nivel: 7
+  elemento: '                        Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 25
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Orgtr/Id/PrvtId/Othr/Id
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Orgtr/Id/PrvtId/Othr/Id
+  nivel: 8
+  elemento: '                            Identification <Id>'
+  nome_br: cpfCnpjUsuarioSolicitanteDoCancelamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação do solicitante do cancelamento.
+  regra_br: Deve ser preenchido com CPF ou CNPJ da parte que iniciou o cancelamento - usuário pagador, usuário recebedor,
+    participante do usuário pagador ou participante do usuário recebedor. O CPF será utilizado com 11 dígitos e o CNPJ
+    com 14 caracteres (ambos com dígitos verificadores). Deve ser informado sem pontos ou traços.
+- linha: 26
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn
+  nivel: 4
+  elemento: '            Reason <Rsn>'
+  nome_br: ''
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the reason for the cancellation.
+  comentarios: null
+  regra_br: null
+- linha: 27
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn/Prtry
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn/Prtry
+  nivel: 5
+  elemento: '                Proprietary <Prtry>'
+  nome_br: motivoDoCancelamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Reason for the cancellation request, in a proprietary form.
+  comentarios: Especifica o motivo do cancelamento.
+  regra_br: Deve ser preenchido com uma das opções estabelecidas na Tabela de Domínios.
+- linha: 28
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf
+  nivel: 3
+  elemento: '        TransactionInformation <TxInf>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information concerning the original transactions, to which the cancellation request message refers.
+  comentarios: null
+  regra_br: null
+- linha: 29
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/OrgnlEndToEndId
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/OrgnlEndToEndId
+  nivel: 4
+  elemento: '            OriginalEndToEndIdentification <OrgnlEndToEndId>'
+  nome_br: idFimAFimOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the original initiating party, to unambiguously identify the original
+    transaction.
+  comentarios: Identificação única do evento. Esse número é usado em toda a cadeia de mensagens de uma instrução de pagamento.
+  regra_br: Deve ser preenchido como o identificador idFimAFim da pain.013 original.
+- linha: 30
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData
+  nivel: 4
+  elemento: '             <SplmtryData>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: Conjunto de elementos usado para discriminar as datas-horas do processamento do cancelamento.
+  regra_br: null
+- linha: 31
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData/Envlp
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData/Envlp
+  nivel: 5
+  elemento: '                 <Envlp>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 32
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData/Envlp/CxlPrcgDtls
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData/Envlp/CxlPrcgDtls
+  nivel: 6
+  elemento: '                     <CxlPrcgDtls>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: "Regra de preenchimento:\n \n1) Caso o participanteSolicitanteDoCancelamento seja o participante do usuário\
+    \ recebedor, o bloco <CltnPrcsngDtls> deve ser preenchido com o código DHSR e a data-hora da solicitação do cancelamento\
+    \ encaminhada pelo participante do usuário recebedor;\n2) Caso o participanteSolicitanteDoCancelamento seja o participante\
+    \ do usuário pagador, o bloco <CltnPrcsngDtls> deve ser preenchido com o código DHIP e a data-hora do cancelamento\
+    \ informado pelo participante do usuário pagador."
+- linha: 33
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData/Envlp/CxlPrcgDtls/CxlPrcgTp
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData/Envlp/CxlPrcgDtls/CxlPrcgTp
+  nivel: 7
+  elemento: '                        CancellationProcessingType <CxlPrcgTp>'
+  nome_br: tipoSolicitacaoOuInformacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: null
+  comentarios: ''
+  regra_br: Deve ser preenchido com uma das opções estabelecida na Tabela de Domínios.
+- linha: 34
+  caminho: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData/Envlp/CxlPrcgDtls/PrcgDtTm
+  xml: CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData/Envlp/CxlPrcgDtls/PrcgDtTm
+  nivel: 7
+  elemento: '                        ProcessingDateTime <PrcgDtTm>'
+  nome_br: dataHoraDaSolicitacaoOuInformacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: null
+  comentarios: null
+  regra_br: 'Deve ser preenchido com:
+
+
+    - A data e o horário da solicitação do cancelamento encaminhada pelo participante do usuário recebedor; ou
+
+    - A data e o horário do cancelamento informado pelo participante do usuário pagador.
+
+
+    Formato padrão UTC (YYYY-MM-DD''T''hh:mm:ss.sss''Z'').'
+dominios:
+- linha: 3
+  elemento: "\n<Undrlyg> Underlying\n        <OrgnlPmtInfAndCxl> OriginalPaymentInformationAndCancellation\n        \
+    \        <CxlRsnInf> CancellationReasonInformation\n                                <Rsn> Reason\n              \
+    \                                                  <Prtry> Proprietary\n\n"
+  caminhos:
+  - CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn/Prtry
+  codigo: ACCT
+  nome: Encerramento de conta transacional
+  descricao: Cancelamento do agendamento decorrente de encerramento da conta transacional do usuário pagador ou do usuário
+    recebedor
+  comentarios: null
+  fonte: ExternalCancellationReason1Code
+- linha: 4
+  elemento: "\n<Undrlyg> Underlying\n        <OrgnlPmtInfAndCxl> OriginalPaymentInformationAndCancellation\n        \
+    \        <CxlRsnInf> CancellationReasonInformation\n                                <Rsn> Reason\n              \
+    \                                                  <Prtry> Proprietary\n\n"
+  caminhos:
+  - CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn/Prtry
+  codigo: BLCK
+  nome: Bloqueio de conta transacional
+  descricao: Cancelamento do agendamento decorrente de bloqueio da conta transacional do usuário pagador ou do usuário
+    recebedor
+  comentarios: null
+  fonte: null
+- linha: 5
+  elemento: "\n<Undrlyg> Underlying\n        <OrgnlPmtInfAndCxl> OriginalPaymentInformationAndCancellation\n        \
+    \        <CxlRsnInf> CancellationReasonInformation\n                                <Rsn> Reason\n              \
+    \                                                  <Prtry> Proprietary\n\n"
+  caminhos:
+  - CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn/Prtry
+  codigo: CCLD
+  nome: Cancelamento da autorização para pagamentos periódicos
+  descricao: Cancelamento do agendamento decorrente do cancelamento da autorização para pagamentos periódicos
+  comentarios: Deve ser utilizado somente pelo participante do usuário pagador
+  fonte: null
+- linha: 6
+  elemento: "\n<Undrlyg> Underlying\n        <OrgnlPmtInfAndCxl> OriginalPaymentInformationAndCancellation\n        \
+    \        <CxlRsnInf> CancellationReasonInformation\n                                <Rsn> Reason\n              \
+    \                                                  <Prtry> Proprietary\n\n"
+  caminhos:
+  - CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn/Prtry
+  codigo: FAIL
+  nome: Falha ou erro na liquidação
+  descricao: Cancelamento do agendamento por falha ou erro no fluxo de liquidação
+  comentarios: Deve ser utilizado somente pelo participante do usuário pagador
+  fonte: null
+- linha: 7
+  elemento: "\n<Undrlyg> Underlying\n        <OrgnlPmtInfAndCxl> OriginalPaymentInformationAndCancellation\n        \
+    \        <CxlRsnInf> CancellationReasonInformation\n                                <Rsn> Reason\n              \
+    \                                                  <Prtry> Proprietary\n\n"
+  caminhos:
+  - CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn/Prtry
+  codigo: OTHR
+  nome: Cancelamento por outros motivos
+  descricao: Cancelamento de agendamento solicitado pelo participante do usuário pagador ou pelo participante do usuário
+    recebedor, decorrente de outros motivos
+  comentarios: null
+  fonte: null
+- linha: 8
+  elemento: "\n<Undrlyg> Underlying\n        <OrgnlPmtInfAndCxl> OriginalPaymentInformationAndCancellation\n        \
+    \        <CxlRsnInf> CancellationReasonInformation\n                                <Rsn> Reason\n              \
+    \                                                  <Prtry> Proprietary\n\n"
+  caminhos:
+  - CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn/Prtry
+  codigo: SLBD
+  nome: Solicitado pelo usuário pagador.
+  descricao: Cancelamento de agendamento solicitado pelo usuário pagador
+  comentarios: null
+  fonte: null
+- linha: 9
+  elemento: "\n<Undrlyg> Underlying\n        <OrgnlPmtInfAndCxl> OriginalPaymentInformationAndCancellation\n        \
+    \        <CxlRsnInf> CancellationReasonInformation\n                                <Rsn> Reason\n              \
+    \                                                  <Prtry> Proprietary\n\n"
+  caminhos:
+  - CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/CxlRsnInf/Rsn/Prtry
+  codigo: SLCR
+  nome: Solicitado pelo usuário recebedor.
+  descricao: Cancelamento de agendamento solicitado pelo usuário recebedor
+  comentarios: null
+  fonte: null
+- linha: 10
+  elemento: "\n<Undrlyg> Underlying\n        <OrgnlPmtInfAndCxl> OriginalPaymentInformationAndCancellation\n        \
+    \        <TxInf> TransactionInformation\n                                <SplmtryData> \n                       \
+    \                                         <Envlp> \n                                                            \
+    \                                                                    <CxlPrcgDtls> \n                           \
+    \                                                                                                               \
+    \                                                                                                               \
+    \       <CxlPrcgTp> CancellationProcessingType\n\n"
+  caminhos:
+  - CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData/Envlp/CxlPrcgDtls/CxlPrcgTp
+  codigo: DHIP
+  nome: Cancelamento informado pelo participante do usuário pagador
+  descricao: Data-hora do cancelamento informada pelo participante do usuário pagador.
+  comentarios: null
+  fonte: CancellationProcessingTypeCodeCamt055
+- linha: 11
+  elemento: "\n<Undrlyg> Underlying\n        <OrgnlPmtInfAndCxl> OriginalPaymentInformationAndCancellation\n        \
+    \        <TxInf> TransactionInformation\n                                <SplmtryData> \n                       \
+    \                                         <Envlp> \n                                                            \
+    \                                                                    <CxlPrcgDtls> \n                           \
+    \                                                                                                               \
+    \                                                                                                               \
+    \       <CxlPrcgTp> CancellationProcessingType\n\n"
+  caminhos:
+  - CstmrPmtCxlReq/Undrlyg/OrgnlPmtInfAndCxl/TxInf/SplmtryData/Envlp/CxlPrcgDtls/CxlPrcgTp
+  codigo: DHSR
+  nome: Solicitação do cancelamento pelo participante do usuário recebedor
+  descricao: Data-hora da solicitação do cancelamento pelo participante do usuário recebedor.
+  comentarios: null
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - camt.055_PSP_Pagador_Cancela_Agendamento.xml
+  - linha: 3
+    valores:
+    - camt.055_PSP_Recebedor_Solicita_Cancelamento.xml
+  - linha: 4
+    valores:
+    - camt.055_SOLIC_PAGADOR_msg.xml
+  - linha: 5
+    valores:
+    - camt.055_SOLIC_RECEBEDOR_msg.xml

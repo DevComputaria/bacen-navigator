@@ -1,0 +1,622 @@
+id: spi:5.13.2:camt.029
+planilha: xlsx/CAMT029.xlsx
+versao_spi: '1.2'
+xsd: xsd/camt.029.spi.1.2.xsd
+namespace: https://www.bcb.gov.br/pi/camt.029/1.2
+iso20022: camt.029.001.12
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: RsltnOfInvstgtn
+  xml: RsltnOfInvstgtn
+  nivel: 0
+  elemento: ' <RsltnOfInvstgtn>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: RsltnOfInvstgtn/Assgnmt
+  xml: RsltnOfInvstgtn/Assgnmt
+  nivel: 1
+  elemento: Assignment <Assgnmt>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identifies the assignment of an investigation case from an assigner to an assignee.
+  comentarios: null
+  regra_br: null
+- linha: 4
+  caminho: RsltnOfInvstgtn/Assgnmt/Id
+  xml: RsltnOfInvstgtn/Assgnmt/Id
+  nivel: 2
+  elemento: '    Identification <Id>'
+  nome_br: idMensagemDoCancelamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Uniquely identifies the case assignment.
+  comentarios: Identificação da mensagem de resposta de cancelamento.
+  regra_br: "Deve ser preenchido no formato padrão \"Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk\" (32 caracteres; \"case sensitive\"\
+    , isso é, diferencia letras maiúsculas e minúsculas). Considerando que:\n -  'M':  fixo (1 caractere); \n - 'xxxxxxxx':\
+    \  ISPB do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n - 'kkkkkkkkkkkkkkkkkkkkkkk':  23 caracteres\
+    \ alfanuméricos [a-z|A-Z|0-9{23}];\n\nO participante direto do SPI deve garantir que o <Id> gerado por ele seja único,\
+    \ não se repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: RsltnOfInvstgtn/Assgnmt/Assgnr
+  xml: RsltnOfInvstgtn/Assgnmt/Assgnr
+  nivel: 2
+  elemento: '    Assigner <Assgnr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party who assigns the case. This is also the sender of the message.
+  comentarios: null
+  regra_br: null
+- linha: 6
+  caminho: RsltnOfInvstgtn/Assgnmt/Assgnr/Agt
+  xml: RsltnOfInvstgtn/Assgnmt/Assgnr/Agt
+  nivel: 3
+  elemento: '        Agent <Agt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identification of a financial institution.
+  comentarios: null
+  regra_br: null
+- linha: 7
+  caminho: RsltnOfInvstgtn/Assgnmt/Assgnr/Agt/FinInstnId
+  xml: RsltnOfInvstgtn/Assgnmt/Assgnr/Agt/FinInstnId
+  nivel: 4
+  elemento: '            FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.Unique and unambiguous identification of a financial institution,
+    as assigned under na internationally recognised or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: RsltnOfInvstgtn/Assgnmt/Assgnr/Agt/FinInstnId/ClrSysMmbId
+  xml: RsltnOfInvstgtn/Assgnmt/Assgnr/Agt/FinInstnId/ClrSysMmbId
+  nivel: 5
+  elemento: '                ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: RsltnOfInvstgtn/Assgnmt/Assgnr/Agt/FinInstnId/ClrSysMmbId/MmbId
+  xml: RsltnOfInvstgtn/Assgnmt/Assgnr/Agt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 6
+  elemento: '                    MemberIdentification <MmbId>'
+  nome_br: participanteAtualizaSolicitacaoDoCancelamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Identificação do participante que atualiza o status da solicitação de cancelamento.
+  regra_br: Deve ser preenchido com o ISPB do participanteDestinatarioDoCancelamento da camt.055 original.
+- linha: 10
+  caminho: RsltnOfInvstgtn/Assgnmt/Assgne
+  xml: RsltnOfInvstgtn/Assgnmt/Assgne
+  nivel: 2
+  elemento: '    Assignee <Assgne>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party to which the case is assigned. This is also the receiver of the message.
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: RsltnOfInvstgtn/Assgnmt/Assgne/Agt
+  xml: RsltnOfInvstgtn/Assgnmt/Assgne/Agt
+  nivel: 3
+  elemento: '        Agent <Agt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identification of a financial institution.
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: RsltnOfInvstgtn/Assgnmt/Assgne/Agt/FinInstnId
+  xml: RsltnOfInvstgtn/Assgnmt/Assgne/Agt/FinInstnId
+  nivel: 4
+  elemento: '            FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.Unique and unambiguous identification of a financial institution,
+    as assigned under na internationally recognised or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 13
+  caminho: RsltnOfInvstgtn/Assgnmt/Assgne/Agt/FinInstnId/ClrSysMmbId
+  xml: RsltnOfInvstgtn/Assgnmt/Assgne/Agt/FinInstnId/ClrSysMmbId
+  nivel: 5
+  elemento: '                ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 14
+  caminho: RsltnOfInvstgtn/Assgnmt/Assgne/Agt/FinInstnId/ClrSysMmbId/MmbId
+  xml: RsltnOfInvstgtn/Assgnmt/Assgne/Agt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 6
+  elemento: '                    MemberIdentification <MmbId>'
+  nome_br: participanteRecebeAtualizacaoDoCancelamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Identificação do participante que recebe a atualização do status da solicitação de cancelamento.
+  regra_br: Deve ser preenchido com o ISPB do participanteSolicitanteDoCancelamento da camt.055 original.
+- linha: 15
+  caminho: RsltnOfInvstgtn/Assgnmt/CreDtTm
+  xml: RsltnOfInvstgtn/Assgnmt/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the assignment was created.
+  comentarios: Data e hora de criação da mensagem de resposta de cancelamento pelo participante durante o processo de
+    emissão ao sistema de liquidação, ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo
+    de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 16
+  caminho: RsltnOfInvstgtn/Sts
+  xml: RsltnOfInvstgtn/Sts
+  nivel: 1
+  elemento: Status <Sts>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Indicates the status of the investigation.
+  comentarios: null
+  regra_br: null
+- linha: 17
+  caminho: RsltnOfInvstgtn/Sts/Conf
+  xml: RsltnOfInvstgtn/Sts/Conf
+  nivel: 2
+  elemento: '    Confirmation <Conf>'
+  nome_br: statusDaSolicitacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies the status of the investigation, in a coded form.
+  comentarios: Informação do status da solicitação do cancelamento.
+  regra_br: Deve ser preenchido com o código genérico 'INFO'.
+- linha: 18
+  caminho: RsltnOfInvstgtn/CxlDtls
+  xml: RsltnOfInvstgtn/CxlDtls
+  nivel: 1
+  elemento: CancellationDetails <CxlDtls>
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the details of the underlying transactions being cancelled.
+  comentarios: null
+  regra_br: null
+- linha: 19
+  caminho: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts
+  xml: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts
+  nivel: 2
+  elemento: '    OriginalPaymentInformationAndStatus <OrgnlPmtInfAndSts>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides information on the original (group of) transactions, to which the cancellation status refers.
+  comentarios: null
+  regra_br: null
+- linha: 20
+  caminho: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/OrgnlPmtInfCxlId
+  xml: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/OrgnlPmtInfCxlId
+  nivel: 3
+  elemento: '        OriginalPaymentInformationCancellationIdentification <OrgnlPmtInfCxlId>'
+  nome_br: idCancelamentoAgendamentoOriginal
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 29 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the original assigner, to unambiguously identify the original payment
+    information cancellation request.
+  comentarios: Identificação única do cancelamento.
+  regra_br: Deve ser preenchido com o idCancelamentoAgendamento da camt.055 original.
+- linha: 21
+  caminho: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/OrgnlPmtInfId
+  xml: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/OrgnlPmtInfId
+  nivel: 3
+  elemento: '        OriginalPaymentInformationIdentification <OrgnlPmtInfId>'
+  nome_br: idConciliacaoRecebedorOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 35 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the original sending party, to unambiguously identify the original
+    payment information group.
+  comentarios: Identificação única da transação.
+  regra_br: Deve ser preenchido com o idConciliacaoRecebedor da pain.013 original.
+- linha: 22
+  caminho: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/PmtInfCxlSts
+  xml: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/PmtInfCxlSts
+  nivel: 3
+  elemento: '        PaymentInformationCancellationStatus <PmtInfCxlSts>'
+  nome_br: statusDoCancelamento
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies the status of a cancellation request, related to a payment information group.
+  comentarios: Define a situação da solicitação do cancelamento.
+  regra_br: Deve ser preenchido com uma das opções estabelecida na tabela de domínios.
+- linha: 23
+  caminho: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf
+  xml: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf
+  nivel: 3
+  elemento: '        CancellationStatusReasonInformation <CxlStsRsnInf>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides detailed information on the cancellation status reason.
+  comentarios: null
+  regra_br: null
+- linha: 24
+  caminho: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn
+  xml: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn
+  nivel: 4
+  elemento: '            Reason <Rsn>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the reason for the status report.
+  comentarios: null
+  regra_br: null
+- linha: 25
+  caminho: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn/Prtry
+  xml: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn/Prtry
+  nivel: 5
+  elemento: '                Proprietary <Prtry>'
+  nome_br: codigoDeRejeicaoDoCancelamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Reason for the status, in a proprietary form.
+  comentarios: Especifica os motivos da rejeição da solicitação do cancelamento.
+  regra_br: "Regra de preenchimento: \n\n1) Se <PmtInfCxlSts> for igual a ACCR, o bloco <CxlStsRsnInf> não deve ser preenchido;\n\
+    2) Se <PmtInfCxlSts> for igual a RJCR, o bloco <CxlStsRsnInf> deve ser preenchido com o código de rejeição do cancelamento."
+- linha: 26
+  caminho: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/TxInfAndSts
+  xml: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/TxInfAndSts
+  nivel: 3
+  elemento: '        TransactionInformationAndStatus <TxInfAndSts>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information concerning the original transactions, to which the cancellation request message refers.
+  comentarios: null
+  regra_br: null
+- linha: 27
+  caminho: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlEndToEndId
+  xml: RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlEndToEndId
+  nivel: 4
+  elemento: '            OriginalEndToEndIdentification <OrgnlEndToEndId>'
+  nome_br: idFimAFimOriginal
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the original initiating party, to unambiguously identify the original
+    transaction.
+  comentarios: Identificação única do evento. Esse número é usado em toda a cadeia de mensagens de uma instrução de pagamento.
+  regra_br: Deve ser preenchido com o identificador idFimAFim da pain.013 original.
+- linha: 28
+  caminho: RsltnOfInvstgtn/SplmtryData
+  xml: RsltnOfInvstgtn/SplmtryData
+  nivel: 1
+  elemento: ' <SplmtryData>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 29
+  caminho: RsltnOfInvstgtn/SplmtryData/Envlp
+  xml: RsltnOfInvstgtn/SplmtryData/Envlp
+  nivel: 2
+  elemento: '     <Envlp>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 30
+  caminho: RsltnOfInvstgtn/SplmtryData/Envlp/CxlPrcgDtls
+  xml: RsltnOfInvstgtn/SplmtryData/Envlp/CxlPrcgDtls
+  nivel: 3
+  elemento: '        CancellationProcessingDetails <CxlPrcgDtls>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: "Regra de preenchimento: \n\n1) Se statusDoCancelamento for igual a 'ACCR', o bloco de elementos <CxlPrcgDtls>\
+    \ deve ser preenchido com o código 'DHAC' e a data-hora da aceitação do cancelamento;\n2) Se statusDoCancelamento\
+    \ for igual a 'RJCR', o bloco de elementos <CxlPrcgDtls> deve ser preenchido com o código 'DHRC' e a data-hora da\
+    \ rejeição do cancelamento."
+- linha: 31
+  caminho: RsltnOfInvstgtn/SplmtryData/Envlp/CxlPrcgDtls/CxlPrcgTp
+  xml: RsltnOfInvstgtn/SplmtryData/Envlp/CxlPrcgDtls/CxlPrcgTp
+  nivel: 4
+  elemento: '            CancellationProcessingType <CxlPrcgTp>'
+  nome_br: tipoAceitacaoOuRejeicao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: null
+  comentarios: null
+  regra_br: Deve ser preenchido com uma das opções estabelecida na Tabela de Domínios.
+- linha: 32
+  caminho: RsltnOfInvstgtn/SplmtryData/Envlp/CxlPrcgDtls/PrcgDtTm
+  xml: RsltnOfInvstgtn/SplmtryData/Envlp/CxlPrcgDtls/PrcgDtTm
+  nivel: 4
+  elemento: '            ProcessingDateTime <PrcgDtTm>'
+  nome_br: dataHoraAceitacaoOuRejeicaoDoCancelamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: null
+  comentarios: null
+  regra_br: 'Deve ser preenchido com:
+
+
+    - A data e o horário da aceitação da solicitação de cancelamento; ou
+
+    - A data e o horário da rejeição da solicitação de cancelamento.
+
+
+    Formato padrão UTC (YYYY-MM-DD''T''hh:mm:ss.sss''Z'').'
+dominios:
+- linha: 3
+  elemento: "\n<Sts> Status\n        <Conf> Confirmation\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/Sts/Conf
+  codigo: INFO
+  nome: AdditionalInformationSent
+  descricao: Informações adicionais enviadas na mensagem
+  comentarios: ExternalInvestigationExecutionConfirmation1Code
+  fonte: ExternalInvestigationExecutionConfirmation1Code
+- linha: 4
+  elemento: "\n<CxlDtls> CancellationDetails\n        <OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n     \
+    \           <PmtInfCxlSts> PaymentInformationCancellationStatus\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/PmtInfCxlSts
+  codigo: ACCR
+  nome: AcceptedCancellationRequest
+  descricao: Solicitação de cancelamento aceita
+  comentarios: ''
+  fonte: GroupCancellationStatus1Code
+- linha: 5
+  elemento: "\n<CxlDtls> CancellationDetails\n        <OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n     \
+    \           <PmtInfCxlSts> PaymentInformationCancellationStatus\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/PmtInfCxlSts
+  codigo: RJCR
+  nome: RejectedCancellationRequest
+  descricao: Solicitação de cancelamento rejeitada
+  comentarios: ''
+  fonte: null
+- linha: 6
+  elemento: "\n<CxlDtls> CancellationDetails\n        <OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n     \
+    \           <CxlStsRsnInf> CancellationStatusReasonInformation\n                                <Rsn> Reason\n  \
+    \                                                              <Prtry> Proprietary\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn/Prtry
+  codigo: AB09
+  nome: ErrorCreditorAgent
+  descricao: Transação interrompida devido a erro no participante do usuário recebedor.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário recebedor'
+  fonte: ExternalPaymentCancellationRejection1Code
+- linha: 7
+  elemento: "\n<CxlDtls> CancellationDetails\n        <OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n     \
+    \           <CxlStsRsnInf> CancellationStatusReasonInformation\n                                <Rsn> Reason\n  \
+    \                                                              <Prtry> Proprietary\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn/Prtry
+  codigo: AB10
+  nome: ErrorInstructedAgent
+  descricao: Transação interrompida devido a erro no participante do usuário pagador.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador'
+  fonte: null
+- linha: 8
+  elemento: "\n<CxlDtls> CancellationDetails\n        <OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n     \
+    \           <CxlStsRsnInf> CancellationStatusReasonInformation\n                                <Rsn> Reason\n  \
+    \                                                              <Prtry> Proprietary\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn/Prtry
+  codigo: CH16
+  nome: ElementContentFormallyIncorrect
+  descricao: idConciliacaoRecebedor não corresponde ao originalmente informado.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador/participante do usuário recebedor'
+  fonte: null
+- linha: 9
+  elemento: "\n<CxlDtls> CancellationDetails\n        <OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n     \
+    \           <CxlStsRsnInf> CancellationStatusReasonInformation\n                                <Rsn> Reason\n  \
+    \                                                              <Prtry> Proprietary\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn/Prtry
+  codigo: CRNC
+  nome: CreditorIdentifierNotCorrespond
+  descricao: CPF/CNPJ do usuário recebedor não corresponde ao dado contido na recorrência/autorização.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador/participante do usuário recebedor'
+  fonte: null
+- linha: 10
+  elemento: "\n<CxlDtls> CancellationDetails\n        <OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n     \
+    \           <CxlStsRsnInf> CancellationStatusReasonInformation\n                                <Rsn> Reason\n  \
+    \                                                              <Prtry> Proprietary\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn/Prtry
+  codigo: DENC
+  nome: DebtorIdentifierNotCorrespond
+  descricao: CPF/CNPJ do usuário pagador não corresponde ao dado contido na recorrência/autorização.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário recebedor / participante do usuário pagador'
+  fonte: null
+- linha: 11
+  elemento: "\n<CxlDtls> CancellationDetails\n        <OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n     \
+    \           <CxlStsRsnInf> CancellationStatusReasonInformation\n                                <Rsn> Reason\n  \
+    \                                                              <Prtry> Proprietary\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn/Prtry
+  codigo: FBRD
+  nome: FailureToComplyBusinessRuleDeadline
+  descricao: Mensagem de solicitação do cancelamento (camt.055) não recebida pelo participante do usuário pagador no
+    prazo adequado para sua operacionalização (até 22H:00 do dia anterior a data de liquidação).
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador'
+  fonte: null
+- linha: 12
+  elemento: "\n<CxlDtls> CancellationDetails\n        <OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n     \
+    \           <CxlStsRsnInf> CancellationStatusReasonInformation\n                                <Rsn> Reason\n  \
+    \                                                              <Prtry> Proprietary\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn/Prtry
+  codigo: FF08
+  nome: InvalidEndToEndId
+  descricao: idFimAFim não corresponde ao originalmente informado.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador / participante do usuário recebedor'
+  fonte: null
+- linha: 13
+  elemento: "\n<CxlDtls> CancellationDetails\n        <OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n     \
+    \           <CxlStsRsnInf> CancellationStatusReasonInformation\n                                <Rsn> Reason\n  \
+    \                                                              <Prtry> Proprietary\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/CxlDtls/OrgnlPmtInfAndSts/CxlStsRsnInf/Rsn/Prtry
+  codigo: PRJL
+  nome: InvalidCancellationRequest
+  descricao: Cancelamento de agendamento (camt.055) inválido, pagamento recorrente já foi concluído com sucesso no fluxo
+    de liquidação.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário recebedor / participante do usuário pagador'
+  fonte: null
+- linha: 14
+  elemento: "\n<SplmtryData> \n        <Envlp> \n                <CxlPrcgDtls> CancellationProcessingDetails\n      \
+    \                          <CxlPrcgTp> CancellationProcessingType\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/SplmtryData/Envlp/CxlPrcgDtls/CxlPrcgTp
+  codigo: DHAC
+  nome: data-hora de aceitação do cancelamento
+  descricao: data-hora de aceitação do cancelamento
+  comentarios: null
+  fonte: CancellationProcessingTypeCodeCamt029
+- linha: 15
+  elemento: "\n<SplmtryData> \n        <Envlp> \n                <CxlPrcgDtls> CancellationProcessingDetails\n      \
+    \                          <CxlPrcgTp> CancellationProcessingType\n\n"
+  caminhos:
+  - RsltnOfInvstgtn/SplmtryData/Envlp/CxlPrcgDtls/CxlPrcgTp
+  codigo: DHRC
+  nome: data-hora de rejeição do cancelamento
+  descricao: data-hora de rejeição do cancelamento
+  comentarios: null
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - camt.029_ACEITA_CANCELAMENTO_msg.xml
+  - linha: 3
+    valores:
+    - camt.029_PSP_Pagador_Rejeita_Cancelamento.xml
+  - linha: 4
+    valores:
+    - camt.029_PSP_Recebedor_Aceita_Cancelamento.xml
+  - linha: 5
+    valores:
+    - camt.029_REJEITA_CANCELAMENTO_msg.xml

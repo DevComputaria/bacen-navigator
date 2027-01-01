@@ -1,0 +1,625 @@
+id: spi:5.13.2:camt.052
+planilha: xlsx/CAMT052.xlsx
+versao_spi: '1.3'
+xsd: xsd/camt.052.spi.1.3.xsd
+namespace: https://www.bcb.gov.br/pi/camt.052/1.3
+iso20022: camt.052.001.08
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: BkToCstmrAcctRpt
+  xml: BkToCstmrAcctRpt
+  nivel: 0
+  elemento: ' <BkToCstmrAcctRpt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: Código da mensagem
+  regra_br: null
+- linha: 3
+  caminho: BkToCstmrAcctRpt/GrpHdr
+  xml: BkToCstmrAcctRpt/GrpHdr
+  nivel: 1
+  elemento: GroupHeader <GrpHdr>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: Cabeçalho
+  regra_br: null
+- linha: 4
+  caminho: BkToCstmrAcctRpt/GrpHdr/MsgId
+  xml: BkToCstmrAcctRpt/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition: Point to point reference, as assigned by the instructing party, and sent to the next party
+    in the chain to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party
+
+    for a pre-agreed period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n- M: fixo (1 caractere); \n- xxxxxxxx:  ISPB\
+    \ do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9{23}];\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: BkToCstmrAcctRpt/GrpHdr/CreDtTm
+  xml: BkToCstmrAcctRpt/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: BkToCstmrAcctRpt/Rpt
+  xml: BkToCstmrAcctRpt/Rpt
+  nivel: 1
+  elemento: Report <Rpt>
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Reports on a cash account.
+  comentarios: Informações sobre o relatório de lançamentos.
+  regra_br: null
+- linha: 7
+  caminho: BkToCstmrAcctRpt/Rpt/Id
+  xml: BkToCstmrAcctRpt/Rpt/Id
+  nivel: 2
+  elemento: '    Identification <Id>'
+  nome_br: idMensagemOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the account servicer, to unambiguously identify the account report.
+  comentarios: Identificação do relatório.
+  regra_br: Preenchido com o idMensagem (<MsgId>) da camt.060 original.
+- linha: 8
+  caminho: BkToCstmrAcctRpt/Rpt/Acct
+  xml: BkToCstmrAcctRpt/Rpt/Acct
+  nivel: 2
+  elemento: '    Account <Acct>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unambiguous identification of the account to which credit and debit entries are made.
+  comentarios: ''
+  regra_br: null
+- linha: 9
+  caminho: BkToCstmrAcctRpt/Rpt/Acct/Id
+  xml: BkToCstmrAcctRpt/Rpt/Acct/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification for the account between the account owner and the account servicer.
+  comentarios: ''
+  regra_br: null
+- linha: 10
+  caminho: BkToCstmrAcctRpt/Rpt/Acct/Id/Othr
+  xml: BkToCstmrAcctRpt/Rpt/Acct/Id/Othr
+  nivel: 4
+  elemento: '            Other <Othr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of an account, as assigned by the account servicer, using na identification scheme.
+  comentarios: ''
+  regra_br: null
+- linha: 11
+  caminho: BkToCstmrAcctRpt/Rpt/Acct/Id/Othr/Id
+  xml: BkToCstmrAcctRpt/Rpt/Acct/Id/Othr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: participanteDireto
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification assigned by an institution.
+  comentarios: Conjunto de elementos usados para identificar o participante direto do SPI que está solicitando a consulta.
+  regra_br: Preenchido com o ISPB do participante direto do SPI solicitante da consulta.
+- linha: 12
+  caminho: BkToCstmrAcctRpt/Rpt/TxsSummry
+  xml: BkToCstmrAcctRpt/Rpt/TxsSummry
+  nivel: 2
+  elemento: '    TransactionsSummary <TxsSummry>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides summary information on entries.
+  comentarios: ''
+  regra_br: null
+- linha: 13
+  caminho: BkToCstmrAcctRpt/Rpt/TxsSummry/TtlNtries
+  xml: BkToCstmrAcctRpt/Rpt/TxsSummry/TtlNtries
+  nivel: 3
+  elemento: '        TotalEntries <TtlNtries>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the total number and sum of debit and credit entries.
+  comentarios: ''
+  regra_br: null
+- linha: 14
+  caminho: BkToCstmrAcctRpt/Rpt/TxsSummry/TtlNtries/NbOfNtries
+  xml: BkToCstmrAcctRpt/Rpt/TxsSummry/TtlNtries/NbOfNtries
+  nivel: 4
+  elemento: '            NumberOfEntries <NbOfNtries>'
+  nome_br: quantidadeLancamentos
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 15 caracteres numéricos
+  definicao: Number of individual entries included in the report.
+  comentarios: Especifica a quantidade de registros do arquivo.
+  regra_br: No caso de não haver lançamentos no período solicitado, o campo quantidadeLancamentos (<NbOfNtries>) será
+    preenchido com o valor "0" (zero).
+- linha: 15
+  caminho: BkToCstmrAcctRpt/Rpt/AddtlRptInf
+  xml: BkToCstmrAcctRpt/Rpt/AddtlRptInf
+  nivel: 2
+  elemento: '    AdditionalReportInformation <AddtlRptInf>'
+  nome_br: hashArquivoGerado
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 500 caracteres alfanuméricos
+  definicao: Further details of the account report.
+  comentarios: Nome do arquivo gerado com a relação dos lançamentos.
+  regra_br: Campo obrigatório. Preenchido com o nome do arquivo gerado com a relação de lançamentos. O nome do arquivo
+    equivale ao HASH do seu conteúdo, devendo, dessa forma ser utilizado para a verificação de sua autenticidade.
+dominios: []
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - camt.052_msg.xml
+  - linha: 3
+    valores:
+    - DemonstRCO.csv
+  - linha: 4
+    valores:
+    - TotalRCO.csv
+  arquivo Demonstrativo RCO CSV:
+  - linha: 1
+    valores:
+    - ' MessageElement/BuildingBlock correspondente na ISO20022'
+    - Nome no Brasil
+    - Mult. Brasil
+    - 'Type '
+    - Tamanho no Brasil
+    - Definição
+  - linha: 2
+    valores:
+    - ReportingPeriod <RptgPrd>
+    - periodoReferencia
+    - '[1..1]'
+    - Date
+    - YYYY-MM
+    - Ano e mês do período de referência do demonstrativo.
+  - linha: 3
+    valores:
+    - DebtorAgent <DbtrAgt>
+    - participanteDoUsuarioPagador
+    - '[1..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - Código ISPB identificador do participante direto ou indireto do SPI que é o provedor de conta transacional do usuário
+      pagador (sacador).
+  - linha: 4
+    valores:
+    - DebtorFinancialInstitutionIdentification <DbtrFinInstnId>
+    - liquidanteDoParticipanteDoUsuarioPagador
+    - '[1..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - 'Código ISPB identificador do liquidante do participante provedor de conta transacional do usuário pagador (sacador),
+      caso o provedor de conta seja participante indireto no SPI, ou o ISPB do próprio provedor de conta caso este seja
+      participante direto no SPI. '
+  - linha: 5
+    valores:
+    - Issuer <Issr>
+    - facilitadorDoServicoDeSaque
+    - '[1..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - Código ISPB do facilitador do serviço de saque que mantém relação contratual para a facilitação desses serviços
+      com o agente de saque
+  - linha: 6
+    valores:
+    - IssuerAgent <IssrAgt>
+    - liquidanteDoFacilitadorDoServicoDeSaque
+    - '[1..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - Código ISPB do liquidante no SPI do facilitador de serviço de saque que mantém relação contratual para a facilitação
+      desses serviços com o agente de saque, caso o facilitador de serviço seja participante indireto no SPI, ou o ISPB
+      do próprio facilitador de serviço caso este seja participante direto no SPI.
+  - linha: 7
+    valores:
+    - CreditorAgent <CdtrAgt>
+    - participanteDoUsuarioRecebedor
+    - '[1..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - Código ISPB do participante recebedor do agente de saque.
+  - linha: 8
+    valores:
+    - CreditorFinancialInstitutionIdentification <CdtrFinInstnId>
+    - liquidanteDoParticipanteDoUsuarioRecebedor
+    - '[1..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - 'Código ISPB do liquidante no SPI do participante recebedor do agente de saque, caso o prestador de serviço seja
+      participante indireto no SPI, ou o ISPB do próprio  participante recebedor do agente de saque caso este seja participante
+      direto no SPI. '
+  - linha: 9
+    valores:
+    - NumberOfTransactionsTypeAGFSS <NbOfTxsTpAGFSS>
+    - quantidadeSaquesModAGFSS
+    - '[1..1] '
+    - Text
+    - Máximo 15 caracteres numéricos
+    - Quantidade agregada de Pix com finalidade de saque ou de troco, quando o facilitador de serviço de saque facilita
+      diretamente o serviço.
+  - linha: 10
+    valores:
+    - AmountTypeAGFSS <AmtTpAGFSS>
+    - valorTotalModAGFSS
+    - '[1..1] '
+    - Amount
+    - 'Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados por ponto)'
+    - Valor financeiro agregado do ressarcimento de custos operacionais incidente sobre Pix com finalidade de saque ou
+      de troco, quando o facilitador de serviço de saque facilita diretamente o serviço.
+  - linha: 11
+    valores:
+    - NumberOfTransactionsTypeAGTEC <NbOfTxsTpAGTEC>
+    - quantidadeSaquesModAGTEC
+    - '[1..1] '
+    - Text
+    - Máximo 15 caracteres numéricos
+    - Quantidade agregada de Pix com finalidade de saque ou de troco, quando o agente de saque for estabelecimento comercial.
+  - linha: 12
+    valores:
+    - AmountTypeAGTEC <AmtTpAGTEC>
+    - valorTotalModAGTECFss
+    - '[1..1] '
+    - Amount
+    - 'Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados por ponto)'
+    - Valor financeiro agregado do ressarcimento de custos operacionais incidente sobre Pix com finalidade de saque ou
+      de troco quando o agente de saque for estabelecimento comercial, para ressarcir o facilitador de serviço de saque.
+  - linha: 13
+    valores:
+    - AmountTypeAGTECRec <AmtTpAGTECRec>
+    - valorTotalModAGTECRec
+    - '[1..1] '
+    - Amount
+    - 'Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados por ponto)'
+    - Valor financeiro agregado do ressarcimento de custos operacionais incidente sobre Pix com finalidade de saque ou
+      de troco, quando o agente de saque for estabelecimento comercial, para ressarcir o participante do Pix provedor
+      de conta transacional do agente de saque.
+  - linha: 14
+    valores:
+    - NumberOfTransactionsTypeAGTOT <NbOfTxsTpAGTOT>
+    - quantidadeSaquesModAGTOT
+    - '[1..1] '
+    - Text
+    - Máximo 15 caracteres numéricos
+    - Quantidade agregada de Pix com finalidade de saque ou de troco, quando o agente de saque for outra espécie de pessoa
+      jurídica que tenha como atividade principal ou secundária a prestação de serviços auxiliares a serviços financeiros
+      ou afins ou correspondente no País
+  - linha: 15
+    valores:
+    - AmountTypeAGTOT <AmtTpAGTOT>
+    - valorTotalModAGTOT
+    - '[1..1] '
+    - Amount
+    - 'Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados por ponto)'
+    - Valor financeiro agregado do ressarcimento de custos operacionais incidente sobre Pix com finalidade de saque ou
+      de troco, quando o agente de saque for outra espécie de pessoa jurídica que tenha como atividade principal ou secundária
+      a prestação de serviços auxiliares a serviços financeiros ou afins ou correspondente no País.
+  - linha: 17
+    valores:
+    - "Considerações sobre o formato do arquivo:\r\nPadrão CSV (Comma Separated Values), conforme RFC 4180. Definição:\t\
+      \t\t https://www.ietf.org/rfc/rfc4180.txt\r\nIdentificação dos campos na primeira linha, conforme item 3 da RFC\
+      \ 4180\r\n"
+    - null
+    - null
+    - null
+    - null
+    - null
+  arquivo rel. lançamentos CSV:
+  - linha: 1
+    valores:
+    - ' MessageElement/BuildingBlock correspondente na ISO20022'
+    - Nome no Brasil
+    - Mult. Brasil
+    - 'Type '
+    - Tamanho no Brasil
+    - Definição
+  - linha: 2
+    valores:
+    - Account Identification <AcctId>
+    - participanteDireto
+    - '[0..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - Preenchido com o ISPB do participante direto do SPI que está solicitando a consulta.
+  - linha: 3
+    valores:
+    - Amount <Amt>
+    - valor
+    - '[1..1] '
+    - Amount
+    - 'Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados por ponto)'
+    - 'Valor do lançamento. '
+  - linha: 4
+    valores:
+    - CreditDebitIndicator <CdtDbtInd>
+    - creditoOuDebito
+    - '[1..1] '
+    - CodeSet
+    - 4 caracteres alfanuméricos
+    - Lançamento à crédito (CRDT) ou lançamento à débito (DBIT).
+  - linha: 5
+    valores:
+    - StatusCode <StsCd>
+    - situacaoDaTransacao
+    - '[1..1] '
+    - CodeSet
+    - 4 caracteres alfanuméricos
+    - 'Status do lançamento. Será preenchido com uma das seguintes opções:
+
+
+      a - ''BOOK'', quando a transação for  liquidada e contabilizada; ou
+
+
+      b - ''INFO'', quando a transação for não liquidada. Registro somente para informação.'
+  - linha: 6
+    valores:
+    - BookingDate <BookgDt>
+    - dataContabil
+    - '[0..1] '
+    - Datetime
+    - YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+    - Data da contabilização do pagamento instantâneo ou da remuneração da Conta PI que se encontram liquidados.
+  - linha: 7
+    valores:
+    - ValueDate <ValDt>
+    - dataHoraSituacao
+    - '[1..1] '
+    - Datetime
+    - YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+    - Data e o horário em que o pagamento foi liquidado pelo SPI ou rejeitado por uma regra de negócio, ou relativa ao
+      momento do registro na Conta PI de uma operação de provimento de liquidez ou de remuneração da Conta PI.
+  - linha: 8
+    valores:
+    - InstructionIdentification <InstrId>
+    - IdInstrucao
+    - '[0..1] '
+    - Text
+    - 32 caracteres alfanuméricos
+    - Se estiver preenchido, conterá o idOperacao (<RtrId>) constante da mensagem que originou o lançamento. Para regras,
+      vide mensagem referenciada no campo nomeMensagemOrigem (<MsgNmId>).
+  - linha: 9
+    valores:
+    - EndToEndIdentification <EndToEndId>
+    - idFimAFim
+    - '[1..1] '
+    - Text
+    - 32 caracteres alfanuméricos
+    - "Será preenchido com uma das seguintes opções:\na - idFimAFim (<EndToEndId>) quando o lançamento envolver um pagamento;\
+      \ \n                                                                                                          \
+      \                                                                                                             \
+      \                         \nb - idFimAFim (<OrgnlEndToEndId>) quando o lançamento for uma devolução; ou\n\nc -\
+      \ Identificador gerado pelo SPI nas movimentações envolvendo: \n   * Aportes e retiradas, solicitados ao STR;\n\
+      \   * Linhas de redesconto, solicitadas ao Selic; ou \n   * Crédito de remuneração da Conta PI. \n   No formato\
+      \ padrão L00038166yyyyMMddHHmmkkkkkkkkkkk (32 caracteres), sendo:\n              * L - fixo (1 caractere); \n \
+      \             * \"00038166\" - fixo (8 caracteres numéricos [0-9]); identificação do Banco Central do Brasil;\n\
+      \              * yyyyMMddHHmm - data, hora e minuto (12 caracteres), seguindo o horário UTC, de processamento da\
+      \ operação pelo SPI; e\n              * kkkkkkkkkkk - sequencial gerado pelo SPI."
+  - linha: 10
+    valores:
+    - ClearingSystemReference <ClrSysRef>
+    - numeroControleSTR
+    - '[0..1] '
+    - Text
+    - 20 caracteres alfanuméricos
+    - Se estiver preenchido, conterá o número de controle gerado no STR nos lançamentos de aporte/retirada e linha de
+      redesconto no SPI. Para regras, vide mensagem referenciada no campo nomeMensagemOrigem (<MsgNmId>).
+  - linha: 11
+    valores:
+    - InitiatingParty <InitgPty>
+    - cnpjIniciadorPagamento
+    - '[0..1] '
+    - Text
+    - 14 caracteres alfanuméricos
+    - Se estiver preenchido, conterá o cnpjIniciadorPagamento (<InitgPty><Id>) constante da mensagem que originou o lançamento.
+      Para regras, vide mensagem referenciada no campo nomeMensagemOrigem (<MsgNmId).
+  - linha: 12
+    valores:
+    - DebtorAgent <DbtrAgt>
+    - participanteDoUsuarioPagador
+    - '[0..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - Se estiver preenchido, conterá o participanteDoUsuarioPagador (<DbtrAgt><MmbId>) constante da mensagem que originou
+      o lançamento. Para regras, vide mensagem referenciada no campo nomeMensagemOrigem (<MsgNmId>).
+  - linha: 13
+    valores:
+    - CreditorAgent <CdtrAgt>
+    - participanteDoUsuarioRecebedor
+    - '[0..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - Se estiver preenchido, conterá o participanteDoUsuarioRecebedor (<CdtrAgt><MmbId>) constante da mensagem que originou
+      o lançamento. Para regras, vide mensagem referenciada no campo nomeMensagemOrigem (<MsgNmId>).
+  - linha: 14
+    valores:
+    - ProprietaryAgentType <PrtryAgtTp>
+    - tipoAgente
+    - '[0..1]'
+    - Text
+    - Máximo 35 caracteres alfanuméricos
+    - "Se estiver preenchido, conterá uma das seguintes opções :\n\na - 'ContraparteSTR', caso o lançamento detalhado\
+      \ seja um aporte ou uma retirada da Conta PI; \n\nb - 'ContraparteSelic', caso o lançamento detalhado seja relativo\
+      \ à linha de redesconto; ou\n\nc-  'ContraparteSPI', caso o lançamento detalhado seja relativo à remuneração da\
+      \ Conta PI."
+  - linha: 15
+    valores:
+    - ProprietaryAgent <PrtryAgt>
+    - ISPBOrigemLancamento
+    - '[0..1]'
+    - Text
+    - 8 caracteres alfanuméricos
+    - "Se estiver preenchido, conterá uma das seguintes opções: \n\na - ISPB da contraparte no STR relacionada ao aporte/retirada\
+      \ na Conta PI, sempre que o lançamento detalhado for um aporte ou uma retirada da Conta PI via STR;\n\nb - ISPB\
+      \ do Banco Central do Brasil , 00038166\", no caso de lançamento da linha de redesconto ou de remuneração da Conta\
+      \ PI."
+  - linha: 16
+    valores:
+    - MessageNameIdentification <MsgNmId>
+    - nomeMensagemOrigem
+    - '[1..1]'
+    - Text
+    - Máximo 35 caracteres alfanuméricos
+    - Preenchido com o código da mensagem que originou o lançamento. Por exemplo, PACS008, LPI0001, SEL1009, CAMT.053.
+  - linha: 17
+    valores:
+    - ServiceLevel <SvcLvl>
+    - tipoPrioridadePagamento
+    - '[0..1]'
+    - Text
+    - 6 caracteres alfanuméricos
+    - Se estiver preenchido, conterá a tipoPrioridadePagamento (<SvcLvl><Prtry>) constante da mensagem que originou o
+      lançamento. Para regras, vide mensagem referenciada no campo nomeMensagemOrigem (<MsgNmId>).
+  - linha: 18
+    valores:
+    - Purpose <Purp>
+    - finalidadeDaTransacao
+    - '[0..1]'
+    - CodeSet
+    - 4 caracteres alfanuméricos
+    - Se estiver preenchido, conterá a finalidadeDaTransacao (<Purp><Cd>) constante da mensagem que originou o lançamento.
+      Para regras, vide mensagem referenciada no campo nomeMensagemOrigem (<MsgNmId>).
+  - linha: 20
+    valores:
+    - "Considerações sobre o formato do arquivo:\r\nPadrão CSV (Comma Separated Values), conforme RFC 4180. Definição:\t\
+      \t\t https://www.ietf.org/rfc/rfc4180.txt\r\nIdentificação dos campos na primeira linha, conforme item 3 da RFC\
+      \ 4180\r\n"
+    - null
+    - null
+    - null
+    - null
+    - null
+  arquivo Total RCO CSV:
+  - linha: 1
+    valores:
+    - ' MessageElement/BuildingBlock correspondente na ISO20022'
+    - Nome no Brasil
+    - Mult. Brasil
+    - 'Type '
+    - Tamanho no Brasil
+    - Definição
+  - linha: 2
+    valores:
+    - ReportingPeriod <RptgPrd>
+    - periodoReferencia
+    - '[1..1]'
+    - Date
+    - YYYY-MM
+    - Ano e mês do período de referência do total.
+  - linha: 3
+    valores:
+    - Account Identification <AcctId>
+    - participanteDireto
+    - '[1..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - Código ISPB do participante que está solicitando o arquivo
+  - linha: 4
+    valores:
+    - CounterpartyAccountIdentification <CtrAcctId>
+    - contraparte
+    - '[1..1] '
+    - Text
+    - 8 caracteres alfanuméricos
+    - Código ISPB da contraparte
+  - linha: 5
+    valores:
+    - InterbankSettlementAmount <IntrBkSttlmAmt>
+    - valor
+    - '[1..1] '
+    - Amount
+    - 'Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados por ponto)'
+    - 'Valor financeiro agregado do ressarcimento de custos operacionais incidente sobre Pix com finalidade de saque
+      ou de troco. Valores positivos indicam necessidade de pagamento e valores negativos indicam recebimento. '
+  - linha: 6
+    valores:
+    - CodigoIdentificadorTransferencia <CodIdentdTrasnf>
+    - identificadorSTR
+    - '[1..1]'
+    - Text
+    - 1 a 25 caracteres alfanuméricos
+    - Código identificador único gerado para cada par de participantes. Esse código deverá ser informado no campo ?Código
+      Identificador Transferência <CodIdentdTrasnf>? da mensagem de transferência do Grupo de Serviços STR ou do Grupo
+      de Serviços PAG que será utiliza no pagamento do RCO pelo participante provedor de conta transacional do usuário
+      pagador.
+  - linha: 8
+    valores:
+    - "Considerações sobre o formato do arquivo:\r\nPadrão CSV (Comma Separated Values), conforme RFC 4180. Definição:\t\
+      \t\t https://www.ietf.org/rfc/rfc4180.txt\r\nIdentificação dos campos na primeira linha, conforme item 3 da RFC\
+      \ 4180\r\n"
+    - null
+    - null
+    - null
+    - null
+    - null

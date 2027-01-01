@@ -1,0 +1,732 @@
+id: spi:5.13.2:pain.014
+planilha: xlsx/PAIN014.xlsx
+versao_spi: '2.4'
+xsd: xsd/pain.014.spi.2.4.xsd
+namespace: https://www.bcb.gov.br/pi/pain.014/2.4
+iso20022: pain.014.001.10
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: CdtrPmtActvtnReqStsRpt
+  xml: CdtrPmtActvtnReqStsRpt
+  nivel: 0
+  elemento: ' <CdtrPmtActvtnReqStsRpt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: CdtrPmtActvtnReqStsRpt/GrpHdr
+  xml: CdtrPmtActvtnReqStsRpt/GrpHdr
+  nivel: 1
+  elemento: GroupHeader <GrpHdr>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Common characteristics for all individual transactions included in the message.
+  comentarios: null
+  regra_br: null
+- linha: 4
+  caminho: CdtrPmtActvtnReqStsRpt/GrpHdr/MsgId
+  xml: CdtrPmtActvtnReqStsRpt/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Point to point reference, as assigned by the instructing party, and sent to the next party in the chain
+    to unambiguously identify the message.
+
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party for a pre-agreed
+    period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres). Considerando que:\n\
+    - M : fixo (1 caractere); \n- xxxxxxxx : ISPB do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n\
+    - kkkkkkkkkkkkkkkkkkkkkkk : 23 caracteres alfanuméricos [a-z|A-Z|0-9]{23};\nO <MsgId> gerado por qualquer participante\
+    \ deve ser único, não podendo ser repetido em outra mensagem."
+- linha: 5
+  caminho: CdtrPmtActvtnReqStsRpt/GrpHdr/CreDtTm
+  xml: CdtrPmtActvtnReqStsRpt/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao SPI, ou a data e
+    hora de criação da mensagem pelo SPI durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 6
+  caminho: CdtrPmtActvtnReqStsRpt/GrpHdr/InitgPty
+  xml: CdtrPmtActvtnReqStsRpt/GrpHdr/InitgPty
+  nivel: 2
+  elemento: '    InitiatingParty <InitgPty>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party initiating the creditor payment activation request. This can either be the creditor himself or the
+    party that initiates the request on behalf of the creditor.
+  comentarios: null
+  regra_br: null
+- linha: 7
+  caminho: CdtrPmtActvtnReqStsRpt/GrpHdr/InitgPty/Id
+  xml: CdtrPmtActvtnReqStsRpt/GrpHdr/InitgPty/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: CdtrPmtActvtnReqStsRpt/GrpHdr/InitgPty/Id/OrgId
+  xml: CdtrPmtActvtnReqStsRpt/GrpHdr/InitgPty/Id/OrgId
+  nivel: 4
+  elemento: '            OrganisationIdentification <OrgId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous way to identify an organisation.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: CdtrPmtActvtnReqStsRpt/GrpHdr/InitgPty/Id/OrgId/Othr
+  xml: CdtrPmtActvtnReqStsRpt/GrpHdr/InitgPty/Id/OrgId/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of an organisation, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: CdtrPmtActvtnReqStsRpt/GrpHdr/InitgPty/Id/OrgId/Othr/Id
+  xml: CdtrPmtActvtnReqStsRpt/GrpHdr/InitgPty/Id/OrgId/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: iniciadorDoAgendamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 14 caracteres numéricos
+  definicao: Identification assigned by an institution.
+  comentarios: Conjunto de elementos usado para informar quem é o iniciador do agendamento.
+  regra_br: Campo obrigatório pela ISO 20022, mas sem utilidade nas instruções de pagamento referente à cobrança recorrente.
+    Deve ser preenchido com '00000000000000' (14 zeros, sem pontos ou traços).
+- linha: 11
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlGrpInfAndSts
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlGrpInfAndSts
+  nivel: 1
+  elemento: OriginalGroupInformationAndStatus <OrgnlGrpInfAndSts>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Original group information concerning the group of transactions, to which the status report message refers
+    to.
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlGrpInfAndSts/OrgnlMsgId
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlGrpInfAndSts/OrgnlMsgId
+  nivel: 2
+  elemento: '    OriginalMessageIdentification <OrgnlMsgId>'
+  nome_br: idMensagemOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Point to point reference, as assigned by the original instructing party, to unambiguously identify the original
+    message.
+  comentarios: Identificação da mensagem original.
+  regra_br: O campo deve ser preenchido com o número fixo '0000000000000000000000000000000' (32 zeros, sem pontos ou
+    traços).
+- linha: 13
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlGrpInfAndSts/OrgnlMsgNmId
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlGrpInfAndSts/OrgnlMsgNmId
+  nivel: 2
+  elemento: '    OriginalMessageNameIdentification <OrgnlMsgNmId>'
+  nome_br: tipoMensagemOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Specifies the original message name identifier to which the message refers.
+  comentarios: Tipo de mensagem original.
+  regra_br: O campo deve ser preenchido com o número fixo '00000000' (8 zeros, sem pontos ou traços).
+- linha: 14
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts
+  nivel: 1
+  elemento: OriginalPaymentInformationAndStatus <OrgnlPmtInfAndSts>
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information concerning the original payment information, to which the status report message refers.
+  comentarios: null
+  regra_br: 'Para tipoPrioridadePagamento igual a PAGAGD: [1..100].'
+- linha: 15
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/OrgnlPmtInfId
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/OrgnlPmtInfId
+  nivel: 2
+  elemento: '    OriginalPaymentInformationIdentification <OrgnlPmtInfId>'
+  nome_br: idConciliacaoRecebedorOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 35 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the original sending party, to unambiguously identify the original
+    payment information group.
+  comentarios: Identificação única da transação original.
+  regra_br: O campo deve ser preenchido com o <PmtInfId> da pain.013 original.
+- linha: 16
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts
+  nivel: 2
+  elemento: '    TransactionInformationAndStatus <TxInfAndSts>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides information on the original transactions to which the status report message refers.
+  comentarios: null
+  regra_br: null
+- linha: 17
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlEndToEndId
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlEndToEndId
+  nivel: 3
+  elemento: '        OriginalEndToEndIdentification <OrgnlEndToEndId>'
+  nome_br: idFimAFimOriginal
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the original initiating party, to unambiguously identify the original
+    transaction.
+  comentarios: Identificação única do evento. Esse número é usado em toda a cadeia de mensagens de uma instrução de pagamento.
+  regra_br: Deve ser prenchido com o <EndToEndId> da pain.013 original.
+- linha: 18
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/TxSts
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/TxSts
+  nivel: 3
+  elemento: '        TransactionStatus <TxSts>'
+  nome_br: situacaoDoAgendamento
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies the status of a transaction, as published in an external payment transaction status code list.
+  comentarios: Especifica o status do agendamento do pagamento recorrente em um formato codificado.
+  regra_br: Deve ser preenchido com uma das opções estabelecidas na tabela de domínios.
+- linha: 19
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf
+  nivel: 3
+  elemento: '        StatusReasonInformation <StsRsnInf>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides detailed information on the status reason.
+  comentarios: null
+  regra_br: "Regra de prenchimento:\n1) Se situacaoDoAgendamento for igual a 'ACSP',  o bloco de elementos StatusReasonInformation\
+    \ <StsRsnInf> não deve ser preenchido; \n2) Se situacaoDoAgendamento for igual a 'RJCT',  o bloco de elementos StatusReasonInformation\
+    \ <StsRsnInf> dever ser preenchido."
+- linha: 20
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn
+  nivel: 4
+  elemento: '            Reason <Rsn>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the reason for the status report.
+  comentarios: null
+  regra_br: null
+- linha: 21
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  nivel: 5
+  elemento: '                Proprietary <Prtry>'
+  nome_br: codigoDeErro
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Reason for the status, in a proprietary form.
+  comentarios: Conjunto de elementos que fornece informações detalhadas sobre o motivo do status, caso o status não seja
+    positivo.
+  regra_br: Deve ser preenchido com os códigos de erros estabelecidas na tabela de domínios.
+- linha: 22
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/DbtrDcsnDtTm
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/DbtrDcsnDtTm
+  nivel: 3
+  elemento: '        DebtorDecisionDateTime <DbtrDcsnDtTm>'
+  nome_br: dataHoraAceitacaoOuRejeicaoDoAgendamento
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time on when the debtor has accepted or rejected the request.
+  comentarios: Data e o horário da aceitação ou rejeição da instrução do pagamento referente à cobrança recorrente.
+  regra_br: "Campo obrigatório. \nDeve ser preenchido com:\n\n- A data e o horário da aceitação da instrução do pagamento\
+    \ referente à cobrança recorrente; ou\n- A data e o horário da rejeição da instrução do pagamento referente à cobrança\
+    \ recorrente.\n\nFormato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')."
+- linha: 23
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef
+  nivel: 3
+  elemento: '        OriginalTransactionReference <OrgnlTxRef>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Key elements used to identify the original transaction that is being referred to.
+  comentarios: null
+  regra_br: null
+- linha: 24
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/CdtrAgt
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/CdtrAgt
+  nivel: 4
+  elemento: '            CreditorAgent <CdtrAgt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Financial institution servicing an account for the creditor.
+  comentarios: null
+  regra_br: null
+- linha: 25
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/CdtrAgt/FinInstnId
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/CdtrAgt/FinInstnId
+  nivel: 5
+  elemento: '                FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under an internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 26
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/CdtrAgt/FinInstnId/ClrSysMmbId
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/CdtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 6
+  elemento: '                    ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 27
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 7
+  elemento: '                        MemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário recebedor - participante no qual
+    o usuário recebedor detém a conta transacional . Caso o participante do usuário recebedor seja participante indireto
+    do SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: "Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário\
+    \ recebedor detém a conta transacional. \n\nO campo <CdtrAgt> da pacs.008 deve conter o mesmo ISPB do participante\
+    \ do usuário recebedor da pain.013 que originou a ordem de pagamento referente à cobrança recorrente."
+- linha: 28
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/Cdtr
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/Cdtr
+  nivel: 4
+  elemento: '            Creditor <Cdtr>'
+  nome_br: ''
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: ''
+  definicao: Party to which an amount of money is due.
+  comentarios: null
+  regra_br: null
+- linha: 29
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/Cdtr/Id
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/Cdtr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 30
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/Cdtr/Id/PrvtId
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/Cdtr/Id/PrvtId
+  nivel: 6
+  elemento: '                    PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 31
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/Cdtr/Id/PrvtId/Othr
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/Cdtr/Id/PrvtId/Othr
+  nivel: 7
+  elemento: '                        Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 32
+  caminho: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/Cdtr/Id/PrvtId/Othr/Id
+  xml: CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/OrgnlTxRef/Cdtr/Id/PrvtId/Othr/Id
+  nivel: 8
+  elemento: '                            Identification <Id>'
+  nome_br: cpfCnpjUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do usuário recebedor.
+  regra_br: "Deve ser preenchido com CPF ou CNPJ do usuário recebedor. O CPF será utilizado com 11 dígitos e o CNPJ com\
+    \ 14 caracteres (ambos com dígitos verificadores). Deve ser informado sem pontos ou traços. \n\nO campo <Cdtr> da\
+    \ pacs.008 deve conter o mesmo CPF ou CNPJ do usuário recebedor da pain.013 que originou a ordem de pagamento referente\
+    \ à cobrança recorrente."
+dominios:
+- linha: 3
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <TxSts> TransactionStatus\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/TxSts
+  codigo: ACSP
+  nome: AcceptedSettlementInProcess
+  descricao: All preceding checks such as technical validation and customer profile were successful and therefore the
+    payment instruction has been accepted for execution.
+  comentarios: Instrução de pagamento aceita após as validações realizadas pelo participante do usuário pagador.
+  fonte: ExternalPaymentTransactionStatus1Code2
+- linha: 4
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <TxSts> TransactionStatus\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/TxSts
+  codigo: RJCT
+  nome: Rejected
+  descricao: Payment instruction has been rejected.
+  comentarios: Instrução de pagamento rejeitada pelo participante do usuário pagador.
+  fonte: null
+- linha: 5
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: AB10
+  nome: ErrorInstructedAgent
+  descricao: Transação interrompida devido a erro no participante do usuário pagador.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: CodigoDeErroPain014Code
+- linha: 6
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: AC05
+  nome: ClosedDebtorAccountNumber
+  descricao: Conta transacional do usuário pagador encerrada.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 7
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: AC06
+  nome: BlockedAccount
+  descricao: Conta transacional do usuário pagador encontra-se bloqueada.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 8
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: AM02
+  nome: NotAllowedAmount
+  descricao: Valor da cobrança ultrapassa o valor máximo estabelecido pelo usuário pagador.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 9
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: AM09
+  nome: WrongAmount
+  descricao: Valor da cobrança não corresponde ao valor estabelecido na recorrência.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 10
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: CRNC
+  nome: CreditorIdentifierNotCorrespond
+  descricao: CNPJ do usuário recebedor informado na pain.013 não corresponde com o dado de identificação contida na recorrência.
+  comentarios: Participante que preenche o Erro/Campo:   participante do usuário pagador
+  fonte: null
+- linha: 11
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: DENC
+  nome: DebtorIdentifierNotCorrespond
+  descricao: CPF/CNPJ do usuário pagador não corresponde ao dado contido na recorrência/autorização.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 12
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: DTED
+  nome: InvalidExpiryDate
+  descricao: Divergência entre a data de vencimento informada e a periodicidade da recorrência e/ou as regras do produto.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 13
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: DTNT
+  nome: Novas tentativas de agendamento em desacordo com o limite de dias definido na regra de negócio
+  descricao: Novas tentativas de agendamento pós vencimento em desacordo com o limite de dias definido na regra de negócio
+    (a partir de D+8, considerando D0, a data do vencimento).
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 14
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: FCD1
+  nome: FailureToComplyBusinessRuleDeadline1
+  descricao: Pain.013  recebida com mais de 10 dias de antecedência da data prevista para a liquidação,  em descumprimento
+    às regras do negócio.
+  comentarios: Participante que preenche o Erro/Campo:   participante do usuário pagador
+  fonte: null
+- linha: 15
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: FCD2
+  nome: FailureToComplyBusinessRuleDeadline2
+  descricao: Pain.013  recebida com menos de 2 dias de antecedência da data prevista para a liquidação,  em descumprimento
+    às regras do negócio.
+  comentarios: Participante que preenche o Erro/Campo:   participante do usuário pagador
+  fonte: null
+- linha: 16
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: GRER
+  nome: GenericReasonErrorCode
+  descricao: Motivo do erro genérico/diverso, utilizado apenas quando não houver outro domínio aplicável.
+  comentarios: Participante que preenche o Erro/Campo:   participante do usuário pagador
+  fonte: null
+- linha: 17
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: IRNT
+  nome: Cobrança recorrente não permite novas tentativas de agendamento
+  descricao: Cobrança recorrente não permite novas tentativas de agendamento pós vencimento (idRecorrencia com característica
+    que não permite novas tentativas).
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 18
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: MIDI
+  nome: MandateIdIncorrect
+  descricao: idRecorrencia inexistente ou incorreto.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 19
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: MSUC
+  nome: UnconfirmedMandateStatus
+  descricao: statusRecorrencia diferente de "CFDB" (confirmado pelo usuário pagador).
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 20
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: NIEC
+  nome: Nova instrução de pagamento inválida, ordem de pagamento referente à instrução anterior ainda pendente de envio
+    ao SPI.
+  descricao: Nova instrução de pagamento inválida pois a mesma cobrança já possui ordem de pagamento agendada ainda pendente
+    de envio ao SPI para liquidação.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 21
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: NIPA
+  nome: Nova instrução de pagamento inválida, pagamento já foi efetivado.
+  descricao: Nova instrução de pagamento inválida, pagamento já foi efetivado.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 22
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: NITX
+  nome: Nova instrução de pagamento não corresponde a uma cobrança recorrente gerada anteriormente.
+  descricao: Nova instrução de pagamento não corresponde a uma cobrança recorrente gerada anteriormente (IdConciliacaoDoRecebedor
+    diferentes). Utilizada somente para as finalidades de agendamento 'NTAG' e 'RIFL'.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 23
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: QUNT
+  nome: Quantidade de novas tentativas de agendamento excede o limite definido pela regra de negócio
+  descricao: Quantidade de novas tentativas de agendamento pós vencimento excede o limite definido pela regra de negócio
+    (mais de 3 tentativas em intervalo de 7 dias após o vencimento, considerando D0, a data do vencimento).
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 24
+  elemento: "\n<OrgnlPmtInfAndSts> OriginalPaymentInformationAndStatus\n        <TxInfAndSts> TransactionInformationAndStatus\n\
+    \                <StsRsnInf> StatusReasonInformation\n                                <Rsn> Reason\n            \
+    \                                                    <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReqStsRpt/OrgnlPmtInfAndSts/TxInfAndSts/StsRsnInf/Rsn/Prtry
+  codigo: UDEI
+  nome: UltimateDebtorIdentifierIncorrect
+  descricao: CPF/CNPJ do devedor incorreto.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - pain.014_Erro_msg.xml
+  - linha: 3
+    valores:
+    - pain.014_Sucesso_msg.xml

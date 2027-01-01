@@ -1,0 +1,199 @@
+id: spi:5.13.2:head.001
+planilha: xlsx/HEAD001.xlsx
+iso20022: head.001.001.01
+campos:
+- linha: 2
+  caminho: AppHdr
+  xml: AppHdr
+  nivel: 0
+  elemento: ' <AppHdr>'
+  nome_br: null
+  mult: '[1..1]'
+  tipo: null
+  tamanho_br: null
+  definicao: null
+  comentarios: Elemento raiz do BAH
+  regra_br: null
+- linha: 3
+  caminho: AppHdr/Fr
+  xml: AppHdr/Fr
+  nivel: 1
+  elemento: From <Fr>
+  nome_br: null
+  mult: '[1..1]'
+  tipo: ''
+  tamanho_br: null
+  definicao: Identification of a person, an organisation or a financial institution.
+  comentarios: Conjunto de elementos do participante pagador
+  regra_br: null
+- linha: 4
+  caminho: AppHdr/Fr/FIId
+  xml: AppHdr/Fr/FIId
+  nivel: 2
+  elemento: '    FinancialInstitutionIdentification <FIId>'
+  nome_br: null
+  mult: '[1..1]'
+  tipo: ''
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 5
+  caminho: AppHdr/Fr/FIId/FinInstnId
+  xml: AppHdr/Fr/FIId/FinInstnId
+  nivel: 3
+  elemento: '        FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult: '[1..1]'
+  tipo: ''
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 6
+  caminho: AppHdr/Fr/FIId/FinInstnId/Othr
+  xml: AppHdr/Fr/FIId/FinInstnId/Othr
+  nivel: 4
+  elemento: '            Other <Othr>'
+  nome_br: null
+  mult: '[1..1]'
+  tipo: ''
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 7
+  caminho: AppHdr/Fr/FIId/FinInstnId/Othr/Id
+  xml: AppHdr/Fr/FIId/FinInstnId/Othr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: ispbRemetente
+  mult: '[1..1]'
+  tipo: string
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: null
+  regra_br: ISPB do remetente da mensagem. Deve ser preenchido com o ISPB do participante direto que enviou a mensagem
+    ao SPI. Caso a mensagem tenha sido enviada pelo próprio SPI, estará preenchido com 00038166.
+- linha: 8
+  caminho: AppHdr/To
+  xml: AppHdr/To
+  nivel: 1
+  elemento: To <To>
+  nome_br: null
+  mult: '[1..1]'
+  tipo: ''
+  tamanho_br: null
+  definicao: Identification of a person, an organisation or a financial institution.
+  comentarios: Conjunto de elementos do participante recebedor
+  regra_br: null
+- linha: 9
+  caminho: AppHdr/To/FIId
+  xml: AppHdr/To/FIId
+  nivel: 2
+  elemento: '    FinancialInstitutionIdentification <FIId>'
+  nome_br: null
+  mult: '[1..1]'
+  tipo: ''
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: AppHdr/To/FIId/FinInstnId
+  xml: AppHdr/To/FIId/FinInstnId
+  nivel: 3
+  elemento: '        FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult: '[1..1]'
+  tipo: ''
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: AppHdr/To/FIId/FinInstnId/Othr
+  xml: AppHdr/To/FIId/FinInstnId/Othr
+  nivel: 4
+  elemento: '            Other <Othr>'
+  nome_br: null
+  mult: '[1..1]'
+  tipo: ''
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: AppHdr/To/FIId/FinInstnId/Othr/Id
+  xml: AppHdr/To/FIId/FinInstnId/Othr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: ispbDestinatario
+  mult: '[1..1]'
+  tipo: string
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: null
+  regra_br: ISPB do destinatário da mensagem. Ao enviar a mensagem ao SPI, o participante direto deve preencher o campo
+    com 00038166. Caso a mensagem tenha sido enviada pelo próprio SPI, estará preenchido com o ISPB do participante direto
+    ao qual a mensagem se destina.
+- linha: 13
+  caminho: AppHdr/BizMsgIdr
+  xml: AppHdr/BizMsgIdr
+  nivel: 1
+  elemento: BusinessMessageIdentifier <BizMsgIdr>
+  nome_br: tipoMensagem
+  mult: '[1..1]'
+  tipo: string
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unambiguously identifies the Business Message to the MessagingEndpoint that has created the Business Message.
+  comentarios: null
+  regra_br: Mesmo valor do campo <MsgId>
+- linha: 14
+  caminho: AppHdr/MsgDefIdr
+  xml: AppHdr/MsgDefIdr
+  nivel: 1
+  elemento: MessageDefinitionIdentifier <MsgDefIdr>
+  nome_br: idMensagem
+  mult: '[1..1]'
+  tipo: string
+  tamanho_br: Máximo 35 caracteres alfanuméricos
+  definicao: Contains the MessageIdentifier that defines the BusinessMessage. It must contain a MessageIdentifier published
+    on the ISO 20022 website. example camt.001.001.03.
+  comentarios: null
+  regra_br: Identificador da mensagem ISO SPI Brasil enviada. Ex. pacs.002.spi.20191108
+- linha: 15
+  caminho: AppHdr/CreDt
+  xml: AppHdr/CreDt
+  nivel: 1
+  elemento: CreationDate <CreDt>
+  nome_br: dataHoraCriacaoParaEmissao
+  mult: '[1..1]'
+  tipo: dateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time when this Business Message (header) was created. Note Times must be normalized, using the
+    "Z" annotation.
+  comentarios: 'Padrão UTC. Ex: 2019-10-21T12:08:15.780Z'
+  regra_br: Data e Hora de criação da mensagem pelo participante durante o processo de emissão ao sistema de liquidação,
+    ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante. Pode
+    conter o mesmo valor do CreationDateTime <CreDtTm> da mensagem, quando existente.
+- linha: 16
+  caminho: AppHdr/Sgntr
+  xml: AppHdr/Sgntr
+  nivel: 1
+  elemento: Signature <Sgntr>
+  nome_br: assinatura
+  mult: '[1..1]'
+  tipo: ''
+  tamanho_br: null
+  definicao: Contains the digital signature of the Business Entity authorised to sign this Business Message.
+  comentarios: The XML Signature namespace ("http://www.w3.org/2000/09/xmldsig#") allows for different XML elements to
+    be root elements. This means the user has to choose amongst these global elements which one to use as the root element.
+    Only the XML element Signature is allowed.
+  regra_br: Assinatura da mensagem no padrão XMLDSIG
+dominios: []
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome

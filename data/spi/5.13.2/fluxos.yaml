@@ -1,0 +1,33 @@
+catalogo: 5.13.2
+estado: referencias_para_revisao
+fluxos:
+  pix-automatico:
+    fonte: https://www.bcb.gov.br/estabilidadefinanceira/pix-automatico-participantes
+    guia: https://www.bcb.gov.br/content/estabilidadefinanceira/pix/guia_pix_automatico.pdf
+    situacao_guia: HTTP 404 na consulta
+    norma: ../../pix/normas/in-bcb-513/normativa.md
+    evidencias:
+      - tag: bcb:manual:pix-fluxos#fluxos-do-pix-automatico
+        secao: capítulo 5
+        mensagens: [pain.009, pain.011, pain.012, pain.013, pain.014, pacs.008, pacs.002]
+  participacao-indireta-spi:
+    fonte: https://www.bcb.gov.br/estabilidadefinanceira/pix-participantes
+    norma: ../../pix/normas/resolucao-bcb-1/normativa.md
+    dispositivo: Regulamento do Pix, art. 25, § 2º, II
+    observacao: Distinguir a liquidação indireta no SPI do acesso indireto ao DICT.
+    evidencias:
+      - tag: bcb:manual:pix-fluxos#fluxo-de-efetivacao-do-pix
+        secao: itens 3.2 e 3.4
+        mensagens: [pacs.008, pacs.002]
+      - tag: bcb:manual:pix-fluxos#fluxo-de-devolucao-do-pix
+        secao: item 4.2
+        mensagens: [pacs.004]
+  med-2:
+    fonte: https://www.bcb.gov.br/estabilidadefinanceira/pix-seguranca
+    norma: ../../pix/normas/resolucao-bcb-1/normativa.md
+    dispositivo: Regulamento do Pix, art. 78-N
+    observacao: As mensagens identificam a transação original ou a devolução. Consultar o DICT para o procedimento de recuperação de valores.
+    evidencias:
+      - tag: bcb:manual:pix-dict#fluxo-de-recuperacao-de-valores
+        secao: capítulo 20
+        mensagens: [pacs.008, pacs.004]

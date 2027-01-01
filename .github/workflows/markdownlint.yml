@@ -28,5 +28,6 @@ jobs:
             #docs/**
             #data/manuals/**
             #data/pix/**
+            #data/spi/**/historico.md
             #src/informes-spi/**
             #src/informes-str/**

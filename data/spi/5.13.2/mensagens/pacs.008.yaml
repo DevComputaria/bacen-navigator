@@ -1,0 +1,1867 @@
+id: spi:5.13.2:pacs.008
+planilha: xlsx/PACS008.xlsx
+versao_spi: '1.16'
+xsd: xsd/pacs.008.spi.1.16.xsd
+namespace: https://www.bcb.gov.br/pi/pacs.008/1.16
+iso20022: pacs.008.001.09
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: FIToFICstmrCdtTrf
+  xml: FIToFICstmrCdtTrf
+  nivel: 0
+  elemento: ' <FIToFICstmrCdtTrf>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: Código da mensagem
+  regra_br: null
+- linha: 3
+  caminho: FIToFICstmrCdtTrf/GrpHdr
+  xml: FIToFICstmrCdtTrf/GrpHdr
+  nivel: 1
+  elemento: GroupHeader <GrpHdr>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Common characteristics for all individual transactions included in the message
+  comentarios: Conjunto de elementos do cabeçalho da mensagem
+  regra_br: null
+- linha: 4
+  caminho: FIToFICstmrCdtTrf/GrpHdr/MsgId
+  xml: FIToFICstmrCdtTrf/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition: Point to point reference, as assigned by the instructing party, and sent to the next party
+    in the chain to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party for a pre-agreed
+    period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; \"case sensitive\"\
+    , isso é, diferencia letras maiúsculas e minúsculas). Considerando que:\n-  M: fixo (1 caractere); \n- xxxxxxxx:\
+    \ ISPB do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres\
+    \ alfanuméricos [a-z|A-Z|0-9]{23};\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja\
+    \ único, não se repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: FIToFICstmrCdtTrf/GrpHdr/CreDtTm
+  xml: FIToFICstmrCdtTrf/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao sistema de liquidação,
+    ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: FIToFICstmrCdtTrf/GrpHdr/NbOfTxs
+  xml: FIToFICstmrCdtTrf/GrpHdr/NbOfTxs
+  nivel: 2
+  elemento: '    NumberOfTransactions <NbOfTxs>'
+  nome_br: quantidadeTransacoes
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 15 caracteres numéricos
+  definicao: Number of individual transactions contained in the message
+  comentarios: Quantidade de instruções de pagamento (transações) incluídas na mensagem.
+  regra_br: Campo obrigatório deve ser preenchido com o valor maior ou igual a "1"  (NbOfTxs >=1).
+- linha: 7
+  caminho: FIToFICstmrCdtTrf/GrpHdr/SttlmInf
+  xml: FIToFICstmrCdtTrf/GrpHdr/SttlmInf
+  nivel: 2
+  elemento: '    SettlementInformation <SttlmInf>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: FIToFICstmrCdtTrf/GrpHdr/SttlmInf/SttlmMtd
+  xml: FIToFICstmrCdtTrf/GrpHdr/SttlmInf/SttlmMtd
+  nivel: 3
+  elemento: '        SettlementMethod <SttlmMtd>'
+  nome_br: metodoLiquidacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Method used to settle the (batch of) payment instructions.
+  comentarios: Conjunto de Elementos para indicar o Método usado para liquidar as instruções de pagamento.
+  regra_br: Campo obrigatório deve ser preenchido com a opção estabelecida na tabela de domínios.
+- linha: 9
+  caminho: FIToFICstmrCdtTrf/GrpHdr/PmtTpInf
+  xml: FIToFICstmrCdtTrf/GrpHdr/PmtTpInf
+  nivel: 2
+  elemento: '    PaymentTypeInformation <PmtTpInf>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/InstrPrty
+  xml: FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/InstrPrty
+  nivel: 3
+  elemento: '        InstructionPriority <InstrPrty>'
+  nome_br: prioridadePagamento
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Indicator of the urgency or order of importance that the instructing party would like the instructed party
+    to apply to the processing of the instruction.
+  comentarios: Conjunto de Elementos usado para Indicadar liquidação prioritária ou não prioritária.
+  regra_br: 'Deve ser preenchido com uma das opções estabelecidas na tabela de domínios.
+
+
+    Quando a finalidadeDaTransacao (<Purp>) for igual a ''REFU'' ou ''IPRT'', deve obrigatoriamente ser preenchido com
+    ''HIGH''.'
+- linha: 11
+  caminho: FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/SvcLvl
+  xml: FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/SvcLvl
+  nivel: 3
+  elemento: '        ServiceLevel <SvcLvl>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Agreement under which or rules under which the transaction should be processed.
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/SvcLvl/Prtry
+  xml: FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/SvcLvl/Prtry
+  nivel: 4
+  elemento: '            Proprietary <Prtry>'
+  nome_br: tipoPrioridadePagamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 6 caracteres alfanuméricos
+  definicao: Specifies a pre-agreed service or level of service between the parties, as a proprietary code.
+  comentarios: Conjunto de elementos usado para especificar o tipo de transação prioritária ou não prioritária.
+  regra_br: 'Campo obrigatório. Deve ser preenchido com uma das opções estabelecidas na tabela de domínios.
+
+
+    - Se prioridadePagamento (<InstrPrty>) for preenchido com o domínio ''HIGH'', esse campo deve ser preenchido com
+    o domínio ''PAGPRI''; ou
+
+    - Se prioridadePagamento (<InstrPrty>) for preenchido com o domínio ''NORM'', esse campo deve ser preenchido com
+    o domínio ''PAGFRD'', ou o domínio ''PAGAGD''.'
+- linha: 13
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf
+  nivel: 1
+  elemento: CreditTransferTransactionInformation <CdtTrfTxInf>
+  nome_br: ''
+  mult_iso: '[1..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements providing information specific to the individual credit transfer(s).
+  comentarios: Conjunto de elementos que fornecem informações específicas para as transferências individuais de crédito.
+  regra_br: 'Campo Obrigatório.
+
+    Para tipoPrioridadePagamento igual a PAGPRI ou PAGFRD: [1..10];
+
+    Para tipoPrioridadePagamento igual a PAGAGD: [1..500].'
+- linha: 14
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/PmtId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/PmtId
+  nivel: 2
+  elemento: '    PaymentIdentification <PmtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements used to reference a payment instruction.TransactionIdentification or UETR must be present.
+    Both may be present
+  comentarios: Conjunto de elementos usados para referenciar uma instrução de pagamento.
+  regra_br: null
+- linha: 15
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/PmtId/InstrId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/PmtId/InstrId
+  nivel: 3
+  elemento: '        InstructionIdentification <InstrId>'
+  nome_br: idTransacaoRaizContestacao
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by an instructing party for an instructed party, to unambiguously identify
+    the instruction.
+  comentarios: Identificação única da transação raiz da contestação no âmbito do MED (Mecanismo Especial de Devolução).
+  regra_br: 'Campo opcional. Regra de preenchimento:
+
+
+    - Se finalidadeDaTransacao (<Purp>) for igual a ''IPRT'', deverá ser obrigatoriamente preenchido com a identificação
+    única (idFimAFim ou o idOperacao, conforme o caso) da transação raiz da contestação no âmbito do MED (Mecanismo Especial
+    de Devolução).
+
+    - Se finalidadeDaTransacao (<Purp>) for igual a ''IPAY'', deverá ser preenchido com o idOperacao quando a mensagem
+    se referir a uma devolução de pacs.004 no âmbito do MED e houver ID de Recuperação de Valores associado; caso contrário,
+    não deverá ser preenchido.
+
+    - Se finalidadeDaTransacao (<Purp>) for igual a ''GSCB'', ''REFU'' ou ''OTHR'', não deverá ser preenchido.'
+- linha: 16
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/PmtId/EndToEndId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/PmtId/EndToEndId
+  nivel: 3
+  elemento: '        EndToEndIdentification <EndToEndId>'
+  nome_br: idFimAFim
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the initiating party, to unambiguously identify the transaction. This
+    identification is passed on, unchanged, throughout the entire end-to-end chain.
+  comentarios: Identificação única do evento. Esse número é usado em toda a cadeia de mensagens de uma instrução de pagamento.
+  regra_br: "Deve ser preenchido no formato padrão ExxxxxxxxyyyyMMddHHmmkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas), sendo:\n-  E: fixo (1 caractere); \n- xxxxxxxx:  identificação do\
+    \ agente que gerou o idFimAFim (<EndToEndId>), podendo ser: o ISPB do participante direto, o ISPB do participante\
+    \ indireto ou os 8 primeiros dígitos do CNPJ do iniciador de pagamento  (8 caracteres alfanuméricos [0-9A-Z]{8});\n\
+    - yyyyMMddHHmm: data, hora e minuto (12 caracteres), seguindo o horário UTC, da submissão da ordem de pagamento,\
+    \ caso a liquidação seja prioritária, ou prevista para o envio da ordem ao sistema de liquidação, caso seja realizado\
+    \ um agendamento. Para ordens prioritárias e não prioritárias, aceita-se o preenchimento, pelo agente que gerou o\
+    \  idFimAFim (<EndToEndId>), com uma tolerância máxima de 12 horas, para o futuro e para o passado, em relação ao\
+    \ horário efetivo de processamento da ordem pelo SPI; \n- kkkkkkkkkkk:  sequencial criado pelo agente que gerou o\
+    \ IdFimAFim (<EndToEndId>) - 11 caracteres alfanuméricos [a-z|A-Z|0-9]{11}. Deve ser único dentro de cada \"yyyyMMddHHmm\"\
+    .\n\nNo caso de pacs.008 gerada em decorrência de uma pain.013, o idFimAFim (<EndToEndId>) preenchido na pacs.008\
+    \ deve ser igual ao idFimAFim (<EndToEndId>) da pain.013.\n                              \nAdmite-se que o idFimAFim\
+    \ (<EndToEndId>) seja gerado pelo participante direto, pelo participante indireto ou pelo iniciador de pagamento.\
+    \ Ele deve ser único, não podendo ser repetido em qualquer outra operação enviada ao SPI."
+- linha: 17
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/PmtId/TxId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/PmtId/TxId
+  nivel: 3
+  elemento: '        TransactionIdentification <TxId>'
+  nome_br: idConciliacaoRecebedor
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 35 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the first instructing agent, to unambiguously identify the transaction
+    that is passed on, unchanged, throughout the entire interbank chain.
+  comentarios: Identificação única da transação.
+  regra_br: "Regra de preenchimento:\n- Se o campo formaDeIniciacao for igual a 'QRES' ou 'APES', deverá ser preenchido\
+    \ com o  idConciliacaoRecebedor (<TxId>) do QR Code estático sempre que o QR Code estático possuir um (<TxId>). Caso\
+    \ seja preenchido, o  idConciliacaoRecebedor (<TxId>) deve conter até 25 caracteres alfanuméricos ([a-z|A-Z|0-9]).\
+    \ Caso o QR Code estático não possua  idConciliacaoRecebedor (<TxId>), este campo não deverá ser preenchido.\n- Se\
+    \ o campo formaDeIniciacao for igual a 'QRDN' ou 'APDN', será obrigatório seu preenchimento com o idConciliacaoRecebedor\
+    \ (<TxId>) do payload JSON do QR Code dinâmico. Deve conter entre 26 e 35 caracteres alfanuméricos ([a-z|A-Z|0-9]).\n\
+    \ - Se o campo formaDeIniciacao for igual a 'INIC', será obrigatório seu preenchimento com o  idConciliacaoRecebedor\
+    \ (<TxId>) recebido por meio do serviço de iniciação de transação de pagamento, que deve conter até 25 caracteres\
+    \ alfanuméricos ([a-z|A-Z|0-9]).\n- Se o campo formaDeIniciacao for igual a 'AUTO', o campo idConciliacaoRecebedor\
+    \ não deverá ser preenchido quando o campo cnpjIniciadorPagamento estiver preenchido (mensagem gerada no âmbito da\
+    \ prestação de serviço de iniciação de pagamento). Caso contrário, o campo idConciliacaoRecebedor deve ser preenchido\
+    \ com o idConciliacaoDoRecebedor (<PmtInfId>) da mensagem pain.013 que originou a instrução de pagamento recorrente.\
+    \ Deve conter entre 26 e 35 caracteres alfanuméricos ([a-z|A-Z|0-9]). \n- Se o campo formaDeIniciacao for igual a\
+    \ 'MANU' ou 'DICT', este campo não deverá ser preenchido."
+- linha: 18
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/IntrBkSttlmAmt
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/IntrBkSttlmAmt
+  nivel: 2
+  elemento: '    InterbankSettlementAmount <IntrBkSttlmAmt>'
+  nome_br: valor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e;        · Valor:  Máximo 18 caracteres numéricos (2 casas decimais
+    separados por ponto)'
+  definicao: 'Amount of money moved between the instructing agent and the instructed agent
+
+    Note: The decimal separator is a dot.'
+  comentarios: Valor
+  regra_br: 'O atributo Ccy é obrigatório e preenchido com "BRL". Regra de preenchimento:
+
+    - Se  finalidadeDaTransacao (<Purp>) for igual a ''IPAY'', ''REFU'' ou ''IPRT'', deve ser o único campo de valor
+    preenchido.
+
+    - Se  finalidadeDaTransacao (<Purp>) for igual a ''GSCB'', deve ser preenchido com a somatória do valor da compra
+    e do valor do recurso em espécie disponibilizado.
+
+    - Se  finalidadeDaTransacao (<Purp>) for igual a ''OTHR'', deve ser preenchido com o valor do recurso em espécie
+    disponibilizado.'
+- linha: 19
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/AccptncDtTm
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/AccptncDtTm
+  nivel: 2
+  elemento: '    AcceptanceDateTime <AccptncDtTm>'
+  nome_br: dataHoraRecebimentoPeloParticipanteDoUsuarioPagador
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Point in time when the payment order from the initiating party meets the processing conditions of the account
+    servicing agent. This means that the account servicing agent has received the payment order and has applied checks
+    such as authorisation, availability of funds.
+  comentarios: 'Data e o horário de recebimento pelo participante do usuário pagador, da solicitação de ordem de pagamento
+    instantâneo do usuário pagador; ou
+
+    Data e horário de recebimento pelo participante do usuário pagador, da solicitação de  instrução de pagamento periódico
+    decorrente da pain.013 ou do serviço de iniciação de  transação de pagamento.
+
+
+    Caso o pagamento seja prioritário, esta informação será usada para controle de limite de tempo (timeout) do emissor
+    da ordem de pagamento instantâneo.'
+  regra_br: 'Campo obrigatório. Deve ser preenchido com uma das seguintes opções:
+
+
+    - A data e o horário da solicitação da ordem de pagamento instantâneo pelo usuário pagador ao participante pagador
+    em que possui a conta transacional ou ao seu prestador de serviço de iniciação; ou
+
+    - Em caso de conta transacional com múltiplas alçadas, a data e o horário da última autorização concedida, conforme
+    registro do participante pagador que detém a conta transacional; ou
+
+    - Em caso de instrução de pagamento periódico, a data e o horário de recebimento pelo participante do usuário pagador
+    da:
+
+    (i) mensagem pain.013; ou
+
+    (ii) solicitação de criação de pagamento  decorrente de serviço de iniciação de transação de pagamento.
+
+    - Caso a finalidadeDaTransacao (<Purp>) seja igual a ''REFU'', a data e horário informados no campo dataHoraCriacaoParaEmissao
+    (<CreDtTm>) da pacs.008.
+
+
+    Formato padrão UTC (YYYY-MM-DD''T''hh:mm:ss.sss''Z'').'
+- linha: 20
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/ChrgBr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/ChrgBr
+  nivel: 2
+  elemento: '    ChargeBearer <ChrgBr>'
+  nome_br: participanteTarifado
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies which party/parties will bear the charges associated with the processing of the payment transaction.
+  comentarios: Especifica qual parte / partes arcará com as cobranças associadas ao processamento da instrução de pagamento.
+  regra_br: Campo obrigatório. Deve ser preenchido com a opção estabelecida na tabela de domínios.
+- linha: 21
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf
+  nivel: 2
+  elemento: '    MandateRelatedInformation <MndtRltdInf>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides further details of the mandate signed between the creditor and the debtor.
+  comentarios: null
+  regra_br: null
+- linha: 22
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp
+  nivel: 3
+  elemento: '        Type <Tp>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the type of mandate, such as paper, electronic or scheme.
+  comentarios: null
+  regra_br: null
+- linha: 23
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm
+  nivel: 4
+  elemento: '            LocalInstrument <LclInstrm>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: User community specific instrument.
+  comentarios: null
+  regra_br: null
+- linha: 24
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry
+  nivel: 5
+  elemento: '                Proprietary <Prtry>'
+  nome_br: formaDeIniciacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies the local instrument, as a proprietary code.
+  comentarios: Especifica a forma de iniciação do pagamento.
+  regra_br: 'Deve ser preenchido com uma das opções estabelecidas na tabela de domínios.
+
+
+    Quando a finalidadeDaTransacao (<Purp>) for igual a ''REFU'' ou ''IPRT'', deve obrigatoriamente ser preenchido com
+    ''MANU''.'
+- linha: 25
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/InitgPty
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/InitgPty
+  nivel: 2
+  elemento: '    InitiatingParty <InitgPty>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 26
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/InitgPty/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/InitgPty/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 27
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/InitgPty/Id/OrgId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/InitgPty/Id/OrgId
+  nivel: 4
+  elemento: '            OrganisationIdentification <OrgId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 28
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/InitgPty/Id/OrgId/Othr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/InitgPty/Id/OrgId/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 29
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/InitgPty/Id/OrgId/Othr/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/InitgPty/Id/OrgId/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: cnpjIniciadorPagamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 14 caracteres alfanuméricos
+  definicao: 'Party that initiates the payment.
+
+    Unique and unambiguous identification of a party.
+
+    Identification assigned by an institution.'
+  comentarios: Conjunto de elementos usado para informar quem foi o iniciador de pagamento, não necessariamente  IF ou
+    IP.
+  regra_br: 'Campo opcional. Deve ser preenchido com o CNPJ da instituição que presta serviço de iniciação de transação
+    de pagamento. CNPJ com 14 caracteres (sem pontos ou traços). Caso o pagamento tenha sido iniciado por serviço de
+    iniciação de transação de pagamento, independentemente da forma de iniciação ( exemplo: ''MANU'', ''DICT'', ''INIC'',
+    ''QRDN'', ''QRES'', ''APDN'', ''APES''  ou ''AUTO''), o seu preenchimento é obrigatório; caso contrário, não deve
+    ser preenchido.'
+- linha: 30
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr
+  nivel: 2
+  elemento: '    Debtor <Dbtr>'
+  nome_br: ''
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: ''
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 31
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr/Nm
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr/Nm
+  nivel: 3
+  elemento: '        Name <Nm>'
+  nome_br: nomeUsuarioPagador
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 140 caracteres alfanuméricos
+  definicao: 'Party that owes an amount of money to the (ultimate) creditor.
+
+    Unique and unambiguous identification of a party.'
+  comentarios: Nome/razão social ou nome fantasia do usuário pagador, registrados na forma da legislação em vigor - pessoa
+    física ou jurídica que está enviando os recursos por meio da instrução de pagamento.
+  regra_br: 'Campo Obrigatório. Deve ser preenchido com uma das seguintes opções:
+
+
+    - O nome do usuário pagador do Pix, quando a finalidadeDaTransacao (<Purp>) for igual a ''IPAY'', ''GSCB'' ou ''OTHR'';
+    ou
+
+    - O nome do usuário recebedor da transação original, cuja conta transacional será debitada na operação de reembolso,
+    quando a finalidadeDaTransacao (<Purp>) for igual a ''REFU''; ou
+
+    - O nome da instituição pagadora, no caso de pagamento de obrigações próprias de instituição participante direto
+    do SPI ou quando a finalidadeDaTransacao (<Purp>) for igual a ''IPRT'' .'
+- linha: 32
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 33
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr/Id/PrvtId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr/Id/PrvtId
+  nivel: 4
+  elemento: '            PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 34
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr/Id/PrvtId/Othr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr/Id/PrvtId/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 35
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr/Id/PrvtId/Othr/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Dbtr/Id/PrvtId/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: cpfCnpjUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: 'Party that owes an amount of money to the (ultimate) creditor.
+
+    Unique and unambiguous identification of a party.'
+  comentarios: Identificação única do usuário pagador
+  regra_br: 'Campo Obrigatório. Deve ser preenchido com uma das seguintes opções:
+
+
+    - CPF ou CNPJ do usuário pagador do Pix, quando a finalidadeDaTransacao (<Purp>) for igual a ''IPAY'', ''GSCB'' ou
+    ''OTHR''; ou
+
+    - CNPJ do usuário recebedor da transação original, cuja conta transacional será debitada na operação de reembolso,
+    quando a finalidadeDaTransacao (<Purp>) for igual a ''REFU''; ou
+
+    - CNPJ da instituição pagadora, no caso de pagamento de obrigações próprias de instituição participante direto do
+    SPI ; ou
+
+    - CNPJ da instituição pagadora, quando a finalidadeDaTransacao (<Purp>) for igual a ''IPRT''.
+
+
+    O CPF será utilizado com 11 dígitos e o CNPJ com 14 caracteres alfanuméricos (ambos com dígitos verificadores). Deve
+    ser informado sem pontos ou traços.'
+- linha: 36
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct
+  nivel: 2
+  elemento: '    DebtorAccount <DbtrAcct>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 37
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 38
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Id/Othr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Id/Othr
+  nivel: 4
+  elemento: '            Other <Othr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 39
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Id/Othr/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Id/Othr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: contaUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 20 caracteres alfanuméricos
+  definicao: Unambiguous identification of the account of the debtor to which a debit entry will be made as a result
+    of the transaction.
+  comentarios: Número da conta transacional do usuário pagador.
+  regra_br: "Campo obrigatório. Deve ser preenchido com uma das seguintes opções:\n \n- o número da conta transacional\
+    \ do usuário pagador do Pix, debitada quando a finalidadeDaTransacao (<Purp>) for igual a 'IPAY', 'GSCB' ou 'OTHR';\
+    \ ou\n- o número da conta transacional creditada para o usuário recebedor na transação original, que será debitada\
+    \ na operação de reembolso, quando a finalidadeDaTransacao (<Purp>) for igual a 'REFU'; ou\n- O ISPB ou um número\
+    \ de conta da instituição pagadora no caso de pagamento de obrigações próprias de instituição participante direta\
+    \ do SPI ou quando a finalidadeDaTransacao (<Purp>) for igual a 'IPRT'.\n \nA conta transacional de usuário deve\
+    \ conter o dígito verificador se este existir.  Se houver valor alfanumérico, este deve ser convertido para 0, exceto\
+    \ quando o tipoContaUsuarioPagador (<Tp><Cd>) for igual a 'OTHR'."
+- linha: 40
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Id/Othr/Issr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Id/Othr/Issr
+  nivel: 5
+  elemento: '                Issuer <Issr>'
+  nome_br: agenciaUsuarioPagador
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 4 caracteres numéricos
+  definicao: Entity that assigns the identification.
+  comentarios: Agência do usuário pagador.
+  regra_br: 'Campo opcional. Preenchido caso a conta transacional esteja associada a uma agência. Se preenchido, usar
+    uma das seguintes opções:
+
+
+    - o número da agência do usuário pagador do Pix, quando a finalidadeDaTransacao (<Purp>) for igual a ''IPAY'', ''GSCB'',
+    ''IPRT'' ou ''OTHR''; ou
+
+    - o número da agência do usuário recebedor da transação original, associada à conta que será debitada na operação
+    de reembolso, quando a finalidadeDaTransacao (<Purp>) for igual a ''REFU''.
+
+
+    O número da agência deve ser informado sem dígito verificador.'
+- linha: 41
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Tp
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Tp
+  nivel: 3
+  elemento: '        Type <Tp>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 42
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Tp/Cd
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Tp/Cd
+  nivel: 4
+  elemento: '            Code <Cd>'
+  nome_br: tipoContaUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Account type, in a coded form.
+  comentarios: Conjunto de elementos que especifica o tipo de conta transacional do usuário pagador.
+  regra_br: Deve ser preenchido com uma das opções estabelecidas na tabela de domínios para o tipo de conta transacional.
+- linha: 43
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAgt
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAgt
+  nivel: 2
+  elemento: '    DebtorAgent <DbtrAgt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 44
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAgt/FinInstnId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAgt/FinInstnId
+  nivel: 3
+  elemento: '        FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 45
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAgt/FinInstnId/ClrSysMmbId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 4
+  elemento: '            ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 46
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 5
+  elemento: '                MemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: 'Financial institution servicing an account for the debtor.
+
+    Specifies the details to identify a financial institution'
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário pagador - participante no qual
+    o usuário pagador detém a conta transacional. Caso o participante do usuário pagador seja participante indireto do
+    SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: Campo Obrigatório. Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso,
+    que detém a contaUsuarioPagador (<DbtrAcct><Id>) de titularidade do cpfCnpjUsuarioPagador (<Dbtr><Id>).
+- linha: 47
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAgt
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAgt
+  nivel: 2
+  elemento: '    CreditorAgent <CdtrAgt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 48
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAgt/FinInstnId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAgt/FinInstnId
+  nivel: 3
+  elemento: '        FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 49
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAgt/FinInstnId/ClrSysMmbId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 4
+  elemento: '            ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 50
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 5
+  elemento: '                MemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: 'Financial institution servicing an account for the creditor.
+
+    Specifies the details to identify a financial institution'
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário recebedor - participante no qual
+    o usuário recebedor detém a conta transacional . Caso o participante do usuário recebedor seja participante indireto
+    do SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: Campo Obrigatório. Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso,
+    que detém a contaUsuarioRecebedor (<CdtrAcct><Id>) de titularidade do cpfCnpjUsuarioRecebedor (<Cdtr><Id>).
+- linha: 51
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Cdtr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Cdtr
+  nivel: 2
+  elemento: '    Creditor <Cdtr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 52
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Cdtr/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Cdtr/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 53
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Cdtr/Id/PrvtId
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Cdtr/Id/PrvtId
+  nivel: 4
+  elemento: '            PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 54
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Cdtr/Id/PrvtId/Othr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Cdtr/Id/PrvtId/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 55
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Cdtr/Id/PrvtId/Othr/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Cdtr/Id/PrvtId/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: cpfCnpjUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: 'Party to which an amount of money is due.
+
+    Unique and unambiguous identification of a person.'
+  comentarios: Identificação única do usuário recebedor - pessoa que está recebendo os recursos por meio da instrução
+    de pagamento.
+  regra_br: 'Campo Obrigatório. Deve ser preenchido com uma das seguintes opções:
+
+
+    - CPF ou CNPJ do usuário recebedor do Pix, quando a finalidadeDaTransacao (<Purp>) for igual a ''IPAY'', ''GSCB'',
+    ''IPRT'' ou ''OTHR''; ou
+
+    - CNPJ do participante, direto ou indireto, do usuário pagador da transação original, que receberá o reembolso, quando
+    a finalidadeDaTransacao (<Purp>) for igual a ''REFU''; ou
+
+    - CNPJ da instituição recebedora, quando do recebimento de direitos próprios de instituição participante direto do
+    SPI.
+
+
+    O CPF será utilizado com 11 dígitos e o CNPJ com 14 caracteres alfanuméricos (ambos com dígitos verificadores). Deve
+    ser informado sem pontos ou traços.'
+- linha: 56
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct
+  nivel: 2
+  elemento: '    CreditorAccount <CdtrAcct>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 57
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 58
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Id/Othr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Id/Othr
+  nivel: 4
+  elemento: '            Other <Othr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 59
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Id/Othr/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Id/Othr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: contaUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 20 caracteres alfanuméricos
+  definicao: Unambiguous identification of the account of the creditor to which a credit entry will be posted as a result
+    of the payment transaction.
+  comentarios: Número da conta transacional do usuário recebedor.
+  regra_br: "Campo obrigatório. Deve ser preenchido com uma das seguintes opções: \n\n- o número da conta transacional\
+    \ do usuário recebedor do Pix, a ser creditada quando a finalidadeDaTransacao (<Purp>) for igual a 'IPAY', 'GSCB',\
+    \ 'IPRT' ou 'OTHR'; ou\n- o ISPB ou um número de conta do participante, direto ou indireto, do usuário pagador da\
+    \ transação original, que receberá o reembolso, quando a finalidadeDaTransacao (<Purp>) for igual a 'REFU'; ou\n\
+    - O ISPB ou um número de conta do participante recebedor, quando do recebimento de direitos próprios por instituição\
+    \ participante direta do SPI.\n \nA conta transacional de usuário deve conter o dígito verificador se este existir.\
+    \  Se houver valor alfanumérico, este deve ser convertido para 0, exceto quando o  tipoContaUsuarioRecebedor (<Tp><Cd>)\
+    \ for igual a 'OTHR'."
+- linha: 60
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Id/Othr/Issr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Id/Othr/Issr
+  nivel: 5
+  elemento: '                Issuer <Issr>'
+  nome_br: agenciaUsuarioRecebedor
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 4 caracteres numéricos
+  definicao: Entity that assigns the identification
+  comentarios: Agência do usuário recebedor.
+  regra_br: Campo opcional. Preenchido, caso a conta transacional esteja associada a uma agência. Número da agência deve
+    ser informado sem dígito verificador.
+- linha: 61
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Tp
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Tp
+  nivel: 3
+  elemento: '        Type <Tp>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 62
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Tp/Cd
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Tp/Cd
+  nivel: 4
+  elemento: '            Code <Cd>'
+  nome_br: tipoContaUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Account type, in a coded form.
+  comentarios: Conjunto de elementos que especifica o tipo de conta transacional do usuário recebedor.
+  regra_br: 'Deve ser preenchido com uma das opções estabelecidas na tabela de domínios para o tipo de conta transacional.
+
+    O domínio SLRY, para Conta-Salário, não deve ser selecionado nesse campo, pois esse tipo de conta não recebe pagamentos.'
+- linha: 63
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Prxy
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Prxy
+  nivel: 3
+  elemento: '        Proxy <Prxy>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 64
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Prxy/Id
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/CdtrAcct/Prxy/Id
+  nivel: 4
+  elemento: '            Identification <Id>'
+  nome_br: idContaTransacional
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 77 caracteres alfanuméricos com caracteres especiais
+  definicao: Identification used to indicate the account identification under another specified name.
+  comentarios: Conjunto de elementos usado para identificar a conta transacional por meio de chave de endereçamento do
+    usuário recebedor
+  regra_br: "Regra de preenchimento:\n\n  - Se a forma de iniciação do pagamento for igual a 'MANU' ou 'AUTO', o bloco\
+    \ de elemento (<Prxy>) não deve ser preenchido;\n - Se a forma de iniciação do pagamento for igual 'DICT', 'QRDN',\
+    \ 'QRES', 'APDN', 'APES' ou 'INIC', o bloco de elemento (<Prxy>) deve ser sempre preenchido com a chave Pix;\n\n\
+    O formato da chave Pix indica o seu tipo e deve ser preenchido de acordo com as especificações contidas na seção\
+    \ 1 do Manual Operacional do DICT."
+- linha: 65
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Purp
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Purp
+  nivel: 2
+  elemento: '    Purpose <Purp>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 66
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Purp/Cd
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Purp/Cd
+  nivel: 3
+  elemento: '        Code <Cd>'
+  nome_br: finalidadeDaTransacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: 'Underlying reason for the payment transaction.
+
+    Usage: Purpose is used by the end-customers, that is initiating party, (ultimate) debtor, (ultimate) creditor to
+    provide information concerning the nature of the payment. Purpose is a content element, which is not used for processing
+    by any of the agents involved in the payment chain.'
+  comentarios: Finalidade da transação de forma codificada.
+  regra_br: "Campo obrigatório. Deve ser preenchido com umas das opções da tabela de domínios. \n\nNo caso de formaDeIniciacao\
+    \ igual a 'AUTO', preencher com 'IPAY'."
+- linha: 67
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax
+  nivel: 2
+  elemento: '    Tax <Tax>'
+  nome_br: tributo
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides details on the tax.
+  comentarios: ''
+  regra_br: 'Bloco opcional. Deve ser preenchido sempre que o usuário pagador enviar informações no âmbito do Split Payment.
+    Regra geral:
+
+
+    - O preenchimento é permitido exclusivamente quando o usuário pagador (cpfCnpjUsuarioPagador) e o usuário recebedor
+    (cpfCnpjUsuarioRecebedor) forem ambos Pessoa Jurídica (14 caracteres alfanuméricos).
+
+    - Se o campo formaDeIniciacao for igual a ''QRES'', ''APES'', ''MANU'' ou ''DICT'' , o bloco deve ser preenchido
+    conforme os inputs do usuário pagador.
+
+    - Se o campo formaDeIniciacao for igual a ''QRDN'', ''APDN'' ou ''AUTO'', o bloco não deve ser preenchido, pois,
+    nesses casos, o envio das informações de Split Payment é de responsabilidade do usuário recebedor.
+
+    - Se o campo formaDeIniciacao for igual a ''INIC'', o bloco não deve ser preenchido, por estar fora do escopo do
+    Split Payments.'
+- linha: 68
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/RefNb
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/RefNb
+  nivel: 3
+  elemento: '        ReferenceNumber <RefNb>'
+  nome_br: docFiscal
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 50 caracteres alfanuméricos
+  definicao: Tax reference information that is specific to a taxing agency.
+  comentarios: Documento Fiscal vinculada (Nfe e NFSe ou agregador).
+  regra_br: Campo obrigatório. Deve conter um único identificador fiscal, referente à NFe, NFSe ou documento fiscal agregador,
+    quando aplicável. O valor informado deve corresponder ao documento fiscal (chave de acesso) utilizado para apuração
+    dos tributos IBS e CBS associados à transação. São permitidos, até 50 caracteres alfanuméricos ([a-z|A-Z|0-9]), sendo
+    vedado o uso de caracteres especiais.
+- linha: 69
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd
+  nivel: 3
+  elemento: '        Record <Rcrd>'
+  nome_br: registro
+  mult_iso: '[0..*]'
+  mult_br: '[2..2]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Record of tax details.
+  comentarios: null
+  regra_br: 'Quando houver envio de informações de Split Payment, devem ser enviados dois Records (<Rcrd>)  um para cada
+    tipo de tributo (IBSSPLIT e CBSSPLIT), ambos com Category (<Ctgy>) = ''INF''.
+
+
+    O somatório dos valores de tributos informados nos campos <TtlAmt> deve ser maior ou igual a zero e não pode exceder
+    o valor do campo valor (<IntrBkSttlmAmt>).'
+- linha: 70
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/Tp
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/Tp
+  nivel: 4
+  elemento: '            Type <Tp>'
+  nome_br: tipoTributo
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: High level code to identify the type of tax details.
+  comentarios: Tipo de tributo em um formato codificado.
+  regra_br: Campo obrigatório.  Deve conter uma das opções estabelecidas na tabela de domínios para o tipo de tributo.
+- linha: 71
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/Ctgy
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/Ctgy
+  nivel: 4
+  elemento: '            Category <Ctgy>'
+  nome_br: categoriaTributo
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Specifies the tax code as published by the tax authority.
+  comentarios: Especifica a categoria do tipo de tributo conforme a origem do valor em um formato codificado.
+  regra_br: Campo obrigatório. Deve conter uma das opções estabelecidas na tabela de domínio para a categoria do tributo.
+- linha: 72
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/TaxAmt
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/TaxAmt
+  nivel: 4
+  elemento: '            TaxAmount <TaxAmt>'
+  nome_br: valorTributo
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements used to provide information on the amount of the tax record.
+  comentarios: null
+  regra_br: null
+- linha: 73
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/TaxAmt/TtlAmt
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/TaxAmt/TtlAmt
+  nivel: 5
+  elemento: '                TotalAmount <TtlAmt>'
+  nome_br: valorDoTributo
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e; · Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados
+    por ponto).'
+  definicao: Total amount that is the result of the calculation of the tax for the record.
+  comentarios: Valor do tributo.
+  regra_br: Campo obrigatório e preenchido com 'BRL' . Deve ser maior ou igual a zero e não pode exceder o valor do campo
+    (<IntrBkSttlmAmt>).
+- linha: 74
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf
+  nivel: 2
+  elemento: '    RemittanceInformation <RmtInf>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 75
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Ustrd
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Ustrd
+  nivel: 3
+  elemento: '        Unstructured <Ustrd>'
+  nome_br: informacoesEntreUsuarios
+  mult_iso: '[0..*]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 140 caracteres alfanuméricos
+  definicao: Information supplied to enable the matching/reconciliation of an entry with the items that the payment is
+    intended to settle, such as commercial invoices in an accounts' receivable system, in na unstructured form.
+  comentarios: "Conjunto de elementos usado para envio de informações: \n1) do usuário recebedor para o usuário pagador,\
+    \ no caso de pagamento no âmbito do Pix Automático, ou \n2) do usuário pagador para o usuário recebedor, nos demais\
+    \ pagamentos."
+  regra_br: Deve ser preenchido sempre que o usuário pagador ou o usuário recebedor inserir alguma informação adicional
+    em um pagamento.
+- linha: 76
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd
+  nivel: 3
+  elemento: '        Structured <Strd>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information supplied to enable the matching/reconciliation of an entry with the items that the payment is
+    intended to settle, such as commercial invoices in an accounts' receivable system, in a structured form.
+  comentarios: Conjunto de elementos estruturados usado para para envio de informações do pagador para o recebedor.
+  regra_br: "Bloco opcional. Regra geral:\n- Se finalidadeDaTransacao (<Purp>) for igual a 'IPAY', 'REFU' ou 'IPRT',\
+    \  o bloco de elementos Structured (<Strd>) não deverá ser preenchido; \n- Se finalidadeDaTransacao (<Purp>) for\
+    \ igual a 'GSCB' ou 'OTHR', o bloco de elementos Structured (<Strd>) deverá ser preenchido."
+- linha: 77
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf
+  nivel: 4
+  elemento: '            ReferredDocumentInformation <RfrdDocInf>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides the identification and the content of the referred document.
+  comentarios: Conjunto de elementos usado para discriminar a modalidade do agente de saque e identificar o facilitador
+    de serviço de saque.
+  regra_br: ''
+- linha: 78
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp
+  nivel: 5
+  elemento: '                Type <Tp>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the type of referred document.
+  comentarios: Conjunto de elementos usado para discriminar a modalidade do agente de saque e identificar o facilitador
+    de serviço de saque.
+  regra_br: ''
+- linha: 79
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp/CdOrPrtry
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp/CdOrPrtry
+  nivel: 6
+  elemento: '                    CodeOrProprietary <CdOrPrtry>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides the type details of the referred document.
+  comentarios: Conjunto de elementos usado para discriminar a modalidade do agente de saque e identificar o facilitador
+    de serviço de saque.
+  regra_br: ''
+- linha: 80
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp/CdOrPrtry/Prtry
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp/CdOrPrtry/Prtry
+  nivel: 7
+  elemento: '                        Proprietary <Prtry>'
+  nome_br: modalidadeAgente
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 5 caracteres alfanuméricos
+  definicao: Proprietary identification of the type of the remittance document.
+  comentarios: Modalidades do agente de forma codificada.
+  regra_br: Deve ser preenchido com uma das opções estabelecidas na tabela de domínios.
+- linha: 81
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp/Issr
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp/Issr
+  nivel: 6
+  elemento: '                    Issuer <Issr>'
+  nome_br: facilitadorDoServicoDeSaque
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of the issuer of the reference document type.
+  comentarios: Identificação do facilitador de serviço de saque (FSS).
+  regra_br: Deve ser preenchido com o ISPB do participante do SPI facilitador de serviço de Pix Saque ou Pix Troco.
+- linha: 82
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocAmt
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocAmt
+  nivel: 4
+  elemento: '            ReferredDocumentAmount <RfrdDocAmt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides details on the amounts of the referred document.
+  comentarios: ''
+  regra_br: ''
+- linha: 83
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocAmt/AdjstmntAmtAndRsn
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocAmt/AdjstmntAmtAndRsn
+  nivel: 5
+  elemento: '                AdjustmentAmountAndReason <AdjstmntAmtAndRsn>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..2]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies detailed information on the amount and reason of the document adjustment.
+  comentarios: Conjunto de elementos usado para discriminar os valores do pagamento.
+  regra_br: "Regra de preenchimento:\n                                                                              \
+    \                                                                    \n- Se finalidadeDaTransacao (<Purp>) for igual\
+    \ a 'GSCB', será obrigatório o preenchimento de dois blocos de elementos (<AdjstmntAmtAndRsn>) distintos, um com\
+    \ o valor da compra e o código 'VLCP' e outro com o valor do recurso em espécie disponibilizado e o código 'VLDN';\
+    \ e\n- Se finalidadeDaTransacao (<Purp>) for igual a 'OTHR', será obrigatório o preenchimento de um bloco de elemento\
+    \ (<AdjstmntAmtAndRsn>), com o valor do recurso em espécie disponibilizado e o código 'VLDN'."
+- linha: 84
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocAmt/AdjstmntAmtAndRsn/Amt
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocAmt/AdjstmntAmtAndRsn/Amt
+  nivel: 6
+  elemento: '                    Amount <Amt>'
+  nome_br: valorDoDinheiroOuCompra
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e; · Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados
+    por ponto)'
+  definicao: Amount of money of the document adjustment.
+  comentarios: Valor da compra / Valor do recurso em espécie disponibilizado.
+  regra_br: O atributo Ccy é obrigatório e preenchido com "BRL".
+- linha: 85
+  caminho: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocAmt/AdjstmntAmtAndRsn/Rsn
+  xml: FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocAmt/AdjstmntAmtAndRsn/Rsn
+  nivel: 6
+  elemento: '                    Reason <Rsn>'
+  nome_br: tipoDinheiroOuCompra
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies the reason for the adjustment.
+  comentarios: Tipos de valores discriminados de forma codificada
+  regra_br: Deve ser preenchido com uma das opções estabelecidas na tabela de domínios.
+dominios:
+- linha: 3
+  elemento: "\n<SttlmInf> SettlementInformation\n        <SttlmMtd> SettlementMethod\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/GrpHdr/SttlmInf/SttlmMtd
+  codigo: CLRG
+  nome: ClearingSystem
+  descricao: Settlement is done through a payment clearing system.
+  comentarios: Método de liquidação por intermédio do sistema de pagamentos instantâneos (SPI)
+  fonte: SettlementMethod1Code
+- linha: 4
+  elemento: "\n<PmtTpInf> PaymentTypeInformation\n        <InstrPrty> InstructionPriority\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/InstrPrty
+  codigo: HIGH
+  nome: High
+  descricao: Priority level is high.
+  comentarios: Liquidação Prioritária. Deve ser utilizado quando o usuário pagador solicita o envio imediato do pagamento.
+    É necessário salientar que, nesta situação, o SPI considerará o tempo de validação reportado pelo emissor da ordem
+    de pagamento instantâneo, referente à diferença entre o horário de envio da ordem ao SPI e o horário do recebimento
+    da solicitação do usuário pagador, para efeitos de timeout.
+  fonte: Priority2Code
+- linha: 5
+  elemento: "\n<PmtTpInf> PaymentTypeInformation\n        <InstrPrty> InstructionPriority\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/InstrPrty
+  codigo: NORM
+  nome: Normal
+  descricao: Priority level is normal.
+  comentarios: Liquidação Não Prioritária. Deve ser utilizado quando o usuário pagador faz um Pix Agendado ou quando
+    o tempo máximo para autorização de iniciação da transação pelo participante do usuário pagador é ampliado, nos casos
+    de transações com suspeita de fraude. É necessário salientar que, nesta situação, o SPI desconsiderará o tempo de
+    validação reportado pelo emissor do pagamento para efeitos de timeout.
+  fonte: null
+- linha: 6
+  elemento: "\n<PmtTpInf> PaymentTypeInformation\n        <SvcLvl> ServiceLevel\n                <Prtry> Proprietary\n\
+    \n"
+  caminhos:
+  - FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/SvcLvl/Prtry
+  codigo: PAGAGD
+  nome: Pagamento Agendado
+  descricao: Pagamento agendado.
+  comentarios: null
+  fonte: PrtrySvcLvlCode
+- linha: 7
+  elemento: "\n<PmtTpInf> PaymentTypeInformation\n        <SvcLvl> ServiceLevel\n                <Prtry> Proprietary\n\
+    \n"
+  caminhos:
+  - FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/SvcLvl/Prtry
+  codigo: PAGFRD
+  nome: Pagamento com Suspeita de Fraude
+  descricao: Pagamento sob análise antifraude.
+  comentarios: null
+  fonte: null
+- linha: 8
+  elemento: "\n<PmtTpInf> PaymentTypeInformation\n        <SvcLvl> ServiceLevel\n                <Prtry> Proprietary\n\
+    \n"
+  caminhos:
+  - FIToFICstmrCdtTrf/GrpHdr/PmtTpInf/SvcLvl/Prtry
+  codigo: PAGPRI
+  nome: Pagamento Prioritário
+  descricao: Pagamento prioritário.
+  comentarios: null
+  fonte: null
+- linha: 9
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <IntrBkSttlmAmt> InterbankSettlementAmount\n\
+    \                <Ccy> \n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/IntrBkSttlmAmt/@Ccy
+  codigo: BRL
+  nome: Brazilian Real
+  descricao: Real (R$)
+  comentarios: ''
+  fonte: ActiveCurrencyCode
+- linha: 10
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <ChrgBr> ChargeBearer\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/ChrgBr
+  codigo: SLEV
+  nome: FollowingServiceLevel
+  descricao: Charges are to be applied following the rules agreed in the service level and/or scheme.
+  comentarios: As cobranças devem ser aplicadas de acordo com as regras acordadas no nível de serviço.
+  fonte: ChargeBearerType1Code
+- linha: 11
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <MndtRltdInf> MandateRelatedInformation\n\
+    \                <Tp> Type\n                                <LclInstrm> LocalInstrument\n                       \
+    \                                         <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry
+  codigo: APDN
+  nome: Pix por aproximação dinâmico
+  descricao: Utilizado quando o pagamento for iniciado por aproximação a partir de informações geradas para um QR Code
+    dinâmico.
+  comentarios: null
+  fonte: PrtryLclInstrmCode
+- linha: 12
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <MndtRltdInf> MandateRelatedInformation\n\
+    \                <Tp> Type\n                                <LclInstrm> LocalInstrument\n                       \
+    \                                         <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry
+  codigo: APES
+  nome: Pix por aproximação estático
+  descricao: Utilizado quando o pagamento for iniciado por aproximação a partir de informações geradas para um QR Code
+    estático.
+  comentarios: null
+  fonte: null
+- linha: 13
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <MndtRltdInf> MandateRelatedInformation\n\
+    \                <Tp> Type\n                                <LclInstrm> LocalInstrument\n                       \
+    \                                         <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry
+  codigo: AUTO
+  nome: Pix Automático
+  descricao: Utilizado quando o pagamento for iniciado no âmbito do Pix Automático.
+  comentarios: null
+  fonte: null
+- linha: 14
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <MndtRltdInf> MandateRelatedInformation\n\
+    \                <Tp> Type\n                                <LclInstrm> LocalInstrument\n                       \
+    \                                         <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry
+  codigo: DICT
+  nome: Inserção manual de chave Pix
+  descricao: Utilizado quando o pagamento for iniciado por meio de inserção manual de chave Pix.
+  comentarios: ''
+  fonte: null
+- linha: 15
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <MndtRltdInf> MandateRelatedInformation\n\
+    \                <Tp> Type\n                                <LclInstrm> LocalInstrument\n                       \
+    \                                         <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry
+  codigo: INIC
+  nome: Iniciado por meio de serviço de iniciação de transação de pagamento
+  descricao: Pix iniciado por meio de serviço de iniciação de transação de pagamento, nos casos em que o participante
+    possui todas as informações do usuário recebedor
+  comentarios: ''
+  fonte: null
+- linha: 16
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <MndtRltdInf> MandateRelatedInformation\n\
+    \                <Tp> Type\n                                <LclInstrm> LocalInstrument\n                       \
+    \                                         <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry
+  codigo: MANU
+  nome: Inserção manual de dados da conta transacional
+  descricao: Utilizado quando o pagamento for iniciado por meio de inserção manual dos dados da conta.
+  comentarios: null
+  fonte: null
+- linha: 17
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <MndtRltdInf> MandateRelatedInformation\n\
+    \                <Tp> Type\n                                <LclInstrm> LocalInstrument\n                       \
+    \                                         <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry
+  codigo: QRDN
+  nome: QR code dinâmico
+  descricao: Utilizado quando o pagamento for iniciado por meio de leitura de QR code dinâmico.
+  comentarios: null
+  fonte: null
+- linha: 18
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <MndtRltdInf> MandateRelatedInformation\n\
+    \                <Tp> Type\n                                <LclInstrm> LocalInstrument\n                       \
+    \                                         <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/MndtRltdInf/Tp/LclInstrm/Prtry
+  codigo: QRES
+  nome: QR code estático
+  descricao: Utilizado quando o pagamento for iniciado por meio de leitura de QR code estático.
+  comentarios: null
+  fonte: null
+- linha: 19
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <DbtrAcct> DebtorAccount\n               \
+    \ <Tp> Type\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Tp/Cd
+  codigo: CACC
+  nome: Current
+  descricao: Account used to post debits and credits when no specific account has been nominated.
+  comentarios: Conta corrente de cliente.
+  fonte: ExternalCashAccountType1Code
+- linha: 20
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <DbtrAcct> DebtorAccount\n               \
+    \ <Tp> Type\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Tp/Cd
+  codigo: OTHR
+  nome: OtherAccount
+  descricao: Account not otherwise specified.
+  comentarios: Conta transacional do Tipo PI - utilizada pelos participantes diretos do SPI para pagamentos e recebimentos
+    de obrigações e direitos próprios.
+  fonte: null
+- linha: 21
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <DbtrAcct> DebtorAccount\n               \
+    \ <Tp> Type\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Tp/Cd
+  codigo: SLRY
+  nome: Salary
+  descricao: Accounts used for salary payments.
+  comentarios: Conta-Salário. Para uso exclusivo da Secretaria do Tesouro Nacional (STN) e apenas quando se tratar de
+    <CdtrAcct>.
+  fonte: null
+- linha: 22
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <DbtrAcct> DebtorAccount\n               \
+    \ <Tp> Type\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Tp/Cd
+  codigo: SVGS
+  nome: Savings
+  descricao: Account used for savings.
+  comentarios: Conta de Poupança.
+  fonte: null
+- linha: 23
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <DbtrAcct> DebtorAccount\n               \
+    \ <Tp> Type\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/DbtrAcct/Tp/Cd
+  codigo: TRAN
+  nome: TransactingAccount
+  descricao: A transacting account is the most basic type of bank account that you can get. The main difference between
+    transaction and cheque accounts is that you usually do not get a cheque book with your transacting account and neither
+    are you offered an overdraft facility.
+  comentarios: Conta de Pagamento.
+  fonte: null
+- linha: 24
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <Purp> Purpose\n                <Cd> Code\n\
+    \n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/Purp/Cd
+  codigo: GSCB
+  nome: PurchaseSaleOfGoodsAndServicesWithCashBack
+  descricao: Transaction is related to purchase and sale of goods and services with cash back.
+  comentarios: Pix Troco.
+  fonte: ExternalPurpose1Code
+- linha: 25
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <Purp> Purpose\n                <Cd> Code\n\
+    \n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/Purp/Cd
+  codigo: IPAY
+  nome: InstantPayments
+  descricao: Transaction in which the amount is available to the payee immediately.
+  comentarios: Compra ou transferência.
+  fonte: null
+- linha: 26
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <Purp> Purpose\n                <Cd> Code\n\
+    \n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/Purp/Cd
+  codigo: IPRT
+  nome: InstantPaymentsReturn
+  descricao: Transaction in which the Return of the amount is fully or partial returned.
+  comentarios: Devolução total ou parcial ao usuário pagador no âmbito do MED 2.0 (Mecanismo Especial de Devolução),
+    quando essa devolução ocorrer a partir da conta transacional (Conta PI, conta de depósito ou conta de pagamento pré-paga)
+    do PSP do usuário que participou da cadeia de distribuição dos recursos da transação original .
+  fonte: null
+- linha: 27
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <Purp> Purpose\n                <Cd> Code\n\
+    \n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/Purp/Cd
+  codigo: OTHR
+  nome: Other
+  descricao: Other payment purpose.
+  comentarios: Pix Saque.
+  fonte: null
+- linha: 28
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <Purp> Purpose\n                <Cd> Code\n\
+    \n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/Purp/Cd
+  codigo: REFU
+  nome: Refund
+  descricao: Transaction is the payment of a refund
+  comentarios: Reembolso total ou parcial ao participante do usuário pagador no âmbito do MED (Mecanismo Especial de
+    Devolução) para o Pix Automático pela utilização de recursos próprios para ressarcimento do usuário pagador.
+  fonte: null
+- linha: 29
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <Tax> Tax\n                <Rcrd> Record\n\
+    \                                <Tp> Type\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/Tp
+  codigo: CBSSPLIT
+  nome: Identificador CBS para Split
+  descricao: Utilizado para informação do tipo de tributo CBS
+  comentarios: Contribuição Social sobre Bens e Serviços (CBS)
+  fonte: ProprietaryTaxTypeCode
+- linha: 30
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <Tax> Tax\n                <Rcrd> Record\n\
+    \                                <Tp> Type\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/Tp
+  codigo: IBSSPLIT
+  nome: Identificador IBS para Split
+  descricao: Utilizado para informação do tipo de tributo IBS
+  comentarios: Imposto sobre Bens e Serviços (IBS)
+  fonte: null
+- linha: 31
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <Tax> Tax\n                <Rcrd> Record\n\
+    \                                <Ctgy> Category\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/Ctgy
+  codigo: INF
+  nome: Tributo Informado
+  descricao: Utilizado para especificar a categoria de valor do tipo de tributo quando o valor corresponde ao inicialmente
+    declarado pelo recebedor ou pelo pagador.
+  comentarios: null
+  fonte: ProprietaryTaxCategory1Code
+- linha: 32
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <Tax> Tax\n                <Rcrd> Record\n\
+    \                                <TaxAmt> TaxAmount\n                                                           \
+    \     <TtlAmt> TotalAmount\n                                                                                    \
+    \                                            <Ccy> \n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/Tax/Rcrd/TaxAmt/TtlAmt/@Ccy
+  codigo: BRL
+  nome: Brazilian Real
+  descricao: Real (R$)
+  comentarios: null
+  fonte: ActiveOrHistoricCurrencyCode
+- linha: 33
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <RmtInf> RemittanceInformation\n         \
+    \       <Strd> Structured\n                                <RfrdDocInf> ReferredDocumentInformation\n           \
+    \                                                     <Tp> Type\n                                               \
+    \                                                                                 <CdOrPrtry> CodeOrProprietary\n\
+    \                                                                                                               \
+    \                                                                                                               \
+    \                                  <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp/CdOrPrtry/Prtry
+  codigo: AGFSS
+  nome: Agente Facilitador de Serviço de Saque
+  descricao: Pix Saque ou Pix Troco com ressarcimento de custos operacionais (RCO) de participante facilitador de serviço
+    de saque (FSS) que facilita diretamente o serviço de saque.
+  comentarios: null
+  fonte: ModalidadeAgenteCode
+- linha: 34
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <RmtInf> RemittanceInformation\n         \
+    \       <Strd> Structured\n                                <RfrdDocInf> ReferredDocumentInformation\n           \
+    \                                                     <Tp> Type\n                                               \
+    \                                                                                 <CdOrPrtry> CodeOrProprietary\n\
+    \                                                                                                               \
+    \                                                                                                               \
+    \                                  <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp/CdOrPrtry/Prtry
+  codigo: AGTEC
+  nome: Agente Estabelecimento Comercial
+  descricao: Pix Saque ou Pix Troco com ressarcimento de custos operacionais (RCO) de agente de saque que é um estabelecimento
+    comercial.
+  comentarios: null
+  fonte: null
+- linha: 35
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <RmtInf> RemittanceInformation\n         \
+    \       <Strd> Structured\n                                <RfrdDocInf> ReferredDocumentInformation\n           \
+    \                                                     <Tp> Type\n                                               \
+    \                                                                                 <CdOrPrtry> CodeOrProprietary\n\
+    \                                                                                                               \
+    \                                                                                                               \
+    \                                  <Prtry> Proprietary\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocInf/Tp/CdOrPrtry/Prtry
+  codigo: AGTOT
+  nome: Agente Outra Espécie de Pessoa Jurídica ou Correspondente no País
+  descricao: Pix Saque ou Pix Troco com ressarcimento de custos operacionais (RCO) de agente de saque que é outra espécie
+    de pessoa jurídica ou correspondente no País
+  comentarios: null
+  fonte: null
+- linha: 36
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <RmtInf> RemittanceInformation\n         \
+    \       <Strd> Structured\n                                <RfrdDocAmt> ReferredDocumentAmount\n                \
+    \                                                <AdjstmntAmtAndRsn> AdjustmentAmountAndReason\n                \
+    \                                                                                                               \
+    \ <Rsn> Reason\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocAmt/AdjstmntAmtAndRsn/Rsn
+  codigo: VLCP
+  nome: Valor da compra
+  descricao: Valor da compra nas transações do tipo Pix Troco.
+  comentarios: null
+  fonte: RsnAmtCode
+- linha: 37
+  elemento: "\n<CdtTrfTxInf> CreditTransferTransactionInformation\n        <RmtInf> RemittanceInformation\n         \
+    \       <Strd> Structured\n                                <RfrdDocAmt> ReferredDocumentAmount\n                \
+    \                                                <AdjstmntAmtAndRsn> AdjustmentAmountAndReason\n                \
+    \                                                                                                               \
+    \ <Rsn> Reason\n\n"
+  caminhos:
+  - FIToFICstmrCdtTrf/CdtTrfTxInf/RmtInf/Strd/RfrdDocAmt/AdjstmntAmtAndRsn/Rsn
+  codigo: VLDN
+  nome: Valor do recurso em espécie disponibilizado
+  descricao: Recurso em espécie disponibilizado ao usuário pagador.
+  comentarios: null
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - pacs.008_COMP_TROCO_1_msg.xml
+  - linha: 3
+    valores:
+    - pacs.008_CONTA_1_msg.xml
+  - linha: 4
+    valores:
+    - pacs.008_CONTA_10_msg.xml
+  - linha: 5
+    valores:
+    - pacs.008_DINH_ESPEC_1_msg.xml
+  - linha: 6
+    valores:
+    - pacs.008_END_1_msg.xml
+  - linha: 7
+    valores:
+    - pacs.008_END_10_msg.xml
+  - linha: 8
+    valores:
+    - pacs.008_SplitPayment.xml

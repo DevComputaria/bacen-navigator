@@ -1,0 +1,87 @@
+id: spi:5.13.2:admi.004
+planilha: xlsx/ADMI004.xlsx
+versao_spi: '1.2'
+xsd: xsd/admi.004.spi.1.2.xsd
+namespace: https://www.bcb.gov.br/pi/admi.004/1.2
+iso20022: admi.004.001.02
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: SysEvtNtfctn
+  xml: SysEvtNtfctn
+  nivel: 0
+  elemento: ' <SysEvtNtfctn>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: SysEvtNtfctn/EvtInf
+  xml: SysEvtNtfctn/EvtInf
+  nivel: 1
+  elemento: EventInformation <EvtInf>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Detailed information about a system event.
+  comentarios: Informações detalhadas sobre um evento do sistema.
+  regra_br: null
+- linha: 4
+  caminho: SysEvtNtfctn/EvtInf/EvtCd
+  xml: SysEvtNtfctn/EvtInf/EvtCd
+  nivel: 2
+  elemento: '    EventCode <EvtCd>'
+  nome_br: SPI
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Proprietary code used to specify an event that occurred in a system.
+  comentarios: Código proprietário para especificar um evento ocorrido no sistema
+  regra_br: Campo de uso exclusivo do SPI. Deve ser preenchido com o valor = 'SPI'.
+- linha: 5
+  caminho: SysEvtNtfctn/EvtInf/EvtDesc
+  xml: SysEvtNtfctn/EvtInf/EvtDesc
+  nivel: 2
+  elemento: '    EventDescription <EvtDesc>'
+  nome_br: aviso
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 1000 caracteres alfanuméricos
+  definicao: Free text used to describe an event which occurred in a system.
+  comentarios: Descrição de evento ocorrido no sistema
+  regra_br: Campo de uso exclusivo do SPI. Descrição detalhada do evento ocorrido no SPI.
+dominios:
+- linha: 3
+  elemento: '
+
+    <EvtCd> EventCode
+
+
+    '
+  caminhos:
+  - SysEvtNtfctn/EvtInf/EvtCd
+  codigo: SPI
+  nome: null
+  descricao: null
+  comentarios: null
+  fonte: EvtCdType
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - admi.004_msg.xml

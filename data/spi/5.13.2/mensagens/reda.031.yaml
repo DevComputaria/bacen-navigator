@@ -1,0 +1,177 @@
+id: spi:5.13.2:reda.031
+planilha: xlsx/REDA031.xlsx
+versao_spi: '1.2'
+xsd: xsd/reda.031.spi.1.2.xsd
+namespace: https://www.bcb.gov.br/pi/reda.031/1.2
+iso20022: reda.031.001.01
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: PtyDeltnReq
+  xml: PtyDeltnReq
+  nivel: 0
+  elemento: ' <PtyDeltnReq>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: PtyDeltnReq/MsgHdr
+  xml: PtyDeltnReq/MsgHdr
+  nivel: 1
+  elemento: MessageHeader <MsgHdr>
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Common business identification for the message.
+  comentarios: Cabeçalho
+  regra_br: null
+- linha: 4
+  caminho: PtyDeltnReq/MsgHdr/MsgId
+  xml: PtyDeltnReq/MsgHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition:Point to point reference, as assigned by the sender, to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party for a pre-agreed
+    period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n- M:  fixo (1 caractere); \n- xxxxxxxx:  ISPB\
+    \ do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9]{23}; \nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: PtyDeltnReq/MsgHdr/CreDtTm
+  xml: PtyDeltnReq/MsgHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao sistema de liquidação,
+    ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: PtyDeltnReq/SysPtyId
+  xml: PtyDeltnReq/SysPtyId
+  nivel: 1
+  elemento: SystemPartyIdentification <SysPtyId>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification, as assigned by the executing system, to unambiguously identify the party to be deleted.
+  comentarios: null
+  regra_br: null
+- linha: 7
+  caminho: PtyDeltnReq/SysPtyId/Id
+  xml: PtyDeltnReq/SysPtyId/Id
+  nivel: 2
+  elemento: '    Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification to unambiguously identify the party within the system.
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: PtyDeltnReq/SysPtyId/Id/Id
+  xml: PtyDeltnReq/SysPtyId/Id/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of the party.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: PtyDeltnReq/SysPtyId/Id/Id/PrtryId
+  xml: PtyDeltnReq/SysPtyId/Id/Id/PrtryId
+  nivel: 4
+  elemento: '            ProprietaryIdentification <PrtryId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identifier, as assigned to a financial institution using a proprietary identification
+    scheme.
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: PtyDeltnReq/SysPtyId/Id/Id/PrtryId/Id
+  xml: PtyDeltnReq/SysPtyId/Id/Id/PrtryId/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: participanteIndireto
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Proprietary information, often a code, issued by the data source scheme issuer.
+  comentarios: Identificação do participante indireto para o qual a prestação do serviço de liquidação será encerrada.
+  regra_br: O campo deve ser preenchido com o ISPB do participante indireto para o qual a prestação do serviço de liquidação
+    será encerrada.
+- linha: 11
+  caminho: PtyDeltnReq/SysPtyId/Id/Id/PrtryId/Issr
+  xml: PtyDeltnReq/SysPtyId/Id/Id/PrtryId/Issr
+  nivel: 5
+  elemento: '                Issuer <Issr>'
+  nome_br: BCB
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Entity that assigns the identification.
+  comentarios: Entidade Emissora da Identificação
+  regra_br: Deve ser preenchido com a opção estabelecida na tabela de domínios.
+dominios:
+- linha: 3
+  elemento: "\n<SysPtyId> SystemPartyIdentification\n        <PrtryId> ProprietaryIdentification\n                <Issr>\
+    \ Issuer\n\n"
+  caminhos:
+  - PtyDeltnReq/SysPtyId/Id/Id/PrtryId/Issr
+  codigo: BCB
+  nome: Banco Central do Brasil
+  descricao: Entidade Emissora da Identificação ISPB
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: IssrType
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - reda.031_msg.xml
