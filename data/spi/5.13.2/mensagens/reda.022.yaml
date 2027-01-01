@@ -1,0 +1,552 @@
+id: spi:5.13.2:reda.022
+planilha: xlsx/REDA022.xlsx
+versao_spi: '1.4'
+xsd: xsd/reda.022.spi.1.4.xsd
+namespace: https://www.bcb.gov.br/pi/reda.022/1.4
+iso20022: reda.022.001.01
+grupos_xsd:
+- ReqdModChave
+- ReqdModContato
+- ReqdModCpf
+- ReqdModDiretor
+campos:
+- linha: 2
+  caminho: PtyModReq
+  xml: PtyModReq
+  nivel: 0
+  elemento: ' <PtyModReq>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: Código da mensagem
+  regra_br: null
+- linha: 3
+  caminho: PtyModReq/MsgHdr
+  xml: PtyModReq/MsgHdr
+  nivel: 1
+  elemento: MessageHeader <MsgHdr>
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Common business identification for the message.
+  comentarios: Cabeçalho
+  regra_br: null
+- linha: 4
+  caminho: PtyModReq/MsgHdr/MsgId
+  xml: PtyModReq/MsgHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition:Point to point reference, as assigned by the sender, to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party for a pre-agreed
+    period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n-  M: fixo (1 caractere); \n- xxxxxxxx: ISPB\
+    \ do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk: 23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9]{23};\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: PtyModReq/MsgHdr/CreDtTm
+  xml: PtyModReq/MsgHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao sistema de liquidação,
+    ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: PtyModReq/SysPtyId
+  xml: PtyModReq/SysPtyId
+  nivel: 1
+  elemento: SystemPartyIdentification <SysPtyId>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification, as assigned by the executing system, to unambiguously identify the party to be modified.
+  comentarios: null
+  regra_br: null
+- linha: 7
+  caminho: PtyModReq/SysPtyId/Id
+  xml: PtyModReq/SysPtyId/Id
+  nivel: 2
+  elemento: '    Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification to unambiguously identify the party within the system.
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: PtyModReq/SysPtyId/Id/Id
+  xml: PtyModReq/SysPtyId/Id/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of the party.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: PtyModReq/SysPtyId/Id/Id/PrtryId
+  xml: PtyModReq/SysPtyId/Id/Id/PrtryId
+  nivel: 4
+  elemento: '            ProprietaryIdentification <PrtryId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identifier, as assigned to a financial institution using a proprietary identification
+    scheme.
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: PtyModReq/SysPtyId/Id/Id/PrtryId/Id
+  xml: PtyModReq/SysPtyId/Id/Id/PrtryId/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: participanteDireto
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Proprietary information, often a code, issued by the data source scheme issuer.
+  comentarios: Identificação do participante solicitante.
+  regra_br: O campo deve ser preenchido com o ISPB do participante direto que solicita a atualização dos contatos da
+    instituição.
+- linha: 11
+  caminho: PtyModReq/SysPtyId/Id/Id/PrtryId/Issr
+  xml: PtyModReq/SysPtyId/Id/Id/PrtryId/Issr
+  nivel: 5
+  elemento: '                Issuer <Issr>'
+  nome_br: BCB
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Entity that assigns the identification.
+  comentarios: Entidade Emissora da identificação
+  regra_br: O campo deve ser preenchido com as opções estabelecidas na tabela de domínios.
+- linha: 12
+  caminho: PtyModReq/Mod
+  xml: PtyModReq/Mod
+  nivel: 1
+  elemento: Modification <Mod>
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[4..4]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identifies the list of requested modifications to be executed by the system.
+  comentarios: null
+  regra_br: null
+- linha: 13
+  caminho: PtyModReq/Mod/ScpIndctn
+  xml: PtyModReq/Mod/ScpIndctn
+  nivel: 2
+  elemento: '    ScopeIndication <ScpIndctn>'
+  nome_br: tipoModificacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies the type of requested modification.
+  comentarios: Especificação do tipo de modificação solicitada.
+  regra_br: O campo deve ser preenchido com as opções estabelecidas na tabela de domínios.
+- linha: 14
+  caminho: PtyModReq/Mod/ReqdMod
+  xml: PtyModReq/Mod/ReqdMod
+  nivel: 2
+  elemento: '    RequestedModification <ReqdMod>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the set of elements to be modified for the party reference data.
+  comentarios: ''
+  regra_br: ''
+- linha: 15
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls
+  nivel: 3
+  elemento: '        ContactDetails <CtctDtls>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: '{Or'
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the options on how to contact the party.
+  comentarios: ''
+  regra_br: null
+- linha: 16
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModContato
+  xml: null
+  nivel: 4
+  elemento: '             <ReqdModContato>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: '{Or'
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the set of elements to be modified for the party reference data.
+  comentarios: null
+  regra_br: null
+- linha: 17
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModContato/PhneNb
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls/PhneNb
+  nivel: 5
+  elemento: '                PhoneNumber <PhneNb>'
+  nome_br: telefone01Responsavel
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 30 caracteres alfanuméricos/especiais, sem espaços.
+  definicao: Collection of information that identifies a phone number, as defined by telecom services.
+  comentarios: Telefone de contato 1
+  regra_br: 'Formato ISO: inicia com "+", seguido do código DDI do país com 1 a 4 números, caractere especial " - ",
+    e código de área DDD, seguido do número de telefone. Exemplo: +55-6144444444.'
+- linha: 18
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModContato/MobNb
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls/MobNb
+  nivel: 5
+  elemento: '                MobileNumber <MobNb>'
+  nome_br: telefone02Responsavel
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 30 caracteres alfanuméricos/especiais, sem espaços.
+  definicao: Collection of information that identifies a mobile phone number, as defined by telecom services.
+  comentarios: Telefone de contato 2
+  regra_br: 'Formato ISO: inicia com "+", seguido do código DDI do país com 1 a 4 números, caractere especial " - ",
+    e código de área DDD, seguido do número de telefone. Exemplo: +55-6144444444.'
+- linha: 19
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModContato/FaxNb
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls/FaxNb
+  nivel: 5
+  elemento: '                FaxNumber <FaxNb>'
+  nome_br: telefone03Responsavel
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 30 caracteres alfanuméricos/especiais, sem espaços.
+  definicao: Collection of information that identifies a FAX number, as defined by telecom services.
+  comentarios: Telefone de contato 3
+  regra_br: 'Formato ISO: inicia com "+", seguido do código DDI do país com 1 a 4 números, caractere especial " - ",
+    e código de área DDD, seguido do número de telefone. Exemplo: +55-6144444444.'
+- linha: 20
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModContato/EmailAdr
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls/EmailAdr
+  nivel: 5
+  elemento: '                EmailAddress <EmailAdr>'
+  nome_br: emailParaInformeSPI
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 77 caracteres alfanuméricos/especiais
+  definicao: Address for electronic mail (e-mail).
+  comentarios: E-mail de contato
+  regra_br: 'Formato do email: contém "@", tamanho máximo de 77 caracteres.'
+- linha: 21
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModContato/Rspnsblty
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls/Rspnsblty
+  nivel: 5
+  elemento: '                Responsibility <Rspnsblty>'
+  nome_br: tipoResponsavel
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 10 caracteres alfanuméricos
+  definicao: Role of a person in an organisation.
+  comentarios: Tipo do responsável pelo participante
+  regra_br: 'Deve ser preenchido com a opção: CONTATOPSP.'
+- linha: 22
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModDiretor
+  xml: null
+  nivel: 4
+  elemento: '             <ReqdModDiretor>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: Or}
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the set of elements to be modified for the party reference data.
+  comentarios: null
+  regra_br: null
+- linha: 23
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModDiretor/Nm
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls/Nm
+  nivel: 5
+  elemento: '                Name <Nm>'
+  nome_br: nomeDiretor
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 140 caracteres alfanuméricos
+  definicao: Name of the party responsible.
+  comentarios: Nome
+  regra_br: Nome completo.
+- linha: 24
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModDiretor/PhneNb
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls/PhneNb
+  nivel: 5
+  elemento: '                PhoneNumber <PhneNb>'
+  nome_br: telefone01Diretor
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 30 caracteres alfanuméricos/especiais, sem espaços.
+  definicao: Collection of information that identifies a phone number, as defined by telecom services.
+  comentarios: Telefone de contato 1
+  regra_br: 'Formato ISO: inicia com "+", seguido do código DDI do país com 1 a 4 números, caractere especial " - ",
+    e código de área DDD, seguido do número de telefone. Exemplo: +55-6144444444.'
+- linha: 25
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModDiretor/MobNb
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls/MobNb
+  nivel: 5
+  elemento: '                MobileNumber <MobNb>'
+  nome_br: telefone02Diretor
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 30 caracteres alfanuméricos/especiais, sem espaços.
+  definicao: Collection of information that identifies a mobile phone number, as defined by telecom services.
+  comentarios: Telefone de contato 2
+  regra_br: 'Formato ISO: inicia com "+", seguido do código DDI do país com 1 a 4 números, caractere especial " - ",
+    e código de área DDD, seguido do número de telefone. Exemplo: +55-6144444444.'
+- linha: 26
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModDiretor/EmailAdr
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls/EmailAdr
+  nivel: 5
+  elemento: '                EmailAddress <EmailAdr>'
+  nome_br: emailDiretor
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 77 caracteres alfanuméricos/especiais
+  definicao: Address for electronic mail (e-mail).
+  comentarios: E-mail de contato
+  regra_br: 'Formato do email: contém "@", tamanho máximo de 77 caracteres.'
+- linha: 27
+  caminho: PtyModReq/Mod/ReqdMod/CtctDtls/ReqdModDiretor/Rspnsblty
+  xml: PtyModReq/Mod/ReqdMod/CtctDtls/Rspnsblty
+  nivel: 5
+  elemento: '                Responsibility <Rspnsblty>'
+  nome_br: tipoResponsavel
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 10 caracteres alfanuméricos
+  definicao: Role of a person in an organisation.
+  comentarios: Tipo do responsável pelo participante
+  regra_br: 'Deve ser preenchido com a opção: DIRETORPSP.'
+- linha: 28
+  caminho: PtyModReq/Mod/ReqdMod/ReqdModChave
+  xml: null
+  nivel: 3
+  elemento: '         <ReqdModChave>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: Or
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the set of elements to be modified for the party reference data.
+  comentarios: null
+  regra_br: null
+- linha: 29
+  caminho: PtyModReq/Mod/ReqdMod/ReqdModChave/TechAdr
+  xml: PtyModReq/Mod/ReqdMod/TechAdr
+  nivel: 4
+  elemento: '            TechnicalAddress <TechAdr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique technical address to unambiguously identify a party for receiving messages from the executing system.
+  comentarios: null
+  regra_br: null
+- linha: 30
+  caminho: PtyModReq/Mod/ReqdMod/ReqdModChave/TechAdr/TechAdr
+  xml: PtyModReq/Mod/ReqdMod/TechAdr/TechAdr
+  nivel: 5
+  elemento: '                TechnicalAddress <TechAdr>'
+  nome_br: palavraChave
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Technical address of the party is defined in a free text format.
+  comentarios: Palavra-chave para verificação de autenticidade do funcionário responsável pela gestão da Conta PI
+  regra_br: Recomenda-se a escolha de palavra-chave que seja fácil de ser lida e compreendida por telefone.
+- linha: 31
+  caminho: PtyModReq/Mod/ReqdMod/ReqdModCpf
+  xml: null
+  nivel: 3
+  elemento: '         <ReqdModCpf>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: Or}
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the set of elements to be modified for the party reference data.
+  comentarios: null
+  regra_br: null
+- linha: 32
+  caminho: PtyModReq/Mod/ReqdMod/ReqdModCpf/MktSpcfcAttr
+  xml: PtyModReq/Mod/ReqdMod/MktSpcfcAttr
+  nivel: 4
+  elemento: '            MarketSpecificAttribute <MktSpcfcAttr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Additional attributes defined by a central security depositary for a party.
+  comentarios: null
+  regra_br: null
+- linha: 33
+  caminho: PtyModReq/Mod/ReqdMod/ReqdModCpf/MktSpcfcAttr/Nm
+  xml: PtyModReq/Mod/ReqdMod/MktSpcfcAttr/Nm
+  nivel: 5
+  elemento: '                Name <Nm>'
+  nome_br: nomeAtributo
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 10 caracteres alfanuméricos
+  definicao: Specifies the name of the market-specific attribute.
+  comentarios: Nome do atributo
+  regra_br: 'Deve ser preenchido com a opção: CPFDIRETOR.'
+- linha: 34
+  caminho: PtyModReq/Mod/ReqdMod/ReqdModCpf/MktSpcfcAttr/Val
+  xml: PtyModReq/Mod/ReqdMod/MktSpcfcAttr/Val
+  nivel: 5
+  elemento: '                Value <Val>'
+  nome_br: cpfDiretor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos
+  definicao: Specifies the value of the market-specific attribute.
+  comentarios: Número de inscrição CPF do Diretor estatutário ou ocupante de cargo de administração equivalente responsável
+    pelo cumprimento das normas relativas ao SPI e à Conta PI
+  regra_br: O CPF deve ser informado com dígito verificador, sem pontos ou traços.
+dominios:
+- linha: 3
+  elemento: "\n<SysPtyId> SystemPartyIdentification\n        <PrtryId> ProprietaryIdentification\n                <Issr>\
+    \ Issuer\n\n"
+  caminhos:
+  - PtyModReq/SysPtyId/Id/Id/PrtryId/Issr
+  codigo: BCB
+  nome: Banco Central do Brasil
+  descricao: Entidade Emissora da Identificação ISPB
+  comentarios: ''
+  fonte: IssrCode
+- linha: 4
+  elemento: "\n<Mod> Modification\n        <ScpIndctn> ScopeIndication\n\n"
+  caminhos:
+  - PtyModReq/Mod/ScpIndctn
+  codigo: INSE
+  nome: InsertNewDataSet
+  descricao: Insert a new set of data.
+  comentarios: Registro de novos dados
+  fonte: DataModification1Code
+- linha: 5
+  elemento: "\n<Mod> Modification\n        <ReqdMod> RequestedModification\n                <CtctDtls> ContactDetails\n\
+    \                                <ReqdModContato> \n                                                            \
+    \    <Rspnsblty> Responsibility\n\n"
+  caminhos:
+  - PtyModReq/Mod/ReqdMod/CtctDtls/Rspnsblty
+  codigo: CONTATOPSP
+  nome: Funcionários responsáveis pela gestão da Conta PI de titularidade da instituição
+  descricao: Tipo do responsável pelo participante
+  comentarios: null
+  fonte: RspnsbltyCode
+- linha: 6
+  elemento: "\n<Mod> Modification\n        <ReqdMod> RequestedModification\n                <CtctDtls> ContactDetails\n\
+    \                                <ReqdModContato> \n                                                            \
+    \    <Rspnsblty> Responsibility\n\n"
+  caminhos:
+  - PtyModReq/Mod/ReqdMod/CtctDtls/Rspnsblty
+  codigo: DIRETORPSP
+  nome: Diretor estatutário ou ocupante de cargo de administração equivalente que seja o responsável pelo
+  descricao: Tipo do responsável pelo participante
+  comentarios: null
+  fonte: null
+- linha: 7
+  elemento: "\n<Mod> Modification\n        <ReqdMod> RequestedModification\n                <ReqdModCpf> \n         \
+    \                       <MktSpcfcAttr> MarketSpecificAttribute\n                                                \
+    \                <Nm> Name\n\n"
+  caminhos:
+  - PtyModReq/Mod/ReqdMod/MktSpcfcAttr/Nm
+  codigo: CPFDIRETOR
+  nome: CPF do diretor estatutário ou ocupante de cargo de administração equivalente que seja o responsável
+  descricao: Nome do atributo específico do diretor estatutário ou ocupante de cargo de administração equivalente que
+    seja o responsável pelo cumprimento das normas relativas ao SPI e à Conta PI
+  comentarios: null
+  fonte: NmCode
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - reda.022_msg.xml

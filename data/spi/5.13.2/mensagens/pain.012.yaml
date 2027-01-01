@@ -1,0 +1,1517 @@
+id: spi:5.13.2:pain.012
+planilha: xlsx/PAIN012.xlsx
+versao_spi: '1.4'
+xsd: xsd/pain.012.spi.1.4.xsd
+namespace: https://www.bcb.gov.br/pi/pain.012/1.4
+iso20022: pain.012.001.07
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: MndtAccptncRpt
+  xml: MndtAccptncRpt
+  nivel: 0
+  elemento: ' <MndtAccptncRpt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: MndtAccptncRpt/GrpHdr
+  xml: MndtAccptncRpt/GrpHdr
+  nivel: 1
+  elemento: ' <GrpHdr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 4
+  caminho: MndtAccptncRpt/GrpHdr/MsgId
+  xml: MndtAccptncRpt/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Point to point reference, as assigned by the instructing party, and sent to the instructed party, to unambiguously
+    identify the message. The instructing party has to make sure that MessageIdentification is unique per instructed
+    party for a pre-agreed period.
+  comentarios: Identificação única de cada mensagem enviada.
+  regra_br: "Deve ser preenchido no formato padrão \"Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk\" (32 caracteres; case sensitive,\
+    \ isso é, diferencia letras maiúsculas e minúsculas). Considerando que:\n - \"M\":  fixo (1 caractere); \n - \"xxxxxxxx\"\
+    :  ISPB do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n - \"kkkkkkkkkkkkkkkkkkkkkkk\":  23 caracteres\
+    \ alfanuméricos [a-z|A-Z|0-9]{23};\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja\
+    \ único, não se repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: MndtAccptncRpt/GrpHdr/CreDtTm
+  xml: MndtAccptncRpt/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao SPI, ou data e hora
+    de criação da mensagem pelo SPI durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 6
+  caminho: MndtAccptncRpt/GrpHdr/InstgAgt
+  xml: MndtAccptncRpt/GrpHdr/InstgAgt
+  nivel: 2
+  elemento: '    InstructingAgent <InstgAgt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Agent that instructs the next party in the chain to carry out an instruction.
+  comentarios: null
+  regra_br: null
+- linha: 7
+  caminho: MndtAccptncRpt/GrpHdr/InstgAgt/FinInstnId
+  xml: MndtAccptncRpt/GrpHdr/InstgAgt/FinInstnId
+  nivel: 3
+  elemento: '        FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under na internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: MndtAccptncRpt/GrpHdr/InstgAgt/FinInstnId/ClrSysMmbId
+  xml: MndtAccptncRpt/GrpHdr/InstgAgt/FinInstnId/ClrSysMmbId
+  nivel: 4
+  elemento: '            ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: MndtAccptncRpt/GrpHdr/InstgAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: MndtAccptncRpt/GrpHdr/InstgAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 5
+  elemento: '                MemberIdentification <MmbId>'
+  nome_br: participanteEmissor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Preenchido com o ISPB do participante emissor da mensagem. O SPI irá utilizar esse campo para, por meio
+    de um procedimento interno, identificar as contrapartes destinatárias da mensagem.
+  regra_br: Deve ser preenchido com o ISPB do participante direto emissor da mensagem.
+- linha: 10
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls
+  xml: MndtAccptncRpt/UndrlygAccptncDtls
+  nivel: 1
+  elemento: ' <UndrlygAccptncDtls>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: O número máximo de repetições para o <UndrlygAccptncDtls> será igual a 10.
+- linha: 11
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt
+  nivel: 2
+  elemento: '    AcceptanceResult <AccptncRslt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides detailed information on the acceptance result.
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/Accptd
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/Accptd
+  nivel: 3
+  elemento: '        Accepted <Accptd>'
+  nome_br: status
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Boolean
+  tamanho_br: YesNoIndicator
+  definicao: Indicates whether the mandate request was accepted or rejected.
+  comentarios: Indica se a solicitação de confirmação (pain.009) ou de cancelamento (pain.011) da recorrência para pagamentos
+    periódicos foi aceita pelo participante ou se o usuário pagador confirmou a recorrência para pagamentos periódicos,
+    ou se a confirmação do usuário pagador foi aceita pelo participante do usuário recebedor.
+  regra_br: Campo obrigatório. Preenchido com 'true' ou 'false'. Caso seja preenchido com 'false', os campos do Supplementary
+    Data não devem ser preenchidos.
+- linha: 13
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn
+  nivel: 3
+  elemento: '        RejectReason <RjctRsn>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: 'Specifies the reason for the rejection of a mandate request.
+
+    Reason, in a proprietary form.'
+  comentarios: null
+  regra_br: null
+- linha: 14
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  nivel: 4
+  elemento: '            Proprietary <Prtry>'
+  nome_br: motivoRejeicao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres
+  definicao: null
+  comentarios: Especifica o motivo de rejeição de uma solicitação.
+  regra_br: Caso o campo 'status' seja igual a 'true', esse campo não deve ser preenchido. Caso o campo 'status' seja
+    igual a 'false', seu preenchimento é obrigatório com uma das opções estabelecidas na Tabela de Domínios.
+- linha: 15
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt
+  nivel: 2
+  elemento: '    OriginalMandate <OrgnlMndt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides the original mandate data.
+  comentarios: null
+  regra_br: null
+- linha: 16
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt
+  nivel: 3
+  elemento: '        OriginalMandate <OrgnlMndt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 17
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/MndtId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/MndtId
+  nivel: 4
+  elemento: '            MandateIdentification <MndtId>'
+  nome_br: idRecorrencia
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 29 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the responsible party (such as the creditor) or agent (such as the
+    debtor agent), to unambiguously identify the mandate.
+  comentarios: Identifica a recorrência para pagamentos periódicos objeto da solicitação de confirmação ou de cancelamento.
+  regra_br: "ID da recorrência: \"RRxxxxxxxxyyyyMMddkkkkkkkkkkk\" (29 caracteres; \"case sensitive\", isso é, diferencia\
+    \ letras maiúsculas e minúsculas), sendo:\n - \"R\" ou \"C\": fixo (1 caractere). \"R\" caso a recorrência tenha\
+    \ sido criada dentro do Pix, ou \"C\" caso tenha sido criada pela trilha do Open Finance;\n - \"R\" ou \"N\": fixo\
+    \ (1 caractere). R caso a recorrência permita o agendamento de novas tentativas de pagamento pós vencimento, ou N\
+    \ caso não permita novas tentativas.\n- \"xxxxxxxx\":  identificação do agente que presta serviço para o usuário\
+    \ recebedor que gerou o <Id>, podendo ser: o ISPB do participante direto, o ISPB do participante indireto ou os 8\
+    \ primeiros caracteres do CNPJ do prestador de serviço de iniciação (8 caracteres alfanuméricos [0-9A-Z]{8});\n -\
+    \ \"yyyyMMdd\":  data (8 caracteres) de criação da recorrência. Para a definição da respectiva data deve ser considerado\
+    \ o Horário de Brasília (BRT);\n - \"kkkkkkkkkkk\":  sequencial criado pelo agente que gerou o <Id> (11 caracteres\
+    \ alfanuméricos [a-z|A-Z|0-9]{11}). Deve ser único dentro de cada \"yyyyMMdd\".\n\nDessa forma, o ID da recorrência\
+    \ deve ser formado de acordo com um dos tipos a seguir:\n- \"RRxxxxxxxxyyyyMMddkkkkkkkkkkk\"; para recorrência criada\
+    \ dentro do Pix e que permite novas tentativas de pagamento pós vencimento; ou\n - \"RNxxxxxxxxyyyyMMddkkkkkkkkkkk\"\
+    ; para recorrência criada dentro do Pix e que não permite novas tentativas de pagamento pós vencimento; ou\n - \"\
+    CRxxxxxxxxyyyyMMddkkkkkkkkkkk\"; para recorrência criada pela trilha do Open Finance e que permite novas tentativas\
+    \ de pagamento pós vencimento; ou\n - \"CNxxxxxxxxyyyyMMddkkkkkkkkkkk\"; para recorrência criada pela trilha do Open\
+    \ Finance e que não permite novas tentativas de pagamento pós vencimento."
+- linha: 18
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/MndtReqId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/MndtReqId
+  nivel: 4
+  elemento: '            MandateRequestIdentification <MndtReqId>'
+  nome_br: idInformacaoStatus
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 29 caracteres alfanuméricos
+  definicao: Identification for the mandate request, as assigned by the initiating party.
+  comentarios: Identificação única da informação de status. Esse campo deverá ser utilizado para controle de idempotência.
+  regra_br: 'ID da informação de status de recorrência: "ISxxxxxxxxyyyyMMddkkkkkkkkkkk" (29 caracteres; "case sensitive",
+    isso é, diferencia letras maiúsculas e minúsculas), sendo:
+
+    - "IS":  fixo (2 caracteres);
+
+    - "xxxxxxxx":  ISPB do agente que envia a mensagem pain.012;
+
+    - "yyyyMMdd":  data (8 caracteres) de criação da mensagem pain.012 de informação de status da recorrência. Para a
+    definição da respectiva data deve ser considerado o Horário de Brasília (BRT);
+
+    - "kkkkkkkkkkk":  sequencial criado pelo agente que gerou a mensagem pain.012 (11 caracteres alfanuméricos [a-z|A-Z|0-9]).
+    Deve ser único dentro de cada "yyyyMMdd".'
+- linha: 19
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs
+  nivel: 4
+  elemento: '            Occurrences <Ocrncs>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides details of the duration of the mandate and occurrence of the underlying transactions.
+  comentarios: null
+  regra_br: null
+- linha: 20
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/SeqTp
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/SeqTp
+  nivel: 5
+  elemento: '                SequenceType <SeqTp>'
+  nome_br: tipoRecorrencia
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Identifies the underlying transaction sequence as either recurring or one-off.
+  comentarios: Campo obrigatório usado para indicar que se trata de recorrência para os pagamentos periódicos.
+  regra_br: Campo obrigatório. Preenchido com 'RCUR'.
+- linha: 21
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/Frqcy
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/Frqcy
+  nivel: 5
+  elemento: '                Frequency <Frqcy>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Regularity with which instructions are to be created and processed.
+  comentarios: null
+  regra_br: null
+- linha: 22
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/Frqcy/Tp
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/Frqcy/Tp
+  nivel: 6
+  elemento: '                    Type <Tp>'
+  nome_br: tipoFrequencia
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies a frequency in terms of a specified period type.
+  comentarios: Determina se a periodicidade é mensal, anual etc. A combinação desse campo com as datas finais e iniciais
+    do pagamento periódico indica a quantidade de parcelas e as datas de débito recorrente.
+  regra_br: Campo obrigatório. Preenchido com uma das opções da Tabela de Domínios.
+- linha: 23
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/FrstColltnDt
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/FrstColltnDt
+  nivel: 5
+  elemento: '                FirstCollectionDate <FrstColltnDt>'
+  nome_br: dataInicialRecorrencia
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Date
+  tamanho_br: YYYY-MM-DD
+  definicao: Date of the first collection of a direct debit as per the mandate.
+  comentarios: Data prevista do primeiro pagamento.
+  regra_br: Campo obrigatório. Para a definição da respectiva data deve ser considerado o Horário de Brasília (BRT).
+- linha: 24
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/FnlColltnDt
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/FnlColltnDt
+  nivel: 5
+  elemento: '                FinalCollectionDate <FnlColltnDt>'
+  nome_br: dataFinalRecorrencia
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Date
+  tamanho_br: YYYY-MM-DD
+  definicao: Date of the final collection of a direct debit as per the mandate.
+  comentarios: Data prevista do último pagamento.
+  regra_br: 'Campo opcional que deve ser preenchido para autorizações com vigência pré-definida, devendo ser compatível
+    com os valores informados em tipoFrequencia e a dataInicialRecorrencia. Não deve ser preenchido para autorizações
+    por tempo indeterminado.
+
+
+    Para a definição da respectiva data deve ser considerado o Horário de Brasília (BRT).'
+- linha: 25
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/TrckgInd
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/TrckgInd
+  nivel: 4
+  elemento: '            TrackingIndicator <TrckgInd>'
+  nome_br: indicadorObrigatorioOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Boolean
+  tamanho_br: 5 caracteres
+  definicao: Specifies whether the direct debit instructions should be automatically re-submitted periodically when bilaterally
+    agreed.
+  comentarios: Campo obrigatório. Sempre será preenchido com 'false', indicando que não será necessário confirmar a autorização
+    antes de cada novo pagamento.
+  regra_br: Campo obrigatório. Deve ser preenchido com 'false'.
+- linha: 26
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/ColltnAmt
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/ColltnAmt
+  nivel: 4
+  elemento: '            CollectionAmount <ColltnAmt>'
+  nome_br: valor
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e; · Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados
+    por ponto)'
+  definicao: Fixed amount to be collected from the debtor's account.
+  comentarios: Campo opcional para informar o valor dos pagamentos.
+  regra_br: Campo opcional, deve ser preenchido apenas quando o valor dos pagamentos for fixo ou não for sujeito a alteração
+    durante a vigência da autorização. O atributo Ccy é obrigatório e preenchido com "BRL". Deve ser preenchido com valores
+    positivos diferentes de zero.
+- linha: 27
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr
+  nivel: 4
+  elemento: '            Creditor <Cdtr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: ''
+  definicao: Party that signs the mandate and to whom an amount of money is due.
+  comentarios: null
+  regra_br: null
+- linha: 28
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr/Nm
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr/Nm
+  nivel: 5
+  elemento: '                Name <Nm>'
+  nome_br: nomeUsuarioRecebedor
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 140 caracteres
+  definicao: Name by which a party is known and which is usually used to identify that party.
+  comentarios: Razão social ou nome fantasia do usuário recebedor, registrados na forma da legislação em vigor - pessoa
+    jurídica que está sendo autorizada a enviar as cobranças relacionadas à recorrência.
+  regra_br: Campo obrigatório.
+- linha: 29
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr/Id
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 30
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr/Id/PrvtId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr/Id/PrvtId
+  nivel: 6
+  elemento: '                    PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 31
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr/Id/PrvtId/Othr
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr/Id/PrvtId/Othr
+  nivel: 7
+  elemento: '                        Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 32
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr/Id/PrvtId/Othr/Id
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Cdtr/Id/PrvtId/Othr/Id
+  nivel: 8
+  elemento: '                            Identification <Id>'
+  nome_br: cpfCnpjUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 14 caracteres alfanuméricos
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do usuário recebedor.
+  regra_br: Deve ser preenchido com o CNPJ do usuário recebedor. CNPJ com 14 caracteres (com dígitos verificadores).
+    Deve ser informado sem pontos ou traços.
+- linha: 33
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/CdtrAgt
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/CdtrAgt
+  nivel: 4
+  elemento: '            CreditorAgent <CdtrAgt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Financial institution servicing an account for the creditor.
+  comentarios: null
+  regra_br: null
+- linha: 34
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/CdtrAgt/FinInstnId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/CdtrAgt/FinInstnId
+  nivel: 5
+  elemento: '                FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under na internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 35
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/CdtrAgt/FinInstnId/ClrSysMmbId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/CdtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 6
+  elemento: '                    ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 36
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 7
+  elemento: '                        MemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário recebedor - participante no qual
+    o usuário recebedor detém a conta transacional. Caso o participante do usuário recebedor seja participante indireto
+    do SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário
+    recebedor detém a conta transacional.
+- linha: 37
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr
+  nivel: 4
+  elemento: '            Debtor <Dbtr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: '"Party that owes an amount of money to the (ultimate) creditor.
+
+    Unique and unambiguous identification of a party."'
+  comentarios: null
+  regra_br: null
+- linha: 38
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/PstlAdr
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/PstlAdr
+  nivel: 5
+  elemento: '                PostalAddress <PstlAdr>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information that locates and identifies a specific address, as defined by postal services.
+  comentarios: null
+  regra_br: Conjunto obrigatório apenas para a pain.012 enviada pelo participante do usuário pagador para o participante
+    do usuário recebedor informando que o usuário pagador confirmou a recorrência para pagamentos periódicos.
+- linha: 39
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/PstlAdr/TwnNm
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/PstlAdr/TwnNm
+  nivel: 6
+  elemento: '                    TownName <TwnNm>'
+  nome_br: codMunIBGE
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 7 caracteres numéricos
+  definicao: Name of a built-up area, with defined boundaries, and a local government.
+  comentarios: Código de município do usuário pagador no IBGE.
+  regra_br: Preenchido com o código de município do usuário pagador no IBGE. No caso em que o participante do usuário
+    pagador não tem conhecimento do domicílio bancário do usuário pagador, deve ser preenchido com ' 0000000' (7 zeros).
+- linha: 40
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/Id
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 41
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/Id/PrvtId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/Id/PrvtId
+  nivel: 6
+  elemento: '                    PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 42
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/Id/PrvtId/Othr
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/Id/PrvtId/Othr
+  nivel: 7
+  elemento: '                        Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 43
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/Id/PrvtId/Othr/Id
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Dbtr/Id/PrvtId/Othr/Id
+  nivel: 8
+  elemento: '                            Identification <Id>'
+  nome_br: cpfCnpjUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do usuário pagador.
+  regra_br: Deve ser preenchido com CPF ou CNPJ do usuário pagador. O CPF será utilizado com 11 dígitos e o CNPJ com
+    14 caracteres (ambos com dígitos verificadores). Deve ser informado sem pontos ou traços.
+- linha: 44
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAcct
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAcct
+  nivel: 4
+  elemento: '            DebtorAccount <DbtrAcct>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unambiguous identification of the account of the debtor to which a debit entry will be made as a result
+    of the transaction.
+  comentarios: null
+  regra_br: null
+- linha: 45
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAcct/Id
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAcct/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification for the account between the account owner and the account servicer.
+  comentarios: null
+  regra_br: null
+- linha: 46
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAcct/Id/Othr
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAcct/Id/Othr
+  nivel: 6
+  elemento: '                    Other <Othr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of an account, as assigned by the account servicer, using na identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 47
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAcct/Id/Othr/Id
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAcct/Id/Othr/Id
+  nivel: 7
+  elemento: '                        Identification <Id>'
+  nome_br: contaUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 20 caracteres numéricos
+  definicao: Identification assigned by an institution.
+  comentarios: Número da conta transacional do usuário pagador.
+  regra_br: Campo obrigatório. Deve ser preenchido com o número da conta transacional do usuário pagador, com dígito
+    verificador (se este existir), se houver valor alfanumérico, este deve ser convertido para 0.
+- linha: 48
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAcct/Id/Othr/Issr
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAcct/Id/Othr/Issr
+  nivel: 7
+  elemento: '                        Issuer <Issr>'
+  nome_br: agenciaUsuarioPagador
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 4 caracteres numéricos
+  definicao: Entity that assigns the identification.
+  comentarios: Agência do usuário pagador.
+  regra_br: Campo opcional. Preenchido caso a conta transacional esteja associda a uma agência. Número da agência deve
+    ser informado sem dígito verificador.
+- linha: 49
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAgt
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAgt
+  nivel: 4
+  elemento: '            DebtorAgent <DbtrAgt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Financial institution servicing an account for the debtor. Specifies the details to identify a financial
+    institution
+  comentarios: null
+  regra_br: null
+- linha: 50
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAgt/FinInstnId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAgt/FinInstnId
+  nivel: 5
+  elemento: '                FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under na internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 51
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAgt/FinInstnId/ClrSysMmbId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 6
+  elemento: '                    ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 52
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 7
+  elemento: '                        ClearingSystemMemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário pagador - participante no qual
+    o usuário pagador detém a conta transacional. Caso o participante do usuário pagador seja participante indireto do
+    SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário
+    pagador detém a conta transacional.
+- linha: 53
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr
+  nivel: 4
+  elemento: '            UltimateDebtor <UltmtDbtr>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: ''
+  definicao: Ultimate party that owes an amount of money to the (ultimate) creditor.
+  comentarios: null
+  regra_br: null
+- linha: 54
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr/Nm
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr/Nm
+  nivel: 5
+  elemento: '                Name <Nm>'
+  nome_br: nomeDevedor
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 140 caracteres
+  definicao: Name by which a party is known and which is usually used to identify that party.
+  comentarios: Nome/razão social ou nome fantasia do usuário devedor, registrados na forma da legislação em vigor.
+  regra_br: Caso o devedor seja diferente do usuário pagador, seu preenchimento é obrigatório. Caso contrário, o bloco
+    de elementos <UltmtDbtr> não deve ser preenchido.
+- linha: 55
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr/Id
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 56
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr/Id/PrvtId
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr/Id/PrvtId
+  nivel: 6
+  elemento: '                    PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 57
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr/Id/PrvtId/Othr
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr/Id/PrvtId/Othr
+  nivel: 7
+  elemento: '                        Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: 'Unique identification of a person, as assigned by an institution, using an identification
+
+    scheme.'
+  comentarios: null
+  regra_br: null
+- linha: 58
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr/Id/PrvtId/Othr/Id
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/UltmtDbtr/Id/PrvtId/Othr/Id
+  nivel: 8
+  elemento: '                            Identification <Id>'
+  nome_br: cpfCnpjDevedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do devedor.
+  regra_br: "Caso o devedor seja diferente do usuário pagador, seu preenchimento é obrigatório. Caso contrário, o bloco\
+    \ de elementos <UltmtDbtr> não deve ser preenchido. \n\nDeve ser preenchido com CPF ou CNPJ do usuário devedor. O\
+    \ CPF será utilizado com 11 dígitos e o CNPJ com 14 caracteres (ambos com dígitos verificadores)."
+- linha: 59
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/MndtRef
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/MndtRef
+  nivel: 4
+  elemento: '            MandateReference <MndtRef>'
+  nome_br: idSolicitacaoOriginal
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 29 caracteres alfanuméricos
+  definicao: Reference assigned by a creditor or ultimate creditor for internal usage for the mandate.
+  comentarios: Identificador da mensagem de solicitação original.
+  regra_br: "Campo opcional. Deve ser preenchido sempre que a pain.012 estiver respondendo outra mensagem, com o identificador:\
+    \ \n- idSolicitacaoRecorrencia, caso a mensagem de solicitação original for a pain.009;\n- idInformacaoCancelamento,\
+    \ caso a mensagem de solicitação original for a pain.011;\n- idInformacaoStatus, caso a mensagem de solicitação original\
+    \ for a pain.012 com statusRecorrencia igual a 'CFDB'."
+- linha: 60
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/RfrdDoc
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/RfrdDoc
+  nivel: 4
+  elemento: '            ReferredDocument <RfrdDoc>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides information to identify the underlying documents associated with the mandate.
+  comentarios: null
+  regra_br: null
+- linha: 61
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/RfrdDoc/Nb
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/RfrdDoc/Nb
+  nivel: 5
+  elemento: '                Number <Nb>'
+  nome_br: numeroContrato
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 35 caracteres
+  definicao: Unique and unambiguous identification of the referred document.
+  comentarios: Número, identificador, ou código que representa o objeto da autorização (contrato, pedido etc.)
+  regra_br: Campo obrigatório.
+- linha: 62
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/RfrdDoc/CdtrRef
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/RfrdDoc/CdtrRef
+  nivel: 5
+  elemento: '                CreditorReference <CdtrRef>'
+  nome_br: descricao
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 35 caracteres
+  definicao: Unique and unambiguous identification as assigned by the creditor to the referred document shared with the
+    debtor for its own reference.
+  comentarios: 'Campo de texto livre para informações referentes ao contrato que permitam ao usuário pagador reconhecer
+    o objeto do pagamento periódico por meio do Pix Automático. Exemplos de uso: "conta de energia Av. Paulista, 1804";
+    "serviço de internet banda larga"; "assinatura anual".'
+  regra_br: Campo opcional.
+- linha: 63
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData
+  nivel: 2
+  elemento: '     <SplmtryData>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 64
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp
+  nivel: 3
+  elemento: '         <Envlp>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 65
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls
+  nivel: 4
+  elemento: '            MandateProcessingDetails <MndtPrcgDtls>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[0..3]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: 'Campo de repetição, do tipo lista de domínios, que traz informações referentes à criação, atualização ou
+    autorização da recorrência para os pagamentos periódicos. Deve ser usada a combinação domínio + data hora (campo
+    abaixo) para indicar a informação desejada. Por exemplo, ''CRTN'' + ''2023-09-01''00:00:00.000'' indica a data/hora
+    de criação da recorrência para os pagamentos periódicos, ''UPDT'' + ''2023-09-01''00:00:00.000'' indica a data/hora
+    da última alteração no status da recorrência para os pagamentos periódicos e ''AUTn'' + ''2023-09-01''00:00:00.000''
+    indica a data/hora que o usuário pagador autorizou a recorrência para os pagamentos periódicos por meio da jornada
+    n (n = 1, 2, 3 ou 4). Os domínios ''AUT1'', ''AUT2'', ''AUT3'' e ''AUT4'' são de preenchimento obrigatório quando
+    MandateStatus <MdtSts> = ''CFDB''. Para os demais MandateStatus <MndtSts>, os domínios ''AUT1'',  AUT2'', ''AUT3''
+    e ''AUT4'' não devem ser preenchidos.
+
+
+    Dessa forma, quando MndtSts = "PNDG" ou "CCLD" os domínios "CRTN" e "UPDT" devem ser preenchidos, com os DateTime
+    correspondentes. Quando MndtSts = "CFDB", os domínios "CRTN", "UPDT" e "AUTn" devem ser preenchidos, com os DateTime
+    correspondentes (n podendo ser 1, 2, 3 ou 4, de acordo com a jornada que originou a confirmação).
+
+
+    No caso de n = 3, para pagamento imediato + autorização, "UPDT" deve ser igual a data e hora de recebimento da pacs.002
+    de confirmação da liquidação pelo PSP do pagador. Nas jornadas 1, 2 e 4 "UPDT" será necessariamente igual a AUTn.'
+- linha: 66
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  nivel: 5
+  elemento: '                MandateProcessingType <MndtPrcgTp>'
+  nome_br: tipoSituacaoDaRecorrencia
+  mult_iso: null
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres
+  definicao: null
+  comentarios: null
+  regra_br: Preenchido com uma das opções da Tabela de Domínios
+- linha: 67
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls/PrcgDtTm
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls/PrcgDtTm
+  nivel: 5
+  elemento: '                ProcessingDateTime <PrcgDtTm>'
+  nome_br: dataHoraTipoSituacaoDaRecorrencia
+  mult_iso: null
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: null
+  comentarios: null
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 68
+  caminho: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtSts
+  xml: MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtSts
+  nivel: 4
+  elemento: '            MandateStatus <MndtSts>'
+  nome_br: statusRecorrencia
+  mult_iso: '[0..*]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres
+  definicao: null
+  comentarios: Preenchido com uma das opções da Tabela de Domínios.
+  regra_br: Preenchimento obrigatório com uma das opções da Tabela de Domínios quando o campo "status" = "true". Não
+    deve ser preenchido quando "status" = "false"
+dominios:
+- linha: 3
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AC01
+  nome: IncorrectAccountNumber
+  descricao: Conta não localizada ou não pertencente ao usuário pagador
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador'
+  fonte: MotivoRejeicaoCode
+- linha: 4
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AC04
+  nome: ClosedAccountNumber
+  descricao: Conta transacional do usuário pagador encontra-se encerrada
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador'
+  fonte: null
+- linha: 5
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AC06
+  nome: BlockedAccount
+  descricao: Conta transacional do usuário pagador encontra-se bloqueada
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador'
+  fonte: null
+- linha: 6
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AM05
+  nome: Duplication
+  descricao: Solicitação de confirmação de recorrência para pagamentos periódicos já confirmada previamente ou com status
+    'PDNG'
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador'
+  fonte: null
+- linha: 7
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP01
+  nome: IncorrectProcessingDateTime
+  descricao: 'Divergência no campo de atualização dos dados da recorrência para os pagamentos periódicos e o status da
+    recorrência para os pagamentos periódicos (ex.: falta de sincronização)'
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário recebedor / participante do usuário pagador'
+  fonte: null
+- linha: 8
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP02
+  nome: IncorrectDebtorIdentification
+  descricao: CPF/CNPJ do usuário pagador não localizado ou diferente do constante na pain.009 original. Ou, no caso de
+    cancelamento, o CPF/CNPJ usuário pagador não coincide com o contido nos dados da recorrência para os pagamentos periódicos
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador / participante do usuário recebedor'
+  fonte: null
+- linha: 9
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP03
+  nome: IncorrectDebtorAccountIssuer
+  descricao: Agência do usuário pagador não localizada
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador'
+  fonte: null
+- linha: 10
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP04
+  nome: IncorrectMandateID
+  descricao: ID da recorrência inválido ou não corresponde ao original
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário recebedor / participante do usuário pagador'
+  fonte: null
+- linha: 11
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP05
+  nome: IncorrectMandateStatus
+  descricao: Status da recorrência para os pagamentos periódicos inconsistente
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário recebedor'
+  fonte: null
+- linha: 12
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP06
+  nome: IncorrectCreditorIdentification
+  descricao: CPF/CNPJ do usuário recebedor diferente do constante na pain.009 ou do payload. Ou, no caso de cancelamento,
+    o CPF/CNPJ usuário recebedor não coincide com o contido nos dados da recorrência para os pagamentos periódicos
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário recebedor / participante do usuário pagador'
+  fonte: null
+- linha: 13
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP07
+  nome: RequestExpired
+  descricao: Confirmação da recorrência pelo usuário pagador realizada após a expiração ou cancelamento da solicitação
+    de confirmação (pain.009)
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário recebedor'
+  fonte: null
+- linha: 14
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP08
+  nome: AssociatedInstantPaymentNotSettled
+  descricao: Primeiro pagamento imediato associado à recorrência não foi identificado. (Válido apenas para a Jornada
+    3 de autorização.)
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário recebedor'
+  fonte: null
+- linha: 15
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP09
+  nome: RequestNotIdentified
+  descricao: Solicitação de confirmação de recorrência para pagamentos periódicos não foi identificada para viabilizar
+    seu cancelamento.
+  comentarios: 'Participante que preenche o Erro/Campo:  participante do usuário pagador'
+  fonte: null
+- linha: 16
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP10
+  nome: IncorrectOriginator
+  descricao: CPF/CNPJ do solicitante do cancelamento não corresponde à identificação do usuário pagador/recebedor ou
+    do PSP pagador/recebedor contidos na recorrência para os pagamentos periódicos.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador / participante do usuário recebedor'
+  fonte: null
+- linha: 17
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP11
+  nome: IncorrectDebtorAgent
+  descricao: ISPB do PSP pagador diverge da informação contida na recorrência para pagamentos periódicos
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador / participante do usuário recebedor'
+  fonte: null
+- linha: 18
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP12
+  nome: IncorrectCreditorAgent
+  descricao: ISPB do PSP recebedor diverge da informação contida na recorrência para pagamentos periódicos
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador / participante do usuário recebedor'
+  fonte: null
+- linha: 19
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP13
+  nome: NotRecognizedByDebtor
+  descricao: Solicitação de confirmação da recorrência para os pagamentos periódicos rejeitada pelo usuário pagador por
+    não reconhecimento do usuário recebedor
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador. Apenas pode ser usado caso o
+    usuário pagador manifeste o não reconhecimento da solicitação.'
+  fonte: null
+- linha: 20
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP14
+  nome: RejectedByDebtor
+  descricao: Solicitação de confirmação da recorrência para os pagamentos periódicos rejeitada pelo usuário pagador por
+    não ter interesse no uso do Pix Automático para o usuário recebedor
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador. Apenas pode ser usado caso o
+    usuário pagador manifeste a rejeição da solicitação.'
+  fonte: null
+- linha: 21
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: AP15
+  nome: NotOffered
+  descricao: Solicitação de confirmação da recorrência para os pagamentos periódicos rejeitada pelo participante do usuário
+    pagador que optou por não oferecer uso do Pix Automático para cliente pessoa jurídica
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador.'
+  fonte: null
+- linha: 22
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: CH16
+  nome: ElementContentFormallyIncorrect
+  descricao: Preenchimento do conteúdo da mensagem incorreto ou incompatível com as regras de negócio.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador / participante do usuário recebedor'
+  fonte: null
+- linha: 23
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: MD01
+  nome: NoMandate
+  descricao: Recorrência objeto da solicitação de cancelamento não existe. Não deve ser utilizado para solicitações de
+    cancelamento de pain.009 com status = 'PDNG'. Ou seja, uma recorrência com status = 'PDNG' deve ser considerada como
+    uma recorrência existente.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador / participante do usuário recebedor'
+  fonte: null
+- linha: 24
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: MD20
+  nome: MandateExpired
+  descricao: Recorrência objeto da solicitação de cancelamento já expirou.
+  comentarios: 'Participante que preenche o Erro/Campo: participante do usuário pagador / participante do usuário recebedor'
+  fonte: null
+- linha: 25
+  elemento: "\n<UndrlygAccptncDtls> \n        <AccptncRslt> AcceptanceResult\n                <RjctRsn> RejectReason\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/AccptncRslt/RjctRsn/Prtry
+  codigo: SA01
+  nome: SalaryAccountNotAuthorized
+  descricao: Não é permitida a utilização da conta-salário para a realização das cobranças recorrentes no pix automático.
+  comentarios: Participante que preenche o Erro/Campo:   participante do usuário pagador
+  fonte: null
+- linha: 26
+  elemento: "\n<UndrlygAccptncDtls> \n        <OrgnlMndt> OriginalMandate\n                <OrgnlMndt> OriginalMandate\n\
+    \                                <Ocrncs> Occurrences\n                                                         \
+    \       <SeqTp> SequenceType\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/SeqTp
+  codigo: RCUR
+  nome: Recurring
+  descricao: Instrução de Pix Automático onde a autorização do pagador é usada para realizar uma série de pagamentos
+    recorrentes.
+  comentarios: null
+  fonte: SequenceType2Code
+- linha: 27
+  elemento: "\n<UndrlygAccptncDtls> \n        <OrgnlMndt> OriginalMandate\n                <OrgnlMndt> OriginalMandate\n\
+    \                                <Ocrncs> Occurrences\n                                                         \
+    \       <Frqcy> Frequency\n                                                                                     \
+    \                                           <Tp> Type\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/Frqcy/Tp
+  codigo: MIAN
+  nome: SemiAnnual
+  descricao: Periodicidade Semestral
+  comentarios: null
+  fonte: Frequency6Code
+- linha: 28
+  elemento: "\n<UndrlygAccptncDtls> \n        <OrgnlMndt> OriginalMandate\n                <OrgnlMndt> OriginalMandate\n\
+    \                                <Ocrncs> Occurrences\n                                                         \
+    \       <Frqcy> Frequency\n                                                                                     \
+    \                                           <Tp> Type\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/Frqcy/Tp
+  codigo: MNTH
+  nome: Monthly
+  descricao: Periodicidade Mensal
+  comentarios: null
+  fonte: null
+- linha: 29
+  elemento: "\n<UndrlygAccptncDtls> \n        <OrgnlMndt> OriginalMandate\n                <OrgnlMndt> OriginalMandate\n\
+    \                                <Ocrncs> Occurrences\n                                                         \
+    \       <Frqcy> Frequency\n                                                                                     \
+    \                                           <Tp> Type\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/Frqcy/Tp
+  codigo: QURT
+  nome: Quarterly
+  descricao: Periodicidade Trimestral
+  comentarios: null
+  fonte: null
+- linha: 30
+  elemento: "\n<UndrlygAccptncDtls> \n        <OrgnlMndt> OriginalMandate\n                <OrgnlMndt> OriginalMandate\n\
+    \                                <Ocrncs> Occurrences\n                                                         \
+    \       <Frqcy> Frequency\n                                                                                     \
+    \                                           <Tp> Type\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/Frqcy/Tp
+  codigo: WEEK
+  nome: Weekly
+  descricao: Periodicidade Semanal
+  comentarios: null
+  fonte: null
+- linha: 31
+  elemento: "\n<UndrlygAccptncDtls> \n        <OrgnlMndt> OriginalMandate\n                <OrgnlMndt> OriginalMandate\n\
+    \                                <Ocrncs> Occurrences\n                                                         \
+    \       <Frqcy> Frequency\n                                                                                     \
+    \                                           <Tp> Type\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/Ocrncs/Frqcy/Tp
+  codigo: YEAR
+  nome: Annual
+  descricao: Periodicidade Anual
+  comentarios: null
+  fonte: null
+- linha: 32
+  elemento: "\n<UndrlygAccptncDtls> \n        <OrgnlMndt> OriginalMandate\n                <OrgnlMndt> OriginalMandate\n\
+    \                                <ColltnAmt> CollectionAmount\n                                                 \
+    \               <Ccy> \n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/OrgnlMndt/OrgnlMndt/ColltnAmt/@Ccy
+  codigo: BRL
+  nome: Brazilian Real
+  descricao: Real (R$)
+  comentarios: ''
+  fonte: ActiveCurrencyCode
+- linha: 33
+  elemento: "\n<UndrlygAccptncDtls> \n        <SplmtryData> \n                <Envlp> \n                            \
+    \    <MndtPrcgDtls> MandateProcessingDetails\n                                                                <MndtPrcgTp>\
+    \ MandateProcessingType\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  codigo: AUT1
+  nome: Autorização para os pagamentos periódicos via jornada 1
+  descricao: Data e hora da autorização da recorrência para os pagamentos periódicos pelo usuário pagador
+  comentarios: Utilizado quando a autorização tiver sido efetivada através da jornada 1, conforme consta no Manual de
+    Fluxos do Processo de Efetivação do Pix.
+  fonte: MndtPrcgTpPain012Code
+- linha: 34
+  elemento: "\n<UndrlygAccptncDtls> \n        <SplmtryData> \n                <Envlp> \n                            \
+    \    <MndtPrcgDtls> MandateProcessingDetails\n                                                                <MndtPrcgTp>\
+    \ MandateProcessingType\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  codigo: AUT2
+  nome: Autorização para os pagamentos periódicos via jornada 2
+  descricao: Data e hora da autorização da recorrência para os pagamentos periódicos pelo usuário pagador
+  comentarios: Utilizado quando a autorização tiver sido efetivada através da jornada 2, conforme consta no Manual de
+    Fluxos do Processo de Efetivação do Pix.
+  fonte: null
+- linha: 35
+  elemento: "\n<UndrlygAccptncDtls> \n        <SplmtryData> \n                <Envlp> \n                            \
+    \    <MndtPrcgDtls> MandateProcessingDetails\n                                                                <MndtPrcgTp>\
+    \ MandateProcessingType\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  codigo: AUT3
+  nome: Autorização para os pagamentos periódicos via jornada 3
+  descricao: Data e hora da autorização da recorrência para os pagamentos periódicos pelo usuário pagador
+  comentarios: Utilizado quando a autorização tiver sido efetivada através da jornada 3, conforme consta no Manual de
+    Fluxos do Processo de Efetivação do Pix.
+  fonte: null
+- linha: 36
+  elemento: "\n<UndrlygAccptncDtls> \n        <SplmtryData> \n                <Envlp> \n                            \
+    \    <MndtPrcgDtls> MandateProcessingDetails\n                                                                <MndtPrcgTp>\
+    \ MandateProcessingType\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  codigo: AUT4
+  nome: Autorização para os pagamentos periódicos via jornada 4
+  descricao: Data e hora da autorização da recorrência para os pagamentos periódicos pelo usuário pagador
+  comentarios: Utilizado quando a autorização tiver sido efetivada através da jornada 4, conforme consta no Manual de
+    Fluxos do Processo de Efetivação do Pix.
+  fonte: null
+- linha: 37
+  elemento: "\n<UndrlygAccptncDtls> \n        <SplmtryData> \n                <Envlp> \n                            \
+    \    <MndtPrcgDtls> MandateProcessingDetails\n                                                                <MndtPrcgTp>\
+    \ MandateProcessingType\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  codigo: CRTN
+  nome: Criação da recorrência para os pagamentos periódicos
+  descricao: Data e hora de criação da recorrência para os pagamentos periódicos
+  comentarios: null
+  fonte: null
+- linha: 38
+  elemento: "\n<UndrlygAccptncDtls> \n        <SplmtryData> \n                <Envlp> \n                            \
+    \    <MndtPrcgDtls> MandateProcessingDetails\n                                                                <MndtPrcgTp>\
+    \ MandateProcessingType\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtPrcgDtls/MndtPrcgTp
+  codigo: UPDT
+  nome: Atualização do status da recorrência para os pagamentos periódicos
+  descricao: Data e hora da última atualização do status da recorrência para os pagamentos periódicos
+  comentarios: null
+  fonte: null
+- linha: 39
+  elemento: "\n<UndrlygAccptncDtls> \n        <SplmtryData> \n                <Envlp> \n                            \
+    \    <MndtSts> MandateStatus\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtSts
+  codigo: CCLD
+  nome: Cancelada
+  descricao: Recorrência para os pagamentos periódicos cancelada
+  comentarios: Deve ser utilizado quando a pain.012 estiver sendo enviada em resposta a uma pain.011
+  fonte: MndtStsCode
+- linha: 40
+  elemento: "\n<UndrlygAccptncDtls> \n        <SplmtryData> \n                <Envlp> \n                            \
+    \    <MndtSts> MandateStatus\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtSts
+  codigo: CFDB
+  nome: Confirmado pelo usuário pagador
+  descricao: Recorrência para os pagamentos periódicos confirmada pelo usuário pagador
+  comentarios: null
+  fonte: null
+- linha: 41
+  elemento: "\n<UndrlygAccptncDtls> \n        <SplmtryData> \n                <Envlp> \n                            \
+    \    <MndtSts> MandateStatus\n\n"
+  caminhos:
+  - MndtAccptncRpt/UndrlygAccptncDtls/SplmtryData/Envlp/MndtSts
+  codigo: PDNG
+  nome: Pendente de confirmação
+  descricao: Recorrência para os pagamentos periódicos pendente de confirmação pelo usuário pagador
+  comentarios: Deve ser utilizado quando a pain.012 estiver sendo enviada em resposta a uma pain.009
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - pain.012 - aceitação cancelamento solic (pain.011).xml
+  - linha: 3
+    valores:
+    - pain.012 - aceitação da pain.009 (jornada1-a).xml
+  - linha: 4
+    valores:
+    - pain.012 - confirmação cancelamento autorização (pain.011).xml
+  - linha: 5
+    valores:
+    - pain.012 - confirmação do recebimento psp rec (jornada1-c).xml
+  - linha: 6
+    valores:
+    - pain.012 - confirmação do usuário pagador (geral).xml
+  - linha: 7
+    valores:
+    - pain.012 - confirmação do usuário pagador (jornada1-b).xml
+  - linha: 8
+    valores:
+    - pain.012 - erro geral conteúdo - resposta psp recebedor.xml
+  - linha: 9
+    valores:
+    - pain.012 - erro pag imediato - resp psp recebedor.xml
+  - linha: 10
+    valores:
+    - pain.012 - rejeição cancelamento autorização (pain.011).xml
+  - linha: 11
+    valores:
+    - pain.012 - rejeição da pain.009 (jornada1-a).xml
+  - linha: 12
+    valores:
+    - pain.012 - rejeição do usuário pagador (jornada1-b).xml
+  - linha: 13
+    valores:
+    - pain.012 - resposta psp recebedor (geral).xml

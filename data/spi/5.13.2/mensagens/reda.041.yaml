@@ -1,0 +1,313 @@
+id: spi:5.13.2:reda.041
+planilha: xlsx/REDA041.xlsx
+versao_spi: '1.7'
+xsd: xsd/reda.041.spi.1.7.xsd
+namespace: https://www.bcb.gov.br/pi/reda.041/1.7
+iso20022: reda.041.001.01
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: PtyActvtyAdvc
+  xml: PtyActvtyAdvc
+  nivel: 0
+  elemento: ' <PtyActvtyAdvc>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: PtyActvtyAdvc/MsgHdr
+  xml: PtyActvtyAdvc/MsgHdr
+  nivel: 1
+  elemento: MessageHeader <MsgHdr>
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Common business identification for the message.
+  comentarios: Cabeçalho
+  regra_br: null
+- linha: 4
+  caminho: PtyActvtyAdvc/MsgHdr/MsgId
+  xml: PtyActvtyAdvc/MsgHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition:Point to point reference, as assigned by the sender, to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party for a pre-agreed
+    period."'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n - M:  fixo (1 caractere); \n - xxxxxxxx:  ISPB\
+    \ do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n-  kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9]{23};\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: PtyActvtyAdvc/MsgHdr/CreDtTm
+  xml: PtyActvtyAdvc/MsgHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao sistema de liquidação,
+    ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: PtyActvtyAdvc/PtyActvty
+  xml: PtyActvtyAdvc/PtyActvty
+  nivel: 1
+  elemento: PartyActivity <PtyActvty>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Activity report of changes occurred for a party defined in the system.
+  comentarios: null
+  regra_br: null
+- linha: 7
+  caminho: PtyActvtyAdvc/PtyActvty/Chng
+  xml: PtyActvtyAdvc/PtyActvty/Chng
+  nivel: 2
+  elemento: '    Change <Chng>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides information on the actual change occurred to a party.
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: PtyActvtyAdvc/PtyActvty/Chng/PtyId
+  xml: PtyActvtyAdvc/PtyActvty/Chng/PtyId
+  nivel: 3
+  elemento: '        PartyIdentification <PtyId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identifies the party for which the changes are listed in the advice.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id
+  xml: PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id
+  nivel: 4
+  elemento: '            Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification to unambiguously identify the party within the system.
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id/Id
+  xml: PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of the party.
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id/Id/PrtryId
+  xml: PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id/Id/PrtryId
+  nivel: 6
+  elemento: '                    ProprietaryIdentification <PrtryId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identifier, as assigned to a financial institution using a proprietary identification
+    scheme.
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id/Id/PrtryId/Id
+  xml: PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id/Id/PrtryId/Id
+  nivel: 7
+  elemento: '                        Identification <Id>'
+  nome_br: participante
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Proprietary information, often a code, issued by the data source scheme issuer.
+  comentarios: Identificação do participante com os dados alterados.
+  regra_br: O campo deve ser preenchido com o ISPB do participante com os dados alterados.
+- linha: 13
+  caminho: PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id/Id/PrtryId/Issr
+  xml: PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id/Id/PrtryId/Issr
+  nivel: 7
+  elemento: '                        Issuer <Issr>'
+  nome_br: BCB
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Entity that assigns the identification.
+  comentarios: Entidade que emite a identificação
+  regra_br: Deve ser preenchido com a opção estabelecida na tabela de domínios.
+- linha: 14
+  caminho: PtyActvtyAdvc/PtyActvty/Rcrd
+  xml: PtyActvtyAdvc/PtyActvty/Rcrd
+  nivel: 2
+  elemento: '    Record <Rcrd>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides the party data record for which details of the change are provided.
+  comentarios: null
+  regra_br: null
+- linha: 15
+  caminho: PtyActvtyAdvc/PtyActvty/Rcrd/Othr
+  xml: PtyActvtyAdvc/PtyActvty/Rcrd/Othr
+  nivel: 3
+  elemento: '        Other <Othr>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..3]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies a proprietary update type.
+  comentarios: null
+  regra_br: null
+- linha: 16
+  caminho: PtyActvtyAdvc/PtyActvty/Rcrd/Othr/FldNm
+  xml: PtyActvtyAdvc/PtyActvty/Rcrd/Othr/FldNm
+  nivel: 4
+  elemento: '            FieldName <FldNm>'
+  nome_br: valorAlterado
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Name of the field whose value has been changed.
+  comentarios: null
+  regra_br: Preenchido com uma das opções da Tabela de Domínios
+- linha: 17
+  caminho: PtyActvtyAdvc/PtyActvty/Rcrd/Othr/OdFldVal
+  xml: PtyActvtyAdvc/PtyActvty/Rcrd/Othr/OdFldVal
+  nivel: 4
+  elemento: '            OldFieldValue <OdFldVal>'
+  nome_br: valorAntigo
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 350 caracteres alfanuméricos
+  definicao: Value of the field before the change.
+  comentarios: null
+  regra_br: 'Preenchido com o antigo nome do participante do SPI /
+
+    Preenchido com o antigo nome reduzido do participante do SPI /
+
+    Preenchido com a antiga modalidade de participação no Pix.'
+- linha: 18
+  caminho: PtyActvtyAdvc/PtyActvty/Rcrd/Othr/NewFldVal
+  xml: PtyActvtyAdvc/PtyActvty/Rcrd/Othr/NewFldVal
+  nivel: 4
+  elemento: '            NewFieldValue <NewFldVal>'
+  nome_br: valorNovo
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 350 caracteres alfanuméricos
+  definicao: Value of the field after the change.
+  comentarios: null
+  regra_br: 'Preenchido com o novo nome do participante do SPI /
+
+    Preenchido com o novo nome reduzido do participante do SPI /
+
+    Preenchido com a nova modalidade de participação no Pix.'
+dominios:
+- linha: 3
+  elemento: "\n<PtyActvty> PartyActivity\n        <Chng> Change\n                <PtyId> PartyIdentification\n      \
+    \                          <PrtryId> ProprietaryIdentification\n                                                \
+    \                <Issr> Issuer\n\n"
+  caminhos:
+  - PtyActvtyAdvc/PtyActvty/Chng/PtyId/Id/Id/PrtryId/Issr
+  codigo: BCB
+  nome: Banco Central do Brasil
+  descricao: Entidade Emissora da Identificação ISPB
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: IssrType
+- linha: 4
+  elemento: "\n<PtyActvty> PartyActivity\n        <Rcrd> Record\n                <Othr> Other\n                     \
+    \           <FldNm> FieldName\n\n"
+  caminhos:
+  - PtyActvtyAdvc/PtyActvty/Rcrd/Othr/FldNm
+  codigo: MODP
+  nome: Modalidade de Participação no Pix
+  descricao: Modalidade de participação no Arranjo Pix
+  comentarios: O SPI preenche o Campo
+  fonte: valorAlteradoCode
+- linha: 5
+  elemento: "\n<PtyActvty> PartyActivity\n        <Rcrd> Record\n                <Othr> Other\n                     \
+    \           <FldNm> FieldName\n\n"
+  caminhos:
+  - PtyActvtyAdvc/PtyActvty/Rcrd/Othr/FldNm
+  codigo: NOME
+  nome: Nome participante
+  descricao: Nome completo do participante
+  comentarios: O SPI preenche o Campo
+  fonte: null
+- linha: 6
+  elemento: "\n<PtyActvty> PartyActivity\n        <Rcrd> Record\n                <Othr> Other\n                     \
+    \           <FldNm> FieldName\n\n"
+  caminhos:
+  - PtyActvtyAdvc/PtyActvty/Rcrd/Othr/FldNm
+  codigo: NOMR
+  nome: Nome Reduzido participante
+  descricao: Nome reduzido do participante
+  comentarios: O SPI preenche o Campo
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - reda.041_msg.xml

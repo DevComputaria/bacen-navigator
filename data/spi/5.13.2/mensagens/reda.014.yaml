@@ -1,0 +1,278 @@
+id: spi:5.13.2:reda.014
+planilha: xlsx/REDA014.xlsx
+versao_spi: '1.3'
+xsd: xsd/reda.014.spi.1.3.xsd
+namespace: https://www.bcb.gov.br/pi/reda.014/1.3
+iso20022: reda.014.001.01
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: PtyCreReq
+  xml: PtyCreReq
+  nivel: 0
+  elemento: ' <PtyCreReq>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: PtyCreReq/MsgHdr
+  xml: PtyCreReq/MsgHdr
+  nivel: 1
+  elemento: MessageHeader <MsgHdr>
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 4
+  caminho: PtyCreReq/MsgHdr/MsgId
+  xml: PtyCreReq/MsgHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition:Point to point reference, as assigned by the sender, to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party for a pre-agreed
+    period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n- M: fixo (1 caractere); \n- xxxxxxxx:  ISPB\
+    \ do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9]{23};\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: PtyCreReq/MsgHdr/CreDtTm
+  xml: PtyCreReq/MsgHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao sistema de liquidação,
+    ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: PtyCreReq/Pty
+  xml: PtyCreReq/Pty
+  nivel: 1
+  elemento: Party <Pty>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 7
+  caminho: PtyCreReq/Pty/PtyId
+  xml: PtyCreReq/Pty/PtyId
+  nivel: 2
+  elemento: '    PartyIdentification <PtyId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of the party within the system.
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: PtyCreReq/Pty/PtyId/Id
+  xml: PtyCreReq/Pty/PtyId/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of the party.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: PtyCreReq/Pty/PtyId/Id/Id
+  xml: PtyCreReq/Pty/PtyId/Id/Id
+  nivel: 4
+  elemento: '            Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of the party.
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: PtyCreReq/Pty/PtyId/Id/Id/PrtryId
+  xml: PtyCreReq/Pty/PtyId/Id/Id/PrtryId
+  nivel: 5
+  elemento: '                ProprietaryIdentification <PrtryId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identifier, as assigned to a financial institution using a proprietary identification
+    scheme.
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: PtyCreReq/Pty/PtyId/Id/Id/PrtryId/Id
+  xml: PtyCreReq/Pty/PtyId/Id/Id/PrtryId/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: participanteDireto
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Proprietary information, often a code, issued by the data source scheme issuer.
+  comentarios: Identificação do participante que solicita o registro no SPI
+  regra_br: O campo deve ser preenchido com o ISPB do participante direto que solicita o registro.
+- linha: 12
+  caminho: PtyCreReq/Pty/PtyId/Id/Id/PrtryId/Issr
+  xml: PtyCreReq/Pty/PtyId/Id/Id/PrtryId/Issr
+  nivel: 6
+  elemento: '                    Issuer <Issr>'
+  nome_br: BCB
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Entity that assigns the identification.
+  comentarios: Entidade Emissora da Identificação
+  regra_br: O campo deve ser preenchido com as opções estabelecidas na tabela de domínios.
+- linha: 13
+  caminho: PtyCreReq/Pty/Tp
+  xml: PtyCreReq/Pty/Tp
+  nivel: 2
+  elemento: '    Type <Tp>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the type classification of the party.
+  comentarios: Especificação do tipo do Participante do SPI
+  regra_br: null
+- linha: 14
+  caminho: PtyCreReq/Pty/Tp/Prtry
+  xml: PtyCreReq/Pty/Tp/Prtry
+  nivel: 3
+  elemento: '        Proprietary <Prtry>'
+  nome_br: tipoParticipanteIndireto
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: System party type, in a proprietary format.
+  comentarios: Tipo do Participante do SPI
+  regra_br: O campo deve ser preenchido com as opções estabelecidas na tabela de domínios.
+- linha: 15
+  caminho: PtyCreReq/Pty/MktSpcfcAttr
+  xml: PtyCreReq/Pty/MktSpcfcAttr
+  nivel: 2
+  elemento: '    MarketSpecificAttribute <MktSpcfcAttr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Additional attributes defined by a central security depositary for a party.
+  comentarios: null
+  regra_br: null
+- linha: 16
+  caminho: PtyCreReq/Pty/MktSpcfcAttr/Nm
+  xml: PtyCreReq/Pty/MktSpcfcAttr/Nm
+  nivel: 3
+  elemento: '        Name <Nm>'
+  nome_br: nomeAtributo
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Specifies the name of the market-specific attribute.
+  comentarios: Nome do atributo
+  regra_br: O campo deve ser preenchido com as opções estabelecidas na tabela de domínios.
+- linha: 17
+  caminho: PtyCreReq/Pty/MktSpcfcAttr/Val
+  xml: PtyCreReq/Pty/MktSpcfcAttr/Val
+  nivel: 3
+  elemento: '        Value <Val>'
+  nome_br: cnpjParticipanteIndireto
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 14 caracteres alfanuméricos
+  definicao: Specifies the value of the market-specific attribute.
+  comentarios: Número de Inscrição CNPJ do Participante Indireto
+  regra_br: O CNPJ deve ser informado com dígitos verificadores, sem pontos ou traços.
+dominios:
+- linha: 3
+  elemento: "\n<Pty> Party\n        <PtyId> PartyIdentification\n                <PrtryId> ProprietaryIdentification\n\
+    \                                <Issr> Issuer\n\n"
+  caminhos:
+  - PtyCreReq/Pty/PtyId/Id/Id/PrtryId/Issr
+  codigo: BCB
+  nome: Banco Central do Brasil
+  descricao: Entidade Emissora da Identificação ISPB
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: IssrType
+- linha: 4
+  elemento: "\n<Pty> Party\n        <Tp> Type\n                <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyCreReq/Pty/Tp/Prtry
+  codigo: IDRT
+  nome: Participante Indireto sujeito a registro no SPI
+  descricao: Tipo de Participante sujeito a registro no SPI
+  comentarios: null
+  fonte: TipoParticipanteIndiretoCode
+- linha: 5
+  elemento: "\n<Pty> Party\n        <MktSpcfcAttr> MarketSpecificAttribute\n                <Nm> Name\n\n"
+  caminhos:
+  - PtyCreReq/Pty/MktSpcfcAttr/Nm
+  codigo: CNPJIDRT
+  nome: CNPJ do Participante Indireto sujeito a registro no SPI
+  descricao: Nome do atributo específico do Participante Indireto
+  comentarios: null
+  fonte: MarketSpecificNmType
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - reda.014_msg.xml

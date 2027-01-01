@@ -1,0 +1,551 @@
+id: spi:5.13.2:pacs.004
+planilha: xlsx/PACS004.xlsx
+versao_spi: '1.5'
+xsd: xsd/pacs.004.spi.1.5.xsd
+namespace: https://www.bcb.gov.br/pi/pacs.004/1.5
+iso20022: pacs.004.001.09
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: PmtRtr
+  xml: PmtRtr
+  nivel: 0
+  elemento: ' <PmtRtr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: PmtRtr/GrpHdr
+  xml: PmtRtr/GrpHdr
+  nivel: 1
+  elemento: GroupHeader <GrpHdr>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of characteristics shared by all individual transactions included in the status report message.
+  comentarios: Conjunto de elementos do cabeçalho da mensagem
+  regra_br: null
+- linha: 4
+  caminho: PmtRtr/GrpHdr/MsgId
+  xml: PmtRtr/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition: Point to point reference, as assigned by the instructing party, and sent to the next party
+    in the
+
+    chain to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party for a pre-agreed
+    period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n- M: fixo (1 caractere); \n- xxxxxxxx: ISPB do\
+    \ emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9]{23};\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: PmtRtr/GrpHdr/CreDtTm
+  xml: PmtRtr/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao sistema de liquidação,
+    ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: PmtRtr/GrpHdr/NbOfTxs
+  xml: PmtRtr/GrpHdr/NbOfTxs
+  nivel: 2
+  elemento: '    NumberOfTransactions <NbOfTxs>'
+  nome_br: quantidadeTransacoes
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 15 caracteres numéricos
+  definicao: Number of individual transactions contained in the message
+  comentarios: Quantidade de instruções de devolução (transações) incluídas na mensagem.
+  regra_br: Campo obrigatório deve ser preenchido com o valor maior ou igual a "1"  (NbOfTxs >=1). A definição do número
+    máximo de transações por mensagem será definido a posteriori.
+- linha: 7
+  caminho: PmtRtr/GrpHdr/SttlmInf
+  xml: PmtRtr/GrpHdr/SttlmInf
+  nivel: 2
+  elemento: '    SettlementInformation <SttlmInf>'
+  nome_br: ''
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: PmtRtr/GrpHdr/SttlmInf/SttlmMtd
+  xml: PmtRtr/GrpHdr/SttlmInf/SttlmMtd
+  nivel: 3
+  elemento: '        SettlementMethod <SttlmMtd>'
+  nome_br: metodoLiquidacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Method used to settle the (batch of) payment instructions.
+  comentarios: Conjunto de Elementos para indicar o Método usado para liquidar a devolução.
+  regra_br: Campo obrigatório. Deve ser preenchido com a opção estabelecida na tabela de domínios.
+- linha: 9
+  caminho: PmtRtr/TxInf
+  xml: PmtRtr/TxInf
+  nivel: 1
+  elemento: TransactionInformation <TxInf>
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information concerning the original transactions, to which the return message refers.
+  comentarios: Conjunto de elementos com Informações sobre as transações originais, às quais a mensagem de devolução  se
+    refere.
+  regra_br: null
+- linha: 10
+  caminho: PmtRtr/TxInf/RtrId
+  xml: PmtRtr/TxInf/RtrId
+  nivel: 2
+  elemento: '    ReturnIdentification <RtrId>'
+  nome_br: idOperacao
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by an instructing party for an instructed party, to unambiguously identify
+    the returned transaction.
+  comentarios: Identificação única da devolução de transferência de recursos.
+  regra_br: "Deve ser preenchido no formato padrão DxxxxxxxxyyyyMMddHHmmkkkkkkkkkkk (32 caracteres), sendo:         \
+    \                                                                                                      \n- D: fixo\
+    \ (1 caractere);\n- xxxxxxxx:  identificação do agente que gerou o idOperacao (<RtrId>), podendo ser: o ISPB do participante\
+    \ direto ou o ISPB do participante indireto (8 caracteres alfanuméricos [0-9A-Z]{8});\n- yyyyMMddHHmm:  data, hora\
+    \ e minuto (12 caracteres) seguindo o horário UTC, da submissão da ordem de devolução ao sistema de liquidação. Aceita-se\
+    \ o preenchimento, pelo agente que gerou o idOperacao (<RtrId>), com uma tolerância máxima de 12 horas, para o futuro\
+    \ e para o passado, em relação ao horário efetivo de processamento da devolução pelo SPI;\n- kkkkkkkkkkk:  sequencial\
+    \ criado pelo agente que gerou o idOperacao (<RtrId>) - 11 caracteres alfanuméricos [a-z|A-Z|0-9]{11}. Deve ser único\
+    \ dentro de cada yyyyMMddHHmm.\n\nAdmite-se que o idOperacao (<RtrId>) seja gerado pelo participante direto ou pelo\
+    \ participante indireto. Ele deve ser único, não podendo ser repetido em qualquer outra operação enviada ao SPI."
+- linha: 11
+  caminho: PmtRtr/TxInf/OrgnlEndToEndId
+  xml: PmtRtr/TxInf/OrgnlEndToEndId
+  nivel: 2
+  elemento: '    OriginalEndToEndIdentification <OrgnlEndToEndId>'
+  nome_br: idFimAFim
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the original initiating party, to unambiguously identify the original
+    transaction.
+  comentarios: Identificação única do evento original (ordem de pagamento) utilizado em toda cadeia de processamento.
+  regra_br: Campo Obrigatório. Deve ser preenchido com o idFimAFim (<EndToEndId>) da pacs.008 original.
+- linha: 12
+  caminho: PmtRtr/TxInf/RtrdIntrBkSttlmAmt
+  xml: PmtRtr/TxInf/RtrdIntrBkSttlmAmt
+  nivel: 2
+  elemento: '    ReturnedInterbankSettlementAmount <RtrdIntrBkSttlmAmt>'
+  nome_br: valor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e;                                                          · Valor:  Máximo
+    18 caracteres numéricos (2 casas decimais separados por ponto).'
+  definicao: 'Amount of money moved between the instructing agent and the instructed agent.
+
+    Note: The decimal separator is a dot.'
+  comentarios: Valor da devolução
+  regra_br: O atributo Ccy é obrigatório e preenchido com "BRL".
+- linha: 13
+  caminho: PmtRtr/TxInf/SttlmPrty
+  xml: PmtRtr/TxInf/SttlmPrty
+  nivel: 2
+  elemento: '    SettlementPriority <SttlmPrty>'
+  nome_br: prioridadePagamento
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Indicator of the urgency or order of importance that the instructing party would like the instructed party
+    to apply to the processing of the settlement instruction.
+  comentarios: Indicador de liquidação prioritária ou não prioritária, na forma codificada.
+  regra_br: Campo obrigatório. Deve ser preenchido com a opção estabelecida na tabela de domínios.
+- linha: 14
+  caminho: PmtRtr/TxInf/ChrgBr
+  xml: PmtRtr/TxInf/ChrgBr
+  nivel: 2
+  elemento: '    ChargeBearer <ChrgBr>'
+  nome_br: participanteTarifado
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies which party/parties will bear the charges associated with the processing of the payment transaction.
+  comentarios: Especifica qual parte / partes arcará(ão) com as cobranças associadas ao processamento da instrução de
+    devolução.
+  regra_br: Campo obrigatório. Deve ser preenchido com a opção estabelecida na tabela de domínios.
+- linha: 15
+  caminho: PmtRtr/TxInf/RtrRsnInf
+  xml: PmtRtr/TxInf/RtrRsnInf
+  nivel: 2
+  elemento: '    ReturnReasonInformation <RtrRsnInf>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 16
+  caminho: PmtRtr/TxInf/RtrRsnInf/Rsn
+  xml: PmtRtr/TxInf/RtrRsnInf/Rsn
+  nivel: 3
+  elemento: '        Reason <Rsn>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 17
+  caminho: PmtRtr/TxInf/RtrRsnInf/Rsn/Cd
+  xml: PmtRtr/TxInf/RtrRsnInf/Rsn/Cd
+  nivel: 4
+  elemento: '            Code <Cd>'
+  nome_br: codigoDevolucao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Provides detailed information on the return reason.
+  comentarios: Conjunto de elementos que fornece informações detalhadas sobre o motivo da devolução.
+  regra_br: Campo obrigatório. Deve ser preenchido com os códigos de erros estabelecidos na tabela de domínios.
+- linha: 18
+  caminho: PmtRtr/TxInf/RtrRsnInf/AddtlInf
+  xml: PmtRtr/TxInf/RtrRsnInf/AddtlInf
+  nivel: 3
+  elemento: '        AdditionalInformation <AddtlInf>'
+  nome_br: motivoDevolucao
+  mult_iso: '[0..*]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 105 caracteres alfanuméricos
+  definicao: Further details on the return reason.
+  comentarios: Descrição adicional do motivo da devolução.
+  regra_br: Campo opcional de texto livre até 105 caracteres.
+- linha: 19
+  caminho: PmtRtr/TxInf/OrgnlTxRef
+  xml: PmtRtr/TxInf/OrgnlTxRef
+  nivel: 2
+  elemento: '    OriginalTransactionReference <OrgnlTxRef>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 20
+  caminho: PmtRtr/TxInf/OrgnlTxRef/RmtInf
+  xml: PmtRtr/TxInf/OrgnlTxRef/RmtInf
+  nivel: 3
+  elemento: '        RemittanceInformation <RmtInf>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 21
+  caminho: PmtRtr/TxInf/OrgnlTxRef/RmtInf/Ustrd
+  xml: PmtRtr/TxInf/OrgnlTxRef/RmtInf/Ustrd
+  nivel: 4
+  elemento: '            Unstructured <Ustrd>'
+  nome_br: informacoesEntreUsuarios
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 140 caracteres alfanuméricos
+  definicao: Information supplied to enable the matching/reconciliation of an entry with the items that the payment is
+    intended to settle, such as commercial invoices in an accounts' receivable system, in an unstructured form.
+  comentarios: Conjunto de elementos usado para envio de informações entre usuário pagador e usuário recebedor.
+  regra_br: Campo opcional com preenchimento livre até 140 caracteres. Deve obrigatoriamente ser preenchido sempre que
+    o usuário debitado acrescentar algum texto descritivo na ordem de devolução.
+- linha: 22
+  caminho: PmtRtr/TxInf/OrgnlTxRef/DbtrAgt
+  xml: PmtRtr/TxInf/OrgnlTxRef/DbtrAgt
+  nivel: 3
+  elemento: '        DebtorAgent <DbtrAgt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 23
+  caminho: PmtRtr/TxInf/OrgnlTxRef/DbtrAgt/FinInstnId
+  xml: PmtRtr/TxInf/OrgnlTxRef/DbtrAgt/FinInstnId
+  nivel: 4
+  elemento: '            FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 24
+  caminho: PmtRtr/TxInf/OrgnlTxRef/DbtrAgt/FinInstnId/ClrSysMmbId
+  xml: PmtRtr/TxInf/OrgnlTxRef/DbtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 5
+  elemento: '                ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 25
+  caminho: PmtRtr/TxInf/OrgnlTxRef/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: PmtRtr/TxInf/OrgnlTxRef/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 6
+  elemento: '                    MemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: 'Financial institution servicing an account for the debtor.
+
+    Specifies the details to identify a financial institution'
+  comentarios: Conjunto de elementos usado para identificar o participante emissor da ordem de devolução - participante
+    no qual o usuário que comandou a devolução detém a conta transacional. Caso o participante emissor da ordem de devolução
+    seja Participante Indireto do SPI, a busca da identificação do seu Liquidante será realizada por procedimento do
+    SPI.
+  regra_br: Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário
+    a ser debitado da ordem de devolução detém a conta transacional.
+- linha: 26
+  caminho: PmtRtr/TxInf/OrgnlTxRef/CdtrAgt
+  xml: PmtRtr/TxInf/OrgnlTxRef/CdtrAgt
+  nivel: 3
+  elemento: '        CreditorAgent <CdtrAgt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 27
+  caminho: PmtRtr/TxInf/OrgnlTxRef/CdtrAgt/FinInstnId
+  xml: PmtRtr/TxInf/OrgnlTxRef/CdtrAgt/FinInstnId
+  nivel: 4
+  elemento: '            FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 28
+  caminho: PmtRtr/TxInf/OrgnlTxRef/CdtrAgt/FinInstnId/ClrSysMmbId
+  xml: PmtRtr/TxInf/OrgnlTxRef/CdtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 5
+  elemento: '                ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 29
+  caminho: PmtRtr/TxInf/OrgnlTxRef/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: PmtRtr/TxInf/OrgnlTxRef/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 6
+  elemento: '                    MemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: 'Financial institution servicing an account for the creditor.
+
+    Specifies the details to identify a financial institution'
+  comentarios: Conjunto de elementos usado para identificar o participante destinatário da ordem de devolução - participante
+    no qual o usuário que será creditado pela devolução detém a conta transacional. Caso o participante destinatário
+    da ordem de devolução seja Participante Indireto do SPI, a busca da identificação do seu Liquidante será realizada
+    por procedimento do SPI.
+  regra_br: Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário
+    a ser creditado da ordem de devolução detém a conta transacional.
+dominios:
+- linha: 3
+  elemento: "\n<SttlmInf> SettlementInformation\n        <SttlmMtd> SettlementMethod\n\n"
+  caminhos:
+  - PmtRtr/GrpHdr/SttlmInf/SttlmMtd
+  codigo: CLRG
+  nome: ClearingSystem
+  descricao: Settlement is done through a payment clearing system.
+  comentarios: Método de liquidação por intermédio do sistema de pagamentos instantâneos (SPI)
+  fonte: SettlementMethod1Code
+- linha: 4
+  elemento: "\n<TxInf> TransactionInformation\n        <RtrdIntrBkSttlmAmt> ReturnedInterbankSettlementAmount\n     \
+    \           <Ccy> \n\n"
+  caminhos:
+  - PmtRtr/TxInf/RtrdIntrBkSttlmAmt/@Ccy
+  codigo: BRL
+  nome: Brazilian Real
+  descricao: Real (R$)
+  comentarios: ''
+  fonte: ActiveCurrencyCode
+- linha: 5
+  elemento: "\n<TxInf> TransactionInformation\n        <SttlmPrty> SettlementPriority\n\n"
+  caminhos:
+  - PmtRtr/TxInf/SttlmPrty
+  codigo: HIGH
+  nome: High
+  descricao: Priority level is high.
+  comentarios: Liquidação Prioritária. Deve ser utilizado quando o usuário recebedor do pagamento original solicita o
+    envio imediato da devolução.
+  fonte: Priority3Code
+- linha: 6
+  elemento: "\n<TxInf> TransactionInformation\n        <SttlmPrty> SettlementPriority\n\n"
+  caminhos:
+  - PmtRtr/TxInf/SttlmPrty
+  codigo: NORM
+  nome: Normal
+  descricao: Priority level is normal.
+  comentarios: Liquidação Não Prioritária. Deve ser utilizado quando o usuário recebedor do pagamento original solicita
+    que o envio da devolução seja postergado ou quando o PSP emissor da ordem de devolução necessita, justificadamente,
+    atrasar a devolução dos valores do pagamento devido aos processos internos de prevenção à fraude.
+  fonte: null
+- linha: 7
+  elemento: "\n<TxInf> TransactionInformation\n        <ChrgBr> ChargeBearer\n\n"
+  caminhos:
+  - PmtRtr/TxInf/ChrgBr
+  codigo: SLEV
+  nome: FollowingServiceLevel
+  descricao: Charges are to be applied following the rules agreed in the service level and/or scheme.
+  comentarios: As cobranças devem ser aplicadas de acordo com as regras acordadas no nível de serviço.
+  fonte: ChargeBearerType1Code
+- linha: 8
+  elemento: "\n<TxInf> TransactionInformation\n        <RtrRsnInf> ReturnReasonInformation\n                <Rsn> Reason\n\
+    \                                <Cd> Code\n\n"
+  caminhos:
+  - PmtRtr/TxInf/RtrRsnInf/Rsn/Cd
+  codigo: BE08
+  nome: BankError
+  descricao: Returned as a result of a bank error.
+  comentarios: Devolução de pagamento iniciada pelo participante do usuário recebedor no âmbito do Mecanismo Especial
+    de Devolução. Deve ser preenchido sempre que uma solicitação de devolução for iniciada pelo participante do usuário
+    pagador com o motivo falha operacional do PSP do pagador ou sempre que a devolução for iniciada pelo participante
+    do usuário recebedor por falha operacional em seus próprios sistemas.
+  fonte: ExternalReturnReason1Code
+- linha: 9
+  elemento: "\n<TxInf> TransactionInformation\n        <RtrRsnInf> ReturnReasonInformation\n                <Rsn> Reason\n\
+    \                                <Cd> Code\n\n"
+  caminhos:
+  - PmtRtr/TxInf/RtrRsnInf/Rsn/Cd
+  codigo: FR01
+  nome: Fraud
+  descricao: Returned as a result of fraud.
+  comentarios: Devolução de pagamento, iniciada pelo participante do usuário recebedor no âmbito do Mecanismo Especial
+    de Devolução, motivada por fundada suspeita de fraude. Deve ser preenchido sempre que uma solicitação de devolução
+    for iniciada pelo participante do usuário pagador com o motivo fundada suspeita de fraude ou sempre que a devolução
+    for iniciada pelo participante do usuário recebedor por fundada suspeita de fraude.
+  fonte: null
+- linha: 10
+  elemento: "\n<TxInf> TransactionInformation\n        <RtrRsnInf> ReturnReasonInformation\n                <Rsn> Reason\n\
+    \                                <Cd> Code\n\n"
+  caminhos:
+  - PmtRtr/TxInf/RtrRsnInf/Rsn/Cd
+  codigo: MD06
+  nome: RefundRequestByEndCustomer
+  descricao: Return of funds requested by end customer
+  comentarios: Devolução de pagamento solicitado pelo usuário recebedor.
+  fonte: null
+- linha: 11
+  elemento: "\n<TxInf> TransactionInformation\n        <RtrRsnInf> ReturnReasonInformation\n                <Rsn> Reason\n\
+    \                                <Cd> Code\n\n"
+  caminhos:
+  - PmtRtr/TxInf/RtrRsnInf/Rsn/Cd
+  codigo: SL02
+  nome: SpecificServiceOfferedByCreditorAgent
+  descricao: Due to specific service offered by the Creditor Agent
+  comentarios: Devolução de pagamento solicitada pelo usuário recebedor motivada por um erro na transação ou desacordo
+    entre as partes relacionados ao Pix Saque ou ao Pix Troco.
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - pacs.004_SPI_1_msg.xml
+  - linha: 3
+    valores:
+    - pacs.004_SPI_10_msg.xml

@@ -1,0 +1,881 @@
+id: spi:5.13.2:pacs.002
+planilha: xlsx/PACS002.xlsx
+versao_spi: '1.18'
+xsd: xsd/pacs.002.spi.1.18.xsd
+namespace: https://www.bcb.gov.br/pi/pacs.002/1.18
+iso20022: pacs.002.001.10
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: FIToFIPmtStsRpt
+  xml: FIToFIPmtStsRpt
+  nivel: 0
+  elemento: ' <FIToFIPmtStsRpt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: FIToFIPmtStsRpt/GrpHdr
+  xml: FIToFIPmtStsRpt/GrpHdr
+  nivel: 1
+  elemento: GroupHeader <GrpHdr>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of characteristics shared by all individual transactions included in the status report message.
+  comentarios: Conjunto de elementos do cabeçalho da mensagem
+  regra_br: null
+- linha: 4
+  caminho: FIToFIPmtStsRpt/GrpHdr/MsgId
+  xml: FIToFIPmtStsRpt/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition: Point to point reference, as assigned by the instructing party, and sent to the next party
+    in the
+
+    chain to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party for a pre-agreed
+    period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n- M: fixo (1 caractere); \n- xxxxxxxx: ISPB do\
+    \ emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9]{23};\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: FIToFIPmtStsRpt/GrpHdr/CreDtTm
+  xml: FIToFIPmtStsRpt/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao sistema de liquidação,
+    ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: FIToFIPmtStsRpt/TxInfAndSts
+  xml: FIToFIPmtStsRpt/TxInfAndSts
+  nivel: 1
+  elemento: TransactionInformationAndStatus <TxInfAndSts>
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information concerning the original transactions, to which the status report message refers.
+  comentarios: Conjunto de elementos com Informações sobre as transações originais, às quais a mensagem do relatório
+    de status se refere.
+  regra_br: Campo Obrigatório.
+- linha: 7
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/OrgnlInstrId
+  xml: FIToFIPmtStsRpt/TxInfAndSts/OrgnlInstrId
+  nivel: 2
+  elemento: '    OriginalInstructionIdentification <OrgnlInstrId>'
+  nome_br: idInstrucaoOriginal
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the original instructing party for the original instructed party,
+    to unambiguously identify the original instruction.
+  comentarios: Identificação única da ordem de pagamento ou de sua devolução.
+  regra_br: 'O campo deve ser preenchido com o:
+
+    -  idFimAFim (<EndToEndId>) da pacs.008 original, caso a resposta for originada de uma ordem de pagamento; ou                                                                                                                                                                           -  idOperacao
+    (<RtrId>) da pacs.004 original, caso a resposta for originada de  uma devolução.'
+- linha: 8
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/OrgnlEndToEndId
+  xml: FIToFIPmtStsRpt/TxInfAndSts/OrgnlEndToEndId
+  nivel: 2
+  elemento: '    OriginalEndToEndIdentification <OrgnlEndToEndId>'
+  nome_br: idFimAFimOriginal
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unambiguously identify the reported status.
+  comentarios: Identificação única do evento. Esse número é usado em toda a cadeia de mensagens de uma ordem de pagamento
+    ou de sua devolução.
+  regra_br: O campo deve ser preenchido com o idFimAFim (<EndToEndId>) da mensagem original (pacs.008 ou pacs.004).
+- linha: 9
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/TxSts
+  xml: FIToFIPmtStsRpt/TxInfAndSts/TxSts
+  nivel: 2
+  elemento: '    TransactionStatus <TxSts>'
+  nome_br: situacaoDaTransacao
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies the status of a transaction, in a coded form.
+  comentarios: Especifica o status de uma transação, em um formato codificado.
+  regra_br: Deve ser preenchido com uma das opções estabelecidas na tabela de domínios.
+- linha: 10
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf
+  xml: FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf
+  nivel: 2
+  elemento: '    StatusReasonInformation <StsRsnInf>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[0..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn
+  xml: FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn
+  nivel: 3
+  elemento: '        Reason <Rsn>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  xml: FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  nivel: 4
+  elemento: '            Code <Cd>'
+  nome_br: codigoDeErro
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Provides detailed information on the status reason.
+  comentarios: Conjunto de elementos que fornece informações detalhadas sobre o motivo do status, caso o status não seja
+    positivo.
+  regra_br: Campo opcional. Deve ser preenchido com os códigos de erros estabelecidas na tabela de domínios.
+- linha: 13
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/AddtlInf
+  xml: FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/AddtlInf
+  nivel: 3
+  elemento: '        AdditionalInformation <AddtlInf>'
+  nome_br: detalhamentoDoErro
+  mult_iso: '[0..*]'
+  mult_br: '[0..*]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 105 caracteres alfanuméricos
+  definicao: Further details on the status reason
+  comentarios: Informações complementares sobre o motivo do status
+  regra_br: Campo opcional. Deve ser preenchido com informações adicionais sobre o erro ocorrido.
+- linha: 14
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/FctvIntrBkSttlmDt
+  xml: FIToFIPmtStsRpt/TxInfAndSts/FctvIntrBkSttlmDt
+  nivel: 2
+  elemento: '    EffectiveInterbankSettlementDate <FctvIntrBkSttlmDt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 15
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/FctvIntrBkSttlmDt/DtTm
+  xml: FIToFIPmtStsRpt/TxInfAndSts/FctvIntrBkSttlmDt/DtTm
+  nivel: 3
+  elemento: '        DateTime <DtTm>'
+  nome_br: dataHoraLiquidacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which a transaction is completed and cleared, that is, payment is effected.
+  comentarios: Conjunto de elementos usado para informar a data e o horário da efetiva liquidação, caso ela tenha ocorrido.
+  regra_br: Campo opcional usado somente pelo SPI  após efetiva liquidação da instrução de pagamento. Não deve ser preenchido
+    pelos participantes. Data-hora no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 16
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/OrgnlTxRef
+  xml: FIToFIPmtStsRpt/TxInfAndSts/OrgnlTxRef
+  nivel: 2
+  elemento: '    OriginalTransactionReference <OrgnlTxRef>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 17
+  caminho: FIToFIPmtStsRpt/TxInfAndSts/OrgnlTxRef/IntrBkSttlmDt
+  xml: FIToFIPmtStsRpt/TxInfAndSts/OrgnlTxRef/IntrBkSttlmDt
+  nivel: 3
+  elemento: '        InterbankSettlementDate <IntrBkSttlmDt>'
+  nome_br: dataContabil
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Date
+  tamanho_br: YYYY-MM-DD
+  definicao: Key elements used to identify the original transaction that is being referred to.
+  comentarios: Conjunto de Elementos usados para identificar a Data do Movimento Contábil
+  regra_br: Campo opcional usado somente pelo SPI, para informar a data em que a instrução de pagamento foi contabilizada.
+    Não deve ser preenchido pelos participantes. Data no formato padrão YYYY-MM-DD.
+dominios:
+- linha: 3
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <TxSts> TransactionStatus\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/TxSts
+  codigo: ACCC
+  nome: AcceptedSettlementCompleted
+  descricao: Settlement on the creditor's account has been completed.
+  comentarios: Notificação do SPI da conclusão da transação ao participante do usuário recebedor.
+  fonte: ExternalPaymentTransactionStatus1Code
+- linha: 4
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <TxSts> TransactionStatus\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/TxSts
+  codigo: ACSC
+  nome: AcceptedSettlementCompletedDebitorAccount
+  descricao: 'Settlement completed.
+
+    Usage : this can be used by a Market Infrastructure reporting to Infrastructure Participant or an Account Servicer
+    to Account Owner to report that the transaction account entry has been completed.'
+  comentarios: Notificação do SPI da conclusão da transação ao participante do usuário pagador.
+  fonte: null
+- linha: 5
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <TxSts> TransactionStatus\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/TxSts
+  codigo: ACSP
+  nome: AcceptedSettlementInProcess
+  descricao: All preceding checks such as technical validation and customer profile were successful and therefore the
+    payment instruction has been accepted for execution.
+  comentarios: Ordem de pagamento aceita após as validações realizadas pelo participante do usuário recebedor.
+  fonte: null
+- linha: 6
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <TxSts> TransactionStatus\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/TxSts
+  codigo: RJCT
+  nome: Rejected
+  descricao: Payment instruction has been rejected.
+  comentarios: Ordem de pagamento/devolução rejeitada pelo SPI ou pelo participante do usuário recebedor por erro de
+    negócio.
+  fonte: null
+- linha: 7
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AB03
+  nome: AbortedSettlementTimeout
+  descricao: Settlement aborted due to timeout.   
+  comentarios: 'Liquidação da transação interrompida devido a timeout no SPI.
+
+    Participante que gera o Erro: SPI'
+  fonte: ExternalStatusReason1Code
+- linha: 8
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AB09
+  nome: ErrorCreditorAgent
+  descricao: Transaction stopped due to error at the Creditor Agent.
+  comentarios: 'Transação interrompida devido a erro no participante do usuário recebedor.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 9
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AB11
+  nome: TimeoutDebtorAgent
+  descricao: Transaction stopped due to timeout at the Debtor Agent.
+  comentarios: 'Timeout do participante emissor da ordem de pagamento.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 10
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AC03
+  nome: InvalidCreditorAccountNumber
+  descricao: Creditor account number invalid or missing
+  comentarios: 'Número da agência e/ou conta transacional do usuário recebedor inexistente ou inválido.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 11
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AC06
+  nome: BlockedAccount
+  descricao: Account specified is blocked, prohibiting posting of transactions against it.
+  comentarios: 'Conta transacional do usuário recebedor encontra-se bloqueada.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 12
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AC07
+  nome: ClosedCreditorAccountNumber
+  descricao: Creditor account number closed
+  comentarios: 'Número da conta transacional do usuário recebedor encerrada.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 13
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AC14
+  nome: InvalidCreditorAccountType
+  descricao: Creditor account type missing or invalid
+  comentarios: 'Tipo incorreto para a conta transacional do usuário recebedor.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 14
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AG01
+  nome: TransactionForbidden
+  descricao: Transaction forbidden on this type of account (formerly NoAgreement)
+  comentarios: 'Transação relativa a ingresso de novos recursos em conta transacional destinados a exploração de loteria
+    de apostas de quota fixa ilegais.
+
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 15
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AG03
+  nome: TransactionNotSupported
+  descricao: Transaction type not supported/authorized on this account
+  comentarios: 'Tipo de transação não é suportado/autorizado na conta transacional do usuário recebedor.
+
+    Exemplo: transferência para conta salário.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 16
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AG12
+  nome: NotAllowedBookTransfer
+  descricao: Payment orders made by transferring funds from one account to another at the same financial institution
+    (bank or payment institution) are not allowed.
+  comentarios: 'Não é permitida ordem de pagamento/devolução no SPI cujos recursos sejam transferidos de uma conta transacional
+    para outra em uma mesma instituição participante ou entre participantes que utilizem o serviço de liquidação de um
+    mesmo participante liquidante no SPI (booktransfer).
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 17
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AG13
+  nome: ForbiddenReturnPayment
+  descricao: Returned payments derived from previously returned transactions are not allowed.
+  comentarios: 'Não é permitido devolver a devolução de um pagamento instantâneo.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 18
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AGNT
+  nome: IncorrectAgent
+  descricao: Agent in the payment workflow is incorrect
+  comentarios: 'Participante direto não é liquidante do participante do usuário pagador.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 19
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AM01
+  nome: ZeroAmount
+  descricao: Specified message amount is equal to zero
+  comentarios: 'Ordem de pagamento instantâneo com valor zero.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 20
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AM02
+  nome: NotAllowedAmount
+  descricao: Specific transaction/message amount is greater than allowed maximum
+  comentarios: 'Ordem de pagamento/devolução em valor que faz superar o limite permitido para o tipo de conta transacional
+    creditada.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 21
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AM04
+  nome: InsufficientFunds
+  descricao: Amount of funds available to cover specified message amount is insufficient.
+  comentarios: 'Saldo insuficiente na conta PI do participante do usuário pagador.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 22
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AM09
+  nome: WrongAmount
+  descricao: Amount received is not the amount agreed or expected
+  comentarios: 'Devolução de pagamento em valor que faz superar o valor da ordem de pagamento instantâneo correspondente.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 23
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AM12
+  nome: InvalidAmount
+  descricao: Amount is invalid or missing
+  comentarios: 'Divergência entre a somatória dos valores do bloco valorDoDinheiroOuCompra e o campo valor.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 24
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AM18
+  nome: InvalidNumberOfTransactions
+  descricao: Number of transactions is invalid or missing. Generic usage if cannot specify between group and payment
+    information levels.
+  comentarios: 'Quantidade de transações inválida.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 25
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: AM23
+  nome: AmountExceedsSettlementLimit
+  descricao: Transaction amount exceeds settlement limit.
+  comentarios: 'Soma dos tributos informados resulta em valor inválido (superior ao valor da transação).
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 26
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: BE01
+  nome: InconsistenWithEndCustomer
+  descricao: Identification of end customer is not consistent with associated account number. (formerly CreditorConsistency).
+  comentarios: 'CPF/CNPJ do usuário recebedor não é consistente com o titular da conta transacional especificada.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 27
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: BE05
+  nome: UnrecognisedInitiatingParty
+  descricao: Party who initiated the message is not recognised by the end customer
+  comentarios: 'CNPJ do iniciador de pagamento não se encontra cadastrado no arranjo Pix.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 28
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: BE15
+  nome: InvalidIdentificationCode
+  descricao: Identification code missing or invalid.
+  comentarios: 'Campo idConciliacaoRecebedor indevidamente não preenchido ou preenchido incorretamente.
+
+    Participante que gera o erro: Participante do usuário recebedor.'
+  fonte: null
+- linha: 29
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: BE17
+  nome: InvalidCreditorIdentificationCode
+  descricao: Creditor or Ultimate Creditor identification code missing or invalid
+  comentarios: 'QR Code rejeitado pelo participante do usuário recebedor.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 30
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: CH11
+  nome: CreditorIdentifierIncorrect
+  descricao: Value in Creditor Identifier is incorrect
+  comentarios: 'CPF/CNPJ do usuário recebedor incorreto.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 31
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: CH16
+  nome: ElementContentFormallyIncorrect
+  descricao: Content is incorrect
+  comentarios: 'Preenchimento do conteúdo da mensagem incorreto ou incompatível com as regras de negócio.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 32
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: CN01
+  nome: AuthorisationCancelled
+  descricao: Authorisation is cancelled.
+  comentarios: 'Agendamento de pagamento recorrente cancelado com statusDoCancelamento igual a "ACCR (confirmado)". Participante
+    que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 33
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: DS02
+  nome: OrderCancelled
+  descricao: An authorized user has cancelled the order
+  comentarios: "Ordem de pagamento rejeitada em função de configurações pré-estabelecidos pelos operadores da instituição\
+    \ no SPI-Web:\n- bloqueio manual de envio de Pix; \n- bloqueio automático de envio de Pix; ou\n- atingimento do limite\
+    \ mínimo operacional da Conta PI.\n\nParticipante que gera o erro: SPI"
+  fonte: null
+- linha: 34
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: DS04
+  nome: OrderRejected
+  descricao: The order was rejected by the bank side (for reasons concerning content)
+  comentarios: 'Ordem rejeitada pelo participante do usuário recebedor.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 35
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: DS0G
+  nome: NotAllowedPayment
+  descricao: Signer is not allowed to sign this operation type.
+  comentarios: 'Participante que assinou a mensagem não é autorizado a realizar a operação na conta PI debitada. No caso
+    em que o participante que assinou a mensagem não é o titular da conta PI debitada nem é o liquidante no SPI do participante
+    do usuário pagador.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 36
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: DS27
+  nome: UserNotYetActivated
+  descricao: The user is not yet activated
+  comentarios: 'Participante não se encontra cadastrado ou ainda não iniciou a operação no SPI.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 37
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: DT02
+  nome: InvalidCreationDate
+  descricao: Invalid creation date and time in Group Header (eg, historic date)
+  comentarios: 'Data e Hora do envio da mensagem inválida
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 38
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: DT05
+  nome: InvalidCutOffDate
+  descricao: Associated message, payment information block or transaction was received after agreed processing cut-off
+    date, i.e., date in the past.
+  comentarios: 'Transação extrapola o prazo máximo para devolução de pagamento instantâneo regulamentado pelo arranjo
+    Pix.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 39
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: DU03
+  nome: DuplicateTransaction
+  descricao: Transaction is not unique.
+  comentarios: "Ordem de pagamento rejeitada para evitar pagamento em duplicidade, quando a cobrança já tiver sido liquidada\
+    \ por outro arranjo de pagamento, por exemplo, boleto.\n \nParticipante que gera o erro: Participante do usuário\
+    \ recebedor."
+  fonte: null
+- linha: 40
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: DUPL
+  nome: DuplicatePayment
+  descricao: Payment is a duplicate of another payment
+  comentarios: 'Pagamento efetuado em duplicidade nos casos em que as ordens de pagamento possuem IdConciliacaoDoRecebedor
+    iguais para um mesmo usuário recebedor. É permitido que duas cobranças tenham o mesmo IdConciliacaoDoRecebedor desde
+    que correspondam a usuários recebedores diferentes.
+
+    Participante que gera o erro: Participante do usuário recebedor.'
+  fonte: null
+- linha: 41
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: ED05
+  nome: SettlementFailed
+  descricao: Settlement of the transaction has failed
+  comentarios: 'Erro no processamento do pagamento instantâneo  (erro genérico).
+
+    Participante que gera o Erro: SPI / Participante do usuário recebedor'
+  fonte: null
+- linha: 42
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: FF07
+  nome: InvalidPurpose
+  descricao: Purpose is missing or invalid.
+  comentarios: 'Inconsistência entre a finalidade da transação e o preenchimento do bloco elementos Structured <Strd>.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 43
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: FF08
+  nome: InvalidEndToEndId
+  descricao: End to End Id missing or invalid
+  comentarios: 'Identificador da operação mal formatado.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 44
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: FRAD
+  nome: FraudulentOrigin
+  descricao: Cancellation requested following a transaction that was originated fraudulently. The use of the FraudulentOrigin
+    code should be governed by jurisdictions.
+  comentarios: "Ordem de pagamento rejeitada por fundada suspeita de fraude. \nParticipante que gera o erro: Participante\
+    \ do usuário recebedor"
+  fonte: null
+- linha: 45
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: INDT
+  nome: InvalidDetails
+  descricao: Details is not valid for this field
+  comentarios: "Conteúdo da mensagem incompatível com os parâmetros atribuídos à cobrança (QR Code) ou à instrução de\
+    \ pagamento (pain.013) que a originou. \nParticipante que gera o Erro: Participante do usuário recebedor."
+  fonte: null
+- linha: 46
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: MD01
+  nome: NoMandate
+  descricao: No Mandate
+  comentarios: 'ISPB do participante facilitador de serviço Pix Saque ou Pix Troco inexistente.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 47
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: RC09
+  nome: InvalidDebtorClearingSystemMemberIdentifier
+  descricao: Debtor ClearingSystemMember identifier is invalid or missing
+  comentarios: 'ISPB do participante do usuário pagador inválido ou inexistente.
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 48
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: RC10
+  nome: InvalidCreditorClearingSystemMemberIdentifier
+  descricao: Creditor ClearingSystemMember identifier is invalid or missing
+  comentarios: "ISPB do participante do usuário recebedor inválido ou inexistente. \nParticipante que gera o Erro: SPI"
+  fonte: null
+- linha: 49
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: RR04
+  nome: Regulatory Reason
+  descricao: Regulatory Reason
+  comentarios: 'Ordem de pagamento em que o usuário pagador é sancionado por resolução do Conselho de Segurança das Nações
+    Unidas (CSNU). Nos casos em que o usuário recebedor for o sancionado, a ordem de pagamento não deve ser rejeitada.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 50
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: RR06
+  nome: TaxInformationInvalid
+  descricao: Tax information missing, incomplete or invalid.
+  comentarios: 'O bloco de elementos somente poderá ser preenchido quando os campos cpfCnpjUsuarioPagador e cpfCnpjUsuarioRecebedor
+    forem ambos Pessoa Jurídica (14 caracteres) e o campo formaDeIniciacao for igual a ''QRES'', ''APES'', ''MANU'' ou
+    ''DICT''.
+
+
+    Participante que gera o Erro: SPI'
+  fonte: null
+- linha: 51
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: SL02
+  nome: SpecificServiceOfferedByCreditorAgent
+  descricao: Due to specific service offered by the Creditor Agent
+  comentarios: 'A transação referenciada na mensagem de devolução (pacs.004) original não está relacionada aos serviços
+    de Pix Saque ou Pix Troco.
+
+    Participante que gera o Erro: Participante do usuário recebedor'
+  fonte: null
+- linha: 52
+  elemento: "\n<TxInfAndSts> TransactionInformationAndStatus\n        <StsRsnInf> StatusReasonInformation\n         \
+    \       <Rsn> Reason\n                                <Cd> Code\n\n"
+  caminhos:
+  - FIToFIPmtStsRpt/TxInfAndSts/StsRsnInf/Rsn/Cd
+  codigo: UPAY
+  nome: UnduePayment
+  descricao: Payment is not justified
+  comentarios: "Pagamento é indevido por ausência de recorrência válida/ativa. \nParticipante que gera o Erro: Participante\
+    \ do usuário recebedor"
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - pacs.002_ERRO_1_msg.xml
+  - linha: 3
+    valores:
+    - pacs.002_PSP_1_msg.xml
+  - linha: 4
+    valores:
+    - pacs.002_PSP_10_msg.xml
+  - linha: 5
+    valores:
+    - pacs.002_SPI_1_msg.xml
+  - linha: 6
+    valores:
+    - pacs.002_SPI_10_msg.xml

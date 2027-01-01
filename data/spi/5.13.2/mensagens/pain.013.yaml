@@ -1,0 +1,1344 @@
+id: spi:5.13.2:pain.013
+planilha: xlsx/PAIN013.xlsx
+versao_spi: '2.2'
+xsd: xsd/pain.013.spi.2.2.xsd
+namespace: https://www.bcb.gov.br/pi/pain.013/2.2
+iso20022: pain.013.001.10
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: CdtrPmtActvtnReq
+  xml: CdtrPmtActvtnReq
+  nivel: 0
+  elemento: ' <CdtrPmtActvtnReq>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: CdtrPmtActvtnReq/GrpHdr
+  xml: CdtrPmtActvtnReq/GrpHdr
+  nivel: 1
+  elemento: GroupHeader <GrpHdr>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Common characteristics for all individual transactions included in the message.
+  comentarios: null
+  regra_br: null
+- linha: 4
+  caminho: CdtrPmtActvtnReq/GrpHdr/MsgId
+  xml: CdtrPmtActvtnReq/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition: Point to point reference, as assigned by the instructing party, and sent to the next party
+    in the chain to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party for a pre-agreed
+    period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres). Considerando que:\n\
+    - M: fixo (1 caractere); \n- xxxxxxxx: ISPB do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n-\
+    \ kkkkkkkkkkkkkkkkkkkkkkk: 23 caracteres alfanuméricos [a-z|A-Z|0-9]{23};\nO <MsgId> gerado por qualquer participante\
+    \ deve ser único, não podendo ser repetido em outra mensagem."
+- linha: 5
+  caminho: CdtrPmtActvtnReq/GrpHdr/CreDtTm
+  xml: CdtrPmtActvtnReq/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao SPI, ou a data e
+    hora de criação da mensagem pelo SPI durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 6
+  caminho: CdtrPmtActvtnReq/GrpHdr/NbOfTxs
+  xml: CdtrPmtActvtnReq/GrpHdr/NbOfTxs
+  nivel: 2
+  elemento: '    NumberOfTransactions <NbOfTxs>'
+  nome_br: quantidadeTransacoes
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 15 caracteres numéricos
+  definicao: Number of individual transactions contained in the message.
+  comentarios: Quantidade de instruções de cobrança recorrente incluídas na mensagem.
+  regra_br: 'Deve ser preenchido com o valor igual ou maior que "1"  (NbOfTxs >=1).   O número máximo permitido para
+    tipoPrioridadePagamento igual a PAGAGD: 500.'
+- linha: 7
+  caminho: CdtrPmtActvtnReq/GrpHdr/InitgPty
+  xml: CdtrPmtActvtnReq/GrpHdr/InitgPty
+  nivel: 2
+  elemento: '    InitiatingParty <InitgPty>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party initiating the creditor payment activation request. This can either be the creditor himself or the
+    party that initiates the request on behalf of the creditor.
+  comentarios: null
+  regra_br: null
+- linha: 8
+  caminho: CdtrPmtActvtnReq/GrpHdr/InitgPty/Id
+  xml: CdtrPmtActvtnReq/GrpHdr/InitgPty/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: CdtrPmtActvtnReq/GrpHdr/InitgPty/Id/OrgId
+  xml: CdtrPmtActvtnReq/GrpHdr/InitgPty/Id/OrgId
+  nivel: 4
+  elemento: '            OrganisationIdentification <OrgId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous way to identify an organisation.
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: CdtrPmtActvtnReq/GrpHdr/InitgPty/Id/OrgId/Othr
+  xml: CdtrPmtActvtnReq/GrpHdr/InitgPty/Id/OrgId/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of an organisation, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: CdtrPmtActvtnReq/GrpHdr/InitgPty/Id/OrgId/Othr/Id
+  xml: CdtrPmtActvtnReq/GrpHdr/InitgPty/Id/OrgId/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: iniciadorDoAgendamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 14 caracteres numéricos
+  definicao: Party initiating the creditor payment activation request. This can either be the creditor himself.
+  comentarios: Conjunto de elementos usado para informar quem é o iniciador do agendamento.
+  regra_br: "Campo obrigatório pela ISO 20022, mas sem utilidade nas instruções de pagamento referente à cobrança recorrente.\
+    \ Deve ser preenchido com '00000000000000' (14 zeros, sem pontos ou traços). \n\nO campo <InitgPty> da pacs.008 não\
+    \ deve ser preenchimento com esta informação."
+- linha: 12
+  caminho: CdtrPmtActvtnReq/PmtInf
+  xml: CdtrPmtActvtnReq/PmtInf
+  nivel: 1
+  elemento: PaymentInformation <PmtInf>
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of characteristics that applies to the debit side of the payment transactions included in the creditor
+    payment initiation.
+  comentarios: null
+  regra_br: '[1..500].'
+- linha: 13
+  caminho: CdtrPmtActvtnReq/PmtInf/PmtInfId
+  xml: CdtrPmtActvtnReq/PmtInf/PmtInfId
+  nivel: 2
+  elemento: '    PaymentInformationIdentification <PmtInfId>'
+  nome_br: idConciliacaoRecebedor
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 35 caracteres alfanuméricos
+  definicao: Reference assigned by a sending party to unambiguously identify the payment information block within the
+    message.
+  comentarios: Identificação única da transação.
+  regra_br: "Campo obrigatório. Deve conter entre 26 e 35 caracteres alfanuméricos ([a-z|A-Z|0-9]). \n\nO campo <TxId>\
+    \ da pacs.008 deve ser igual ao identificador <PmtInfId> da pain.013 que originou a ordem de pagamento referente\
+    \ à cobrança recorrente."
+- linha: 14
+  caminho: CdtrPmtActvtnReq/PmtInf/PmtMtd
+  xml: CdtrPmtActvtnReq/PmtInf/PmtMtd
+  nivel: 2
+  elemento: '    PaymentMethod <PmtMtd>'
+  nome_br: metodoDePagamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Specifies the means of payment that will be used to move the amount of money.
+  comentarios: Método de pagamento.
+  regra_br: Deve ser preenchido com o código 'TRF' estabelecido na tabela de domínios para o método de pagamento.
+- linha: 15
+  caminho: CdtrPmtActvtnReq/PmtInf/ReqdExctnDt
+  xml: CdtrPmtActvtnReq/PmtInf/ReqdExctnDt
+  nivel: 2
+  elemento: '    RequestedExecutionDate <ReqdExctnDt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Date at which the initiating party requests the clearing agent to process the payment. If payment by cheque,
+    the date when the cheque must be generated by the bank.
+  comentarios: null
+  regra_br: null
+- linha: 16
+  caminho: CdtrPmtActvtnReq/PmtInf/ReqdExctnDt/DtTm
+  xml: CdtrPmtActvtnReq/PmtInf/ReqdExctnDt/DtTm
+  nivel: 3
+  elemento: '        DateTime <DtTm>'
+  nome_br: dataHoraRecebimentoPeloParticipanteDoUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Specified date and time.
+  comentarios: Data e horário em que o participante do usuário recebedor recebe do usuário recebedor as informações da
+    cobrança recorrente.
+  regra_br: Campo opcional. Se a finalidadeDeAgendamento for igual a 'AGND', será obrigatório seu preenchimento com a
+    data e horário em que o participante do usuário recebedor recebe do usuário recebedor as informações da cobrança
+    recorrente, no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z'). Caso contrário, se a finalidadeDeAgendamento for
+    igual a 'NTAG' ou 'RIFL', este campo não deverá ser preenchido.
+- linha: 17
+  caminho: CdtrPmtActvtnReq/PmtInf/XpryDt
+  xml: CdtrPmtActvtnReq/PmtInf/XpryDt
+  nivel: 2
+  elemento: '    ExpiryDate <XpryDt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Date by which the debtor must have accepted or rejected the request.
+  comentarios: null
+  regra_br: null
+- linha: 18
+  caminho: CdtrPmtActvtnReq/PmtInf/XpryDt/Dt
+  xml: CdtrPmtActvtnReq/PmtInf/XpryDt/Dt
+  nivel: 3
+  elemento: '        Date <Dt>'
+  nome_br: dataDeVencimento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Date
+  tamanho_br: YYYY-MM-DD
+  definicao: Specified date.
+  comentarios: Data de vencimento da cobrança recorrente informada pelo usuário recebedor.
+  regra_br: 'Deve ser preenchido com a data de vencimento da cobrança recorrente, no formato padrão YYYY-MM-DD.
+
+
+    Para a definição da respectiva data deve ser considerado o Horário de Brasília (BRT).'
+- linha: 19
+  caminho: CdtrPmtActvtnReq/PmtInf/Dbtr
+  xml: CdtrPmtActvtnReq/PmtInf/Dbtr
+  nivel: 2
+  elemento: '    Debtor <Dbtr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party that owes an amount of money to the (ultimate) creditor.
+  comentarios: null
+  regra_br: null
+- linha: 20
+  caminho: CdtrPmtActvtnReq/PmtInf/Dbtr/Id
+  xml: CdtrPmtActvtnReq/PmtInf/Dbtr/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 21
+  caminho: CdtrPmtActvtnReq/PmtInf/Dbtr/Id/PrvtId
+  xml: CdtrPmtActvtnReq/PmtInf/Dbtr/Id/PrvtId
+  nivel: 4
+  elemento: '            PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 22
+  caminho: CdtrPmtActvtnReq/PmtInf/Dbtr/Id/PrvtId/Othr
+  xml: CdtrPmtActvtnReq/PmtInf/Dbtr/Id/PrvtId/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 23
+  caminho: CdtrPmtActvtnReq/PmtInf/Dbtr/Id/PrvtId/Othr/Id
+  xml: CdtrPmtActvtnReq/PmtInf/Dbtr/Id/PrvtId/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: cpfCnpjUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do usuário pagador.
+  regra_br: "Deve ser preenchido com CPF ou CNPJ do usuário pagador.O CPF será utilizado com 11 dígitos e o CNPJ com\
+    \ 14 caracteres (ambos com dígitos verificadores). Deve ser informado sem pontos ou traços. \n\nO campo <Dbtr> da\
+    \ pacs.008 deve conter o mesmo CPF ou CNPJ do usuário pagador da pain.013 que originou a ordem de pagamento referente\
+    \ à cobrança recorrente."
+- linha: 24
+  caminho: CdtrPmtActvtnReq/PmtInf/DbtrAgt
+  xml: CdtrPmtActvtnReq/PmtInf/DbtrAgt
+  nivel: 2
+  elemento: '    DebtorAgent <DbtrAgt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Financial institution servicing an account for the debtor.
+  comentarios: null
+  regra_br: null
+- linha: 25
+  caminho: CdtrPmtActvtnReq/PmtInf/DbtrAgt/FinInstnId
+  xml: CdtrPmtActvtnReq/PmtInf/DbtrAgt/FinInstnId
+  nivel: 3
+  elemento: '        FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under an internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 26
+  caminho: CdtrPmtActvtnReq/PmtInf/DbtrAgt/FinInstnId/ClrSysMmbId
+  xml: CdtrPmtActvtnReq/PmtInf/DbtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 4
+  elemento: '            ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 27
+  caminho: CdtrPmtActvtnReq/PmtInf/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: CdtrPmtActvtnReq/PmtInf/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 5
+  elemento: '                MemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário pagador - participante no qual
+    o usuário pagador detém a conta transacional. Caso o participante do usuário pagador seja participante indireto do
+    SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: "Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário\
+    \ pagador detém a conta transacional. \n\nO campo <DbtrAgt> da pacs.008 deve conter o mesmo ISPB do participante\
+    \ do usuário pagador da pain.013 que originou a ordem de pagamento referente à cobrança recorrente."
+- linha: 28
+  caminho: CdtrPmtActvtnReq/PmtInf/UltmtDbtr
+  xml: CdtrPmtActvtnReq/PmtInf/UltmtDbtr
+  nivel: 2
+  elemento: '    UltimateDebtor <UltmtDbtr>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Ultimate party that owes an amount of money to the (ultimate) creditor.
+  comentarios: null
+  regra_br: null
+- linha: 29
+  caminho: CdtrPmtActvtnReq/PmtInf/UltmtDbtr/Nm
+  xml: CdtrPmtActvtnReq/PmtInf/UltmtDbtr/Nm
+  nivel: 3
+  elemento: '        Name <Nm>'
+  nome_br: nomeDevedor
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 140 caracteres alfanuméricos
+  definicao: Name by which a party is known and which is usually used to identify that party.
+  comentarios: Nome/razão social ou nome fantasia do devedor, registrados na forma da legislação em vigor.
+  regra_br: Campo opcional. Caso o devedor seja diferente do usuário pagador, seu preenchimento é obrigatório. Caso contrário,
+    não deve ser preenchido.
+- linha: 30
+  caminho: CdtrPmtActvtnReq/PmtInf/UltmtDbtr/Id
+  xml: CdtrPmtActvtnReq/PmtInf/UltmtDbtr/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 31
+  caminho: CdtrPmtActvtnReq/PmtInf/UltmtDbtr/Id/PrvtId
+  xml: CdtrPmtActvtnReq/PmtInf/UltmtDbtr/Id/PrvtId
+  nivel: 4
+  elemento: '            PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 32
+  caminho: CdtrPmtActvtnReq/PmtInf/UltmtDbtr/Id/PrvtId/Othr
+  xml: CdtrPmtActvtnReq/PmtInf/UltmtDbtr/Id/PrvtId/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 33
+  caminho: CdtrPmtActvtnReq/PmtInf/UltmtDbtr/Id/PrvtId/Othr/Id
+  xml: CdtrPmtActvtnReq/PmtInf/UltmtDbtr/Id/PrvtId/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: cpfCnpjDevedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do devedor.
+  regra_br: Campo opcional. Caso o devedor seja diferente do usuário pagador, seu preenchimento é obrigatório. Caso contrário,
+    não deve ser preenchido. Deve ser preenchido com CPF ou CNPJ do devedor. O CPF será utilizado com 11 dígitos e o
+    CNPJ com 14 caracteres (ambos com dígitos verificadores).
+- linha: 34
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx
+  nivel: 2
+  elemento: '    CreditTransferTransaction <CdtTrfTx>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Payment processes required to transfer cash from the debtor to the creditor.
+  comentarios: null
+  regra_br: null
+- linha: 35
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtId
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtId
+  nivel: 3
+  elemento: '        PaymentIdentification <PmtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements used to reference a payment instruction.
+  comentarios: null
+  regra_br: null
+- linha: 36
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtId/EndToEndId
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtId/EndToEndId
+  nivel: 4
+  elemento: '            EndToEndIdentification <EndToEndId>'
+  nome_br: idFimAFim
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the initiating party, to unambiguously identify the transaction. This
+    identification is passed on, unchanged, throughout the entire end-to-end chain.
+  comentarios: Identificação única do evento. Esse número é usado em toda a cadeia de mensagens de uma instrução de pagamento.
+  regra_br: "Deve ser preenchido no formato padrão ExxxxxxxxyyyyMMddHHmmkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas), sendo:\n - E:  fixo (1 caractere); \n - xxxxxxxx:  identificação\
+    \ do agente que gerou o <EndToEndId>, podendo ser: o ISPB do participante direto recebedor ou o ISPB do participante\
+    \ indireto recebedor  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- yyyyMMddHHmm:  data, hora e minuto (12 caracteres),\
+    \ seguindo o horário UTC, do momento previsto para o envio da ordem de pagamento referente à cobrança recorrente\
+    \ ao SPI. Aceita-se o preenchimento, pelo agente que gerou o <EndToEndId>, com uma tolerância máxima de 12 horas,\
+    \ para o futuro e para o passado, em relação ao horário efetivo de processamento da ordem de pagamento pelo SPI no\
+    \ momento da liquidação; \n- kkkkkkkkkkk:  sequencial criado pelo agente que gerou o <EndToEndId>  (11 caracteres\
+    \ alfanuméricos [a-z|A-Z|0-9]). Deve ser único dentro de cada yyyyMMddHHmm.\n                               \nO <EndToEndId>\
+    \ deve ser gerado pelo participante direto recebedor ou pelo participante indireto recebedor . Ele deve ser único,\
+    \ não podendo ser repetido em qualquer outra operação enviada ao SPI.\n\nNo caso do Pix automático, o participante\
+    \ recebedor deverá, no que tange a composição do <EndToEndId> utilizar a data para qual o Pix está sendo agendado\
+    \ e horário fixo 15H:00 UTC, que dará para o participante pagador a janela de efetivação de 00:00 e 23:59 do horário\
+    \ de Brasília.\n\nO campo <EndToEndId> da pacs.008 deve conter o mesmo idFimAFim da pain.013 que originou a ordem\
+    \ de pagamento referente à cobrança recorrente."
+- linha: 37
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf
+  nivel: 3
+  elemento: '        PaymentTypeInformation <PmtTpInf>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements used to further specify the type of transaction.
+  comentarios: null
+  regra_br: null
+- linha: 38
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/InstrPrty
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/InstrPrty
+  nivel: 4
+  elemento: '            InstructionPriority <InstrPrty>'
+  nome_br: prioridadePagamento
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Indicator of the urgency or order of importance that the instructing party would like the instructed party
+    to apply to the processing of the instruction.
+  comentarios: Conjunto de elementos usado para indicar a liquidação prioritária ou não prioritária.
+  regra_br: "Campo obrigatório. Deve ser preenchido com o código 'NORM' estabelecido na tabela de domínios para a PrioridadePagamento.\
+    \ \n\nO campo <InstrPrty> da pacs.008 deve conter o mesmo código 'NORM' da pain.013 que originou a ordem de pagamento\
+    \ referente à cobrança recorrente."
+- linha: 39
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/SvcLvl
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/SvcLvl
+  nivel: 4
+  elemento: '            ServiceLevel <SvcLvl>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Agreement under which or rules under which the transaction should be processed.
+  comentarios: null
+  regra_br: null
+- linha: 40
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/SvcLvl/Prtry
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/SvcLvl/Prtry
+  nivel: 5
+  elemento: '                Proprietary <Prtry>'
+  nome_br: tipoPrioridadePagamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 6 caracteres alfanuméricos
+  definicao: Specifies a pre-agreed service or level of service between the parties, as a proprietary code.
+  comentarios: Conjunto de elementos usado para especificar o tipo de transação prioritária ou não prioritária.
+  regra_br: "Campo obrigatório. Deve ser preenchido com o código 'PAGAGD' estabelecido na tabela de domínios proprietários\
+    \ para o tipo PrioridadePagamento. \n\nO campo <SvcLvl> da pacs.008 deve conter o mesmo código 'PAGAGD' da pain.013\
+    \ que originou a ordem de pagamento referente à cobrança recorrente."
+- linha: 41
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/LclInstrm
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/LclInstrm
+  nivel: 4
+  elemento: '            LocalInstrument <LclInstrm>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: User community specific instrument.
+  comentarios: null
+  regra_br: null
+- linha: 42
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/LclInstrm/Prtry
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/LclInstrm/Prtry
+  nivel: 5
+  elemento: '                Proprietary <Prtry>'
+  nome_br: formaDeIniciacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies the local instrument, as a proprietary code.
+  comentarios: Especifica a forma de iniciação do pagamento.
+  regra_br: "Deve ser preenchido com o código 'AUTO' estabelecido na tabela de domínios proprietários para a forma de\
+    \ iniciação do pagamento.  \n\nO campo <MndtRltdInf> da pacs.008 deve conter o mesmo código 'AUTO' da pain.013 que\
+    \ originou a ordem de pagamento referente à cobrança recorrente."
+- linha: 43
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Amt
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Amt
+  nivel: 3
+  elemento: '        Amount <Amt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Amount of money to be moved between the debtor and creditor, before deduction of charges, expressed in the
+    currency as ordered by the initiating party.
+  comentarios: null
+  regra_br: null
+- linha: 44
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Amt/InstdAmt
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Amt/InstdAmt
+  nivel: 4
+  elemento: '            InstructedAmount <InstdAmt>'
+  nome_br: valor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e;         · Valor:  Máximo 18 caracteres numéricos (2 casas decimais
+    separados por ponto)'
+  definicao: Amount of money to be moved between the debtor and creditor, before deduction of charges, expressed in the
+    currency as ordered by the initiating party.
+  comentarios: Valor do pagamento recorrente
+  regra_br: "O atributo Ccy é obrigatório e preenchido com \"BRL\". \n\nO campo <IntrBkSttlmAmt> da pacs.008 deve ser\
+    \ igual ao valor contido no <InstdAmt> da pain.013 que originou a ordem de pagamento referente à cobrança recorrente."
+- linha: 45
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/ChrgBr
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/ChrgBr
+  nivel: 3
+  elemento: '        ChargeBearer <ChrgBr>'
+  nome_br: participanteTarifado
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies which party/parties will bear the charges associated with the processing of the payment transaction.
+  comentarios: Especifica qual parte / partes arcará com as cobranças associadas ao processamento da instrução de pagamento.
+  regra_br: "Campo obrigatório. Deve ser preenchido com a opção estabelecida na tabela de domínios. \n\nO campo <ChrgBr>\
+    \ da pacs.008 deve conter o mesmo código 'SLEV' da pain.013 que originou a ordem de pagamento referente à cobrança\
+    \ recorrente."
+- linha: 46
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/MndtRltdInf
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/MndtRltdInf
+  nivel: 3
+  elemento: '        MandateRelatedInformation <MndtRltdInf>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides further details of the mandate signed between the creditor and the debtor.
+  comentarios: null
+  regra_br: null
+- linha: 47
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/MndtRltdInf/MndtId
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/MndtRltdInf/MndtId
+  nivel: 4
+  elemento: '            MandateIdentification <MndtId>'
+  nome_br: idRecorrencia
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 29 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the creditor, to unambiguously identify the mandate.
+  comentarios: Identificação única da recorrência.
+  regra_br: Deve ser preenchido com o identificador <MndtId> da Pain.012 Original.
+- linha: 48
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAgt
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAgt
+  nivel: 3
+  elemento: '        CreditorAgent <CdtrAgt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Financial institution servicing an account for the creditor.
+  comentarios: null
+  regra_br: null
+- linha: 49
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAgt/FinInstnId
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAgt/FinInstnId
+  nivel: 4
+  elemento: '            FinancialInstitutionIdentification <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under an internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 50
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAgt/FinInstnId/ClrSysMmbId
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 5
+  elemento: '                ClearingSystemMemberIdentification <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 51
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 6
+  elemento: '                    MemberIdentification <MmbId>'
+  nome_br: participanteDoUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário recebedor - participante no qual
+    o usuário recebedor detém a conta transacional . Caso o participante do usuário recebedor seja participante indireto
+    do SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: "Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, no qual o usuário\
+    \ recebedor detém a conta transacional. \n\nO campo <CdtrAgt> da pacs.008 deve conter o mesmo ISPB do participante\
+    \ do usuário recebedor da pain.013 que originou a ordem de pagamento referente à cobrança recorrente."
+- linha: 52
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Cdtr
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Cdtr
+  nivel: 3
+  elemento: '        Creditor <Cdtr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party to which an amount of money is due.
+  comentarios: null
+  regra_br: null
+- linha: 53
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Cdtr/Id
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Cdtr/Id
+  nivel: 4
+  elemento: '            Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 54
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Cdtr/Id/PrvtId
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Cdtr/Id/PrvtId
+  nivel: 5
+  elemento: '                PrivateIdentification <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 55
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Cdtr/Id/PrvtId/Othr
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Cdtr/Id/PrvtId/Othr
+  nivel: 6
+  elemento: '                    Other <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 56
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Cdtr/Id/PrvtId/Othr/Id
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Cdtr/Id/PrvtId/Othr/Id
+  nivel: 7
+  elemento: '                        Identification <Id>'
+  nome_br: cpfCnpjUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 14 caracteres alfanuméricos
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do usuário recebedor - pessoa que está recebendo os recursos por meio da instrução
+    de pagamento recorrente.
+  regra_br: "Deve ser preenchido com o CNPJ do usuário recebedor. O CNPJ com 14 caracteres (ambos com dígitos verificadores).\
+    \ Deve ser informado sem pontos ou traços. \n\n O campo <Cdtr> da pacs.008 deve conter o mesmo CNPJ do usuário recebedor\
+    \ da pain.013 que originou a ordem de pagamento referente à cobrança recorrente."
+- linha: 57
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct
+  nivel: 3
+  elemento: '        CreditorAccount <CdtrAcct>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unambiguous identification of the account of the creditor to which a credit entry will be posted as a result
+    of the payment transaction.
+  comentarios: null
+  regra_br: null
+- linha: 58
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Id
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Id
+  nivel: 4
+  elemento: '            Identification <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification for the account between the account owner and the account servicer.
+  comentarios: null
+  regra_br: null
+- linha: 59
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Id/Othr
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Id/Othr
+  nivel: 5
+  elemento: '                Other <Othr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of an account, as assigned by the account servicer, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 60
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Id/Othr/Id
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Id/Othr/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: contaUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 20 caracteres numéricos
+  definicao: Identification assigned by an institution.
+  comentarios: Número da conta transacional do usuário recebedor.
+  regra_br: "Campo obrigatório. Deve ser preenchido com o número da conta do usuário recebedor, com dígito verificador\
+    \ (se este existir), se houver valor alfanumérico, este deve ser convertido para 0. \n\nO campo <CdtrAcct> da pacs.008\
+    \ deve conter o mesmo número da conta transacional do usuário recebedor da pain.013 que originou a ordem de pagamento\
+    \ referente à cobrança recorrente."
+- linha: 61
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Id/Othr/Issr
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Id/Othr/Issr
+  nivel: 6
+  elemento: '                    Issuer <Issr>'
+  nome_br: agenciaUsuarioRecebedor
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 4 caracteres numéricos
+  definicao: Entity that assigns the identification.
+  comentarios: Agência do usuário recebedor.
+  regra_br: "Campo opcional. Preenchido caso a conta transacional esteja associada a uma agência. Número da agência deve\
+    \ ser informado sem dígito verificador. \n\nO campo <Issr> da pacs.008 deve conter a mesma agência do usuário recebedor\
+    \ da pain.013 que originou a ordem de pagamento referente à cobrança recorrente."
+- linha: 62
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Tp
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Tp
+  nivel: 4
+  elemento: '            Type <Tp>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the nature, or use of the account.
+  comentarios: null
+  regra_br: null
+- linha: 63
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Tp/Cd
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Tp/Cd
+  nivel: 5
+  elemento: '                Code <Cd>'
+  nome_br: tipoContaUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Account type, in a coded form.
+  comentarios: Conjunto de elementos que especifica o tipo de conta transacional do usuário recebedor.
+  regra_br: "Deve ser preenchido com uma das opções estabelecidas na tabela de domínios para o tipo de conta transacional.\
+    \ \n\nO campo <Tp> da pacs.008 deve conter o mesmo código para o tipo de conta transacional da pain.013 que originou\
+    \ a ordem de pagamento referente à cobrança recorrente."
+- linha: 64
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Purp
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Purp
+  nivel: 3
+  elemento: '        Purpose <Purp>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Underlying reason for the payment transaction.
+  comentarios: null
+  regra_br: null
+- linha: 65
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Purp/Prtry
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Purp/Prtry
+  nivel: 4
+  elemento: '            Proprietary <Prtry>'
+  nome_br: finalidadeDoAgendamento
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Purpose, in a proprietary form.
+  comentarios: Conjunto de elementos usado para identificar que se trata de um agendamento original ou de uma nova tentativa.
+  regra_br: 'Deve ser preenchido com uma das opções da Tabela de Domínios - Prop.
+
+
+    O campo <Purp> da pacs.008 não deve ser preenchimento com este domínio.'
+- linha: 66
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax
+  nivel: 3
+  elemento: '        Tax <Tax>'
+  nome_br: tributo
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Provides details on the tax.
+  comentarios: null
+  regra_br: "Bloco opcional. Deve ser preenchido sempre que o usuário recebedor enviar informações no âmbito do Split\
+    \ Payment.\n\n- Se o campo devedor (cpfCnpjDevedor) estiver preenchido, o preenchimento do bloco só será permitido\
+    \ caso esse campo seja Pessoa Jurídica (CNPJ 14 caracteres alfanuméricos), independentemente da natureza do usuário\
+    \ pagador.\n - Se o campo devedor (cpfCnpjDevedor) não estiver preenchido, o preenchimento do bloco só será permitido\
+    \ se o campo usuário pagador (cpfCnpjUsuarioPagador) for Pessoa Jurídica (CNPJ 14 caracteres alfanuméricos)."
+- linha: 67
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/RefNb
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/RefNb
+  nivel: 4
+  elemento: '            ReferenceNumber <RefNb>'
+  nome_br: docFiscal
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 50 caracteres alfanuméricos
+  definicao: Tax reference information that is specific to a taxing agency.
+  comentarios: Documento Fiscal vinculada (Nfe e NFSe ou agregador).
+  regra_br: Campo Opcional. Deve conter um único identificador fiscal, referente à NFe, NFSe ou documento fiscal agregador,
+    quando aplicável. O valor informado deve corresponder ao documento fiscal (chave de acesso) utilizado para apuração
+    dos tributos IBS e CBS associados à transação. São permitidos, até 50 caracteres alfanuméricos ([a-z|A-Z|0-9]), sendo
+    vedado o uso de caracteres especiais.
+- linha: 68
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd
+  nivel: 4
+  elemento: '            Record <Rcrd>'
+  nome_br: registro
+  mult_iso: '[0..*]'
+  mult_br: '[2..4]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Record of tax details.
+  comentarios: null
+  regra_br: 'Quando houver envio das informações de Split Payment, devem ser enviados Records (<Rcrd>) para cada tipo
+    de tributo (IBS e CBS), conforme o seguinte:
+
+    - para cada tipo de tributo, deve existir um Record com Category (<Ctgy>) = ''INF'' (obrigatório), destinado ao valor
+    informado pelo usuário recebedor.
+
+    - adicionalmente, para cada tipo de tributo, poderá existir um Record com Category (<Ctgy>) = ''COR'', que deve ser
+    preenchido se houver valor corrigido retornado pela Plataforma Pública.
+
+
+    O somatório dos valores dos tributos (IBS e CBS) deve ser maior ou igual a zero e não pode exceder o valor do campo
+    "valor" (<InstdAmt>). Para cada tipo de tributo, o valor considerado no somatório é:
+
+    - o valor informado no campo <TtlAmt> do Record de Ctgy=''COR'', quando existir; ou
+
+    - o valor informado no campo <TtlAmt> do Record de Ctgy=''INF'', caso não exista Record de Ctgy=''COR'' para o tipo
+    de tributo considerado.'
+- linha: 69
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/Tp
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/Tp
+  nivel: 5
+  elemento: '                Type <Tp>'
+  nome_br: tipoTributo
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: High level code to identify the type of tax details.
+  comentarios: Tipo de tributo em um formato codificado.
+  regra_br: Campo obrigatório.  Deve conter uma das opções estabelecidas na tabela de domínios para o tipo de tributo.
+- linha: 70
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/Ctgy
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/Ctgy
+  nivel: 5
+  elemento: '                Category <Ctgy>'
+  nome_br: categoriaTributo
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Specifies the tax code as published by the tax authority.
+  comentarios: Especifica a categoria do tipo de tributo conforme a origem do valor em um formato codificado.
+  regra_br: Campo obrigatório. Deve conter uma das opções estabelecidas na tabela de domínio para a categoria do tributo.
+- linha: 71
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/TaxAmt
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/TaxAmt
+  nivel: 5
+  elemento: '                TaxAmount <TaxAmt>'
+  nome_br: valorTributo
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements used to provide information on the amount of the tax record.
+  comentarios: null
+  regra_br: null
+- linha: 72
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/TaxAmt/TtlAmt
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/TaxAmt/TtlAmt
+  nivel: 6
+  elemento: '                    TotalAmount <TtlAmt>'
+  nome_br: valorDoTributo
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e; · Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados
+    por ponto)'
+  definicao: Total amount that is the result of the calculation of the tax for the record.
+  comentarios: Valor do tributo.
+  regra_br: Campo obrigatório e preenchido com 'BRL'. Deve ser maior ou igual a zero e não pode exceder o valor do campo
+    (<InstdAmt>).
+- linha: 73
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/RmtInf
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/RmtInf
+  nivel: 3
+  elemento: '        RemittanceInformation <RmtInf>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information supplied to enable the matching of an entry with the items that the transfer is intended to
+    settle, such as commercial invoices in an accounts' receivable system.
+  comentarios: null
+  regra_br: null
+- linha: 74
+  caminho: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/RmtInf/Ustrd
+  xml: CdtrPmtActvtnReq/PmtInf/CdtTrfTx/RmtInf/Ustrd
+  nivel: 4
+  elemento: '            Unstructured <Ustrd>'
+  nome_br: informacoesEntreUsuarios
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 140 caracteres alfanuméricos
+  definicao: Information supplied to enable the matching/reconciliation of an entry with the items that the payment is
+    intended to settle, such as commercial invoices in an accounts' receivable system, in an unstructured form.
+  comentarios: Conjunto de elementos usado para envio de informações do usuário recebedor para o usuário pagador, no
+    caso de pagamento no âmbito do Pix Automático.
+  regra_br: 'Deve ser preenchido sempre que o usuário recebedor inserir alguma informação adicional em um pagamento recorrente.
+
+
+    O campo <Ustrd> da pacs.008 deve ser preenchido com a informação adicional do usuário recebedor da pain.013 que originou
+    a ordem de pagamento referente à cobrança recorrente.'
+dominios:
+- linha: 3
+  elemento: "\n<PmtInf> PaymentInformation\n        <PmtMtd> PaymentMethod\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/PmtMtd
+  codigo: TRF
+  nome: CreditTransfer
+  descricao: Transfer of an amount of money in the books of the account servicer.
+  comentarios: Método de transferência dos recursos para realização do pagamento.
+  fonte: PaymentMethod7Code
+- linha: 4
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <PmtTpInf>\
+    \ PaymentTypeInformation\n                                <InstrPrty> InstructionPriority\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/InstrPrty
+  codigo: NORM
+  nome: Normal
+  descricao: Priority level is normal.
+  comentarios: Liquidação Não Prioritária. Deve ser utilizado quando o participante do usuário recebedor solicita o primeiro
+    agendamento de uma cobrança recorrente, o agendamento de nova tentativa de pagamento pós vencimento ou reenvio da
+    instrução de pagamento devido a falha na liquidação.
+  fonte: Priority2Code2
+- linha: 5
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <PmtTpInf>\
+    \ PaymentTypeInformation\n                                <SvcLvl> ServiceLevel\n                               \
+    \                                 <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/SvcLvl/Prtry
+  codigo: PAGAGD
+  nome: Pagamento Agendado
+  descricao: Pagamento agendado.
+  comentarios: 'Utilizado nas seguintes finalidades de agendamento: primeiro agendamento de uma cobrança,  agendamento
+    de nova tentativa de agendamento pagamento pós vencimento ou reenvio da instrução de pagamento devido a falha na
+    liquidação.'
+  fonte: PrtrySvcLvlCode2
+- linha: 6
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <PmtTpInf>\
+    \ PaymentTypeInformation\n                                <LclInstrm> LocalInstrument\n                         \
+    \                                       <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/PmtTpInf/LclInstrm/Prtry
+  codigo: AUTO
+  nome: Pix Automático
+  descricao: Utilizado quando o pagamento for iniciado no âmbito do Pix Automático.
+  comentarios: null
+  fonte: PrtryLclInstrmCode2
+- linha: 7
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <Amt> Amount\n\
+    \                                <InstdAmt> InstructedAmount\n                                                  \
+    \              <Ccy> \n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Amt/InstdAmt/@Ccy
+  codigo: BRL
+  nome: Brazilian Real
+  descricao: Real (R$)
+  comentarios: null
+  fonte: ActiveOrHistoricCurrencyCode
+- linha: 8
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <ChrgBr> ChargeBearer\n\
+    \n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/ChrgBr
+  codigo: SLEV
+  nome: FollowingServiceLevel
+  descricao: Charges are to be applied following the rules agreed in the service level and/or scheme.
+  comentarios: As cobranças devem ser aplicadas de acordo com as regras acordadas no nível de serviço.
+  fonte: ChargeBearerType1Code
+- linha: 9
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <CdtrAcct>\
+    \ CreditorAccount\n                                <Tp> Type\n                                                  \
+    \              <Cd> Code\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Tp/Cd
+  codigo: CACC
+  nome: Current
+  descricao: Account used to post debits and credits when no specific account has been nominated.
+  comentarios: Conta corrente de cliente ou conta de instituição participante direto do SPI para liquidação de obrigações
+    e direitos próprios quando, nesse último caso, o cliente contraparte da transação não é outra instituição de pagamento
+    ou financeira.
+  fonte: ExternalCashAccountType2Code
+- linha: 10
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <CdtrAcct>\
+    \ CreditorAccount\n                                <Tp> Type\n                                                  \
+    \              <Cd> Code\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Tp/Cd
+  codigo: SVGS
+  nome: Savings
+  descricao: Account used for savings.
+  comentarios: Conta de Poupança
+  fonte: null
+- linha: 11
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <CdtrAcct>\
+    \ CreditorAccount\n                                <Tp> Type\n                                                  \
+    \              <Cd> Code\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/CdtrAcct/Tp/Cd
+  codigo: TRAN
+  nome: TransactingAccount
+  descricao: A transacting account is the most basic type of bank account that you can get. The main difference between
+    transaction and cheque accounts is that you usually do not get a cheque book with your transacting account and neither
+    are you offered an overdraft facility.
+  comentarios: Conta de Pagamento
+  fonte: null
+- linha: 12
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <Purp> Purpose\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Purp/Prtry
+  codigo: AGND
+  nome: Agendamento
+  descricao: Utilizado quando a pain.013 for referente ao agendamento da primeira tentativa de pagamento da cobrança.
+  comentarios: null
+  fonte: FinalidadeAgendamentoType
+- linha: 13
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <Purp> Purpose\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Purp/Prtry
+  codigo: NTAG
+  nome: Agendamento de nova tentativa de pagamento pós vencimento
+  descricao: Utilizado quando a pain.013 for referente ao agendamento de uma nova tentativa de pagamento da cobrança
+    pós vencimento. Deve ser utilizado somente se a recorrência vinculada à cobrança permitir novas tentativas de pagamento
+    pós vencimento.
+  comentarios: ''
+  fonte: null
+- linha: 14
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <Purp> Purpose\n\
+    \                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Purp/Prtry
+  codigo: RIFL
+  nome: Reenvio da instrução de pagamento devido a erro na liquidação
+  descricao: Utilizado quando a pain.013 for referente ao reenvio da instrução de pagamento devido a erro no fluxo de
+    liquidação da instrução de pagamento original.
+  comentarios: null
+  fonte: null
+- linha: 15
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <Tax> Tax\n\
+    \                                <Rcrd> Record\n                                                                <Tp>\
+    \ Type\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/Tp
+  codigo: CBSSPLIT
+  nome: Identificador CBS para Split
+  descricao: Utilizado para informação do tipo de tributo CBS
+  comentarios: Contribuição Social sobre Bens e Serviços (CBS)
+  fonte: ProprietaryTaxTypeCode
+- linha: 16
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <Tax> Tax\n\
+    \                                <Rcrd> Record\n                                                                <Tp>\
+    \ Type\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/Tp
+  codigo: IBSSPLIT
+  nome: Identificador IBS para Split
+  descricao: Utilizado para informação do tipo de tributo IBS
+  comentarios: Imposto sobre Bens e Serviços (IBS)
+  fonte: null
+- linha: 17
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <Tax> Tax\n\
+    \                                <Rcrd> Record\n                                                                <Ctgy>\
+    \ Category\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/Ctgy
+  codigo: COR
+  nome: Tributo Corrigido
+  descricao: Utilizado para especificar a categoria de valor do tipo de tributo quando se tratar de valor corrigido retornado
+    pela Plataforma Pública.
+  comentarios: null
+  fonte: ProprietaryTaxCategoryCode
+- linha: 18
+  elemento: "\n<PmtInf> PaymentInformation\n        <CdtTrfTx> CreditTransferTransaction\n                <Tax> Tax\n\
+    \                                <Rcrd> Record\n                                                                <Ctgy>\
+    \ Category\n\n"
+  caminhos:
+  - CdtrPmtActvtnReq/PmtInf/CdtTrfTx/Tax/Rcrd/Ctgy
+  codigo: INF
+  nome: Tributo Informado
+  descricao: Utilizado para especificar a categoria de valor do tipo de tributo quando o valor corresponde ao inicialmente
+    declarado pelo recebedor ou pelo pagador.
+  comentarios: null
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - pain.013_Agendamento de nova tentativa de pagamento pós vencimento.xml
+  - linha: 3
+    valores:
+    - pain.013_Agendamento_instrução de pagamento periódicos.xml
+  - linha: 4
+    valores:
+    - pain.013_Reenvio da instrução de pagamento devido a falha na liquidação.xml
+  - linha: 5
+    valores:
+    - pain.013_SplitPayment.xml

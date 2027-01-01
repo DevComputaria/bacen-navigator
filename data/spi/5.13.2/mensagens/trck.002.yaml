@@ -1,0 +1,1032 @@
+id: spi:5.13.2:trck.002
+planilha: xlsx/TRCK002.xlsx
+versao_spi: '1.1'
+xsd: xsd/trck.002.spi.1.1.xsd
+namespace: https://www.bcb.gov.br/pi/trck.002/1.1
+iso20022: trck.002.001.03
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: PmtStsTrckrRpt
+  xml: PmtStsTrckrRpt
+  nivel: 0
+  elemento: ' <PmtStsTrckrRpt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: PmtStsTrckrRpt/GrpHdr
+  xml: PmtStsTrckrRpt/GrpHdr
+  nivel: 1
+  elemento: ' <GrpHdr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Common business identification for the message.
+  comentarios: null
+  regra_br: null
+- linha: 4
+  caminho: PmtStsTrckrRpt/GrpHdr/MsgId
+  xml: PmtStsTrckrRpt/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Point to point reference, as assigned by the tracker informing party and sent by the tracker to unambiguously
+    identify the message.
+  comentarios: Identificação única de cada mensagem enviada.
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; \"case sensitive\"\
+    , isso é, diferencia letras maiúsculas e minúsculas). Considerando que:\n-  M: fixo (1 caractere); \n- xxxxxxxx:\
+    \ ISPB do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres\
+    \ alfanuméricos [a-z|A-Z|0-9]{23}.\n\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja\
+    \ único, não se repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: PmtStsTrckrRpt/GrpHdr/CreDtTm
+  xml: PmtStsTrckrRpt/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao GRAF.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 6
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx
+  xml: PmtStsTrckrRpt/TrckrStsAndTx
+  nivel: 1
+  elemento: ' <TrckrStsAndTx>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Transaction data and status information to be updated in the tracker.
+  comentarios: null
+  regra_br: null
+- linha: 7
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/TxSts
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/TxSts
+  nivel: 2
+  elemento: '    TransactionStatus <TxSts>'
+  nome_br: ''
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: ''
+  definicao: Provides detailed information on the transaction status to be updated in the tracker.
+  comentarios: Bloco do status da transação reportada.
+  regra_br: null
+- linha: 8
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/TxSts/Sts
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/TxSts/Sts
+  nivel: 3
+  elemento: '        Status <Sts>'
+  nome_br: situacaoDaTransacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies the status of a transaction, in a coded form.
+  comentarios: Especifica o status da transação reportada, em um formato codificado.
+  regra_br: Deve ser preenchido com o código 'ACCC' estabelecido na tabela de domínios.
+- linha: 9
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx
+  nivel: 2
+  elemento: '     <Tx>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Key elements used to identify the original transaction(s) that is being referred to.
+  comentarios: Bloco de informações da transação reportada.
+  regra_br: 'Quantidade máxima de transações a serem reportados por mensagem: [1..500] .'
+- linha: 10
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtId
+  nivel: 3
+  elemento: '         <PmtId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements used to reference a payment instruction.
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtId/InstrId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtId/InstrId
+  nivel: 4
+  elemento: '             <InstrId>'
+  nome_br: idInstrucaoDevolucao
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by an instructing party for an instructed party, to unambiguously identify
+    the instruction.
+  comentarios: Identificação única da devolução de uma ordem de pagamento.
+  regra_br: 'Deve ser preenchido com o idOperacao (<RtrId>), caso a transação reportada for uma devolução.
+
+
+    Deve seguir o mesmo padrão do SPI.'
+- linha: 12
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtId/EndToEndId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtId/EndToEndId
+  nivel: 4
+  elemento: '             <EndToEndId>'
+  nome_br: idFimAFim
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the initiating party, to unambiguously identify the transaction. This
+    identification is passed on, unchanged, throughout the entire end-to-end chain.
+  comentarios: Identificação única do evento. Esse número é usado em toda a cadeia de mensagens de uma  ordem de pagamento.
+  regra_br: 'Deve ser preenchido com o idFimAFim (<EndToEndId>), caso a transação reportada for uma ordem de pagamento.
+
+
+    Deve seguir o mesmo padrão do SPI.'
+- linha: 13
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf
+  nivel: 3
+  elemento: '         <PmtTpInf>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements used to further specify the type of transaction.
+  comentarios: null
+  regra_br: null
+- linha: 14
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm
+  nivel: 4
+  elemento: '             <LclInstrm>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: User community specific instrument.
+  comentarios: null
+  regra_br: null
+- linha: 15
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm/Prtry
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm/Prtry
+  nivel: 5
+  elemento: '                 <Prtry>'
+  nome_br: formaDeIniciacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Specifies the local instrument, as a proprietary code.
+  comentarios: Especifica a forma de iniciação do transação reportada, em um formato codificado.
+  regra_br: 'Deve ser preenchido com uma das opções estabelecidas na tabela de domínios.
+
+
+    Quando se tratar de transação de devolução, como nos casos análogos ao de uma pacs.004, deve-se usar a formaDeIniciacao
+    ''MANU''.'
+- linha: 16
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtScnro
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtScnro
+  nivel: 3
+  elemento: '         <PmtScnro>'
+  nome_br: ''
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: ''
+  definicao: Specifies the business scenarios in which the payment is executed, such as customer credit transfer or cover
+    payment.
+  comentarios: null
+  regra_br: null
+- linha: 17
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtScnro/Prtry
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtScnro/Prtry
+  nivel: 4
+  elemento: '            Proprietary <Prtry>'
+  nome_br: tipoDaTransacaoReportada
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Payment scenario, in a proprietary form.
+  comentarios: Especifica os tipos de transações reportadas em que o pagamento é executado.
+  regra_br: Deve ser preenchido com uma das opções estabelecidas na tabela de domínios.
+- linha: 18
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/IntrBkSttlmAmt
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/IntrBkSttlmAmt
+  nivel: 3
+  elemento: '        InterbankSettlementAmount <IntrBkSttlmAmt>'
+  nome_br: valor
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e;        · Valor:  Máximo 18 caracteres numéricos (2 casas decimais
+    separados por ponto)'
+  definicao: Amount of money moved between the instructing agent and the instructed agent.
+  comentarios: Valor da transação reportada.
+  regra_br: O atributo Ccy é obrigatório e preenchido com "BRL".
+- linha: 19
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/ReqdExctnDt
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/ReqdExctnDt
+  nivel: 3
+  elemento: '         <ReqdExctnDt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Date at which the initiating party requests the clearing agent to process the payment.
+  comentarios: null
+  regra_br: null
+- linha: 20
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/ReqdExctnDt/DtTm
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/ReqdExctnDt/DtTm
+  nivel: 4
+  elemento: '            RequestedExecutionDate <DtTm>'
+  nome_br: DataHoraDaTransacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Specified date and time.
+  comentarios: Data e o horário da liquidação da transação reportada.
+  regra_br: Deve ser preenchido com a data e o horário da liquidação da transação reportada no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z').
+- linha: 21
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr
+  nivel: 3
+  elemento: '         <Dbtr>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party that owes an amount of money to the (ultimate) creditor.
+  comentarios: null
+  regra_br: null
+- linha: 22
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr/Pty
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr/Pty
+  nivel: 4
+  elemento: '             <Pty>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identification of a person or an organisation.
+  comentarios: null
+  regra_br: null
+- linha: 23
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr/Pty/Id
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr/Pty/Id
+  nivel: 5
+  elemento: '                 <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 24
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr/Pty/Id/PrvtId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr/Pty/Id/PrvtId
+  nivel: 6
+  elemento: '                     <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 25
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr/Pty/Id/PrvtId/Othr
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr/Pty/Id/PrvtId/Othr
+  nivel: 7
+  elemento: '                         <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 26
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr/Pty/Id/PrvtId/Othr/Id
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Dbtr/Pty/Id/PrvtId/Othr/Id
+  nivel: 8
+  elemento: '                            Identification <Id>'
+  nome_br: cpfCnpjUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do usuário pagador.
+  regra_br: 'Deve ser preenchido com CPF ou CNPJ do usuário pagador. O CPF será utilizado com 11 dígitos e o CNPJ com
+    14 caracteres alfanuméricos (ambos com dígitos verificadores). Deve ser informado sem pontos ou traços.
+
+
+    No caso de pagamento de obrigações próprias de instituição participante direto do SPI, deve ser prenchido com o CNPJ
+    da instituição pagadora .'
+- linha: 27
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct
+  nivel: 3
+  elemento: '         <DbtrAcct>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unambiguous identification of the account of the debtor to which a debit entry will be made as a result
+    of the transaction.
+  comentarios: null
+  regra_br: null
+- linha: 28
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Id
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Id
+  nivel: 4
+  elemento: '             <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification for the account between the account owner and the account servicer.
+  comentarios: null
+  regra_br: null
+- linha: 29
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Id/Othr
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Id/Othr
+  nivel: 5
+  elemento: '                 <Othr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of an account, as assigned by the account servicer, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 30
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Id/Othr/Id
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Id/Othr/Id
+  nivel: 6
+  elemento: '                     <Id>'
+  nome_br: contaUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 20 caracteres alfanuméricos
+  definicao: Identification assigned by an institution.
+  comentarios: Número da conta transacional do usuário pagador.
+  regra_br: 'Deve ser preenchido com uma das seguintes opções:
+
+
+    - o número da conta transacional do usuário pagador do Pix, com dígito verificador se este existir, e, se houver
+    valor alfanumérico, este deve ser convertido para 0, exceto quando o tipoContaUsuarioPagador (<Tp><Cd>) for igual
+    a ''OTHR''; ou
+
+    - o ISPB ou um número de conta da instituição pagadora no caso de pagamento de obrigações próprias de instituição
+    participante direta do SPI.'
+- linha: 31
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Id/Othr/Issr
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Id/Othr/Issr
+  nivel: 6
+  elemento: '                    Issuer <Issr>'
+  nome_br: agenciaUsuarioPagador
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 4 caracteres numéricos
+  definicao: Entity that assigns the identification.
+  comentarios: Agência do usuário pagador.
+  regra_br: Campo opcional. Preenchido, caso a conta transacional esteja associada a uma agência. Número da agência deve
+    ser informado sem dígito verificador.
+- linha: 32
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Tp
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Tp
+  nivel: 4
+  elemento: '             <Tp>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the nature, or use of the account.
+  comentarios: null
+  regra_br: null
+- linha: 33
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Tp/Cd
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Tp/Cd
+  nivel: 5
+  elemento: '                Code <Cd>'
+  nome_br: tipoContaUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: Máximo 4 caracteres numéricos
+  definicao: Account type, in a coded form.
+  comentarios: Conjunto de elementos que especifica o tipo de conta transacional do usuário pagador.
+  regra_br: Deve ser preenchido com uma das opções estabelecidas na tabela de domínios para o tipo de conta transacional.
+- linha: 34
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAgt
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAgt
+  nivel: 3
+  elemento: '         <DbtrAgt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Financial institution servicing an account for the debtor.
+  comentarios: null
+  regra_br: null
+- linha: 35
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAgt/FinInstnId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAgt/FinInstnId
+  nivel: 4
+  elemento: '             <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under an internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 36
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAgt/FinInstnId/ClrSysMmbId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 5
+  elemento: '                 <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 37
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 6
+  elemento: '                     <MmbId>'
+  nome_br: participanteDoUsuarioPagador
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário pagador - participante no qual
+    o usuário pagador detém a conta transacional. Caso o participante do usuário pagador seja participante indireto do
+    SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: 'Campo Obrigatório.
+
+    Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso, que detém a contaUsuarioPagador
+    (<DbtrAcct><Id>) de titularidade do cpfCnpjUsuarioPagador (<Dbtr><Id>).'
+- linha: 38
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAgt
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAgt
+  nivel: 3
+  elemento: '         <CdtrAgt>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Financial institution servicing an account for the creditor.
+  comentarios: null
+  regra_br: null
+- linha: 39
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAgt/FinInstnId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAgt/FinInstnId
+  nivel: 4
+  elemento: '             <FinInstnId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a financial institution, as assigned under an internationally recognised
+    or proprietary identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 40
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAgt/FinInstnId/ClrSysMmbId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAgt/FinInstnId/ClrSysMmbId
+  nivel: 5
+  elemento: '                 <ClrSysMmbId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Information used to identify a member within a clearing system.
+  comentarios: null
+  regra_br: null
+- linha: 41
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAgt/FinInstnId/ClrSysMmbId/MmbId
+  nivel: 6
+  elemento: '                     <MmbId>'
+  nome_br: participanteDoUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Identification of a member of a clearing system.
+  comentarios: Conjunto de elementos usado para identificar o participante do usuário recebedor - participante no qual
+    o usuário recebedor detém a conta transacional . Caso o participante do usuário recebedor seja participante indireto
+    do SPI, a busca da identificação do seu liquidante no SPI será realizada por procedimento interno do SPI.
+  regra_br: 'Campo Obrigatório.
+
+    Deve ser preenchido com o ISPB do participante direto ou indireto do SPI, conforme o caso,  que detém a contaUsuarioRecebedor
+    (<CdtrAcct><Id>) de titularidade do cpfCnpjUsuarioRecebedor (<Cdtr><Id>).'
+- linha: 42
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr
+  nivel: 3
+  elemento: '         <Cdtr>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Party to which an amount of money is due.
+  comentarios: null
+  regra_br: null
+- linha: 43
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr/Pty
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr/Pty
+  nivel: 4
+  elemento: '             <Pty>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Identification of a person or an organisation.
+  comentarios: null
+  regra_br: null
+- linha: 44
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr/Pty/Id
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr/Pty/Id
+  nivel: 5
+  elemento: '                 <Id>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a party.
+  comentarios: null
+  regra_br: null
+- linha: 45
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr/Pty/Id/PrvtId
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr/Pty/Id/PrvtId
+  nivel: 6
+  elemento: '                     <PrvtId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification of a person, for example a passport.
+  comentarios: null
+  regra_br: null
+- linha: 46
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr/Pty/Id/PrvtId/Othr
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr/Pty/Id/PrvtId/Othr
+  nivel: 7
+  elemento: '                         <Othr>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of a person, as assigned by an institution, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 47
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr/Pty/Id/PrvtId/Othr/Id
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/Cdtr/Pty/Id/PrvtId/Othr/Id
+  nivel: 8
+  elemento: '                             <Id>'
+  nome_br: cpfCnpjUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 11 caracteres numéricos para CPF ou 14 caracteres alfanuméricos para CNPJ
+  definicao: Unique and unambiguous identification of a person.
+  comentarios: Identificação única do usuário recebedor.
+  regra_br: 'Deve ser preenchido com CPF ou CNPJ do usuário recebedor. O CPF será utilizado com 11 dígitos e o CNPJ com
+    14 caracteres alfanuméricos (ambos com dígitos verificadores). Deve ser informado sem pontos ou traços.
+
+
+    No caso de recebimento de direitos próprios de instituição participante direto do SPI, deve ser prenchido com o CNPJ
+    da instituição recebedora.'
+- linha: 48
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct
+  nivel: 3
+  elemento: '         <CdtrAcct>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unambiguous identification of the account of the creditor to which a credit entry will be posted as a result
+    of the payment transaction.
+  comentarios: null
+  regra_br: null
+- linha: 49
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Id
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Id
+  nivel: 4
+  elemento: '             <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification for the account between the account owner and the account servicer.
+  comentarios: null
+  regra_br: null
+- linha: 50
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Id/Othr
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Id/Othr
+  nivel: 5
+  elemento: '                 <Othr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of an account, as assigned by the account servicer, using an identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 51
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Id/Othr/Id
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Id/Othr/Id
+  nivel: 6
+  elemento: '                     <Id>'
+  nome_br: contaUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 20 caracteres alfanuméricos
+  definicao: Identification assigned by an institution.
+  comentarios: Número da conta transacional do usuário recebedor.
+  regra_br: 'Deve ser preenchido com uma das seguintes opções:
+
+
+    - o número da conta transacional do usuário recebedor do Pix, com dígito verificador se este existir , e, se houver
+    valor alfanumérico, este deve ser convertido para 0, exceto quando o tipoContaUsuarioRecebedor (<Tp><Cd>) for igual
+    a ''OTHR''; ou
+
+    - o ISPB ou um número de conta da instituição recebedora no caso de pagamento de obrigações próprias de instituição
+    participante direta do SPI.'
+- linha: 52
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Id/Othr/Issr
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Id/Othr/Issr
+  nivel: 6
+  elemento: '                     <Issr>'
+  nome_br: agenciaUsuarioRecebedor
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: Numeric
+  tamanho_br: Máximo 4 caracteres numéricos
+  definicao: Entity that assigns the identification.
+  comentarios: Agência do usuário recebedor.
+  regra_br: Campo opcional. Preenchido, caso a conta transacional esteja associada a uma agência. Número da agência deve
+    ser informado sem dígito verificador.
+- linha: 53
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Tp
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Tp
+  nivel: 4
+  elemento: '             <Tp>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the nature, or use of the account.
+  comentarios: null
+  regra_br: null
+- linha: 54
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Tp/Cd
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Tp/Cd
+  nivel: 5
+  elemento: '                 <Cd>'
+  nome_br: tipoContaUsuarioRecebedor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Account type, in a coded form.
+  comentarios: Conjunto de elementos que especifica o tipo de conta transacional do usuário recebedor.
+  regra_br: 'Deve ser preenchido com uma das opções estabelecidas na tabela de domínios para o tipo de conta transacional.
+
+
+    O domínio ''SLRY'', para Conta-Salário, não deve ser selecionado nesse campo, pois esse tipo de conta não recebe
+    pagamentos.'
+- linha: 55
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Prxy
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Prxy
+  nivel: 4
+  elemento: '             <Prxy>'
+  nome_br: ''
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: ''
+  definicao: Specifies an alternate assumed name for the identification of the account.
+  comentarios: null
+  regra_br: null
+- linha: 56
+  caminho: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Prxy/Id
+  xml: PmtStsTrckrRpt/TrckrStsAndTx/Tx/CdtrAcct/Prxy/Id
+  nivel: 5
+  elemento: '                 <Id>'
+  nome_br: idContaTransacional
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: Máximo 77 caracteres numéricos com caracteres especiais
+  definicao: Identification used to indicate the account identification under another specified name.
+  comentarios: Conjunto de elementos usado para identificar a conta transacional por meio de chave de endereçamento do
+    usuário recebedor.
+  regra_br: "Regra de preenchimento:\n\n - Se a forma de iniciação do pagamento for igual a MANU ou AUTO, o bloco de\
+    \ elemento <Prxy> não deve ser preenchido;\n - Se a forma de iniciação do pagamento for igual DICT, QRDN, QRES, APDN,\
+    \ APES ou INIC o bloco de elemento <Prxy> deve ser sempre preenchido com a chave Pix;\n\nO formato da chave Pix indica\
+    \ o seu tipo e deve ser preenchido de acordo com as especificações contidas na seção 1 do Manual Operacional do DICT."
+dominios:
+- linha: 3
+  elemento: "\n<TrckrStsAndTx> \n        <TxSts> TransactionStatus\n                <Sts> Status\n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/TxSts/Sts
+  codigo: ACCC
+  nome: AcceptedSettlementCompletedCreditorAccount
+  descricao: Settlement on the creditor's account has been completed.
+  comentarios: Transação liquidada com sucesso.
+  fonte: ExternalPaymentTransactionStatus1Code_Trck002
+- linha: 4
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <PmtTpInf> \n                                <LclInstrm>\
+    \ \n                                                                <Prtry> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm/Prtry
+  codigo: APDN
+  nome: Pix por aproximação dinâmico
+  descricao: Utilizado quando o pagamento for iniciado por aproximação a partir de informações geradas para um QR Code
+    dinâmico.
+  comentarios: null
+  fonte: PrtryLclInstrmCode
+- linha: 5
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <PmtTpInf> \n                                <LclInstrm>\
+    \ \n                                                                <Prtry> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm/Prtry
+  codigo: APES
+  nome: Pix por aproximação estático
+  descricao: Utilizado quando o pagamento for iniciado por aproximação a partir de informações geradas para um QR Code
+    estático.
+  comentarios: null
+  fonte: null
+- linha: 6
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <PmtTpInf> \n                                <LclInstrm>\
+    \ \n                                                                <Prtry> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm/Prtry
+  codigo: AUTO
+  nome: Pix Automático
+  descricao: Utilizado quando o pagamento for iniciado no âmbito do Pix Automático.
+  comentarios: null
+  fonte: null
+- linha: 7
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <PmtTpInf> \n                                <LclInstrm>\
+    \ \n                                                                <Prtry> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm/Prtry
+  codigo: DICT
+  nome: Inserção manual de chave Pix
+  descricao: Utilizado quando o pagamento for iniciado por meio de inserção manual de chave Pix.
+  comentarios: ''
+  fonte: null
+- linha: 8
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <PmtTpInf> \n                                <LclInstrm>\
+    \ \n                                                                <Prtry> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm/Prtry
+  codigo: INIC
+  nome: Iniciado por meio de serviço de iniciação de transação de pagamento
+  descricao: Pix iniciado por meio de serviço de iniciação de transação de pagamento, nos casos em que o participante
+    possui todas as informações do usuário recebedor
+  comentarios: ''
+  fonte: null
+- linha: 9
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <PmtTpInf> \n                                <LclInstrm>\
+    \ \n                                                                <Prtry> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm/Prtry
+  codigo: MANU
+  nome: Inserção manual de dados da conta transacional
+  descricao: Utilizado quando o pagamento for iniciado por meio de inserção manual dos dados da conta.
+  comentarios: null
+  fonte: null
+- linha: 10
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <PmtTpInf> \n                                <LclInstrm>\
+    \ \n                                                                <Prtry> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm/Prtry
+  codigo: QRDN
+  nome: QR code dinâmico
+  descricao: Utilizado quando o pagamento for iniciado por meio de leitura de QR code dinâmico.
+  comentarios: null
+  fonte: null
+- linha: 11
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <PmtTpInf> \n                                <LclInstrm>\
+    \ \n                                                                <Prtry> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtTpInf/LclInstrm/Prtry
+  codigo: QRES
+  nome: QR code estático
+  descricao: Utilizado quando o pagamento for iniciado por meio de leitura de QR code estático.
+  comentarios: null
+  fonte: null
+- linha: 12
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <PmtScnro> \n                                <Prtry>\
+    \ Proprietary\n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtScnro/Prtry
+  codigo: BOK1
+  nome: Booktransfer 1
+  descricao: Transação liquidada quando o participanteDoUsuarioRecebedor for igual ao participanteDoUsuarioPagador.
+  comentarios: ''
+  fonte: ProprietaryPaymentScenario1Code
+- linha: 13
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <PmtScnro> \n                                <Prtry>\
+    \ Proprietary\n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/PmtScnro/Prtry
+  codigo: BOK2
+  nome: Booktransfer 2
+  descricao: Transação liquidada quando o participanteDoUsuarioRecebedor for diferente do participanteDoUsuarioPagador.
+  comentarios: ''
+  fonte: null
+- linha: 14
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <IntrBkSttlmAmt> InterbankSettlementAmount\n        \
+    \                        <Ccy> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/IntrBkSttlmAmt/@Ccy
+  codigo: BRL
+  nome: Brazilian Real
+  descricao: Real (R$)
+  comentarios: ''
+  fonte: ActiveCurrencyCode
+- linha: 15
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <DbtrAcct> \n                                <Tp> \n\
+    \                                                                <Cd> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Tp/Cd
+  codigo: CACC
+  nome: Current
+  descricao: Account used to post debits and credits when no specific account has been nominated.
+  comentarios: Conta corrente de cliente.
+  fonte: ExternalCashAccountType1Code
+- linha: 16
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <DbtrAcct> \n                                <Tp> \n\
+    \                                                                <Cd> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Tp/Cd
+  codigo: OTHR
+  nome: OtherAccount
+  descricao: Account not otherwise specified.
+  comentarios: Conta transacional do Tipo PI - utilizada pelos participantes diretos do SPI para pagamentos e recebimentos
+    de obrigações e direitos próprios.
+  fonte: null
+- linha: 17
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <DbtrAcct> \n                                <Tp> \n\
+    \                                                                <Cd> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Tp/Cd
+  codigo: SLRY
+  nome: Salary
+  descricao: Accounts used for salary payments.
+  comentarios: Conta-Salário. Para uso exclusivo da Secretaria do Tesouro Nacional (STN) e apenas quando se tratar de
+    <CdtrAcct>.
+  fonte: null
+- linha: 18
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <DbtrAcct> \n                                <Tp> \n\
+    \                                                                <Cd> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Tp/Cd
+  codigo: SVGS
+  nome: Savings
+  descricao: Account used for savings.
+  comentarios: Conta de Poupança.
+  fonte: null
+- linha: 19
+  elemento: "\n<TrckrStsAndTx> \n        <Tx> \n                <DbtrAcct> \n                                <Tp> \n\
+    \                                                                <Cd> \n\n"
+  caminhos:
+  - PmtStsTrckrRpt/TrckrStsAndTx/Tx/DbtrAcct/Tp/Cd
+  codigo: TRAN
+  nome: TransactingAccount
+  descricao: A transacting account is the most basic type of bank account that you can get. The main difference between
+    transaction and cheque accounts is that you usually do not get a cheque book with your transacting account and neither
+    are you offered an overdraft facility.
+  comentarios: Conta de Pagamento.
+  fonte: null
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - trck.002_PSP_msg.xml

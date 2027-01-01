@@ -1,0 +1,386 @@
+id: spi:5.13.2:camt.053
+planilha: xlsx/CAMT053.xlsx
+versao_spi: '1.4'
+xsd: xsd/camt.053.spi.1.4.xsd
+namespace: https://www.bcb.gov.br/pi/camt.053/1.4
+iso20022: camt.053.001.08
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: BkToCstmrStmt
+  xml: BkToCstmrStmt
+  nivel: 0
+  elemento: ' <BkToCstmrStmt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: BkToCstmrStmt/GrpHdr
+  xml: BkToCstmrStmt/GrpHdr
+  nivel: 1
+  elemento: GroupHeader <GrpHdr>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 4
+  caminho: BkToCstmrStmt/GrpHdr/MsgId
+  xml: BkToCstmrStmt/GrpHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition: Point to point reference, as assigned by the instructing party, and sent to the next party
+    in the chain to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party
+
+    for a pre-agreed period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n- M: fixo (1 caractere); \n- xxxxxxxx: ISPB do\
+    \ emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9{23}];\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: BkToCstmrStmt/GrpHdr/CreDtTm
+  xml: BkToCstmrStmt/GrpHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: BkToCstmrStmt/Stmt
+  xml: BkToCstmrStmt/Stmt
+  nivel: 1
+  elemento: Statement <Stmt>
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Reports on booked entries and balances for a cash account.
+  comentarios: Conjunto de elementos que fornecem informações sobre a identificação da mensagem original, do participante
+    direto e dos valores envolvidos.
+  regra_br: null
+- linha: 7
+  caminho: BkToCstmrStmt/Stmt/Id
+  xml: BkToCstmrStmt/Stmt/Id
+  nivel: 2
+  elemento: '    Identification <Id>'
+  nome_br: idMensagemOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Unique identification, as assigned by the account servicer, to unambiguously identify the account statement.
+  comentarios: Identificação da mensagem original de solicitação de saldo ou de remuneração, ou identificação do aviso
+    automático de crédito de remuneração.
+  regra_br: "- Se for resposta a solicitação de saldo ou de remuneração, o idMensagemOriginal (<Id>) será preenchido\
+    \ com o idMensagem (<MsgId>) da camt.060 original; \n- Se for mensagem de aviso automático de crédito de remuneração,\
+    \ o idMensagemOriginal (<Id>) será preenchido com um número fixo 0000000000000000000000000000000 (32 zeros)."
+- linha: 8
+  caminho: BkToCstmrStmt/Stmt/Acct
+  xml: BkToCstmrStmt/Stmt/Acct
+  nivel: 2
+  elemento: '    Account <Acct>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unambiguous identification of the account to which credit and debit entries are made.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: BkToCstmrStmt/Stmt/Acct/Id
+  xml: BkToCstmrStmt/Stmt/Acct/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identification for the account between the account owner and the account servicer.
+  comentarios: null
+  regra_br: null
+- linha: 10
+  caminho: BkToCstmrStmt/Stmt/Acct/Id/Othr
+  xml: BkToCstmrStmt/Stmt/Acct/Id/Othr
+  nivel: 4
+  elemento: '            Other <Othr>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of an account, as assigned by the account servicer, using na identification scheme.
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: BkToCstmrStmt/Stmt/Acct/Id/Othr/Id
+  xml: BkToCstmrStmt/Stmt/Acct/Id/Othr/Id
+  nivel: 5
+  elemento: '                Identification <Id>'
+  nome_br: participanteDireto
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanúmericos
+  definicao: Identification assigned by an institution.
+  comentarios: Conjunto de elementos usados para identificar o participante direto do SPI que está solicitando a consulta.
+  regra_br: Preenchido com o ISPB do participante direto do SPI solicitante da consulta.
+- linha: 12
+  caminho: BkToCstmrStmt/Stmt/Bal
+  xml: BkToCstmrStmt/Stmt/Bal
+  nivel: 2
+  elemento: '    Balance <Bal>'
+  nome_br: null
+  mult_iso: '[1..*]'
+  mult_br: '[1..*]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Set of elements used to define the balance as a numerical representation of the net increases and decreases
+    in an account at a specific point in time.
+  comentarios: null
+  regra_br: null
+- linha: 13
+  caminho: BkToCstmrStmt/Stmt/Bal/Tp
+  xml: BkToCstmrStmt/Stmt/Bal/Tp
+  nivel: 3
+  elemento: '        Type <Tp>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the nature of a balance.
+  comentarios: ''
+  regra_br: null
+- linha: 14
+  caminho: BkToCstmrStmt/Stmt/Bal/Tp/CdOrPrtry
+  xml: BkToCstmrStmt/Stmt/Bal/Tp/CdOrPrtry
+  nivel: 4
+  elemento: '            CodeOrProprietary <CdOrPrtry>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Coded or proprietary format balance type.
+  comentarios: Conjunto de elementos usado para especificar o saldo, remuneração e os valores considerados no cálculo
+    da remuneração da Conta PI (natureza e tipo, valor, período informado).
+  regra_br: null
+- linha: 15
+  caminho: BkToCstmrStmt/Stmt/Bal/Tp/CdOrPrtry/Prtry
+  xml: BkToCstmrStmt/Stmt/Bal/Tp/CdOrPrtry/Prtry
+  nivel: 5
+  elemento: '                Proprietary <Prtry>'
+  nome_br: tipoValor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Balance type, in a proprietary format.
+  comentarios: Tipo de valor informado.
+  regra_br: Preenchido com as opções estabelecidas na tabela de domínios.
+- linha: 16
+  caminho: BkToCstmrStmt/Stmt/Bal/Amt
+  xml: BkToCstmrStmt/Stmt/Bal/Amt
+  nivel: 3
+  elemento: '        Amount <Amt>'
+  nome_br: valor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Amount
+  tamanho_br: '· Moeda: 3 caracteres  alfanuméricos e; · Valor:  Máximo 18 caracteres numéricos (2 casas decimais separados
+    por ponto)'
+  definicao: Amount of money of the cash balance.
+  comentarios: Valor.
+  regra_br: O atributo Ccy é obrigatório e preenchido com "BRL"
+- linha: 17
+  caminho: BkToCstmrStmt/Stmt/Bal/CdtDbtInd
+  xml: BkToCstmrStmt/Stmt/Bal/CdtDbtInd
+  nivel: 3
+  elemento: '        CreditDebitIndicator <CdtDbtInd>'
+  nome_br: valorPositivo
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Indicates whether the balance is a credit or a debit balance.
+  comentarios: Indicador de crédito do valor informado.
+  regra_br: Como não há possibilidade de número negativo, o campo será preenchido com o código 'CRDT', de acordo com
+    o estabelecido na tabela de domínios.
+- linha: 18
+  caminho: BkToCstmrStmt/Stmt/Bal/Dt
+  xml: BkToCstmrStmt/Stmt/Bal/Dt
+  nivel: 3
+  elemento: '        Date <Dt>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Indicates the date (and time) of the balance.
+  comentarios: ''
+  regra_br: null
+- linha: 19
+  caminho: BkToCstmrStmt/Stmt/Bal/Dt/DtTm
+  xml: BkToCstmrStmt/Stmt/Bal/Dt/DtTm
+  nivel: 4
+  elemento: '            DateTime <DtTm>'
+  nome_br: dataHoraValor
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Specified date and time.
+  comentarios: Conjunto de elementos para especificar a data e horário do saldo, da remuneração e dos valores considerados
+    no cálculo da remuneração da Conta PI.
+  regra_br: "Data/hora no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z'). Correspondente à data/hora:\n- Do saldo\
+    \ disponível e do saldo bloqueado resultantes após a última operação da instituição tratada pelo SPI no dia-calendário\
+    \ de Brasília especificado, ou após a última operação de dia anterior caso no dia especificado não tenham sido liquidadas\
+    \ operações, caso seja solicitado saldo de dia anterior; \n- Do saldo disponível e do saldo bloqueado resultantes\
+    \ após a última operação da instituição tratada pelo SPI até o momento da consulta, caso seja solicitado saldo atual;\n\
+    - Do crédito da remuneração da Conta PI;\n- Do saldo da Conta PI utilizado no cálculo da remuneração da Conta PI,\
+    \ nos termos da regulamentação em vigor;\n- Dos saldos de Moedas Eletrônicas utilizados no cálculo da remuneração\
+    \ da Conta PI, nos termos da regulamentação em vigor;\n- De referência para o cálculo do valor do percentual da Média\
+    \ do VSR utilizado no cálculo da remuneração da Conta PI, nos termos da regulamentação em vigor."
+dominios:
+- linha: 3
+  elemento: "\n<Stmt> Statement\n        <Bal> Balance\n                <Tp> Type\n                                <CdOrPrtry>\
+    \ CodeOrProprietary\n                                                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - BkToCstmrStmt/Stmt/Bal/Tp/CdOrPrtry/Prtry
+  codigo: PSSR
+  nome: Parcela do Saldo Sujeito à Remuneração
+  descricao: Parcela do saldo diário da Conta PI sujeito à remuneração de que trata a regulamentação em vigor.
+  comentarios: ''
+  fonte: BalanceTypeCode
+- linha: 4
+  elemento: "\n<Stmt> Statement\n        <Bal> Balance\n                <Tp> Type\n                                <CdOrPrtry>\
+    \ CodeOrProprietary\n                                                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - BkToCstmrStmt/Stmt/Bal/Tp/CdOrPrtry/Prtry
+  codigo: REMN
+  nome: Valor Efetivo da Remuneração
+  descricao: Valor da remuneração da Conta PI de que trata a regulamentação em vigor.
+  comentarios: null
+  fonte: null
+- linha: 5
+  elemento: "\n<Stmt> Statement\n        <Bal> Balance\n                <Tp> Type\n                                <CdOrPrtry>\
+    \ CodeOrProprietary\n                                                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - BkToCstmrStmt/Stmt/Bal/Tp/CdOrPrtry/Prtry
+  codigo: SABK
+  nome: Saldo Bloqueado
+  descricao: Saldo bloqueado na Conta PI para pagamentos instantâneos em processo de liquidação.
+  comentarios: null
+  fonte: null
+- linha: 6
+  elemento: "\n<Stmt> Statement\n        <Bal> Balance\n                <Tp> Type\n                                <CdOrPrtry>\
+    \ CodeOrProprietary\n                                                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - BkToCstmrStmt/Stmt/Bal/Tp/CdOrPrtry/Prtry
+  codigo: SADP
+  nome: Saldo Disponível
+  descricao: Saldo total mantido na Conta PI para fins de liquidação de pagamentos instantâneos diminuído do saldo bloqueado.
+  comentarios: null
+  fonte: null
+- linha: 7
+  elemento: "\n<Stmt> Statement\n        <Bal> Balance\n                <Tp> Type\n                                <CdOrPrtry>\
+    \ CodeOrProprietary\n                                                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - BkToCstmrStmt/Stmt/Bal/Tp/CdOrPrtry/Prtry
+  codigo: VSME
+  nome: Valor do Percentual dos Saldos de Moedas Eletrônicas
+  descricao: Valor do percentual dos recursos líquidos correspondentes aos saldos de moedas eletrônicas mantidas em contas
+    de pagamento alocados no Banco Central do Brasil utilizado no cálculo do limite para remuneração da Conta PI conforme
+    a regulamentação em vigor.
+  comentarios: null
+  fonte: null
+- linha: 8
+  elemento: "\n<Stmt> Statement\n        <Bal> Balance\n                <Tp> Type\n                                <CdOrPrtry>\
+    \ CodeOrProprietary\n                                                                <Prtry> Proprietary\n\n"
+  caminhos:
+  - BkToCstmrStmt/Stmt/Bal/Tp/CdOrPrtry/Prtry
+  codigo: VVSR
+  nome: Valor do Percentual da Média do VSR
+  descricao: Valor do percentual da média aritmética diária do Valor Sujeito a Recolhimento (VSR) utilizado no cálculo
+    do limite para remuneração da Conta PI conforme a regulamentação em vigor
+  comentarios: null
+  fonte: null
+- linha: 9
+  elemento: "\n<Stmt> Statement\n        <Bal> Balance\n                <Amt> Amount\n                              \
+    \  <Ccy> \n\n"
+  caminhos:
+  - BkToCstmrStmt/Stmt/Bal/Amt/@Ccy
+  codigo: BRL
+  nome: Brazilian Real
+  descricao: Real (R$)
+  comentarios: null
+  fonte: ActiveOrHistoricCurrencyCode
+- linha: 10
+  elemento: "\n<Stmt> Statement\n        <Bal> Balance\n                <CdtDbtInd> CreditDebitIndicator\n\n"
+  caminhos:
+  - BkToCstmrStmt/Stmt/Bal/CdtDbtInd
+  codigo: CRDT
+  nome: Credit
+  descricao: Operation is an increase.
+  comentarios: Saldo, Remuneração e Valores Positivos
+  fonte: ValorPositivoCode
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - camt.053_AVISO_REMUNERACAO_msg.xml
+  - linha: 3
+    valores:
+    - camt.053_REMUNERACAO_SOLICITADA_msg.xml
+  - linha: 4
+    valores:
+    - camt.053_SALDO_DATA_ANTERIOR_msg.xml
+  - linha: 5
+    valores:
+    - camt.053_SALDO_MOMENTO_msg.xml

@@ -1,0 +1,538 @@
+catalogo: 5.13.2
+publicado: '2026-10-02'
+origem: https://www.bcb.gov.br/content/estabilidadefinanceira/cedsfn/Catalogos/spi.5.13.2.zip
+sha256: 8ac114c30ee6d15535387047aff68bf6fdf8f3f7f8bfd2a6ab0e3d33aa93ecbe
+arquivos:
+  NotasDeVersao.pdf: cf6b66e2d074efecb2c9eaf3cc9d1bb609a8f38ceb0cb0cd2a90f6bd878d001c
+  exemplos/admi002/admi.002_SPI_M_msg.xml: eeef7b9d5150fc23b54d40104caabac026dc7be4c66ef5dc38995ad32bce41cc
+  exemplos/admi002/admi.002_SPI_R_msg.xml: 2364ef6400074e1670711948344a22764e845a5dd68022467ab4db62b671d12f
+  exemplos/admi004/admi.004_msg.xml: 77a86e3f2bcea8dcf62f022caec551cf22f790800734e82a32a3e03233a63083
+  exemplos/camt014/camt.014_msg.xml: 50d6d8bb000c8dd6158a52d80d7f62b9b55ca55dd736203ab4d308d1e5172dc4
+  exemplos/camt025/camt.025_ERRO_msg.xml: 553ddb23fa9c09c408f6e7dbf7c76ea81d3ba6abf6c5b5c3c5bd41e4633b1867
+  exemplos/camt025/camt.025_SPI_msg.xml: aab27681f7a84f9e5c95fdea60a1178c85e59b564ea698a4064ee66e248b8d31
+  exemplos/camt029/camt.029_ACEITA_CANCELAMENTO_msg.xml: 20a214b8da9a84693a6e128d29e7e17dc6eb5dbbd962a1f0267862a8807aaf7a
+  exemplos/camt029/camt.029_PSP_Pagador_Rejeita_Cancelamento.xml: 1c0695d395755df6b4322937fa5964386e28c6cf1209954a328588bb64ca4366
+  exemplos/camt029/camt.029_PSP_Recebedor_Aceita_Cancelamento.xml: 9bec9782c4ea6fb8faff52c4ad987a943d628061d6a95de77f5e2ce9b28d7bfa
+  exemplos/camt029/camt.029_REJEITA_CANCELAMENTO_msg.xml: bed8a1bc41e1a0383d91e442648722ff38050bc8cbb1868353988f8cc7c02dea
+  exemplos/camt052/DemonstRCO.csv: 221f72d696d89c812aabf24fa381d4b1df4dcb20995d9a2887f5e7dccbe477de
+  exemplos/camt052/TotalRCO.csv: c0c551f97355e02b71114fb3b277897acfcf2431201b394890b8ce150cef1270
+  exemplos/camt052/camt.052_msg.xml: f35be01191771cc73f285a6039c3e4ac146d091f878c0cece188d92ff136845f
+  exemplos/camt053/camt.053_AVISO_REMUNERACAO_msg.xml: 7b870106d9d98451f169f0e68e13cf4d1c8a6e147b3674f924714aab7c19304a
+  exemplos/camt053/camt.053_REMUNERACAO_SOLICITADA_msg.xml: 5ccf98f61bb732802461c8794becfb118e39c66d3ecc34375b38e37ef72e8013
+  exemplos/camt053/camt.053_SALDO_DATA_ANTERIOR_msg.xml: 9df28542981f54db7f366cfb32b021416355501d938f248ba49cfcb632900c2f
+  exemplos/camt053/camt.053_SALDO_MOMENTO_msg.xml: cc1554975f88a589fc8f1cccc5e3c2ee9101ee3ec617beb091f5908a3f2603f1
+  exemplos/camt054/camt.054_det_lancamento_aporte_msg.xml: 06c8e02e309186ae5f7afc1961e9142fa637d1ddfd33b0fc55df8158bdaaed8d
+  exemplos/camt054/camt.054_det_lancamento_dinheiro_especie_msg.xml: cf0531db12e6687a47fe139e2a9e1700c85ab46550d9bf68381b89a797f06a7e
+  exemplos/camt054/camt.054_det_lancamento_msg.xml: 4704c541ab52b4604023fc9b3f2f25e8044a62de1e5efff3b41f470e2a8330ca
+  exemplos/camt055/camt.055_PSP_Pagador_Cancela_Agendamento.xml: aa5e33f7822d7703a6598cf36692315287e190cc556aed22dc9278813c8b48e1
+  exemplos/camt055/camt.055_PSP_Recebedor_Solicita_Cancelamento.xml: bdf0823542d55cd1f664b8a0558195407cff4aa032530e35508e57320e649aed
+  exemplos/camt055/camt.055_SOLIC_PAGADOR_msg.xml: 33e3a3f2daa574f05ffb30507f057b474a42510aed0ce6abb1734186b42199ae
+  exemplos/camt055/camt.055_SOLIC_RECEBEDOR_msg.xml: ac4cb09466e149af2105acd3e197fd4f5626a1131a140cb6c87473b65094cd9f
+  exemplos/camt060/camt.060_SALDO_DATA_ANTERIOR_msg.xml: fe6abaa3779e361dead2ea694f53fa6cab6e279e84ff9071a3b7319feee8db62
+  exemplos/camt060/camt.060_SALDO_MOMENTO_msg.xml: 9b07bd7f33ceed9f2fedad280a37293f25b7329220d02a827dd17d120356743c
+  exemplos/camt060/camt.060_SOLIC_ARQUIVO_TRD_msg.xml: 0c7529645dba84894ecec17c4932da45e26f883fc86806066570b852f7193277
+  exemplos/camt060/camt.060_SOLIC_LANCAMENTO_STR_msg.xml: 4effcfd0e710d144e7cafa6d910b08a30278378ff03ee0d2cef87abb1ccb6c6f
+  exemplos/camt060/camt.060_SOLIC_LANCAMENTO_msg.xml: e05e639baadf4317cef2af1a6706df3712680037b811c67d47194e8ed6a1e9e2
+  exemplos/camt060/camt.060_SOLIC_REL_LANCAMENTO_msg.xml: e141c42321f492897eba44aa7755850c52c398cb83a8f5620c70850016303830
+  exemplos/camt060/camt.060_SOLIC_REMUNERACAO_CONTA_PI_msg.xml: e4faa3f49cc336558afa0230fd7c43507961fade122f803523607c436ebf0a08
+  exemplos/pacs002/pacs.002_ERRO_1_msg.xml: 00970d65e31df82aebc2fa885df52c9fdab97e4004147ba729f7ac3f54f4c94a
+  exemplos/pacs002/pacs.002_PSP_10_msg.xml: ceb1618ef45a159e7899b6ce5ea5e4ecc19bde804b7e3dcf7bf56b8c7f1e07f4
+  exemplos/pacs002/pacs.002_PSP_1_msg.xml: cab86ddb9fd5b6c0e71ccd939e39b5c08adf45e6755e91314853b3bbbfc65287
+  exemplos/pacs002/pacs.002_SPI_10_msg.xml: 9da2d4b6453cc9df51588d6f585dfab386127734d595f55f677812481cc1e7d1
+  exemplos/pacs002/pacs.002_SPI_1_msg.xml: d69e7cc7ca8ac9eba68fcc6f5c19ca0026be58d519ba30bacd075f3e99a26e2e
+  exemplos/pacs004/pacs.004_SPI_10_msg.xml: 79144775b17e798385d825478a6ec3eb27180e9ef6a6dad0535ae480ab56f45c
+  exemplos/pacs004/pacs.004_SPI_1_msg.xml: bb4bc0496f25966adbf767bf7b012d5cf28b620abfda708a628b07f97555e19c
+  exemplos/pacs008/pacs.008_COMP_TROCO_1_msg.xml: 0e3695aa389e6bd9f0315ce0ec8d3ed0301911f1818387418e0004c60159d5fb
+  exemplos/pacs008/pacs.008_CONTA_10_msg.xml: 75d3559d8c42154bcc264d7e2cad079b69ab892b809c2e4cf0c7db128690356f
+  exemplos/pacs008/pacs.008_CONTA_1_msg.xml: 7b136e610e0b1cc7e879ac7ee7fb838e7e06110f75a0208d4b4333e29d979f03
+  exemplos/pacs008/pacs.008_DINH_ESPEC_1_msg.xml: fd68379e4d0ca66f14e87313ece11fda6219cacea9ada63d96247718542bdb04
+  exemplos/pacs008/pacs.008_END_10_msg.xml: 3b580a23c19a36bfac7a64ea7918c2017bf8e46b58cc6a137f2b054f23af98ef
+  exemplos/pacs008/pacs.008_END_1_msg.xml: d7a7fcb7ebcbbc42170c0b086ad2dba2a95989fedebbbdb3acd8190a10ae414d
+  exemplos/pacs008/pacs.008_SplitPayment.xml: f904798032b24c7375a04d0a6ca013ed49196d22ec1f7a1f80f74454e5e9737e
+  exemplos/pain009/pain.009 - solicitação confirmação (1).xml: be25ee8d151824ef4b8999e9e4b3d3329e869ddd851f53ae904ad178ed19a39e
+  exemplos/pain011/pain.011 - cancelamento autorização (1).xml: fbce0aca352f109d2b2765b194cb2fb239ffc83641e55211f06b2e76113a9bf8
+  exemplos/pain011/pain.011 - cancelamento solicitação (2).xml: 53812612110793efbc4ffff3fb66f64ebeb06189d12aef948bfa381c2e8fa5d3
+  exemplos/pain012/pain.012 - aceitação cancelamento solic (pain.011).xml: 8eb517128db9eba5cfe365d22edc3bed549ea67a2c5caaf3548c1ccf7662270c
+  exemplos/pain012/pain.012 - aceitação da pain.009 (jornada1-a).xml: ad9edd6ee498866734fff00518c2bc1aabca06099658cb02605fe512e78d4142
+  exemplos/pain012/pain.012 - confirmação cancelamento autorização (pain.011).xml: f7977be70065d2c3a75bcd3c9c2fee29cb73fa3569cfc9bef5765276b2063859
+  exemplos/pain012/pain.012 - confirmação do recebimento psp rec (jornada1-c).xml: 97f2377a84282d87e0dcfa462eab6eb913f7e9f311b41adf668d128579dae03d
+  exemplos/pain012/pain.012 - confirmação do usuário pagador (geral).xml: 6c3212d50bd5e179ec52a3b350040d6656f5626de9e1a79b8a2bf674e1f5df46
+  exemplos/pain012/pain.012 - confirmação do usuário pagador (jornada1-b).xml: 2e27000b59e54f08120d85f554a5d7c9097e996a344e137926d5c615a6fb9af3
+  exemplos/pain012/pain.012 - erro geral conteúdo - resposta psp recebedor.xml: 2715812da815f4b57f5eee513228820ba0210faf67f733eb1cba5430888df707
+  exemplos/pain012/pain.012 - erro pag imediato - resp psp recebedor.xml: b745d9172e1159997414c0e609fa1c32f00af8df3bf19e5a5d88e09475349ecc
+  exemplos/pain012/pain.012 - rejeição cancelamento autorização (pain.011).xml: 1fcbb5bf31aa21e923fb918956baddef261ea77db729dc764d33633aaa9c71e7
+  exemplos/pain012/pain.012 - rejeição da pain.009 (jornada1-a).xml: 4e6da148b574baee5012dbd18ecae84779791724251c100d2f98d6e8b7b5735c
+  exemplos/pain012/pain.012 - rejeição do usuário pagador (jornada1-b).xml: 0e09b5d376bca74f005be8ade662c702cfe32f5ea51bb31d441644c6bf175ff8
+  exemplos/pain012/pain.012 - resposta psp recebedor (geral).xml: da809f75631698d3df5ff515b7019d95b2e553913d4650daf4aca974990fab77
+  exemplos/pain013/pain.013_Agendamento de nova tentativa de pagamento pós vencimento.xml: 91176b5e08facdcfed35f83216a114f6ed9acf3578b1236d404874cae03c843b
+  exemplos/pain013/pain.013_Agendamento_instrução de pagamento periódicos.xml: 9ca2ff882933f8242178c341bc228f97de1019b98014d0a3c1d4fbdb59bc7b98
+  exemplos/pain013/pain.013_Reenvio da instrução de pagamento devido a falha na liquidação.xml: 0c0fc7201caebce4e4bffa6fbd593451396cf40d859799c1463b8577908f60a5
+  exemplos/pain013/pain.013_SplitPayment.xml: db3585f24acccb572860f8ea54ee98be9d90885597f85ac1705f6293e952bcc5
+  exemplos/pain014/pain.014_Erro_msg.xml: 8bd1fa154e7071b6e8179b8e3e4ef312b5f42b07afb239cb5ba69ebd0907eef7
+  exemplos/pain014/pain.014_Sucesso_msg.xml: b8e9296fc594d29624e400109cf95cf8f03ef36a50ac5da8dc27c4c6455f7a67
+  exemplos/pibr001/pibr.001_msg.xml: cde65390ef9ff38b967d178745b806124f2b87399a1b9b78870af550046dc7ba
+  exemplos/pibr002/pibr.002_msg.xml: 08fe3b80690789cb8b75277b2f14266afca0c8e5472111f0e617d3a0be71f740
+  exemplos/reda014/reda.014_msg.xml: 1cddb7014db7a15ace70284f179c1713522e38cac637d514070e4844f1547d59
+  exemplos/reda016/reda.016_erro_msg.xml: 453c82632a44d2e73bda6fec9630b4174605084a283534c27d15fef18b8e626f
+  exemplos/reda016/reda.016_queued_msg.xml: 3033a7e12ad031ac7e4ff0825b97e64a4ebd1ac7f8b2a11b33b6e36f8f3fe657
+  exemplos/reda016/reda.016_sucesso_msg.xml: b4f96d9a1822bfd67b9da6263ed272a711bdae8db42523275f9bffdf312d5f1e
+  exemplos/reda017/reda.017_msg.xml: 2a3d1e4b8b0d5c2a3e791c533f2d15545486ebafb93f62ef645e6eedc4e8277e
+  exemplos/reda022/reda.022_msg.xml: d8e21614179d86b4cee8c3e9c2b52f525dfc97cd5ee5317b15f58cd41d1b1db1
+  exemplos/reda031/reda.031_msg.xml: f07dcc37b8ee5b87d556c6da30c1d70a698107f0bdec845c9f3a82b60fa6185a
+  exemplos/reda041/reda.041_msg.xml: 715e2fcc31c82d0cce6b560b67debfc5a36c84be193c5d1351243f56c381037c
+  exemplos/trck002/trck.002_PSP_msg.xml: 1b4d77ae3fe3245fde89c18372fd0682ba79d57124bb242be702f75dadc8562a
+  notasVersaoDiff/NotasVersaoDiff5.13.2v5.13.1.xlsx: 392ae187b22527c46905374af0f39e5134112f0dac63cfe8f958289aea0fc3b5
+  xlsx/ADMI002.xlsx: dbda9edba2a2df0a078d5533d78ab235e5d8bd1bbb6af929cf8b561e5921cc24
+  xlsx/ADMI004.xlsx: 63177b40128f195883d5d7662d5048e8548c6fa54ede1bdea5c8de2a8c129ad4
+  xlsx/CAMT014.xlsx: 215477c68b2aab4da26eee2a8ddd4988184ba52f73c34b85d1950a70cb0b3ccc
+  xlsx/CAMT025.xlsx: 172f4e31bde17c925ce77c78207da0041bda2629bb7068a06f5c7082ec2c19cc
+  xlsx/CAMT029.xlsx: c66eef8f67deaa0a1059beecaf53db8f60b5a16675553bd623ff699ef29d8e44
+  xlsx/CAMT052.xlsx: 1efa04347daf7d64d4cd2f4a8a0975bc1381d01ee18294d6efea182403938128
+  xlsx/CAMT053.xlsx: e055b0f1b4b2502a3c7d4ef54521e35fff695c80cdfa49c0c6a121baad946f79
+  xlsx/CAMT054.xlsx: da5398d60f493e99715b3222a4e65cda03a68129f813b8133d2e1456fd4ec898
+  xlsx/CAMT055.xlsx: 977813b0d8e82d83693eafd09803c818f385d8466649297b5a8cad02990057f6
+  xlsx/CAMT060.xlsx: ebf4b78878102bc80d39c1134f91c15c9a8bc912cab217df84238f1945f3de92
+  xlsx/HEAD001.xlsx: 1b10aa3f80e05099f70ade67ce4f222fe16a7907e240a915dc7611ab1e21dab6
+  xlsx/PACS002.xlsx: f16e3bb049c7a2dcaddf14e46693efe4e4cd8291d407d3f419ab39065f41dd24
+  xlsx/PACS004.xlsx: 6d0ede695d75b4adbff67f30238b18141fc425523e03d6b63d05e28e59eb73f9
+  xlsx/PACS008.xlsx: 9b5e14b9bf5af590a6d5a14382f210b2998351527b6cc007c7ef68ae9e3665ae
+  xlsx/PAIN009.xlsx: 667d03fe9c4691e7a93c590ecca3aab805d3db311a441150fd4f0b465f5d7570
+  xlsx/PAIN011.xlsx: 603215969d945a722e7563d198bdc41cb373e89ce5a0ccd68c526008b744a5df
+  xlsx/PAIN012.xlsx: d35ecdec8e57f53b98127ba87c44443a166ee968375dbdda6fedf9b27c2eb925
+  xlsx/PAIN013.xlsx: 65751885fb7bf637c87c06659674a58773a7d8c4e757baab8ffcc00f0b40ddcc
+  xlsx/PAIN014.xlsx: 309dbd1b17076010204272b4151b80a73308d7c011eac9102451f2f21b469ae3
+  xlsx/PIBR001.xlsx: 9c99dcf9486798d7bcdd9a1de8995bdcd7ec98fbee04075b67cc95767d3ba372
+  xlsx/PIBR002.xlsx: 55dc35cec5ca190192866972ed66e109ae5b0204c860e0275bff8c6ea3e2deb2
+  xlsx/REDA014.xlsx: 31888bbddcffc2865bfa1deb11a3547a2e62c4bbbbe8c5352bc37b7148eb3339
+  xlsx/REDA016.xlsx: b45a6b4bb19039055f762535681a779c015a8d6cd05c99bfb6adbcf23bb33fb6
+  xlsx/REDA017.xlsx: dcfe92646ca13b9fd35e1a301613f044fe23221c1b585a80a124b2c562317577
+  xlsx/REDA022.xlsx: 5f0a1cb22a8964d28286021ff5df6fb2c035d17ef4bd89dafca5a1a236c06ac9
+  xlsx/REDA031.xlsx: 9dd16f2a175e297487b8e282496d30d16e11f3bf1d08968964e13b8593ff2fb5
+  xlsx/REDA041.xlsx: 25723ee14054f99d2108f97b636905154e89c77c6db5f81ca91df04f5854d687
+  xlsx/TRCK002.xlsx: 5685f4e9e0002d9b9e0032350fa89b1c3e330d3351e61a7bce55d7611dca3886
+  xsd/admi.002.spi.1.5.xsd: a7d9796f6688c5beb9435fbfd0f37d5b65c5d28164905d6add4263ebb941e7ba
+  xsd/admi.004.spi.1.2.xsd: 89bd406108a659a1bea65cfca9b8657450148c69988e104837579057716ff2fe
+  xsd/camt.014.spi.1.6.xsd: 4d2beb705ca711f9f92b6214d1a8d44dd28535f6a22368d9fd0f57452fcfbbfa
+  xsd/camt.025.spi.1.0.xsd: 3bc16913d6f1cffa9c973e7d5b499015964c2be5322e7ed35d2fc6179a755b33
+  xsd/camt.029.spi.1.2.xsd: 5d71be59f647947488abaa2f79a9225dad91b77480400d21910ee28aff68fadb
+  xsd/camt.052.spi.1.3.xsd: c2324a70744e456032f9dd92b7a91e9c40f7bf19b7f1ec7aa813f0eb63cd3539
+  xsd/camt.053.spi.1.4.xsd: 91ff7a79788f10f0402eb32edae12262020a97b897725be4f3ebb5db7fbd52d7
+  xsd/camt.054.spi.1.16.xsd: 0f175a424c1132be96cfc739cd90f7166a6a1276b76f9681b558b576b153a965
+  xsd/camt.055.spi.1.1.xsd: 242784c0b9edb1c5532b2f1137557dc6bdbfc21d43fb352c000bdeb96ba7db83
+  xsd/camt.060.spi.1.9.xsd: 92f194e0f72b15f5e7355761fe173ecb81488c176e83dcb6dd9893236d53ccd8
+  xsd/pacs.002.spi.1.18.xsd: de97e4f5d985b851b56452cc5febf6de55dfaebf6942af44a73c85a910e43f68
+  xsd/pacs.004.spi.1.5.xsd: 362ae3d20aae6bc6967556623b0240d4334ddde302139a46a5bef3e48d427392
+  xsd/pacs.008.spi.1.16.xsd: 0b692cae8875d03c39d9b8a2184a7bbc5b97f434b1ca0b4fe8936e3a438174c3
+  xsd/pain.009.spi.1.1.xsd: 2dfa66ae6a8c64aa80b3e109bddfb98e6f9f82b19cd278e53367dd4bf74fda45
+  xsd/pain.011.spi.1.3.xsd: 58c6984bf0a36a546dbff575d6c0dc9fab8f96adc613cf6ca63c2d026ab679e0
+  xsd/pain.012.spi.1.4.xsd: 1a8c80bc795f33ec1a0e358accc042996a397011fdba95e7e149e53881f2339e
+  xsd/pain.013.spi.2.2.xsd: ed5468a689856960b12f705a2fcaf4edaf692c06be48d2d19f1f6cda72723829
+  xsd/pain.014.spi.2.4.xsd: 9b1945024dbd9287820bdb063eb918bbf2bd67810098e297876ba12a2c24324c
+  xsd/pibr.001.spi.1.3.xsd: 294485c6482e0de32ac01a7dbad5b23779f7897b5d2723c0648e8621e5a90e6a
+  xsd/pibr.002.spi.1.3.xsd: e6f1242af2617c0658b47023cd2163cca7786afabbf78c07bbe8d40dbadbbd6d
+  xsd/reda.014.spi.1.3.xsd: 96008aa2472bc0f640bd77db92e42bd57c29e06197ee3e9b453417f308938c98
+  xsd/reda.016.spi.1.5.xsd: 5ddbf5f9fad7c8d6a24e2088f577cc2f76f4551faf6c27e1acfc505a158a2823
+  xsd/reda.017.spi.1.2.xsd: 16a811c7503e90dfb0fdfef3a5707f45c127663cc2f30b1975cfe34207602167
+  xsd/reda.022.spi.1.4.xsd: 216afe8c0d8c99c02292293d9c15718fa440da7570e69b983602c45cc7179583
+  xsd/reda.031.spi.1.2.xsd: 31488d070b8899b5f0143fb1d7130429e7bdf588b5e95e1ffddc405ec0b68af8
+  xsd/reda.041.spi.1.7.xsd: 3eee26923b6bb911ff98928a17e32a4093ce0456b95e807901fddfcdf3c15aaa
+  xsd/trck.002.spi.1.1.xsd: 2f7bd5a9febedcef342370c64a14cc57f72976358d4786c2dbe9a6817704604f
+  xsd/xmldsig.spi.1.0.xsd: 8d0180e643a88f34cb183f5a559282d05fadd941d35b227c9a1ad71a895276b7
+mensagens:
+  admi.002:
+    versao_spi: '1.5'
+    xsd: xsd/admi.002.spi.1.5.xsd
+    namespace: https://www.bcb.gov.br/pi/admi.002/1.5
+    iso20022: admi.002.001.01
+    grupos_xsd: []
+    planilha: xlsx/ADMI002.xlsx
+    yaml: mensagens/admi.002.yaml
+    exemplos:
+    - exemplos/admi002/admi.002_SPI_M_msg.xml
+    - exemplos/admi002/admi.002_SPI_R_msg.xml
+    campos: 9
+    dominios: 0
+  admi.004:
+    versao_spi: '1.2'
+    xsd: xsd/admi.004.spi.1.2.xsd
+    namespace: https://www.bcb.gov.br/pi/admi.004/1.2
+    iso20022: admi.004.001.02
+    grupos_xsd: []
+    planilha: xlsx/ADMI004.xlsx
+    yaml: mensagens/admi.004.yaml
+    exemplos:
+    - exemplos/admi004/admi.004_msg.xml
+    campos: 4
+    dominios: 1
+  camt.014:
+    versao_spi: '1.6'
+    xsd: xsd/camt.014.spi.1.6.xsd
+    namespace: https://www.bcb.gov.br/pi/camt.014/1.6
+    iso20022: camt.014.001.04
+    grupos_xsd: []
+    planilha: xlsx/CAMT014.xlsx
+    yaml: mensagens/camt.014.yaml
+    exemplos:
+    - exemplos/camt014/camt.014_msg.xml
+    campos: 24
+    dominios: 8
+  camt.025:
+    versao_spi: '1.0'
+    xsd: xsd/camt.025.spi.1.0.xsd
+    namespace: https://www.bcb.gov.br/pi/camt.025/1.0
+    iso20022: camt.025.001.09
+    grupos_xsd: []
+    planilha: xlsx/CAMT025.xlsx
+    yaml: mensagens/camt.025.yaml
+    exemplos:
+    - exemplos/camt025/camt.025_ERRO_msg.xml
+    - exemplos/camt025/camt.025_SPI_msg.xml
+    campos: 16
+    dominios: 10
+  camt.029:
+    versao_spi: '1.2'
+    xsd: xsd/camt.029.spi.1.2.xsd
+    namespace: https://www.bcb.gov.br/pi/camt.029/1.2
+    iso20022: camt.029.001.12
+    grupos_xsd: []
+    planilha: xlsx/CAMT029.xlsx
+    yaml: mensagens/camt.029.yaml
+    exemplos:
+    - exemplos/camt029/camt.029_ACEITA_CANCELAMENTO_msg.xml
+    - exemplos/camt029/camt.029_PSP_Pagador_Rejeita_Cancelamento.xml
+    - exemplos/camt029/camt.029_PSP_Recebedor_Aceita_Cancelamento.xml
+    - exemplos/camt029/camt.029_REJEITA_CANCELAMENTO_msg.xml
+    campos: 31
+    dominios: 13
+  camt.052:
+    versao_spi: '1.3'
+    xsd: xsd/camt.052.spi.1.3.xsd
+    namespace: https://www.bcb.gov.br/pi/camt.052/1.3
+    iso20022: camt.052.001.08
+    grupos_xsd: []
+    planilha: xlsx/CAMT052.xlsx
+    yaml: mensagens/camt.052.yaml
+    exemplos:
+    - exemplos/camt052/DemonstRCO.csv
+    - exemplos/camt052/TotalRCO.csv
+    - exemplos/camt052/camt.052_msg.xml
+    campos: 14
+    dominios: 0
+  camt.053:
+    versao_spi: '1.4'
+    xsd: xsd/camt.053.spi.1.4.xsd
+    namespace: https://www.bcb.gov.br/pi/camt.053/1.4
+    iso20022: camt.053.001.08
+    grupos_xsd: []
+    planilha: xlsx/CAMT053.xlsx
+    yaml: mensagens/camt.053.yaml
+    exemplos:
+    - exemplos/camt053/camt.053_AVISO_REMUNERACAO_msg.xml
+    - exemplos/camt053/camt.053_REMUNERACAO_SOLICITADA_msg.xml
+    - exemplos/camt053/camt.053_SALDO_DATA_ANTERIOR_msg.xml
+    - exemplos/camt053/camt.053_SALDO_MOMENTO_msg.xml
+    campos: 18
+    dominios: 8
+  camt.054:
+    versao_spi: '1.16'
+    xsd: xsd/camt.054.spi.1.16.xsd
+    namespace: https://www.bcb.gov.br/pi/camt.054/1.16
+    iso20022: camt.054.001.08
+    grupos_xsd: []
+    planilha: xlsx/CAMT054.xlsx
+    yaml: mensagens/camt.054.yaml
+    exemplos:
+    - exemplos/camt054/camt.054_det_lancamento_aporte_msg.xml
+    - exemplos/camt054/camt.054_det_lancamento_dinheiro_especie_msg.xml
+    - exemplos/camt054/camt.054_det_lancamento_msg.xml
+    campos: 120
+    dominios: 52
+  camt.055:
+    versao_spi: '1.1'
+    xsd: xsd/camt.055.spi.1.1.xsd
+    namespace: https://www.bcb.gov.br/pi/camt.055/1.1
+    iso20022: camt.055.001.11
+    grupos_xsd: []
+    planilha: xlsx/CAMT055.xlsx
+    yaml: mensagens/camt.055.yaml
+    exemplos:
+    - exemplos/camt055/camt.055_PSP_Pagador_Cancela_Agendamento.xml
+    - exemplos/camt055/camt.055_PSP_Recebedor_Solicita_Cancelamento.xml
+    - exemplos/camt055/camt.055_SOLIC_PAGADOR_msg.xml
+    - exemplos/camt055/camt.055_SOLIC_RECEBEDOR_msg.xml
+    campos: 33
+    dominios: 9
+  camt.060:
+    versao_spi: '1.9'
+    xsd: xsd/camt.060.spi.1.9.xsd
+    namespace: https://www.bcb.gov.br/pi/camt.060/1.9
+    iso20022: camt.060.001.05
+    grupos_xsd: []
+    planilha: xlsx/CAMT060.xlsx
+    yaml: mensagens/camt.060.yaml
+    exemplos:
+    - exemplos/camt060/camt.060_SALDO_DATA_ANTERIOR_msg.xml
+    - exemplos/camt060/camt.060_SALDO_MOMENTO_msg.xml
+    - exemplos/camt060/camt.060_SOLIC_ARQUIVO_TRD_msg.xml
+    - exemplos/camt060/camt.060_SOLIC_LANCAMENTO_STR_msg.xml
+    - exemplos/camt060/camt.060_SOLIC_LANCAMENTO_msg.xml
+    - exemplos/camt060/camt.060_SOLIC_REL_LANCAMENTO_msg.xml
+    - exemplos/camt060/camt.060_SOLIC_REMUNERACAO_CONTA_PI_msg.xml
+    campos: 23
+    dominios: 9
+  head.001:
+    iso20022: head.001.001.01
+    planilha: xlsx/HEAD001.xlsx
+    yaml: mensagens/head.001.yaml
+    exemplos: []
+    campos: 15
+    dominios: 0
+  pacs.002:
+    versao_spi: '1.18'
+    xsd: xsd/pacs.002.spi.1.18.xsd
+    namespace: https://www.bcb.gov.br/pi/pacs.002/1.18
+    iso20022: pacs.002.001.10
+    grupos_xsd: []
+    planilha: xlsx/PACS002.xlsx
+    yaml: mensagens/pacs.002.yaml
+    exemplos:
+    - exemplos/pacs002/pacs.002_ERRO_1_msg.xml
+    - exemplos/pacs002/pacs.002_PSP_10_msg.xml
+    - exemplos/pacs002/pacs.002_PSP_1_msg.xml
+    - exemplos/pacs002/pacs.002_SPI_10_msg.xml
+    - exemplos/pacs002/pacs.002_SPI_1_msg.xml
+    campos: 16
+    dominios: 50
+  pacs.004:
+    versao_spi: '1.5'
+    xsd: xsd/pacs.004.spi.1.5.xsd
+    namespace: https://www.bcb.gov.br/pi/pacs.004/1.5
+    iso20022: pacs.004.001.09
+    grupos_xsd: []
+    planilha: xlsx/PACS004.xlsx
+    yaml: mensagens/pacs.004.yaml
+    exemplos:
+    - exemplos/pacs004/pacs.004_SPI_10_msg.xml
+    - exemplos/pacs004/pacs.004_SPI_1_msg.xml
+    campos: 28
+    dominios: 9
+  pacs.008:
+    versao_spi: '1.16'
+    xsd: xsd/pacs.008.spi.1.16.xsd
+    namespace: https://www.bcb.gov.br/pi/pacs.008/1.16
+    iso20022: pacs.008.001.09
+    grupos_xsd: []
+    planilha: xlsx/PACS008.xlsx
+    yaml: mensagens/pacs.008.yaml
+    exemplos:
+    - exemplos/pacs008/pacs.008_COMP_TROCO_1_msg.xml
+    - exemplos/pacs008/pacs.008_CONTA_10_msg.xml
+    - exemplos/pacs008/pacs.008_CONTA_1_msg.xml
+    - exemplos/pacs008/pacs.008_DINH_ESPEC_1_msg.xml
+    - exemplos/pacs008/pacs.008_END_10_msg.xml
+    - exemplos/pacs008/pacs.008_END_1_msg.xml
+    - exemplos/pacs008/pacs.008_SplitPayment.xml
+    campos: 84
+    dominios: 35
+  pain.009:
+    versao_spi: '1.1'
+    xsd: xsd/pain.009.spi.1.1.xsd
+    namespace: https://www.bcb.gov.br/pi/pain.009/1.1
+    iso20022: pain.009.001.07
+    grupos_xsd: []
+    planilha: xlsx/PAIN009.xlsx
+    yaml: mensagens/pain.009.yaml
+    exemplos:
+    - exemplos/pain009/pain.009 - solicitação confirmação (1).xml
+    campos: 56
+    dominios: 10
+  pain.011:
+    versao_spi: '1.3'
+    xsd: xsd/pain.011.spi.1.3.xsd
+    namespace: https://www.bcb.gov.br/pi/pain.011/1.3
+    iso20022: pain.011.001.07
+    grupos_xsd: []
+    planilha: xlsx/PAIN011.xlsx
+    yaml: mensagens/pain.011.yaml
+    exemplos:
+    - exemplos/pain011/pain.011 - cancelamento autorização (1).xml
+    - exemplos/pain011/pain.011 - cancelamento solicitação (2).xml
+    campos: 67
+    dominios: 20
+  pain.012:
+    versao_spi: '1.4'
+    xsd: xsd/pain.012.spi.1.4.xsd
+    namespace: https://www.bcb.gov.br/pi/pain.012/1.4
+    iso20022: pain.012.001.07
+    grupos_xsd: []
+    planilha: xlsx/PAIN012.xlsx
+    yaml: mensagens/pain.012.yaml
+    exemplos:
+    - exemplos/pain012/pain.012 - aceitação cancelamento solic (pain.011).xml
+    - exemplos/pain012/pain.012 - aceitação da pain.009 (jornada1-a).xml
+    - exemplos/pain012/pain.012 - confirmação cancelamento autorização (pain.011).xml
+    - exemplos/pain012/pain.012 - confirmação do recebimento psp rec (jornada1-c).xml
+    - exemplos/pain012/pain.012 - confirmação do usuário pagador (geral).xml
+    - exemplos/pain012/pain.012 - confirmação do usuário pagador (jornada1-b).xml
+    - exemplos/pain012/pain.012 - erro geral conteúdo - resposta psp recebedor.xml
+    - exemplos/pain012/pain.012 - erro pag imediato - resp psp recebedor.xml
+    - exemplos/pain012/pain.012 - rejeição cancelamento autorização (pain.011).xml
+    - exemplos/pain012/pain.012 - rejeição da pain.009 (jornada1-a).xml
+    - exemplos/pain012/pain.012 - rejeição do usuário pagador (jornada1-b).xml
+    - exemplos/pain012/pain.012 - resposta psp recebedor (geral).xml
+    campos: 67
+    dominios: 39
+  pain.013:
+    versao_spi: '2.2'
+    xsd: xsd/pain.013.spi.2.2.xsd
+    namespace: https://www.bcb.gov.br/pi/pain.013/2.2
+    iso20022: pain.013.001.10
+    grupos_xsd: []
+    planilha: xlsx/PAIN013.xlsx
+    yaml: mensagens/pain.013.yaml
+    exemplos:
+    - exemplos/pain013/pain.013_Agendamento de nova tentativa de pagamento pós vencimento.xml
+    - exemplos/pain013/pain.013_Agendamento_instrução de pagamento periódicos.xml
+    - exemplos/pain013/pain.013_Reenvio da instrução de pagamento devido a falha na liquidação.xml
+    - exemplos/pain013/pain.013_SplitPayment.xml
+    campos: 73
+    dominios: 16
+  pain.014:
+    versao_spi: '2.4'
+    xsd: xsd/pain.014.spi.2.4.xsd
+    namespace: https://www.bcb.gov.br/pi/pain.014/2.4
+    iso20022: pain.014.001.10
+    grupos_xsd: []
+    planilha: xlsx/PAIN014.xlsx
+    yaml: mensagens/pain.014.yaml
+    exemplos:
+    - exemplos/pain014/pain.014_Erro_msg.xml
+    - exemplos/pain014/pain.014_Sucesso_msg.xml
+    campos: 31
+    dominios: 22
+  pibr.001:
+    versao_spi: '1.3'
+    xsd: xsd/pibr.001.spi.1.3.xsd
+    namespace: https://www.bcb.gov.br/pi/pibr.001/1.3
+    iso20022: pibr.001
+    grupos_xsd: []
+    planilha: xlsx/PIBR001.xlsx
+    yaml: mensagens/pibr.001.yaml
+    exemplos:
+    - exemplos/pibr001/pibr.001_msg.xml
+    campos: 6
+    dominios: 0
+  pibr.002:
+    versao_spi: '1.3'
+    xsd: xsd/pibr.002.spi.1.3.xsd
+    namespace: https://www.bcb.gov.br/pi/pibr.002/1.3
+    iso20022: pibr.002
+    grupos_xsd: []
+    planilha: xlsx/PIBR002.xlsx
+    yaml: mensagens/pibr.002.yaml
+    exemplos:
+    - exemplos/pibr002/pibr.002_msg.xml
+    campos: 6
+    dominios: 0
+  reda.014:
+    versao_spi: '1.3'
+    xsd: xsd/reda.014.spi.1.3.xsd
+    namespace: https://www.bcb.gov.br/pi/reda.014/1.3
+    iso20022: reda.014.001.01
+    grupos_xsd: []
+    planilha: xlsx/REDA014.xlsx
+    yaml: mensagens/reda.014.yaml
+    exemplos:
+    - exemplos/reda014/reda.014_msg.xml
+    campos: 16
+    dominios: 3
+  reda.016:
+    versao_spi: '1.5'
+    xsd: xsd/reda.016.spi.1.5.xsd
+    namespace: https://www.bcb.gov.br/pi/reda.016/1.5
+    iso20022: reda.016.001.01
+    grupos_xsd: []
+    planilha: xlsx/REDA016.xlsx
+    yaml: mensagens/reda.016.yaml
+    exemplos:
+    - exemplos/reda016/reda.016_erro_msg.xml
+    - exemplos/reda016/reda.016_queued_msg.xml
+    - exemplos/reda016/reda.016_sucesso_msg.xml
+    campos: 22
+    dominios: 19
+  reda.017:
+    versao_spi: '1.2'
+    xsd: xsd/reda.017.spi.1.2.xsd
+    namespace: https://www.bcb.gov.br/pi/reda.017/1.2
+    iso20022: reda.017.001.01
+    grupos_xsd: []
+    planilha: xlsx/REDA017.xlsx
+    yaml: mensagens/reda.017.yaml
+    exemplos:
+    - exemplos/reda017/reda.017_msg.xml
+    campos: 17
+    dominios: 2
+  reda.022:
+    versao_spi: '1.4'
+    xsd: xsd/reda.022.spi.1.4.xsd
+    namespace: https://www.bcb.gov.br/pi/reda.022/1.4
+    iso20022: reda.022.001.01
+    grupos_xsd:
+    - ReqdModChave
+    - ReqdModContato
+    - ReqdModCpf
+    - ReqdModDiretor
+    planilha: xlsx/REDA022.xlsx
+    yaml: mensagens/reda.022.yaml
+    exemplos:
+    - exemplos/reda022/reda.022_msg.xml
+    campos: 33
+    dominios: 5
+  reda.031:
+    versao_spi: '1.2'
+    xsd: xsd/reda.031.spi.1.2.xsd
+    namespace: https://www.bcb.gov.br/pi/reda.031/1.2
+    iso20022: reda.031.001.01
+    grupos_xsd: []
+    planilha: xlsx/REDA031.xlsx
+    yaml: mensagens/reda.031.yaml
+    exemplos:
+    - exemplos/reda031/reda.031_msg.xml
+    campos: 10
+    dominios: 1
+  reda.041:
+    versao_spi: '1.7'
+    xsd: xsd/reda.041.spi.1.7.xsd
+    namespace: https://www.bcb.gov.br/pi/reda.041/1.7
+    iso20022: reda.041.001.01
+    grupos_xsd: []
+    planilha: xlsx/REDA041.xlsx
+    yaml: mensagens/reda.041.yaml
+    exemplos:
+    - exemplos/reda041/reda.041_msg.xml
+    campos: 17
+    dominios: 4
+  trck.002:
+    versao_spi: '1.1'
+    xsd: xsd/trck.002.spi.1.1.xsd
+    namespace: https://www.bcb.gov.br/pi/trck.002/1.1
+    iso20022: trck.002.001.03
+    grupos_xsd: []
+    planilha: xlsx/TRCK002.xlsx
+    yaml: mensagens/trck.002.yaml
+    exemplos:
+    - exemplos/trck002/trck.002_PSP_msg.xml
+    campos: 55
+    dominios: 17
+assinatura:
+  versao_spi: '1.0'
+  xsd: xsd/xmldsig.spi.1.0.xsd
+  namespace: http://www.w3.org/2000/09/xmldsig#
+historico:
+  pdf: NotasDeVersao.pdf
+  markdown: historico.md
+  comparativo: notasVersaoDiff/NotasVersaoDiff5.13.2v5.13.1.xlsx
+  yaml: alteracoes.yaml
+  anterior: 5.13.1
+  mensagens:
+  - pacs.002

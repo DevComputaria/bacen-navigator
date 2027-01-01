@@ -22,3 +22,13 @@ jobs:
       - run: python3 -m pip install -r requirements-test.txt
       - run: python3 scripts/validate_provenance_schema.py
       - run: python3 scripts/build_site.py
+
+  catalogo-spi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install -r scripts/catalogo_spi/requirements.txt
+      - run: python3 -m unittest scripts.catalogo_spi.test_catalog -v

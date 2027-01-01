@@ -1,0 +1,548 @@
+id: spi:5.13.2:reda.016
+planilha: xlsx/REDA016.xlsx
+versao_spi: '1.5'
+xsd: xsd/reda.016.spi.1.5.xsd
+namespace: https://www.bcb.gov.br/pi/reda.016/1.5
+iso20022: reda.016.001.01
+grupos_xsd: []
+campos:
+- linha: 2
+  caminho: PtyStsAdvc
+  xml: PtyStsAdvc
+  nivel: 0
+  elemento: ' <PtyStsAdvc>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: null
+  comentarios: null
+  regra_br: null
+- linha: 3
+  caminho: PtyStsAdvc/MsgHdr
+  xml: PtyStsAdvc/MsgHdr
+  nivel: 1
+  elemento: MessageHeader <MsgHdr>
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Common business identification for the message.
+  comentarios: Cabeçalho
+  regra_br: null
+- linha: 4
+  caminho: PtyStsAdvc/MsgHdr/MsgId
+  xml: PtyStsAdvc/MsgHdr/MsgId
+  nivel: 2
+  elemento: '    MessageIdentification <MsgId>'
+  nome_br: idMensagem
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: 'Definition:Point to point reference, as assigned by the sender, to unambiguously identify the message.
+
+    Usage: The instructing party has to make sure that MessageIdentification is unique per instructed party for a pre-agreed
+    period.'
+  comentarios: Identificação única de cada mensagem enviada
+  regra_br: "Deve ser preenchido no formato padrão Mxxxxxxxxkkkkkkkkkkkkkkkkkkkkkkk (32 caracteres; case sensitive, isso\
+    \ é, diferencia letras maiúsculas e minúsculas). Considerando que:\n- M: fixo (1 caractere); \n- xxxxxxxx:  ISPB\
+    \ do emissor da mensagem  (8 caracteres alfanuméricos [0-9A-Z]{8});\n- kkkkkkkkkkkkkkkkkkkkkkk:  23 caracteres alfanuméricos\
+    \ [a-z|A-Z|0-9]{23};\nO participante direto do SPI deve garantir que o <MsgId> gerado por ele seja único, não se\
+    \ repetindo em qualquer outra mensagem enviada ao sistema."
+- linha: 5
+  caminho: PtyStsAdvc/MsgHdr/CreDtTm
+  xml: PtyStsAdvc/MsgHdr/CreDtTm
+  nivel: 2
+  elemento: '    CreationDateTime <CreDtTm>'
+  nome_br: dataHoraCriacaoParaEmissao
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: DateTime
+  tamanho_br: YYYY-MM-DD'T'hh:mm:ss.sss'Z'
+  definicao: Date and time at which the message was created.
+  comentarios: Data e hora de criação da mensagem pelo participante durante o processo de emissão ao sistema de liquidação,
+    ou data e hora de criação da mensagem pelo sistema de liquidação durante o processo de emissão ao participante.
+  regra_br: Deve ser preenchido no formato padrão UTC (YYYY-MM-DD'T'hh:mm:ss.sss'Z')
+- linha: 6
+  caminho: PtyStsAdvc/MsgHdr/OrgnlBizInstr
+  xml: PtyStsAdvc/MsgHdr/OrgnlBizInstr
+  nivel: 2
+  elemento: '    OriginalBusinessInstruction <OrgnlBizInstr>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of the original instruction.
+  comentarios: Identificação única da instrução original.
+  regra_br: null
+- linha: 7
+  caminho: PtyStsAdvc/MsgHdr/OrgnlBizInstr/MsgId
+  xml: PtyStsAdvc/MsgHdr/OrgnlBizInstr/MsgId
+  nivel: 3
+  elemento: '        MessageIdentification <MsgId>'
+  nome_br: idMensagemOriginal
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 32 caracteres alfanuméricos
+  definicao: Point to point reference, as assigned by the original initiating party, to unambiguously identify the original
+    instruction message.
+  comentarios: Identificação da mensagem original.
+  regra_br: Deve ser preenchido com o <MsgId> da instrução original.
+- linha: 8
+  caminho: PtyStsAdvc/PtySts
+  xml: PtyStsAdvc/PtySts
+  nivel: 1
+  elemento: PartyStatus <PtySts>
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Status of the party involved in the originating message.
+  comentarios: null
+  regra_br: null
+- linha: 9
+  caminho: PtyStsAdvc/PtySts/Sts
+  xml: PtyStsAdvc/PtySts/Sts
+  nivel: 2
+  elemento: '    Status <Sts>'
+  nome_br: situacaoSolicitacao
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Status of the party maintenance instruction.
+  comentarios: Especifica o status da solicitação original, em um formato codificado.
+  regra_br: Deve ser preenchido com uma das opções estabelecidas na tabela de domínios.
+- linha: 10
+  caminho: PtyStsAdvc/PtySts/StsRsn
+  xml: PtyStsAdvc/PtySts/StsRsn
+  nivel: 2
+  elemento: '    StatusReason <StsRsn>'
+  nome_br: null
+  mult_iso: '[0..*]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the underlying reason for the status of an object.
+  comentarios: null
+  regra_br: null
+- linha: 11
+  caminho: PtyStsAdvc/PtySts/StsRsn/Rsn
+  xml: PtyStsAdvc/PtySts/StsRsn/Rsn
+  nivel: 3
+  elemento: '        Reason <Rsn>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifies the reason for the status report.
+  comentarios: null
+  regra_br: null
+- linha: 12
+  caminho: PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  xml: PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  nivel: 4
+  elemento: '            Proprietary <Prtry>'
+  nome_br: codigoDeErro
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 4 caracteres alfanuméricos
+  definicao: Reason for the status, in a proprietary form.
+  comentarios: Conjunto de elementos que fornece informações detalhadas sobre o motivo do status, caso o status for rejeitado.
+  regra_br: Campo opcional. Deve ser preenchido com os códigos de erros estabelecidas na tabela de domínios.
+- linha: 13
+  caminho: PtyStsAdvc/PtySts/SysPtyId
+  xml: PtyStsAdvc/PtySts/SysPtyId
+  nivel: 2
+  elemento: '    SystemPartyIdentification <SysPtyId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Specifications of a party defined within a system.
+  comentarios: null
+  regra_br: Os campos de identificação dos participantes devem ser preenchidos caso o campo Status <Sts> for preenchido
+    com a opção 'COMP'.
+- linha: 14
+  caminho: PtyStsAdvc/PtySts/SysPtyId/Id
+  xml: PtyStsAdvc/PtySts/SysPtyId/Id
+  nivel: 3
+  elemento: '        Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification to unambiguously identify the party within the system.
+  comentarios: null
+  regra_br: null
+- linha: 15
+  caminho: PtyStsAdvc/PtySts/SysPtyId/Id/Id
+  xml: PtyStsAdvc/PtySts/SysPtyId/Id/Id
+  nivel: 4
+  elemento: '            Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of the party.
+  comentarios: null
+  regra_br: null
+- linha: 16
+  caminho: PtyStsAdvc/PtySts/SysPtyId/Id/Id/PrtryId
+  xml: PtyStsAdvc/PtySts/SysPtyId/Id/Id/PrtryId
+  nivel: 5
+  elemento: '                ProprietaryIdentification <PrtryId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identifier, as assigned to a financial institution using a proprietary identification
+    scheme.
+  comentarios: null
+  regra_br: null
+- linha: 17
+  caminho: PtyStsAdvc/PtySts/SysPtyId/Id/Id/PrtryId/Id
+  xml: PtyStsAdvc/PtySts/SysPtyId/Id/Id/PrtryId/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: participante
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Proprietary information, often a code, issued by the data source scheme issuer.
+  comentarios: Identificação do participante.
+  regra_br: "Pode conter: \n(1) ISPB do participante indireto registrado / descontinuado no caso de solicitação da Reda.014\
+    \ / Reda.031; \n(2) ISPB do participante direto que solicita a atualização dos dados de contato no caso de requisição\
+    \ da Reda.022."
+- linha: 18
+  caminho: PtyStsAdvc/PtySts/SysPtyId/Id/Id/PrtryId/Issr
+  xml: PtyStsAdvc/PtySts/SysPtyId/Id/Id/PrtryId/Issr
+  nivel: 6
+  elemento: '                    Issuer <Issr>'
+  nome_br: BCB
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Entity that assigns the identification.
+  comentarios: Entidade Emissora da Identificação
+  regra_br: O campo deve ser preenchido com as opções estabelecidas na tabela de domínios.
+- linha: 19
+  caminho: PtyStsAdvc/PtySts/SysPtyId/RspnsblPtyId
+  xml: PtyStsAdvc/PtySts/SysPtyId/RspnsblPtyId
+  nivel: 3
+  elemento: '        ResponsiblePartyIdentification <RspnsblPtyId>'
+  nome_br: null
+  mult_iso: '[0..1]'
+  mult_br: '[0..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of the party responsible for the maintenance of the party reference data.
+  comentarios: null
+  regra_br: null
+- linha: 20
+  caminho: PtyStsAdvc/PtySts/SysPtyId/RspnsblPtyId/Id
+  xml: PtyStsAdvc/PtySts/SysPtyId/RspnsblPtyId/Id
+  nivel: 4
+  elemento: '            Identification <Id>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique identification of the party.
+  comentarios: null
+  regra_br: null
+- linha: 21
+  caminho: PtyStsAdvc/PtySts/SysPtyId/RspnsblPtyId/Id/PrtryId
+  xml: PtyStsAdvc/PtySts/SysPtyId/RspnsblPtyId/Id/PrtryId
+  nivel: 5
+  elemento: '                ProprietaryIdentification <PrtryId>'
+  nome_br: null
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: ±
+  tamanho_br: null
+  definicao: Unique and unambiguous identifier, as assigned to a financial institution using a proprietary identification
+    scheme.
+  comentarios: null
+  regra_br: null
+- linha: 22
+  caminho: PtyStsAdvc/PtySts/SysPtyId/RspnsblPtyId/Id/PrtryId/Id
+  xml: PtyStsAdvc/PtySts/SysPtyId/RspnsblPtyId/Id/PrtryId/Id
+  nivel: 6
+  elemento: '                    Identification <Id>'
+  nome_br: participanteDireto
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: Text
+  tamanho_br: 8 caracteres alfanuméricos
+  definicao: Proprietary information, often a code, issued by the data source scheme issuer.
+  comentarios: Identificação do participante direto responsável pelas informações.
+  regra_br: Deve ser preenchido com o ISPB  do participante direto responsável pelo registro, exclusão e atualização
+    dos dados de contato.
+- linha: 23
+  caminho: PtyStsAdvc/PtySts/SysPtyId/RspnsblPtyId/Id/PrtryId/Issr
+  xml: PtyStsAdvc/PtySts/SysPtyId/RspnsblPtyId/Id/PrtryId/Issr
+  nivel: 6
+  elemento: '                    Issuer <Issr>'
+  nome_br: BCB
+  mult_iso: '[1..1]'
+  mult_br: '[1..1]'
+  ou_br: ''
+  tipo: CodeSet
+  tamanho_br: 3 caracteres alfanuméricos
+  definicao: Entity that assigns the identification.
+  comentarios: Entidade Emissora da Identificação
+  regra_br: O campo deve ser preenchido com as opções estabelecidas na tabela de domínios.
+dominios:
+- linha: 3
+  elemento: "\n<PtySts> PartyStatus\n        <Sts> Status\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/Sts
+  codigo: COMP
+  nome: Completed
+  descricao: Processing has been completed.
+  comentarios: Instrução foi processada com sucesso.
+  fonte: Status6Code
+- linha: 4
+  elemento: "\n<PtySts> PartyStatus\n        <Sts> Status\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/Sts
+  codigo: QUED
+  nome: Queued
+  descricao: Instruction is queued.
+  comentarios: Instrução, temporariamente, em suspenso. Este código será retornado quando houver uma solicitação de registro
+    de um participante indireto que já possui vínculo ativo com um liquidante.
+  fonte: null
+- linha: 5
+  elemento: "\n<PtySts> PartyStatus\n        <Sts> Status\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/Sts
+  codigo: REJT
+  nome: Rejected
+  descricao: Instruction has been rejected.
+  comentarios: Instrução foi rejeitada.
+  fonte: null
+- linha: 6
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: ATC7
+  nome: Atualização das informações de contato de uma instituição diversa do solicitante.
+  descricao: Participante Direto solicita a atualização das informações de contato de um outra instituição.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: CodigoDeErroCode
+- linha: 7
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: CAI4
+  nome: Cadastro Inexistente de participante indireto
+  descricao: CNPJ do participante indireto não cadastrado no Arranjo PIX.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 8
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: CP10
+  nome: CPF do diretor ou ocupante de cargo de administração equivalente não informado
+  descricao: Participante Direto solicita a atualização das informações de contato, porém deixa de informar o CPF do
+    diretor estatutário ou ocupante de cargo de administração equivalente que seja o responsável pelo cumprimento das
+    normas relativas ao SPI e à Conta PI.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 9
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: CTT9
+  nome: Dados de contato dos funcionários responsáveis pela gestão da Conta PI não informados
+  descricao: Participante Direto solicita a atualização das informações de contato, porém deixa de informar os dados
+    de contato.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 10
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: DI11
+  nome: Dados do diretor estatutário ou ocupante de cargo de administração equivalente responsável pelo cumprimento das
+    normas relativas ao SPI e à Conta PI  não informados
+  descricao: Participante Direto solicita a atualização das informações de contato, porém deixa de informar os dados
+    do diretor estatutário ou ocupante de cargo de administração equivalente que seja o responsável pelo cumprimento
+    das normas relativas ao SPI e à Conta PI
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 11
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: DIR1
+  nome: Registro/descontinuidade de um participante direto
+  descricao: Participante direto solicita o registro ou descontinuidade de um participante direto.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 12
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: DIR2
+  nome: Participante direto solicitante do registro não corresponde ao participante remetente da mensagem
+  descricao: ISPB do participante direto solicitante do registro é diferente do ISPB do participante remetente da mensagem.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 13
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: EXP5
+  nome: Prazo de confirmação da instrução expirado
+  descricao: Prazo de confirmação de instrução de registro de um participante indireto expirado.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 14
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: IND2
+  nome: Registro de participante indireto com vínculo de liquidação
+  descricao: Participante direto solicita o registro de um participante indireto, com o qual  já mantém vínculo de prestação
+    de serviço de liquidação (duplicidade de registro).
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 15
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: IND3
+  nome: Descontinuidade de participante indireto sem vínculo de liquidação
+  descricao: Participante direto solicita a descontinuidade de um participante indireto, com o qual não mantém vínculo
+    de prestação de serviço de liquidação.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 16
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: IND4
+  nome: Registro de instituição que prescinde de autorização de funcionamento do BCB como participante indireta, sendo
+    não responsável por ela no arranjo PIX
+  descricao: Participante direto solicita o registro de uma instituição dispensada de autorização de funcionamento do
+    BCB como participante indireto do SPI, sem ser o responsável pelo registro dela no arranjo PIX.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 17
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: IND5
+  nome: Registro de Participante Indireto com raiz de 8 dígitos do CNPJ duplicada
+  descricao: Participante direto solicita o registro de um participante indireto que possui a raiz de 8 dígitos do CNPJ
+    igual a de um participante indireto já cadastrado no SPI.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 18
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: ITC6
+  nome: Instrução recusada devido recebimento de uma outra instrução em suspenso
+  descricao: Solicitação de registro de um participante indireto recusada em razão da existência de outro pedido em suspenso.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 19
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: PCH8
+  nome: Palavra-chave não informada
+  descricao: Participante Direto solicita a atualização das informações de contato, porém deixa de informar a palavra-chave.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 20
+  elemento: "\n<PtySts> PartyStatus\n        <StsRsn> StatusReason\n                <Rsn> Reason\n                  \
+    \              <Prtry> Proprietary\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/StsRsn/Rsn/Prtry
+  codigo: RP13
+  nome: Tipo do responsável pelo participante incorreto
+  descricao: Participante Direto solicita a atualização das informações de contato, porém informa o tipo do responsável
+    incorreto no conjunto de elementos referentes aos funcionários responsáveis pela gestão de conta PI de titularidade
+    da instituição e/ou no conjunto de elementos referentes ao diretor estatutário ou ocupante de cargo de administração
+    equivalente que seja responsável pelo cumprimento das normas relativas ao SPI e à conta PI.
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: null
+- linha: 21
+  elemento: "\n<PtySts> PartyStatus\n        <SysPtyId> SystemPartyIdentification\n                <PrtryId> ProprietaryIdentification\n\
+    \                                <Issr> Issuer\n\n"
+  caminhos:
+  - PtyStsAdvc/PtySts/SysPtyId/Id/Id/PrtryId/Issr
+  codigo: BCB
+  nome: Banco Central do Brasil
+  descricao: Entidade Emissora da Identificação ISPB
+  comentarios: 'Participante que preenche o Erro/Campo: SPI'
+  fonte: IssrType
+outras_abas:
+  Exemplos:
+  - linha: 1
+    valores:
+    - Nome
+  - linha: 2
+    valores:
+    - reda.016_erro_msg.xml
+  - linha: 3
+    valores:
+    - reda.016_queued_msg.xml
+  - linha: 4
+    valores:
+    - reda.016_sucesso_msg.xml
