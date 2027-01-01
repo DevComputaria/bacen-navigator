@@ -51,6 +51,8 @@ requisitos_propostos:
     aceite:
       - {elegivel: true, tempo_ate_agendamento: PT2H, esperado: dentro_do_prazo}
       - {elegivel: true, tempo_ate_agendamento: PT2H1S, esperado: registrar_atraso}
+      - {elegivel: true, tempo_ate_agendamento: PT1H, tempo_ate_resposta: PT2H1S, esperado: resposta_atrasada}
+      - {elegivel: true, tempo_ate_agendamento: PT1H, tempo_ate_resposta: PT2H, esperado: dentro_do_prazo}
   PRD-DICT-001:
     regras: [PIX-DICT-001]
     fontes: [DICT, MODELO]

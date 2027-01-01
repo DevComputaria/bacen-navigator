@@ -1,0 +1,73 @@
+REG:
+  arquivo: data/pix/normas/resolucao-bcb-1/normativa.md
+  sha256: 0128851a5afb51194d51d1b9799f144636ba2667ace3b253dc66e32cfb90c7c9
+  natureza: norma
+  local: Regulamento do Pix, arts. 11-Q e 11-U
+IN513:
+  arquivo: data/pix/normas/in-bcb-513/normativa.md
+  sha256: 429258dce754fc2406efa1615604ceda8485f4358be9de62ef5a97f14aa11043
+  natureza: norma
+  local: arts. 2º e 5º a 11
+GUIA:
+  arquivo: data/manuals/guia-pix-automatico-5e45be84/chapters/ch-006.md
+  sha256: 02af6cd15bfd5e859f21abf9f7fece055c3302e3ab6cf6e8b38b897a30b09fe8
+  natureza: guia
+  local: 4. Agendamento
+  tag: bcb:manual:pix-automatico-guia#agendamento
+FAQ:
+  arquivo: data/manuals/pix-automatico-faq-participantes-bce060eb/chapters/ch-003.md
+  sha256: 7fd84084fb0c2ee79a1f57a71c684fe125e4517f51299ee95ff72c5d55c9a83b
+  natureza: orientação
+  local: 2. Dúvidas gerais sobre Recorrência e Autorização
+  tag: bcb:manual:pix-automatico-faq#duvidas-gerais-sobre-recorrencia-e-autorizacao
+FLUXOS:
+  arquivo: data/manuals/iii-manualdefluxosdoprocessodeefetivacaodopix-9cbcfafc/chapters/ch-006.md
+  sha256: 9f8f7f8fed8d10b2f48eada1fb5f1a9ecf74f1d6b3f4efb358381a7d3e53ce81
+  natureza: manual
+  local: 5. FLUXOS DO PIX AUTOMÁTICO
+  tag: bcb:manual:pix-fluxos#fluxos-do-pix-automatico
+pain.009:
+  arquivo: data/spi/5.13.2/mensagens/pain.009.yaml
+  sha256: 4dac7b240492813c8dceb747f0503e74cfd97b2327ac78b6dbc8198ba5befc05
+  natureza: contrato
+  local: spi:5.13.2:pain.009 v1.1
+pain.011:
+  arquivo: data/spi/5.13.2/mensagens/pain.011.yaml
+  sha256: 37979fab7f84d0921de0b2ccf69a1f46c3d6ff8cd6fa56ff6639cf04416c125c
+  natureza: contrato
+  local: spi:5.13.2:pain.011 v1.3
+pain.012:
+  arquivo: data/spi/5.13.2/mensagens/pain.012.yaml
+  sha256: 83ec760285130362b2953656d413517b85b85ee8b50462109425799060596b36
+  natureza: contrato
+  local: spi:5.13.2:pain.012 v1.4
+pain.013:
+  arquivo: data/spi/5.13.2/mensagens/pain.013.yaml
+  sha256: 316a1d6e01cf68e9e77a90c5f18d4751521489a67b452b73853fce91fe75de90
+  natureza: contrato
+  local: spi:5.13.2:pain.013 v2.2
+pain.014:
+  arquivo: data/spi/5.13.2/mensagens/pain.014.yaml
+  sha256: 873e9046a0be52263266b5003e7beb00bf2bfe8c9005bb8face74ead6edb8638
+  natureza: contrato
+  local: spi:5.13.2:pain.014 v2.4
+pacs.008:
+  arquivo: data/spi/5.13.2/mensagens/pacs.008.yaml
+  sha256: 2d88d915c7a731130f199b94a05a342da59031251326b1dd07b74a2433e52004
+  natureza: contrato
+  local: spi:5.13.2:pacs.008 v1.16
+pacs.002:
+  arquivo: data/spi/5.13.2/mensagens/pacs.002.yaml
+  sha256: d45029579852aef7bc2a5a59fe8714a22b2f004302166ac6fe60e5bdea0b1baf
+  natureza: contrato
+  local: spi:5.13.2:pacs.002 v1.18
+camt.055:
+  arquivo: data/spi/5.13.2/mensagens/camt.055.yaml
+  sha256: 21d1bafe892723076490fb634296cef5b3dfee5df5931f189065cd3bf56d76c8
+  natureza: contrato
+  local: spi:5.13.2:camt.055 v1.1
+camt.029:
+  arquivo: data/spi/5.13.2/mensagens/camt.029.yaml
+  sha256: 1f01c710010c103b05fc025fa639764c4500d7389eb558f6a6bf7d19dcbbd598
+  natureza: contrato
+  local: spi:5.13.2:camt.029 v1.2
