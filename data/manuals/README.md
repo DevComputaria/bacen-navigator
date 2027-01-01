@@ -60,7 +60,22 @@ transcrição anterior. Ícones e fundos recorrentes podem ficar fora da fila.
 
 A Action **Arquivar manuais do BCB** está agendada diariamente às 09h25
 de Brasília e permite execução manual na main. Lê `src/communications.json`
-da última captura disponível, baixa os PDFs e compara o conteúdo por SHA-256.
+da última captura disponível e consulta cada PDF usando HTTP condicional.
+
+O arquivo `http.json` associa URL, ETag, Last-Modified e SHA-256 do PDF.
+Antes da consulta, o job confere a cópia local. Se estiver íntegra, envia
+`If-None-Match` com o ETag ou, na ausência dele, `If-Modified-Since`.
+Com HTTP 304, reutiliza o arquivo sem transferir o corpo do PDF, inclusive
+no reprocessamento manual. Na primeira coleta, se faltar um validador ou
+se a cópia local estiver danificada, baixa o PDF novamente.
+
+Com HTTP 200, o SHA-256 confirma se o conteúdo mudou. Se apenas o ETag
+mudou, o job atualiza o validador e preserva os capítulos. Um PDF novo
+ou alterado passa pela extração e validação antes de substituir a cópia
+anterior. O resumo da Action lista PDFs e capítulos alterados para consulta
+no diff do commit. A detecção remota depende de o BCB atualizar os validadores.
+Use curl 7.84 ou posterior para acessar os cabeçalhos com `%header`.
+
 Não coleta ZIP, planilhas ou arquivos do Word. A extração usa PyMuPDF para
 ler os destinos do sumário, a posição do texto e as figuras. Sem sumário
 clicável, tenta os marcadores do PDF e, em último caso, registra um único

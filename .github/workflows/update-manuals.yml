@@ -50,7 +50,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git add data/manuals
-          if git diff --cached --quiet; then exit 0; fi
+          if git diff --cached --quiet; then
+            echo 'Nenhuma mudança no acervo.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          {
+            echo '### PDFs e capítulos alterados'
+            echo '```'
+            git diff --cached --name-status -- 'data/manuals/*/original.pdf' 'data/manuals/*/chapters/*.md'
+            echo '```'
+            echo 'Mudanças restritas aos validadores HTTP não alteram o conteúdo do manual.'
+          } >> "$GITHUB_STEP_SUMMARY"
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
           git commit -m 'chore: atualiza acervo técnico do BCB'

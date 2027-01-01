@@ -260,29 +260,69 @@ def verify(folder):
     return info
 
 
+def fetch_pdf(url, target, previous, old, local_hash):
+    """Só envia o validador se a cópia local corresponder à resposta que o originou."""
+    state_path = previous.with_name("http.json")
+    state = load(state_path) if state_path.is_file() else {}
+    headers = []
+    if (old and local_hash and url == old["url"] == state.get("url")
+            and state.get("sha256") == old["sha256"] == local_hash):
+        if state.get("etag"):
+            headers = ["-H", "If-None-Match: " + state["etag"]]
+        elif state.get("lastModified"):
+            headers = ["-H", "If-Modified-Since: " + state["lastModified"]]
+    result = subprocess.run(
+        ["curl", "-fsS", "--retry", "2", "--max-time", "120", "--max-filesize", "95000000",
+         "-H", "Cache-Control: no-cache", *headers, "-o", target,
+         "-w", "%{http_code}\n%header{etag}\n%header{last-modified}", url],
+        check=True, capture_output=True, text=True)
+    status, etag, modified = result.stdout.split("\n")
+    if status == "304" and headers:
+        return state, False
+    if status != "200":
+        raise ValueError(f"Resposta HTTP inesperada: {status}")
+    return dict(url=url, etag=etag, lastModified=modified, sha256=digest(target.read_bytes())), True
+
+
 def update(source, diagrams, offline=False, force=False):
     folder = ARCHIVE / source["id"]
     previous = folder / "original.pdf"
+    old = load(folder / "index.json") if (folder / "index.json").exists() else None
+    local_hash = digest(previous.read_bytes()) if previous.is_file() else None
     with tempfile.TemporaryDirectory(dir=ARCHIVE) as temp:
         staging = Path(temp) / "new"
         staging.mkdir()
         target = staging / "original.pdf"
         if offline:
-            shutil.copyfile(previous, target)
+            state = load(folder / "http.json") if (folder / "http.json").is_file() else None
+            downloaded = False
         else:
-            subprocess.run(["curl", "-fsS", "--retry", "2", "--max-time", "120",
-                            "--max-filesize", "95000000", "-o", target, source["url"]], check=True)
+            state, downloaded = fetch_pdf(source["url"], target, previous, old, local_hash)
+        checksum = state["sha256"] if downloaded else local_hash
+        if not offline:
+            if not downloaded:
+                print("HTTP 304 · PDF local reutilizado")
+            elif old and checksum == old["sha256"]:
+                print("HTTP 200 · SHA-256 inalterado")
+            else:
+                print("HTTP 200 · PDF novo ou alterado")
+        if old and not force and local_hash == checksum:
+            same_maps = all((img["pixel_sha256"] in diagrams) == ("diagram" in img)
+                            for img in old["images"])
+            if (same_maps and old["sha256"] == checksum and old["references"] == source["references"]
+                    and old["url"] == source["url"]):
+                info = verify(folder)
+                if downloaded:
+                    dump(folder / "http.json", state)
+                return info
+        if not downloaded:
+            shutil.copyfile(previous, target)
+        if state and state["sha256"] == checksum:
+            dump(staging / "http.json", state)
         with target.open("rb") as stream:
             signature = stream.read(5)
         if signature != b"%PDF-":
             raise ValueError("Resposta não é um PDF")
-        if not force and (folder / "index.json").exists():
-            old = load(folder / "index.json")
-            same_maps = all((img["pixel_sha256"] in diagrams) == ("diagram" in img)
-                            for img in old["images"])
-            if (same_maps and old["sha256"] == digest(target.read_bytes()) and old["references"] == source["references"]
-                    and old["url"] == source["url"]):
-                return verify(folder)
         process(staging, source, diagrams)
         info = verify(staging)
         backup = Path(temp) / "old"
