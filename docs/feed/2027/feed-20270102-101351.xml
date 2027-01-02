@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title type="text">Normativos</title>
+  <subtitle type="text"></subtitle>
+  <id>normativos</id>
+  <updated>2027-01-02T07:13:52-03:00</updated>
+  <category term="Normativos" />
+  <category term="" />
+  <link rel="alternate" href="https://www.bcb.gov.br/" />
+</feed>
